@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Kepulauan Riau",
+  "province_slug": "kepulauan-riau",
+  "city": "Bintan (Kabupaten)",
+  "city_slug": "bintan-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "13291701",
+      "address": "Jl. Nusantara Km. 19"
+    },
+    {
+      "id": "14291711",
+      "address": "Jl. Permaisuri"
+    },
+    {
+      "id": "14291715",
+      "address": "Jl. Sei Datuk"
+    },
+    {
+      "id": "14291731",
+      "address": "Jl. Raya Tanjung Uban Km.16"
+    }
+  ]
+}

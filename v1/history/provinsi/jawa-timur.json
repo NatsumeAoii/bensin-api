@@ -10,6 +10,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 19700
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 23700
       }
     ],
     "PERTALITE": [
@@ -44,6 +48,10 @@
       {
         "date": "2026-07-31",
         "price_rupiah": 16600
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 19150
       }
     ],
     "PERTAMAX PERTASHOP": [
@@ -72,6 +80,10 @@
       {
         "date": "2026-07-31",
         "price_rupiah": 18300
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 19600
       }
     ],
     "BIOSOLAR": [
@@ -88,6 +100,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 21150
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 25200
       }
     ]
   }

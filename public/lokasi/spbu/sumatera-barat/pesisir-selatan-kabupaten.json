@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Pesisir Selatan (Kabupaten)",
+  "city_slug": "pesisir-selatan-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14256105",
+      "address": "Jl. Raya Padang Bengkulu"
+    },
+    {
+      "id": "14256561",
+      "address": "Jl. Jendral Sudirman No 268 Sago"
+    }
+  ]
+}

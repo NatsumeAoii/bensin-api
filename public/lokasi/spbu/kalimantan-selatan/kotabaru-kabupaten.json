@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Kotabaru (Kabupaten)",
+  "city_slug": "kotabaru-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "6472104",
+      "address": "Jl. Raya Stgen Km 4,5 Desa Sungai Taib"
+    },
+    {
+      "id": "6472108",
+      "address": "Jl. Berangas Km 1,5 Desa Baharu Utara"
+    },
+    {
+      "id": "6472109",
+      "address": "Jl. Raya Stagen Km.9"
+    },
+    {
+      "id": "6472111",
+      "address": "Jl. Raya Propensi Desa Serongga Rt.011/004 Desa Serongga Kecamatan Kelumpang Hilir, Kabupaten Kotabaru, Kalimantan Selatan"
+    }
+  ]
+}

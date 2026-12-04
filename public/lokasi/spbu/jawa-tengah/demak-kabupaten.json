@@ -1,0 +1,94 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Demak (Kabupaten)",
+  "city_slug": "demak-kabupaten",
+  "count": 21,
+  "outlets": [
+    {
+      "id": "4459501",
+      "address": "Jl. Demak - Kudus Km 7"
+    },
+    {
+      "id": "4459502",
+      "address": "Jl. Raya Karanganyar Demak"
+    },
+    {
+      "id": "4459503",
+      "address": "Jl. Raya Semarang-Demak Km 13.1"
+    },
+    {
+      "id": "4459504",
+      "address": "Jl. Sultan Fatah No. 12"
+    },
+    {
+      "id": "4459505",
+      "address": "Jl. Raya Semarang Purwodadi Km 15.5"
+    },
+    {
+      "id": "4459507",
+      "address": "Jl. Ds. Wonoketingal Demak"
+    },
+    {
+      "id": "4459508",
+      "address": "Jl. Raya Trengguli Welahan"
+    },
+    {
+      "id": "4459509",
+      "address": "Jl. Semrang-Demak Km9"
+    },
+    {
+      "id": "4459510",
+      "address": "Jl. Demak Purwodadi Km 9"
+    },
+    {
+      "id": "4459511",
+      "address": "Jl. Raya Demak Bonang Km. 03 Demak"
+    },
+    {
+      "id": "4459512",
+      "address": "Jl. Raya Semarang Demak Km.21"
+    },
+    {
+      "id": "4459514",
+      "address": "Jl. Raya Gubug-Purwodadi Km38"
+    },
+    {
+      "id": "4459515",
+      "address": "Jl. Lingkar Demak - Kudus"
+    },
+    {
+      "id": "4459516",
+      "address": "Jl. Lingkar Demak"
+    },
+    {
+      "id": "4459517",
+      "address": "Jl. Raya Trengguli - Mijen Demak"
+    },
+    {
+      "id": "4459518",
+      "address": "Jl. Semarang Purwodadi Km 13"
+    },
+    {
+      "id": "4459519",
+      "address": "Jl. Raya Demak Kudus, Cangkring"
+    },
+    {
+      "id": "4459520",
+      "address": "Jl. Karangawen"
+    },
+    {
+      "id": "4459522",
+      "address": "Jl. Ngemplak Rt1 Rw2"
+    },
+    {
+      "id": "4459523",
+      "address": "Jl. Ds. Karangrejo, Kec. Wonosalam"
+    },
+    {
+      "id": "4459524",
+      "address": "Jl. Demak-Purwodadi Km.16"
+    }
+  ]
+}

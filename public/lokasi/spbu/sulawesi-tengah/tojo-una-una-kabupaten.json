@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Tojo Una Una (Kabupaten)",
+  "city_slug": "tojo-una-una-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7494622",
+      "address": "Jl. Jend. Sudirman Kel. Bailo"
+    }
+  ]
+}

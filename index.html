@@ -2,7 +2,9 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <meta name="application-name" content="BBM Indonesia" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta
@@ -10,39 +12,73 @@
       content="Pantau harga BBM terbaru seluruh Indonesia. Perbandingan harga bensin, solar, dan Pertamax di setiap provinsi."
     />
     <meta name="theme-color" content="#f97316" />
-    <link rel="manifest" href="/bensin-api/manifest.webmanifest" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var theme = "light";
+
+        try {
+          var stored = localStorage.getItem("theme");
+          if (stored === "light" || stored === "dark") {
+            theme = stored;
+          } else if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            theme = "dark";
+          }
+        } catch (error) {
+          // localStorage can be unavailable in private mode; keep light.
+        }
+
+        root.classList.toggle("dark", theme === "dark");
+        root.style.colorScheme = theme;
+
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute(
+            "content",
+            theme === "dark" ? "#0c0a09" : "#f97316"
+          );
+        }
+      })();
+    </script>
     <meta property="og:title" content="BBM Indonesia — Harga BBM Terkini" />
     <meta
       property="og:description"
       content="Pantau harga BBM terbaru seluruh Indonesia. Perbandingan harga bensin, solar, dan Pertamax di setiap provinsi."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BBM Indonesia" />
     <meta
       property="og:url"
       content="https://nasgunawann.github.io/bensin-api/"
     />
     <meta property="og:locale" content="id_ID" />
-    <meta property="og:image" content="https://nasgunawann.github.io/bensin-api/og-image.png" />
+    <meta
+      property="og:image"
+      content="https://nasgunawann.github.io/bensin-api/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="BBM Indonesia — harga BBM terkini dan jaringan lokasi SPBU, LPG, EV, dan Bright."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="BBM Indonesia — Harga BBM Terkini" />
     <meta
       name="twitter:description"
       content="Pantau harga BBM terbaru seluruh Indonesia."
     />
-    <meta name="twitter:image" content="https://nasgunawann.github.io/bensin-api/og-image.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Preload the font stylesheet so it fetches early without an inline
-         onload handler (which the CSP script-src would block). `display=swap`
-         keeps text visible in a fallback face until the web font arrives. -->
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    <meta
+      name="twitter:image"
+      content="https://nasgunawann.github.io/bensin-api/og-image.png"
     />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    <meta
+      name="twitter:image:alt"
+      content="BBM Indonesia — harga BBM terkini dan jaringan lokasi SPBU, LPG, EV, dan Bright."
     />
     <title>BBM Indonesia — Harga BBM Terkini</title>
   </head>

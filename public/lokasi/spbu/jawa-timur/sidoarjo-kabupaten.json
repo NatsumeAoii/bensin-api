@@ -1,0 +1,190 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Sidoarjo (Kabupaten)",
+  "city_slug": "sidoarjo-kabupaten",
+  "count": 45,
+  "outlets": [
+    {
+      "id": "5161221",
+      "address": "Jl. By Pass Km.4 Krian"
+    },
+    {
+      "id": "5161247",
+      "address": "Jl. Raya Taman Km. 16 No. 24-26"
+    },
+    {
+      "id": "5161266",
+      "address": "Jl. Ir. H. Juanda No. 90 Semabung Gedangan Sidoarjo"
+    },
+    {
+      "id": "5361267",
+      "address": "Jl. Arteri Baru Porong"
+    },
+    {
+      "id": "5461202",
+      "address": "Jl. Raya Pabean 36 Sedati"
+    },
+    {
+      "id": "5461203",
+      "address": "Jl. Raya Bungurasih"
+    },
+    {
+      "id": "5461204",
+      "address": "Jl. Raya Prambon"
+    },
+    {
+      "id": "5461206",
+      "address": "Jl. Raya Ds. Ngaban Kec. Tanggulangin Sidoarjo"
+    },
+    {
+      "id": "5461207",
+      "address": "Jl. Raya Trosobo Kel. Trosobo Kec. Taman Sidoarjo"
+    },
+    {
+      "id": "5461209",
+      "address": "Jl. Letjen.Sutoyo No.129"
+    },
+    {
+      "id": "5461210",
+      "address": "Jl. Brigjen Katamso"
+    },
+    {
+      "id": "5461211",
+      "address": "Jl. Raya Sawotratap"
+    },
+    {
+      "id": "5461212",
+      "address": "Jl. Raya Wadungasri No 49"
+    },
+    {
+      "id": "5461216",
+      "address": "Jl. Sedati No 1 Betro"
+    },
+    {
+      "id": "5461219",
+      "address": "Jl. Sunandar Priyo Sudarmo"
+    },
+    {
+      "id": "5461223",
+      "address": "Jl. Raya Kletek Nomer 200 Taman Sidoarjo"
+    },
+    {
+      "id": "5461224",
+      "address": "Jl. Ds.Cemengkalang"
+    },
+    {
+      "id": "5461225",
+      "address": "Jl. Raya Sukodono No.1"
+    },
+    {
+      "id": "5461227",
+      "address": "Jl. Kihajar Dewantara"
+    },
+    {
+      "id": "5461228",
+      "address": "Jl. Raya Katerungan Krian"
+    },
+    {
+      "id": "5461229",
+      "address": "Jl. Raya Wates Desa Kedensari Kecamatan Tanggul"
+    },
+    {
+      "id": "5461230",
+      "address": "Jl. Raya Gilang Km.20"
+    },
+    {
+      "id": "5461232",
+      "address": "Jl. Raya Sby-Mjk Km 43"
+    },
+    {
+      "id": "5461234",
+      "address": "Jl. Rajawai Desa Betro Sedati"
+    },
+    {
+      "id": "5461235",
+      "address": "Jl. Raya Rame Pilang Wonoayu Sidoarjo"
+    },
+    {
+      "id": "5461236",
+      "address": "Jl. Raya Jenggolo 33"
+    },
+    {
+      "id": "5461237",
+      "address": "Jl. Kalijaten"
+    },
+    {
+      "id": "5461238",
+      "address": "Jl. Brigjen Katamso 57 - 61"
+    },
+    {
+      "id": "5461241",
+      "address": "Jl. Raya Kepadangan"
+    },
+    {
+      "id": "5461242",
+      "address": "Jl. Lingkar Timur Ds. Siwalan Panji Kec. Buduran"
+    },
+    {
+      "id": "5461245",
+      "address": "Rest Area Ruas Tol Surabaya-Gempol Km26 A"
+    },
+    {
+      "id": "5461246",
+      "address": "Jl. Raya Surabaya Mojokerto Km 20-21 Tanjungsari Sidoarjo"
+    },
+    {
+      "id": "5461248",
+      "address": "Jl. Tol Gempol - Surabaya Km.25"
+    },
+    {
+      "id": "5461249",
+      "address": "Jl. Mayjend Sungkono No. 11-13"
+    },
+    {
+      "id": "5461250",
+      "address": "Jl. Diponegoro No.21"
+    },
+    {
+      "id": "5461251",
+      "address": "Jl. Raya Taman No.48"
+    },
+    {
+      "id": "5461253",
+      "address": "Jl. Gubernur Sunandar Priyosudarmo No 3-5"
+    },
+    {
+      "id": "5461254",
+      "address": "Jl. Dsn. Wonokoyo Rt 20 / Rw 05, Kloposepuluh, Sukodono, Sidoarjo"
+    },
+    {
+      "id": "5461255",
+      "address": "Jl. Raya Tropodo No 9"
+    },
+    {
+      "id": "5461256",
+      "address": "Jl. Raya Kletek No. 50, Gilang, Sidoarjo"
+    },
+    {
+      "id": "5461257",
+      "address": "Jl. Letjen Wahono Bypass Juanda-Sidoarjo"
+    },
+    {
+      "id": "5461259",
+      "address": "Jl. Untung Suropati"
+    },
+    {
+      "id": "5461261",
+      "address": "Jl. Bypass Krian Km 15"
+    },
+    {
+      "id": "5461263",
+      "address": "Jl. Raya Juanda No. 46"
+    },
+    {
+      "id": "5461264",
+      "address": "Jl. Raya Buduran No.117"
+    }
+  ]
+}

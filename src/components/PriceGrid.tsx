@@ -1,25 +1,30 @@
 import type { Product } from "@/types/api";
 import { PriceCard } from "@/components/PriceCard";
+import { productRank } from "@/utils/products";
 
 interface PriceGridProps {
   products: Product[];
 }
 
 /**
- * Responsive grid layout that renders a PriceCard for each product.
- * 1 column below 640px, 2 columns 640-1024px, 3 columns above 1024px.
+ * Responsive product grid — auto-fills prototype-style cards at a 196px
+ * minimum and keeps the canonical product order regardless of API order.
  */
 export function PriceGrid({ products }: PriceGridProps) {
+  const ordered = [...products].sort(
+    (a, b) => productRank(a.product) - productRank(b.product)
+  );
+
   return (
-    <div
-      className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+    <ul
+      className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(196px,1fr))]"
       role="list"
     >
-      {products.map((product) => (
-        <div key={product.product} role="listitem">
+      {ordered.map((product) => (
+        <li key={product.product}>
           <PriceCard product={product} />
-        </div>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }

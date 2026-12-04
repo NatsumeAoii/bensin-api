@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Pinrang (Kabupaten)",
+  "city_slug": "pinrang-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "7491201",
+      "address": "Jl. Bintang Nomor 1 Pinrang"
+    },
+    {
+      "id": "7491202",
+      "address": "Jl. Poros Pinran-Rappang"
+    },
+    {
+      "id": "7491218",
+      "address": "Jl. Briptu Suherman (Jalan Lingkar)"
+    }
+  ]
+}

@@ -1,4 +1,3 @@
-import { useMemo } from "react";
 import type { PriceChangeEvent } from "@/types/api";
 import { TimelineEntry } from "@/components/TimelineEntry";
 
@@ -6,43 +5,25 @@ interface PriceChangeTimelineProps {
   events: PriceChangeEvent[];
 }
 
+/**
+ * Flat change feed matching the prototype: one row per recorded change,
+ * separated by hairlines instead of date-group cards.
+ */
 export function PriceChangeTimeline({ events }: PriceChangeTimelineProps) {
-  const grouped = useMemo(() => {
-    const map = new Map<string, PriceChangeEvent[]>();
-    for (const event of events) {
-      const existing = map.get(event.date);
-      if (existing) {
-        existing.push(event);
-      } else {
-        map.set(event.date, [event]);
-      }
-    }
-    return map;
-  }, [events]);
-
-  const dates = useMemo(() => Array.from(grouped.keys()), [grouped]);
-
   return (
-    <div className="space-y-6">
-      {dates.map((date) => (
-        <section key={date}>
-          <h3 className="mb-2 px-1 text-xs font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
-            {date}
-          </h3>
-          <div className="overflow-hidden rounded-2xl border border-stone-200/80 bg-white dark:border-stone-700/60 dark:bg-stone-900">
-            <ul
-              className="divide-y divide-stone-100 dark:divide-stone-800"
-              role="list"
-            >
-              {grouped.get(date)!.map((event, index) => (
-                <li key={`${event.province_slug}-${event.product}-${index}`}>
-                  <TimelineEntry event={event} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      ))}
+    <div className="overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+      <ul
+        className="divide-y divide-stone-200 dark:divide-stone-800"
+        role="list"
+      >
+        {events.map((event, index) => (
+          <li
+            key={`${event.province_slug}-${event.product}-${event.date}-${index}`}
+          >
+            <TimelineEntry event={event} />
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

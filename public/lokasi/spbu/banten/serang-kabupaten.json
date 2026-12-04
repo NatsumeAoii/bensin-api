@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Serang (Kabupaten)",
+  "city_slug": "serang-kabupaten",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "3442101",
+      "address": "Jl. Raya Serang Cilegon Toyomerto"
+    },
+    {
+      "id": "3442102",
+      "address": "Jl. Raya Cikande Jakarta Kp Asem"
+    },
+    {
+      "id": "3442104",
+      "address": "Jl. Pantai Wisata Anyar Km.129 Jkt"
+    },
+    {
+      "id": "3442107",
+      "address": "Jl. Jakarta - Merak Km 79"
+    },
+    {
+      "id": "3442116",
+      "address": "Jl. Raya Serang Pendeglang Kp Sawah Km13 Baros"
+    },
+    {
+      "id": "3442117",
+      "address": "Jl. Raya Serang Ds Nambo Ilir Kab.Serang"
+    },
+    {
+      "id": "3442119",
+      "address": "Jl. Raya Rangkasbitung Km 9"
+    },
+    {
+      "id": "3442120",
+      "address": "Jl. Raya Serang Km.11 Ds Ciagel Ciujung Kragilan - Banten"
+    },
+    {
+      "id": "3442122",
+      "address": "Jl. Raya Serang Cilegon Km 7 Pelamunan"
+    },
+    {
+      "id": "3442123",
+      "address": "Jl. Raya Serang - Jakarta Km 14"
+    },
+    {
+      "id": "3442124",
+      "address": "Jl. Raya Serang Pandeglang"
+    },
+    {
+      "id": "3442125",
+      "address": "Jl. Raya Palka (Palima - Cinangka) Km 4.5"
+    },
+    {
+      "id": "3442126",
+      "address": "Jl. Raya Petir Kp. Sukamenak Kec. Cikeusal Kab. Serang Banten"
+    },
+    {
+      "id": "3442127",
+      "address": "Jl. Raya Serang-Cilegon Km. 8"
+    },
+    {
+      "id": "3442128",
+      "address": "Jl. Raya Waringin Kurung"
+    },
+    {
+      "id": "3442129",
+      "address": "Jl. Raya Rangkas Bitung Km.3"
+    },
+    {
+      "id": "3442133",
+      "address": "Jl. Kp. Cembeh"
+    },
+    {
+      "id": "3442134",
+      "address": "Jl. Palka, Ciomas"
+    },
+    {
+      "id": "3442404",
+      "address": "Jl. Raya Bojonegara Kp. Wadas"
+    }
+  ]
+}

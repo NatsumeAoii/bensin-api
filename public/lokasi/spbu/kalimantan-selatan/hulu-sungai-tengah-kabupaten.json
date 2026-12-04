@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Hulu Sungai Tengah (Kabupaten)",
+  "city_slug": "hulu-sungai-tengah-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6371302",
+      "address": "Jl. Jend. Achmad Yani Km. 160"
+    },
+    {
+      "id": "6471301",
+      "address": "Jl. Ahmad Yani Km 158"
+    },
+    {
+      "id": "6471305",
+      "address": "Jl. Raya Pemangkeh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "TANGERANG",
+  "city_slug": "tangerang",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 4,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA BINTARO EX PETRONAS",
+      "city": "TANGERANG",
+      "address": "JL. RAYA BINTARO SEKTOR IX, PONDOK AREN, TANGERANG SELATAN, BANTEN"
+    },
+    {
+      "id": 7,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA CIPUTAT",
+      "city": "TANGERANG",
+      "address": "JL. RAYA IR. H.JUANDA, GINTUNG, CIPUTAT, TANGERANG SELATAN, BANTEN"
+    }
+  ]
+}

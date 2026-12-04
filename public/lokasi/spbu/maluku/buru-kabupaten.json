@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Buru (Kabupaten)",
+  "city_slug": "buru-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "8497503",
+      "address": "Jl. Raya Lala"
+    },
+    {
+      "id": "8497507",
+      "address": "Jl. Gatot Subroto"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Balangan (Kabupaten)",
+  "city_slug": "balangan-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "6471405",
+      "address": "Jl. Ahmad Yani Km 186"
+    },
+    {
+      "id": "6471408",
+      "address": "Jl. Achmad Yani"
+    }
+  ]
+}

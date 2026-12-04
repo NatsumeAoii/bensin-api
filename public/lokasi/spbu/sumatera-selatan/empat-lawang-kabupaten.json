@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Empat Lawang (Kabupaten)",
+  "city_slug": "empat-lawang-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2431446",
+      "address": "Jl. Lintas Sumatera Km 3,5 Talang Banyu Tebing Tinggi"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Pekalongan (Kabupaten)",
+  "city_slug": "pekalongan-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "4451103",
+      "address": "Jl. Raya Bondansari Km.9 Wiradesa Pekalongan"
+    },
+    {
+      "id": "4451107",
+      "address": "Jl. Raya Karanganyar - Kajen"
+    },
+    {
+      "id": "4451108",
+      "address": "Jl. Bojongminggir"
+    },
+    {
+      "id": "4451109",
+      "address": "Jl. Raya Wiradesa No. 1"
+    },
+    {
+      "id": "4451110",
+      "address": "Jl. Raya Pegaden Tengah ,Kec. Wonopringgo , Kab. Pekalongan"
+    },
+    {
+      "id": "4451111",
+      "address": "Jl. Raya Kertijayan Buaran Pekalongan"
+    },
+    {
+      "id": "4451114",
+      "address": "Jl. Pahlawan Gejlik"
+    },
+    {
+      "id": "4451116",
+      "address": "Jl. Paesan Utara"
+    },
+    {
+      "id": "4451117",
+      "address": "Jl. Raya Pakis Putih Kedungwuni Pekalonganni"
+    },
+    {
+      "id": "4451118",
+      "address": "Jl. Raya Kesesi-Kajen Desa Kesesi Kec. Kesesi Kab. Pekalongan"
+    },
+    {
+      "id": "4451120",
+      "address": "Jl. Raya Doro, Desa Larikan, Kecamatan Doro, Kab. Pekalongan, Jawa Tengah"
+    },
+    {
+      "id": "4451121",
+      "address": "Jl. Diponegoro Kel. Gandarum"
+    }
+  ]
+}

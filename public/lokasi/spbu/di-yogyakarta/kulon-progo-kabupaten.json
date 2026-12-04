@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "city": "Kulon Progo (Kabupaten)",
+  "city_slug": "kulon-progo-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "4455601",
+      "address": "Jl. Wates Km.16"
+    },
+    {
+      "id": "4455602",
+      "address": "Jl. Kha. Dahlan, Kedunggong, Wates"
+    },
+    {
+      "id": "4455603",
+      "address": "Jl. Wates - Purworejo Km. 13, Sindutan, Temon, Kulon Progo, Yogyakarta"
+    },
+    {
+      "id": "4455604",
+      "address": "Jl. Wates- Jogja Km3"
+    },
+    {
+      "id": "4455605",
+      "address": "Jl. Dukuh VI Karang, Desa Jatisarono"
+    },
+    {
+      "id": "4455606",
+      "address": "Jl. Wates-Purworejo Km.6 Sogan, Wates, Kulon Progo"
+    },
+    {
+      "id": "4455607",
+      "address": "Jl. Yogya Wates Km 22"
+    },
+    {
+      "id": "4455608",
+      "address": "Jl. Sangkretan"
+    },
+    {
+      "id": "4455609",
+      "address": "Jl. Raya Brosot Bantengan Galur Kulon Progo"
+    },
+    {
+      "id": "4455610",
+      "address": "Jl. Wates Purworejo Km. 8"
+    },
+    {
+      "id": "4455611",
+      "address": "Jl. Sentolo Pengasih Km.5,5 Derwolo Pengasih Kulonprogo"
+    },
+    {
+      "id": "4455612",
+      "address": "Jl. Nanggulan - Muntilan"
+    }
+  ]
+}

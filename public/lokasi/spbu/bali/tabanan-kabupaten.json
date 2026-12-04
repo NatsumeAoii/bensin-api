@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Tabanan (Kabupaten)",
+  "city_slug": "tabanan-kabupaten",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "5482101",
+      "address": "Jl. Raya Denpasar Gilimanuk"
+    },
+    {
+      "id": "5482102",
+      "address": "Jl. Raya Abiantuwung Kediri-Tabanan"
+    },
+    {
+      "id": "5482103",
+      "address": "Jl. Raya Mengwi Bedugul-Ds.Perean,Kab.Tabanan"
+    },
+    {
+      "id": "5482104",
+      "address": "Jl. Ir Soekarno"
+    },
+    {
+      "id": "5482105",
+      "address": "Jl. Pulau Batam 27 Tabanan"
+    },
+    {
+      "id": "5482106",
+      "address": "Jl. Raya Denpasar Singaraja."
+    },
+    {
+      "id": "5482107",
+      "address": "Jl. Raya Denpasar-Gilimanuk Samsam Lumajang"
+    },
+    {
+      "id": "5482108",
+      "address": "Jl. Wanasari"
+    },
+    {
+      "id": "5482109",
+      "address": "Jl. Antosari Pupuan"
+    },
+    {
+      "id": "5482111",
+      "address": "Jl. Raya Denpasar Gilimanuk, Lalang Linggah, Selemadeg Barat, Tabanan"
+    },
+    {
+      "id": "5482112",
+      "address": "Jl. Raya Denpasar- Bedugul-Luwus Baturiti- Tabanan- Bali"
+    },
+    {
+      "id": "5482113",
+      "address": "Jl. Banjar Soka Antap Selemadeg"
+    },
+    {
+      "id": "5482114",
+      "address": "Jl. Wisnu Marga"
+    },
+    {
+      "id": "5482115",
+      "address": "Jl. Denpasar - Sigaraja"
+    },
+    {
+      "id": "5482116",
+      "address": "Jl. Gatot Subroto Sanggulan Kediri Tabanan"
+    },
+    {
+      "id": "5482117",
+      "address": "Jl. By Pass Ir Soekarno"
+    }
+  ]
+}

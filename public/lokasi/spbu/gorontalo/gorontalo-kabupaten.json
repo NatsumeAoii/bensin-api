@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Gorontalo",
+  "province_slug": "gorontalo",
+  "city": "Gorontalo (Kabupaten)",
+  "city_slug": "gorontalo-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7496106",
+      "address": "Jl. Ry Liboto Kel. Luhu Kec. Telaga"
+    },
+    {
+      "id": "7496108",
+      "address": "Jl. Trans Sulawesi"
+    },
+    {
+      "id": "7496226",
+      "address": "Jl. Aloei Saboe No 209 Isimu"
+    },
+    {
+      "id": "7496228",
+      "address": "Jl. Limboto Raya"
+    },
+    {
+      "id": "7496231",
+      "address": "Jl. Trans Sulawesi"
+    }
+  ]
+}

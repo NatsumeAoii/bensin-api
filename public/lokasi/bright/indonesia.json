@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "INDONESIA",
+  "city_slug": "indonesia",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 1,
+      "kind": "cafe",
+      "name": "REG 3 - BRIGHT CAFE JAKARTA MT HARYONO",
+      "city": "INDONESIA",
+      "address": "SPBU COCO 31.128.02, JL. MT. HARYONO, JAKARTA, INDONESIA"
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { ErrorState } from "@/components/ErrorState";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { Layout } from "@/components/Layout";
+import { LocationLayout } from "@/components/LocationLayout";
 import { retryDynamicImport } from "@/utils/retry-import";
 
 const routerBasename =
@@ -25,11 +26,25 @@ function lazyWithRetry(
 const ProvinceListPage = lazyWithRetry(
   () => import("@/pages/ProvinceListPage")
 );
+const OverviewPage = lazyWithRetry(() => import("@/pages/OverviewPage"));
+const PriceMatrixPage = lazyWithRetry(() => import("@/pages/PriceMatrixPage"));
 const ProvinceDetailPage = lazyWithRetry(
   () => import("@/pages/ProvinceDetailPage")
 );
 const NationalPage = lazyWithRetry(() => import("@/pages/NationalPage"));
 const PriceChangePage = lazyWithRetry(() => import("@/pages/PriceChangePage"));
+const LocationOverviewPage = lazyWithRetry(
+  () => import("@/pages/LocationOverviewPage")
+);
+const LocationFamilyPage = lazyWithRetry(
+  () => import("@/pages/LocationFamilyPage")
+);
+const LocationSpbuProvincePage = lazyWithRetry(
+  () => import("@/pages/LocationSpbuProvincePage")
+);
+const LocationRecordsPage = lazyWithRetry(
+  () => import("@/pages/LocationRecordsPage")
+);
 const NotFoundPage = lazyWithRetry(() => import("@/pages/NotFoundPage"));
 
 /**
@@ -111,6 +126,14 @@ export const router = createBrowserRouter(
           children: [
             {
               path: "/",
+              element: <LazyRoute element={<OverviewPage />} />,
+            },
+            {
+              path: "/harga",
+              element: <LazyRoute element={<PriceMatrixPage />} />,
+            },
+            {
+              path: "/provinsi",
               element: <LazyRoute element={<ProvinceListPage />} />,
             },
             {
@@ -124,6 +147,31 @@ export const router = createBrowserRouter(
             {
               path: "/perubahan",
               element: <LazyRoute element={<PriceChangePage />} />,
+            },
+            {
+              element: <LocationLayout />,
+              children: [
+                {
+                  path: "/lokasi",
+                  element: <LazyRoute element={<LocationOverviewPage />} />,
+                },
+                {
+                  path: "/lokasi/spbu/:province/:city",
+                  element: <LazyRoute element={<LocationRecordsPage />} />,
+                },
+                {
+                  path: "/lokasi/spbu/:province",
+                  element: <LazyRoute element={<LocationSpbuProvincePage />} />,
+                },
+                {
+                  path: "/lokasi/:family/:slug",
+                  element: <LazyRoute element={<LocationRecordsPage />} />,
+                },
+                {
+                  path: "/lokasi/:family",
+                  element: <LazyRoute element={<LocationFamilyPage />} />,
+                },
+              ],
             },
             {
               path: "*",

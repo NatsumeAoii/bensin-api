@@ -1,0 +1,230 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Tangerang (Kabupaten)",
+  "city_slug": "tangerang-kabupaten",
+  "count": 55,
+  "outlets": [
+    {
+      "id": "3115701",
+      "address": "Jl. Citra Raya Utama Timur Blok O No. 01-10 Taman Telaga"
+    },
+    {
+      "id": "3415202",
+      "address": "Jl. Raya Salembaran, Kosambi, Tangerang"
+    },
+    {
+      "id": "3415304",
+      "address": "Jl. Raya Lapan, Desa. Suradita, Kec. Cisauk, Kab. Tangerang"
+    },
+    {
+      "id": "3415310",
+      "address": "Jl. Raya Legok Kp Jaha Desa Malang Nengah"
+    },
+    {
+      "id": "3415311",
+      "address": "Jl. Raya Cisauk Lapan. Rt 1/Rw4 Desa Situ Gadung.Kc Pagedangan. Tangerang Banten"
+    },
+    {
+      "id": "3415321",
+      "address": "Jl. Maloko Raya No 38"
+    },
+    {
+      "id": "3415323",
+      "address": "Jl. Raya Pagedangan No.80-88, Cicalengka, Pagedangan, Tangerang, Banten"
+    },
+    {
+      "id": "3415501",
+      "address": "Jl. Mauk Km 11"
+    },
+    {
+      "id": "3415502",
+      "address": "Jl. Raya Pasarkemis Ds Kutajaya Pasarkemis Tangerang Banten"
+    },
+    {
+      "id": "3415503",
+      "address": "Jl. Raya Mauk Km17"
+    },
+    {
+      "id": "3415504",
+      "address": "Jl. Raya Paku Haji - Cituis"
+    },
+    {
+      "id": "3415505",
+      "address": "Jl. Raya Pasar Kemis - Rajeg"
+    },
+    {
+      "id": "3415507",
+      "address": "Jl. Raya Mauk, Sepatan, Tangerang"
+    },
+    {
+      "id": "3415508",
+      "address": "Jl. Raya Bojong Renget Teluk Naga Tangerang"
+    },
+    {
+      "id": "3415510",
+      "address": "Jl. Raya Kronjo - Balaraja"
+    },
+    {
+      "id": "3415511",
+      "address": "Jl. Raya Kampung Melayu"
+    },
+    {
+      "id": "3415512",
+      "address": "Jl. Raya Pasar Kemis No.80 Sukamantri Kec.Pasar Kemis,Tangerang,Banten"
+    },
+    {
+      "id": "3415513",
+      "address": "Jl. Raya Kedaung, Kp. Tanah Merah"
+    },
+    {
+      "id": "3415517",
+      "address": "Jl Raya Pakuhaji"
+    },
+    {
+      "id": "3415601",
+      "address": "Jl. Raya Serang Km. 25 Balaraja"
+    },
+    {
+      "id": "3415602",
+      "address": "Jl. Raya Kresek Km. 4"
+    },
+    {
+      "id": "3415603",
+      "address": "Jl. Raya Serang Km.33"
+    },
+    {
+      "id": "3415604",
+      "address": "Jl. Raya Serang Km 30"
+    },
+    {
+      "id": "3415605",
+      "address": "Jl. Raya Serang Km 27 Pos Sentul"
+    },
+    {
+      "id": "3415606",
+      "address": "Jl. Tol Jakarta - Merak Km. 42,5"
+    },
+    {
+      "id": "3415607",
+      "address": "Jl. Tol Tangerang - Merak Km 45 Balaraja"
+    },
+    {
+      "id": "3415608",
+      "address": "Jl. Raya Kresek"
+    },
+    {
+      "id": "3415701",
+      "address": "Jl. Ry. Pasir Gadung, Kab. Tangerang - Banten"
+    },
+    {
+      "id": "3415702",
+      "address": "Jl. Raya Serang Km 17.5 Desa Bojong Kec Cikupa Tangerang"
+    },
+    {
+      "id": "3415703",
+      "address": "Jl. Raya Serang Km 35"
+    },
+    {
+      "id": "3415704",
+      "address": "Jl. Kh.Syech Nawawi"
+    },
+    {
+      "id": "3415705",
+      "address": "Jl. Kedaton Cikupa, Kab. Tangerang - Banten"
+    },
+    {
+      "id": "3415706",
+      "address": "Jl. Raya Serang Kawidaran Km 22 Cikupa Tangerang"
+    },
+    {
+      "id": "3415707",
+      "address": "Jl. Raya Serang Km 13,7"
+    },
+    {
+      "id": "3415708",
+      "address": "Jl. Syech Nawawi Kp. Bojong"
+    },
+    {
+      "id": "3415709",
+      "address": "Jl. Raya Cisoka Cangkudu"
+    },
+    {
+      "id": "3415710",
+      "address": "Jl. Citra Raya Boulevard Blok Cml V. 03"
+    },
+    {
+      "id": "3415711",
+      "address": "Jl. Ariya Jaya Santika"
+    },
+    {
+      "id": "3415712",
+      "address": "Jl. Raya Serang Km.12"
+    },
+    {
+      "id": "3415713",
+      "address": "Jl. Raya Cisoka, Kp. Pasanggrahan, Solear - Tangerang"
+    },
+    {
+      "id": "3415714",
+      "address": "Jl. Raya Cisoka - Tigaraksa, Desa Caringin, Kab. Tangerang - Banten"
+    },
+    {
+      "id": "3415801",
+      "address": "Jl. Raya Legok 54 Babakan Legok Tangerang"
+    },
+    {
+      "id": "3415802",
+      "address": "Jl. Raya Plp Curug Km 05 Curug Bitung Kab.Tangerang"
+    },
+    {
+      "id": "3415804",
+      "address": "Jl. Plp Curug Km.4"
+    },
+    {
+      "id": "3415805",
+      "address": "Jl. Borobudur-Rorojongrang"
+    },
+    {
+      "id": "3415806",
+      "address": "Jl. Gatot Subroto Km.9"
+    },
+    {
+      "id": "3415807",
+      "address": "Jl. Raya Gading Niaga N 4/1"
+    },
+    {
+      "id": "3415808",
+      "address": "Jl. Raya Legok Parung Panjang"
+    },
+    {
+      "id": "3415809",
+      "address": "Jl. Raya Plp Curug Km 3,5 No.49"
+    },
+    {
+      "id": "3415810",
+      "address": "Jl. Raya Jatake"
+    },
+    {
+      "id": "3415811",
+      "address": "Jl. Raya Binong Kp. Galuga"
+    },
+    {
+      "id": "3415812",
+      "address": "Kp. Pos Bitung"
+    },
+    {
+      "id": "3415813",
+      "address": "Jl. Raya Kelapa Dua , Desa Bojong Nangka , Legok- Tangerang"
+    },
+    {
+      "id": "3415814",
+      "address": "Jl. Boulevard Perumahan Serenade Lake"
+    },
+    {
+      "id": "3415815",
+      "address": "Jl. Raya Boulevard Kav. Cbd Gading Serpong"
+    }
+  ]
+}

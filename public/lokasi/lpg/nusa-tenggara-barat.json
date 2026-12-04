@@ -1,0 +1,171 @@
+{
+  "family": "lpg",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "count": 23,
+  "agent_count": 4,
+  "outlet_count": 19,
+  "locations": [
+    {
+      "id": "c63e80d2-091b-4110-8eec-7cff36ac55d6",
+      "name": "AGEN LPG JASMINE",
+      "type": "Agen",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Raya Sesela Dusun Johar Pelita Desa Jatisela RT001"
+    },
+    {
+      "id": "7bd0b9e4-18a8-43a2-8168-0ea06972b9d4",
+      "name": "AGEN LPG PT DAWITA ANUGERAH PERKASA",
+      "type": "Agen",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Jend A Yani Lembuak Barat Narmada Lombok Barat"
+    },
+    {
+      "id": "0aebea22-a499-45a6-95ad-37e8a63210e1",
+      "name": "AGEN LPG PT KEMUNING INTI SEMESTA",
+      "type": "Agen",
+      "city": "Kab. Lombok Tengah",
+      "address": "Jalan Mandalika Kelurahan Leneng Kecamatan Praya"
+    },
+    {
+      "id": "939c7566-9f76-4d8a-b601-c8e19aad087e",
+      "name": "AGEN LPG PT MIGAS MITRA TANI",
+      "type": "Agen",
+      "city": "Kota Mataram",
+      "address": "Jalan Sriwijaya No 76 G  Lingk Kr Tapen Cilinaya Cakranegara"
+    },
+    {
+      "id": "dfed9d5a-5dd9-4eb3-babd-a1183877c633",
+      "name": "OUTLET LPG NPSO - AGUNG TUNGGALJAYA",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Brawijaya No 14 Cakranegara"
+    },
+    {
+      "id": "65dc6199-4fa2-4b91-9ef9-7fed8fa193cb",
+      "name": "OUTLET LPG NPSO - APIT HAMBALI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Tengah",
+      "address": "Gerintuk Kelurahan Leneng"
+    },
+    {
+      "id": "4f260840-2f1b-4a3a-a38d-0c6fae7e5d0c",
+      "name": "OUTLET LPG NPSO - AWAL BERKAH",
+      "type": "Outlet",
+      "city": "Kab. Lombok Tengah",
+      "address": "Dusun Beremikarang Dalam Barat Desa Babussalam Kecamatan Gerung"
+    },
+    {
+      "id": "8c88b40d-85a7-4a2b-9177-c3349eb7c321",
+      "name": "OUTLET LPG NPSO - BAIQ SRI WIDIANI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Timur",
+      "address": "Desa Rarang Kecamatan Terara"
+    },
+    {
+      "id": "14f6156c-1658-41d9-b5f1-ab9d22854529",
+      "name": "OUTLET LPG NPSO - KARTINI EKA APRIANI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Tengah",
+      "address": "Karang Baru Desa Jenggik Utara Kecamatan Montong Gading"
+    },
+    {
+      "id": "710a2c88-d70e-45da-8488-771cd132df49",
+      "name": "OUTLET LPG NPSO - KIOS RUDI",
+      "type": "Outlet",
+      "city": "Kota Mataram",
+      "address": "Jalan Kenari VII Babakan Permai"
+    },
+    {
+      "id": "2b238165-324d-4774-bacd-6e7fc1ff5bd1",
+      "name": "OUTLET LPG NPSO - MAMBALAN",
+      "type": "Outlet",
+      "city": "Kota Mataram",
+      "address": "Jalan Brawijaya No 14 Kel Cakranegara Selatan Kec Cakranegara Kota Mataram Prov Ntb"
+    },
+    {
+      "id": "be4eb69c-030d-4abb-93ac-25bd5d057e47",
+      "name": "OUTLET LPG NPSO - MONJOK",
+      "type": "Outlet",
+      "city": "Kota Mataram",
+      "address": "Jalan Brawijaya No 14 Kel Cakranegara Selatan Kec Cakranegara Kota Mataram Prov Ntb"
+    },
+    {
+      "id": "3eef0368-a336-4531-adea-1919a5b25eea",
+      "name": "OUTLET LPG NPSO - SARANA DUTA MITRA",
+      "type": "Outlet",
+      "city": "Kota Mataram",
+      "address": "Jalan Jend Sudirman No 3 Rembiga"
+    },
+    {
+      "id": "6aa55b9d-0160-4974-b4eb-041a0016de6c",
+      "name": "OUTLET LPG NPSO - SPBU GERIMAX",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Ahmad Yani Gerimax Indah Narmada"
+    },
+    {
+      "id": "7b00c4f5-9647-43d4-8169-c82a0cf518d0",
+      "name": "OUTLET LPG NPSO - SPBU GERUNG",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Gerung Utara Kec Gerung Lombok Barat"
+    },
+    {
+      "id": "5b385d96-d998-44d0-901a-e7045f1067b8",
+      "name": "OUTLET LPG NPSO - SPBU GUNUNGSARI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Raya Tanjung No 24 Kekait Kec Gunungsari"
+    },
+    {
+      "id": "a3d9bae7-ac6c-4e64-875a-df8424cbe79d",
+      "name": "OUTLET LPG NPSO - SPBU JEMBATAN KEMBAR",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Raya Lembar Mataram No 16 Jemb Kembar Kec Lembar"
+    },
+    {
+      "id": "7bb4088c-e86a-4a7c-9a67-792e0c79f300",
+      "name": "OUTLET LPG NPSO - SPBU KEDIRI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Montong Are Kec Kediri"
+    },
+    {
+      "id": "4456ecb8-c659-4d4d-a73c-285f7e91472b",
+      "name": "OUTLET LPG NPSO - SPBU MENINTING",
+      "type": "Outlet",
+      "city": "Kab. Lombok Barat",
+      "address": "Jalan Raya Senggigi Meninting Kec Batu Layar"
+    },
+    {
+      "id": "34466d27-0718-42bd-b7b9-2a53cd8801cc",
+      "name": "OUTLET LPG NPSO - SPBU PAGUTAN",
+      "type": "Outlet",
+      "city": "Kota Mataram",
+      "address": "Jalan Bung Karno No 78c Pagesangan Timur Kec Mataram"
+    },
+    {
+      "id": "635405f5-fe7e-4339-b1a1-08718779020c",
+      "name": "OUTLET LPG NPSO - TOKO TUAN SAHLAN",
+      "type": "Outlet",
+      "city": "Kab. Lombok Utara",
+      "address": "Medana Kab Lombok Utara Ntb"
+    },
+    {
+      "id": "88a24743-9f9d-44f7-bfa5-883ad17bbb06",
+      "name": "OUTLET LPG NPSO - TRI PUTRI",
+      "type": "Outlet",
+      "city": "Kab. Lombok Tengah",
+      "address": "Kuta Kec Pujut Lombok Tengah Ntb"
+    },
+    {
+      "id": "b08b5b4c-1cd4-4b01-b090-5e685fa93523",
+      "name": "OUTLET LPG NPSO - UD SINAR BIRU",
+      "type": "Outlet",
+      "city": "Kab. Lombok Timur",
+      "address": "Sandubaya Kec Selong Lombok Timur"
+    }
+  ]
+}

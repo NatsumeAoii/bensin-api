@@ -1,0 +1,164 @@
+{
+  "family": "bright",
+  "city": "SURABAYA",
+  "city_slug": "surabaya",
+  "count": 22,
+  "stores": 22,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 91,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA AHMED YANI",
+      "city": "SURABAYA",
+      "address": "JL. AHMAD YANI NO. 103, SURABAYA"
+    },
+    {
+      "id": 92,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA BASUKI RAHMAT",
+      "city": "SURABAYA",
+      "address": "JL. BASUKI RAHMAT NO. 45, SURABAYA"
+    },
+    {
+      "id": 93,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA DARMO",
+      "city": "SURABAYA",
+      "address": "JL. RAYA DARMO NO. 88, SURABAYA"
+    },
+    {
+      "id": 103,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA DUPAK",
+      "city": "SURABAYA",
+      "address": "JL. DUPAK NO. 90, SURABAYA"
+    },
+    {
+      "id": 104,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA GENTENG",
+      "city": "SURABAYA",
+      "address": "JL. GENTENG BESAR NO. 45, SURABAYA"
+    },
+    {
+      "id": 94,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA GUBENG",
+      "city": "SURABAYA",
+      "address": "JL. PROF. DR. MOESTOPO NO. 59, SURABAYA"
+    },
+    {
+      "id": 95,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA JEMURSARI",
+      "city": "SURABAYA",
+      "address": "JL. RAYA JEMURSARI NO. 100, SURABAYA"
+    },
+    {
+      "id": 105,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA KEBONSARI",
+      "city": "SURABAYA",
+      "address": "JL. KEBONSARI NO. 33, SURABAYA"
+    },
+    {
+      "id": 106,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA KENJERAN",
+      "city": "SURABAYA",
+      "address": "JL. KENJERAN NO. 88, SURABAYA"
+    },
+    {
+      "id": 96,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA KERTAJAYA",
+      "city": "SURABAYA",
+      "address": "JL. KERTAJAYA INDAH TIMUR NO. 28, SURABAYA"
+    },
+    {
+      "id": 107,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA MARGOREJO",
+      "city": "SURABAYA",
+      "address": "JL. MARGOREJO INDAH NO. 9, SURABAYA"
+    },
+    {
+      "id": 108,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA MAYJEND SUNGKONO",
+      "city": "SURABAYA",
+      "address": "JL. MAYJEND SUNGKONO NO. 120, SURABAYA"
+    },
+    {
+      "id": 97,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA MERR",
+      "city": "SURABAYA",
+      "address": "JL. RAYA MERR NO. 35, SURABAYA"
+    },
+    {
+      "id": 98,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA NGAGEL",
+      "city": "SURABAYA",
+      "address": "JL. NGAGEL JAYA UTARA NO. 12, SURABAYA"
+    },
+    {
+      "id": 109,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA NGINDEN",
+      "city": "SURABAYA",
+      "address": "JL. NGINDEN SEMOLO NO. 75, SURABAYA"
+    },
+    {
+      "id": 99,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA PAKUWON",
+      "city": "SURABAYA",
+      "address": "JL. RAYA LONTAR PAKUWON INDAH, SURABAYA"
+    },
+    {
+      "id": 110,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA RUNGKUT",
+      "city": "SURABAYA",
+      "address": "JL. RAYA RUNGKUT NO. 21, SURABAYA"
+    },
+    {
+      "id": 111,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA TAMBAKSARI",
+      "city": "SURABAYA",
+      "address": "JL. TAMBAKSARI NO. 67, SURABAYA"
+    },
+    {
+      "id": 112,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA TANJUNGSARI",
+      "city": "SURABAYA",
+      "address": "JL. TANJUNGSARI NO. 105, SURABAYA"
+    },
+    {
+      "id": 100,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA TEGALSARI",
+      "city": "SURABAYA",
+      "address": "JL. TEGALSARI NO. 51, SURABAYA"
+    },
+    {
+      "id": 102,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA WIYUNG",
+      "city": "SURABAYA",
+      "address": "JL. RAYA WIYUNG NO. 77, SURABAYA"
+    },
+    {
+      "id": 101,
+      "kind": "store",
+      "name": "BRIGHT SURABAYA WONOKROMO",
+      "city": "SURABAYA",
+      "address": "JL. WONOKROMO NO. 200, SURABAYA"
+    }
+  ]
+}

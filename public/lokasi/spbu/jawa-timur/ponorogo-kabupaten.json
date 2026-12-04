@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Ponorogo (Kabupaten)",
+  "city_slug": "ponorogo-kabupaten",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "5463402",
+      "address": "Jl. Trunojo 157 Ponorogo"
+    },
+    {
+      "id": "5463403",
+      "address": "Jl. Sinduro"
+    },
+    {
+      "id": "5463404",
+      "address": "Jl. Arif Rahman Hakim No.79"
+    },
+    {
+      "id": "5463407",
+      "address": "Jl. Sukowati No 5"
+    },
+    {
+      "id": "5463409",
+      "address": "Jl. Ponorogo Madiun"
+    },
+    {
+      "id": "5463410",
+      "address": "Jl. Sumoroto Ngumpul"
+    },
+    {
+      "id": "5463411",
+      "address": "Jl. Raya Ponorogo Trenggalek"
+    },
+    {
+      "id": "5463412",
+      "address": "Jl. Nailan Slahung Ponorogo"
+    },
+    {
+      "id": "5463413",
+      "address": "Jl. Raya Ponorogo - Wonogiri"
+    },
+    {
+      "id": "5463414",
+      "address": "Jl. Sukowati"
+    },
+    {
+      "id": "5463415",
+      "address": "Desa Slahung, Slahung"
+    },
+    {
+      "id": "5463416",
+      "address": "Jl. Raya Somoroto Ngumpul Km 4"
+    },
+    {
+      "id": "5463417",
+      "address": "Jl. Raya Siman Jabung"
+    },
+    {
+      "id": "5463419",
+      "address": "Jl. Batorokatong"
+    },
+    {
+      "id": "5463421",
+      "address": "Jl. Raya Ponorogo Pulung Km 13"
+    },
+    {
+      "id": "5463422",
+      "address": "Jl. Raya Bungkal"
+    }
+  ]
+}

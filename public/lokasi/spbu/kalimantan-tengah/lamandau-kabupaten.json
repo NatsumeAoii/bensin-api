@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Lamandau (Kabupaten)",
+  "city_slug": "lamandau-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6474601",
+      "address": "Jl. Negara Simpang Ketemu Km.3 Desa Kujan"
+    }
+  ]
+}

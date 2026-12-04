@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Karangasem (Kabupaten)",
+  "city_slug": "karangasem-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "5480801",
+      "address": "Jl. Raya Karangasem"
+    },
+    {
+      "id": "5480802",
+      "address": "Jl. Untung Surapati Amlapura Bali"
+    },
+    {
+      "id": "5480803",
+      "address": "Jl. Achmad Yani Subagan"
+    },
+    {
+      "id": "5480804",
+      "address": "Jl. Linkungan Jasri Kelod"
+    },
+    {
+      "id": "5480805",
+      "address": "Jl. Desa Nongan"
+    },
+    {
+      "id": "5480807",
+      "address": "Jl. Raya Sengkidu, Amlapura"
+    },
+    {
+      "id": "5480808",
+      "address": "Jl. Kubu Sukadana Nusu"
+    },
+    {
+      "id": "5480809",
+      "address": "Jl. Raya Dw Anom"
+    },
+    {
+      "id": "5480810",
+      "address": "Jl. Raya Ababi"
+    },
+    {
+      "id": "5480811",
+      "address": "Jl. Raya Kelungkung Karangasem"
+    },
+    {
+      "id": "5480812",
+      "address": "Jl. Banjar Abiansoan"
+    }
+  ]
+}

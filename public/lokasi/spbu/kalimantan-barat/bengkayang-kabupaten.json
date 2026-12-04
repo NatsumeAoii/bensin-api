@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Bengkayang (Kabupaten)",
+  "city_slug": "bengkayang-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6479107",
+      "address": "Jl. Raya Sungai Duri"
+    },
+    {
+      "id": "6479111",
+      "address": "Jl. Sungai Raya"
+    },
+    {
+      "id": "6479113",
+      "address": "Jl. Raya Sanggau Ledo"
+    }
+  ]
+}

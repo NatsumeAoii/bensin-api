@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "city": "Paser (Kabupaten)",
+  "city_slug": "paser-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "6376201",
+      "address": "Jl. Negara Kilometer 7"
+    },
+    {
+      "id": "6476203",
+      "address": "Jl. Jend. Sudirman"
+    }
+  ]
+}

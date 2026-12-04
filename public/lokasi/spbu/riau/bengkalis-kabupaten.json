@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Bengkalis (Kabupaten)",
+  "city_slug": "bengkalis-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14287695",
+      "address": "Jl. Raya Duri-Dumai"
+    },
+    {
+      "id": "14288619",
+      "address": "Jl. Jendral Sudirman"
+    }
+  ]
+}

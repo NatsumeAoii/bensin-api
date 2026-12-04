@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Luwu Utara (Kabupaten)",
+  "city_slug": "luwu-utara-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7491990",
+      "address": "Jl. Ir. Soekarno"
+    },
+    {
+      "id": "7492903",
+      "address": "Jl. Baloli Baebunta"
+    }
+  ]
+}

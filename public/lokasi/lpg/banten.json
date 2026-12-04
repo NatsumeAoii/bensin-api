@@ -1,0 +1,647 @@
+{
+  "family": "lpg",
+  "province": "Banten",
+  "province_slug": "banten",
+  "count": 91,
+  "agent_count": 22,
+  "outlet_count": 69,
+  "locations": [
+    {
+      "id": "ec48bd52-3fc9-436b-a7e2-bfb33bb13271",
+      "name": "AGEN LPG BAYU GASINDO NUSA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Amd No 97 Kp Onyam RT 003 RW 013"
+    },
+    {
+      "id": "d3721505-7810-42fc-b76c-7d2e89d30d9f",
+      "name": "AGEN LPG BAYU GASINDO NUSA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Amd No 97 Kp Onyam RT 003 RW 013"
+    },
+    {
+      "id": "5f1acfd3-5b57-4ba0-a878-943eddbca0aa",
+      "name": "AGEN LPG JENNA STORE",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Kp Cilongok RT 03 RW 02 Sukamantri Kec Pasar Kemis"
+    },
+    {
+      "id": "c533d629-b8a8-4f0b-b1ce-501dcfd958bb",
+      "name": "AGEN LPG KOPERASI KEKAR RHABASA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Plp Curug No 85"
+    },
+    {
+      "id": "c64ee376-f0cc-41e5-bc44-7d3b9b2fcd24",
+      "name": "AGEN LPG KOPKAR",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Plp Curug Km 3 No 49"
+    },
+    {
+      "id": "f97eee92-f73b-4ead-ab4b-548a74e973ed",
+      "name": "AGEN LPG NPSO PT MLJ",
+      "type": "Agen",
+      "city": "Kab. Lebak",
+      "address": "Jalan Kp Polotot RT 04 RW 01 Desa Sukaraja Kecamatan Malingping"
+    },
+    {
+      "id": "8fcdea4a-9829-4121-b62d-5219860d1f98",
+      "name": "AGEN LPG PT ALFA CITRA SEJAHTERA INDO",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Kp Kadu RT 009 RW 004 Kelurahan Sukamulya Kecamatan Cikupa Kabupaten Tangerang"
+    },
+    {
+      "id": "bf6a41de-35ac-4953-b8b1-75cde572ebd7",
+      "name": "AGEN LPG PT ANUGRAH BERKAH KAROMAH",
+      "type": "Agen",
+      "city": "Kab. Lebak",
+      "address": "Kp Sampaleun 3 Desa Harugajrug"
+    },
+    {
+      "id": "aa5849d6-ecb6-4f44-9142-8f457f48fe59",
+      "name": "AGEN LPG PT BAYU GASINDO NUSA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Amd No 97 Kp Onyam RT 013 RW 003"
+    },
+    {
+      "id": "bf7407be-315b-4f7e-877e-9ba8490f1af5",
+      "name": "AGEN LPG PT DINAMIKA SENTRA PRIMA",
+      "type": "Agen",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Merdeka No 1 Sarua Ciputat Tangerang Selatan"
+    },
+    {
+      "id": "bfac63e6-efa5-4d1d-b38a-c999db7298f3",
+      "name": "AGEN LPG PT INSANI SEJAHTERA BERSAMA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Pasar Kemis Rajeg Kp Putat RT 002 RW 002"
+    },
+    {
+      "id": "16cc6b16-c3d8-45e1-a392-d6ed30d69f9a",
+      "name": "AGEN LPG PT MARA GASINDO",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Gegerkalong"
+    },
+    {
+      "id": "43794628-e260-4126-9754-a3517397def0",
+      "name": "AGEN LPG PT METROJA MANDIRI",
+      "type": "Agen",
+      "city": "Kota Tangerang",
+      "address": "Jalan Raya Merdeka No 298 RT 005 RW 004 Pabuaran Kec Karawaci Kota Tangerang Banten 15114"
+    },
+    {
+      "id": "fa6a7857-e972-4e77-8c46-1db1b6b3148b",
+      "name": "AGEN LPG PT MIDUK GRAHA",
+      "type": "Agen",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Raya Jombang No 30 RT 003 RW 003 Pondok Aren Tangerang Selatan"
+    },
+    {
+      "id": "25d7ea38-1a76-4c06-997f-31b3698ffb52",
+      "name": "AGEN LPG PT MITRA SAMUDRA ABADI SENTOSA",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Kp Rawa Gempol RT 003 RW 005"
+    },
+    {
+      "id": "0aff8991-7434-4f96-9b1f-c88a7ad49e15",
+      "name": "AGEN LPG PT OXYTALIA MEKAR GASIA",
+      "type": "Agen",
+      "city": "Kota Tangerang",
+      "address": "Jalan Mh Thamrim Komp Taman Lido Blok B 2 No 69 Kel Cikokol Kec Tangerang"
+    },
+    {
+      "id": "538cdd50-61f3-4580-a62a-07b78194459e",
+      "name": "AGEN LPG PT RAMITA JAYA ABADIGAS",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Gegerkalong"
+    },
+    {
+      "id": "50d6d4be-cef3-498e-bf04-7ea75099a65a",
+      "name": "AGEN LPG PT RIDEN HIDUP JAYA",
+      "type": "Agen",
+      "city": "Kota Tangerang",
+      "address": "Jalan Bugel Indah RT 002 RW 001"
+    },
+    {
+      "id": "c98d22be-5ac8-49f3-9c72-05eec6522b81",
+      "name": "AGEN LPG PT SAFIRA BERKAH ENERGI",
+      "type": "Agen",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Kaduagung  Cileles"
+    },
+    {
+      "id": "57bd848f-b23c-46e2-b4ac-712fa43fa0fd",
+      "name": "AGEN LPG PT TJIPTA GUNA BERSYUKUR",
+      "type": "Agen",
+      "city": "Kota Tangerang",
+      "address": "Jalan Kh Hasyim Ashari No 7"
+    },
+    {
+      "id": "97c90b10-122a-458c-81ac-e2f243ff9f9b",
+      "name": "AGEN LPG PT TRIWIJAYA SETIA",
+      "type": "Agen",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Pahlawan RT 001 RW 007"
+    },
+    {
+      "id": "8a773f3a-137c-453d-9f32-ddf05a1ef6e9",
+      "name": "AGEN LPG YASINCO INDO GAS",
+      "type": "Agen",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Kresek Balaraja Desa Sekamulya"
+    },
+    {
+      "id": "6478ee2b-dd76-4b88-8cc7-1f93617a99d2",
+      "name": "OUTLET LPG NPSO -  DOEL KARIM",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Gajah Mada RT 001 RW 01 Kelurahan Cipete Kecamatan Pinang"
+    },
+    {
+      "id": "ab37e456-d6f4-48fc-a164-3f1d32a5ea56",
+      "name": "OUTLET LPG NPSO -  SITA NURFADILAH",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Pln No 27 Cikokol Tangerang"
+    },
+    {
+      "id": "cfa27e91-8258-4f24-93a1-3be93373f9c5",
+      "name": "OUTLET LPG NPSO -  SURYAMAS MANDIRI BERKAH",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Cileles Bawah Kampung Gagambiran Ds Muaradua Kec Cikulur"
+    },
+    {
+      "id": "cdfb880b-0fd9-44cf-8be0-296fc57d7b64",
+      "name": "OUTLET LPG NPSO - AHMAD KUSNADI",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Polotot Desa Sukaraja"
+    },
+    {
+      "id": "82550908-aeba-4f67-8f37-90bd314436e0",
+      "name": "OUTLET LPG NPSO - ANTON SF",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Komp Taman Mutiara Indah 1"
+    },
+    {
+      "id": "45e04d93-cfee-44f5-9147-5c5d357ffbec",
+      "name": "OUTLET LPG NPSO - BANTEN KARYA SUKSES",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Panimbang Sidamukti"
+    },
+    {
+      "id": "2631ed02-32c6-427d-90c3-90ad696324c0",
+      "name": "OUTLET LPG NPSO - CAHAYA GEMILANG",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Bohemia Raya Ruko Glaze 1 Blok C No 6"
+    },
+    {
+      "id": "3b4fad57-aaab-433d-8926-b38dcd643fd6",
+      "name": "OUTLET LPG NPSO - CAHAYA TRANSINDO",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalann Kh Hasyim Ashari"
+    },
+    {
+      "id": "d6bc4237-0fa8-4def-8a93-c5a95c34c5c9",
+      "name": "OUTLET LPG NPSO - CIPTA INDAH",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Taman Cibodas Blok B2 No 3"
+    },
+    {
+      "id": "9197ec74-f5c0-4530-8326-ea2719f1f62e",
+      "name": "OUTLET LPG NPSO - DESTIANA PAMULARTI",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Jalan Raya Tasik Kardi"
+    },
+    {
+      "id": "d5ff2fdf-3025-461d-9fbc-2d342df2c8bc",
+      "name": "OUTLET LPG NPSO - EROPIN",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Sempu Saroja"
+    },
+    {
+      "id": "3eecb1ce-c401-4d8f-8282-2cc6b90c8db7",
+      "name": "OUTLET LPG NPSO - FRENGKY IWAN HERMAWAN",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Selapanjang"
+    },
+    {
+      "id": "2ae7ec74-8141-4eee-9205-0ff728017fb6",
+      "name": "OUTLET LPG NPSO - GARDU JAYA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Kebon Kopi No 33 RT 02 RW 04"
+    },
+    {
+      "id": "310f1108-8937-4efd-bddd-a00ae7a1fe01",
+      "name": "OUTLET LPG NPSO - GASTURA",
+      "type": "Outlet",
+      "city": "Kab. Pandeglang",
+      "address": "Kp Kaduhajur"
+    },
+    {
+      "id": "1539994f-48d8-4f19-8bb0-f859b8bd65c9",
+      "name": "OUTLET LPG NPSO - IDA",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Jalan Raya Tasikasrdi"
+    },
+    {
+      "id": "c3da3d79-4880-4fc9-ab64-2607e37dbd3b",
+      "name": "OUTLET LPG NPSO - INDRA LESMANA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Gintung RT006/004 Sukaraja Malingping"
+    },
+    {
+      "id": "c860383b-eb25-4f4c-a3eb-acee59da574f",
+      "name": "OUTLET LPG NPSO - KARYA BARU",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Bintaro Utama 5 Ed 1 No 2"
+    },
+    {
+      "id": "ce48c5c4-1684-4144-8c8a-751ec7b288c8",
+      "name": "OUTLET LPG NPSO - KASNADI",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Link Cilembu"
+    },
+    {
+      "id": "a8876a0b-eeb0-43e7-9c1c-c21039da2823",
+      "name": "OUTLET LPG NPSO - KUJANGMASJAYA",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Rh Didi Sukardi No 139"
+    },
+    {
+      "id": "ef026815-b1da-440b-b51e-5c7c41bf7056",
+      "name": "OUTLET LPG NPSO - MELDIASTORE",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan H Muchtar III E No 72 RT 003 RW 010 Kreo Larangan Tangerang 15156"
+    },
+    {
+      "id": "8c7c6b7d-f857-4040-ae68-83cd250e7f2b",
+      "name": "OUTLET LPG NPSO - OUTLET DARMAWAN",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kp Curug Wetan"
+    },
+    {
+      "id": "76dbc585-6617-47bb-85f8-d3852ef6d2c5",
+      "name": "OUTLET LPG NPSO - OUTLET SISKA",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Maulana Hasaanudin"
+    },
+    {
+      "id": "a00337cf-910d-46b2-b61a-0ed35aade173",
+      "name": "OUTLET LPG NPSO - PERWITA LESTARI UTAMA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Japos Raya Kp Pondok Jati No 83a RT 001 RW 013"
+    },
+    {
+      "id": "65a9f1be-b68a-4a07-ba67-6155ae68b01e",
+      "name": "OUTLET LPG NPSO - PRATAMA PRIMA LESTARI",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalann Raden Saleh Metro Permata I Blok N 8 No 9 10   Kel  Pondok Pucung"
+    },
+    {
+      "id": "3c7f76e4-f94e-4cfd-aa94-e079261f92d3",
+      "name": "OUTLET LPG NPSO - PRIMA GADING",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Boulevard Raya Ruko Arcadia Grande Blok A No 11 Gading Serpong"
+    },
+    {
+      "id": "8526dbd4-a7a2-4ca7-8e92-6aeceef2983d",
+      "name": "OUTLET LPG NPSO - PT ADIMUKTI SINAR ABADI",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Pasir Gendok RT 005 RW 001 Bojong Leles Cibdak"
+    },
+    {
+      "id": "32f1b749-732e-4e0d-98b6-153afb5eaf2b",
+      "name": "OUTLET LPG NPSO - PT BENTENG ENERGI PERKASA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Desa Pekayon RT 002/006"
+    },
+    {
+      "id": "65b45776-0b0a-4225-bba1-503259d5ba0f",
+      "name": "OUTLET LPG NPSO - PT BERKAH ALIR ARTOS",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Pasir Ona Rangkas Bitung Lebak Banten"
+    },
+    {
+      "id": "b0ae2cfe-43a7-4125-a6c7-22fd5d881ff0",
+      "name": "OUTLET LPG NPSO - PT BINTANG IMMANTA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Prof Dr Ir Soetami No 121 Kampung Malangnengah RT 002 RW 001 Desa Cijoro Pasir Kec Rangkasbitung Kab Lebak Banten"
+    },
+    {
+      "id": "c2df14c5-68b1-486f-842b-33b0f8144bf6",
+      "name": "OUTLET LPG NPSO - PT GASADHI DAKARA PRIMA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Malahpar RT 010 RW 004 Desa Dangdang Kecamatan Cisauk"
+    },
+    {
+      "id": "c4c93e23-53a2-4ca5-8cd0-b4b8d6a9a5b3",
+      "name": "OUTLET LPG NPSO - PT KEROJIMAS UTAMA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Tb Hasan RT 03/04 Cimesir Rangkasbitung Lebak"
+    },
+    {
+      "id": "33bcfa34-aea8-43a8-8c27-2107900ef9b5",
+      "name": "OUTLET LPG NPSO - PT MAJA DAYA SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Maja Koleang Jasinga No 38 Maja"
+    },
+    {
+      "id": "5e04c4cc-2224-4822-8e05-2dd33835960e",
+      "name": "OUTLET LPG NPSO - PT MEGA  MUIZAT",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kp Kawidaran RTo15/RW005"
+    },
+    {
+      "id": "e2c59dd4-a938-4b54-8a1b-1977c2df51f0",
+      "name": "OUTLET LPG NPSO - PT MEGA AKBAR PERKASA",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Mt Haryono No 33"
+    },
+    {
+      "id": "e2c59dd4-a938-4b54-8a1b-1977c2df51f0",
+      "name": "OUTLET LPG NPSO - PT MEGA AKBAR PERKASA",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Mt Haryono No 33"
+    },
+    {
+      "id": "da7e6e9e-b6ba-4f99-a466-d731b27b7529",
+      "name": "OUTLET LPG NPSO - PT MEGA MAKMUR BERSAMA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kampung Kawidaran"
+    },
+    {
+      "id": "ce195402-d58b-435f-8207-858276447a3c",
+      "name": "OUTLET LPG NPSO - PT MEGA PARIPURNA SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Kh Hasyim Ashari No 238"
+    },
+    {
+      "id": "1335ed56-b964-4261-81e7-1d25e56dfcc5",
+      "name": "OUTLET LPG NPSO - PT MEGA SATRIA UTAMA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kampung Kawidaran"
+    },
+    {
+      "id": "ad665110-9cec-4cbb-890f-0f245f8e9b3c",
+      "name": "OUTLET LPG NPSO - PT PENYEDIA ENERGY UTAMA",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Jalann Raya Palka Km 23"
+    },
+    {
+      "id": "da24560e-f245-4e5b-a11c-4f0a306416e5",
+      "name": "OUTLET LPG NPSO - PT SAFIRA BERKAH ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Kaduagung Cileles"
+    },
+    {
+      "id": "488a360c-93ac-423c-a529-adeb67eaecc5",
+      "name": "OUTLET LPG NPSO - PT SINAR GAS NUSANTARA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Prof Dr Ir Soetami Km 04 Kp Ciawi"
+    },
+    {
+      "id": "41c291d9-b29e-45ae-be97-3eb36b3ccd43",
+      "name": "OUTLET LPG NPSO - PT SINAR MAUNG BANTEN",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Perum Citra Prima Serpong Kel Setu Kp Sengkol Kel Muncul Kec Setu Kota Tangerang Selatan"
+    },
+    {
+      "id": "cb759e96-c93e-4c08-b8b1-a807af735fad",
+      "name": "OUTLET LPG NPSO - PT SINGA MANJUR INDONESIA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Raya Kronjo Kp Cimentul RT 011/002 Kelurahan Bakung Kecamatan Kronjo"
+    },
+    {
+      "id": "f1322d28-5363-489e-b68c-34d7c8a971e8",
+      "name": "OUTLET LPG NPSO - PTM PERSADA UTAMA JAYA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Cendrawasih No 25"
+    },
+    {
+      "id": "c921c93f-dfab-416b-bd36-68e25285ae2d",
+      "name": "OUTLET LPG NPSO - PTM WICARAKA PERSADA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Tegalrotan No 52"
+    },
+    {
+      "id": "1c2ba1ea-0c37-4fd6-bdec-02968e98d9eb",
+      "name": "OUTLET LPG NPSO - PUTRI MULYA ABADI",
+      "type": "Outlet",
+      "city": "Kab. Pandeglang",
+      "address": "Jalan Raya Rangkas Bitung"
+    },
+    {
+      "id": "10dd8852-5e8f-47e0-aa23-0940d0b8cf01",
+      "name": "OUTLET LPG NPSO - RCHANDRA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Polotot Desa Sukaraja Malingping"
+    },
+    {
+      "id": "0d6c7b18-2fd5-484d-ad6c-83150ef89684",
+      "name": "OUTLET LPG NPSO - RODJI",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Monggor Kecapi RT 6/3"
+    },
+    {
+      "id": "cc9cda33-2d55-4490-a6a3-c5fcbd14d24c",
+      "name": "OUTLET LPG NPSO - RSANS MART",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Kh Wahid Hasyim Gang Amal RT 02 RW 06 No 38 Cipadu Jaya Larangan Kota Tangerang Gang Muit Kota Tangerang Larangan Banten Id 15155"
+    },
+    {
+      "id": "0f76daf1-d6f1-4a00-b21c-24f9c8ca9c05",
+      "name": "OUTLET LPG NPSO - RUSLI",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Untung Suropati"
+    },
+    {
+      "id": "64c017c7-6416-4c08-8589-3ce55055295b",
+      "name": "OUTLET LPG NPSO - SAGITA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Raya Serpong Km 07"
+    },
+    {
+      "id": "9a382c0e-4ceb-479c-9561-85d331ce09d6",
+      "name": "OUTLET LPG NPSO - SAHRONI",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Kp Karang Kayen"
+    },
+    {
+      "id": "b32a2992-47ca-49ff-9bb7-6a1137ad871a",
+      "name": "OUTLET LPG NPSO - SINAR MALINGPING",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Kp Polotot Desa Sukaraja Malingping"
+    },
+    {
+      "id": "ab5ec0b2-7edd-4ed9-ab6b-d9cf0c7ac72b",
+      "name": "OUTLET LPG NPSO - STK CITRA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Ruko The Boulevard Blok R 01/256 R Ciakar Panongan Citra Raya Cikupa"
+    },
+    {
+      "id": "40c84851-8cf3-429b-a1b2-cbe34039a27e",
+      "name": "OUTLET LPG NPSO - TIKNO",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Ceger Raya No 70"
+    },
+    {
+      "id": "4373fcf3-48f8-46b7-af5c-2fb6f021bb15",
+      "name": "OUTLET LPG NPSO - TK DINA GAS",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kampung Rawa Gempol RT 03 RW 05"
+    },
+    {
+      "id": "dd7d7723-9701-405d-8030-b263809a4eb3",
+      "name": "OUTLET LPG NPSO - TK ODIE GAS",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Teluknaga RT 002 RW 002"
+    },
+    {
+      "id": "8f34dbf0-8444-4477-b383-4e05236b5d0a",
+      "name": "OUTLET LPG NPSO - TK SHITTA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Kp Pisangan Periuk RT 02 RW 06"
+    },
+    {
+      "id": "e1b1732d-2507-42a0-9369-f834c2e64ef4",
+      "name": "OUTLET LPG NPSO - TOKO BANDUNG",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Cikande Permai Blok H2/10a RT/RW 06/01 Kelurahan Cikande Permai Kecamatan Cikande"
+    },
+    {
+      "id": "e1b1732d-2507-42a0-9369-f834c2e64ef4",
+      "name": "OUTLET LPG NPSO - TOKO BANDUNG",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Cikande Permai Blok H2/10a RT/RW 06/01 Kelurahan Cikande Permai Kecamatan Cikande"
+    },
+    {
+      "id": "83e8db77-87dc-4f05-8321-f71b0c9070ba",
+      "name": "OUTLET LPG NPSO - TOKO ELBE",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Kp Jati RT 03 RW 04"
+    },
+    {
+      "id": "575b7399-2cb6-4229-9d1a-3affcf70c4b8",
+      "name": "OUTLET LPG NPSO - TOKO RAIHAN",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Persada Raya Blok E4 No 21"
+    },
+    {
+      "id": "2442ae82-82bf-44db-a538-9993c63de533",
+      "name": "OUTLET LPG NPSO - ULFA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Btn Royal Garden Gang Palestina 7 Blok P1 No 7"
+    },
+    {
+      "id": "4960df82-3efa-4206-98e7-2bda0d4cfaf1",
+      "name": "OUTLET LPG NPSO - WARUNG LAPAKTECH",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Total Persada Raya Jalan Purwakarta E1 42a RT06/RW07 Kecamatan Periuk Kelurahan Gembor"
+    },
+    {
+      "id": "638ca1f7-5185-444e-a4a5-5d7beb62626a",
+      "name": "OUTLET LPG NPSO - WIRAJAYA SINERGY",
+      "type": "Outlet",
+      "city": "Kota Tangerang",
+      "address": "Jalan Puri KaRTika Kp Dukuh RT 003 RW 006"
+    },
+    {
+      "id": "084879b0-173a-44a5-803f-1e15588fbdb4",
+      "name": "OUTLET LPG NPSO - YOGI RAMDANI",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Cipocok Serang"
+    },
+    {
+      "id": "30a7f88d-e54c-4bfd-bee9-e8de2c75976e",
+      "name": "OUTLET LPG NPSO - YUDHA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Kapugeran RT 003/002 Rangkasbitung"
+    },
+    {
+      "id": "a3d0e40e-7569-4aee-988a-311a7a1348e9",
+      "name": "PT M PGK MUAMAR",
+      "type": "Outlet",
+      "city": "Kota Cilegon",
+      "address": "Link Tegal Cabe"
+    },
+    {
+      "id": "8683bc57-6119-4086-8ec0-ce7a5ebfaaed",
+      "name": "PT M PGK SUGENG SIOGO IRIANTO",
+      "type": "Outlet",
+      "city": "Kab. Serang",
+      "address": "Pci Blok C 12 No 01 RT 002 RW 005 Harjatani Kramatwatu Serang"
+    }
+  ]
+}

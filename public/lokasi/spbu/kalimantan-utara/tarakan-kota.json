@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Utara",
+  "province_slug": "kalimantan-utara",
+  "city": "Tarakan (Kota)",
+  "city_slug": "tarakan-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "6477101",
+      "address": "Jl. Mulawarman"
+    },
+    {
+      "id": "6477102",
+      "address": "Jl. Kusuma Bangsa"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Solok (Kota)",
+  "city_slug": "solok-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14273545",
+      "address": "Jl. Pandan Ujung No. 56"
+    },
+    {
+      "id": "14273591",
+      "address": "Jl. Raya By Pass Ktk Solok"
+    }
+  ]
+}

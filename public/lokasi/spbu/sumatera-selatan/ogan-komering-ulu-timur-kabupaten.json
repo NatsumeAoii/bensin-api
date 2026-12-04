@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Ogan Komering Ulu Timur (Kabupaten)",
+  "city_slug": "ogan-komering-ulu-timur-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "24321130",
+      "address": "Jl. Lintas Tengah Trans Sumatera Km 8"
+    },
+    {
+      "id": "2432163",
+      "address": "Jl. Lintas Sumatera No.189 Desa Kotabaru Kec.Martapura"
+    },
+    {
+      "id": "2432164",
+      "address": "Jl. Desa Mojosari No 213"
+    },
+    {
+      "id": "2432187",
+      "address": "Jl. Raya Bk 1 Tanjung Bulan Buay Madang"
+    }
+  ]
+}

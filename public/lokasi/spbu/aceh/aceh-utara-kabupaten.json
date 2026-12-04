@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Utara (Kabupaten)",
+  "city_slug": "aceh-utara-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "14243106",
+      "address": "Desa Rayeuk Munye, Tanah Luas"
+    },
+    {
+      "id": "14243424",
+      "address": "Jl. Medan - Banda Aceh"
+    },
+    {
+      "id": "14243436",
+      "address": "Jl. Medan - Banda Aceh"
+    },
+    {
+      "id": "14243441",
+      "address": null
+    },
+    {
+      "id": "14243461",
+      "address": null
+    },
+    {
+      "id": "14243476",
+      "address": null
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Pasuruan (Kabupaten)",
+  "city_slug": "pasuruan-kabupaten",
+  "count": 38,
+  "outlets": [
+    {
+      "id": "5467102",
+      "address": "Jl. Raya 31 Purwosari"
+    },
+    {
+      "id": "5467103",
+      "address": "Jl. Raya Cangkringmalang"
+    },
+    {
+      "id": "5467104",
+      "address": "Jl. Sengonagung Purwosari Pasuruan"
+    },
+    {
+      "id": "5467105",
+      "address": "Jl. Raya Nguling"
+    },
+    {
+      "id": "5467106",
+      "address": "Jl. Simpang 3"
+    },
+    {
+      "id": "5467107",
+      "address": "Jl. Raya Kejapanan No. 01"
+    },
+    {
+      "id": "5467109",
+      "address": "Jl. Raya Warungdowo No. 01"
+    },
+    {
+      "id": "5467110",
+      "address": "Jl. Ra Kartini"
+    },
+    {
+      "id": "5467111",
+      "address": "Jl. Raya Surabaya-Malang Km 41"
+    },
+    {
+      "id": "5467112",
+      "address": "Jl. Raya Gondanglegi Beji Pasuruann"
+    },
+    {
+      "id": "5467113",
+      "address": "Jl. Desa Carat"
+    },
+    {
+      "id": "5467114",
+      "address": "Jl. Raya Wonorejo"
+    },
+    {
+      "id": "5467115",
+      "address": "Jl. Raya Beji Pasuruan"
+    },
+    {
+      "id": "5467116",
+      "address": "Jl. Raya Kepulungan"
+    },
+    {
+      "id": "5467117",
+      "address": "Jl. Raya Rejoso"
+    },
+    {
+      "id": "5467119",
+      "address": "Jl. Raya Wonorejo-Sambisirah"
+    },
+    {
+      "id": "5467120",
+      "address": "Jl. Raya Bypass Kepulungan"
+    },
+    {
+      "id": "5467121",
+      "address": "Jl. Candi Wates"
+    },
+    {
+      "id": "5467122",
+      "address": "Jl. Surabaya-Malang Km 40"
+    },
+    {
+      "id": "5467124",
+      "address": "Jl. Raya Apollo - Karang Rejo"
+    },
+    {
+      "id": "5467125",
+      "address": "Jl. Raya Ngopak"
+    },
+    {
+      "id": "5467126",
+      "address": "Jl. Pahlawan Sunaryo"
+    },
+    {
+      "id": "5467127",
+      "address": "Jl. Ds. Bajangan Kec. Gondangwetan Kab. Pasuruan Jawa Timur"
+    },
+    {
+      "id": "5467128",
+      "address": "Jl. Raya Sedarum Nguling, Pasuruan"
+    },
+    {
+      "id": "5467129",
+      "address": "Jl. Raya Raci Desa Raci Kec. Bangil"
+    },
+    {
+      "id": "5467130",
+      "address": "Jl. Raya Nguling Km. 1"
+    },
+    {
+      "id": "5467133",
+      "address": "Jl. Raya Purwosari Ds. Kembangsore Pasuruan"
+    },
+    {
+      "id": "5467134",
+      "address": "Jl. Raya Tambak Rejo Kec Kraton Kab Pasuruan"
+    },
+    {
+      "id": "5467135",
+      "address": "Jl. Kajarkuning"
+    },
+    {
+      "id": "5467136",
+      "address": "Jl. Raya Bypass"
+    },
+    {
+      "id": "5467137",
+      "address": "Jl. By Pass Plintahan Pandaan"
+    },
+    {
+      "id": "5467138",
+      "address": "Jl. Ds. Karang Selem"
+    },
+    {
+      "id": "5467139",
+      "address": "Jl. Raya Malang-Surabaya Km59 Sengon Agung Purwosari Pasuruan"
+    },
+    {
+      "id": "5467140",
+      "address": "Jl. Surabaya-Malang Km.52"
+    },
+    {
+      "id": "5467141",
+      "address": "Jl. Desa Gading"
+    },
+    {
+      "id": "5467142",
+      "address": "Jl. Kandang Sari Capang Purwodadi Pasuruan"
+    },
+    {
+      "id": "5467143",
+      "address": "Jl. Raya Purwodadi"
+    },
+    {
+      "id": "5467144",
+      "address": "Jl. Raya Tanggulangin Km 09"
+    }
+  ]
+}

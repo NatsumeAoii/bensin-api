@@ -1,0 +1,46 @@
+{
+  "family": "ev",
+  "province": "Banten",
+  "province_slug": "banten",
+  "count": 4,
+  "spklu_count": 1,
+  "spbklu_count": 3,
+  "outlets": [
+    {
+      "id": "3115102",
+      "city": "Kota Tangerang",
+      "address": "Jl. Hartono Raya Modernland",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID"
+    },
+    {
+      "id": "3115105",
+      "city": "Kota Tangerang",
+      "address": "Jl. Parimeter Utara Cengkareng, Kodya Tangerang - Banten",
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": null
+    },
+    {
+      "id": "3115401",
+      "city": "Kota Tangerang Sel.",
+      "address": "Jl. Sudirman Sektor 9 Bintaro, Tangerang Selatan",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID & SGB"
+    },
+    {
+      "id": "3115402",
+      "city": "Kab Tangerang",
+      "address": "Jl. Ir.H.Juanda Ciputat Timut",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Palangkaraya (Kota)",
+  "city_slug": "palangkaraya-kota",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "6173101",
+      "address": "Jl. A. Yani No.79"
+    },
+    {
+      "id": "6373101",
+      "address": "Jl. Tjilik Riwut Km.31 Tangkiling"
+    },
+    {
+      "id": "6373103",
+      "address": "Jl. Seth Adjie"
+    },
+    {
+      "id": "6373104",
+      "address": "Jl. Palangka Raya-Bukit Rawi"
+    },
+    {
+      "id": "6473101",
+      "address": "Jl. Tjilik Riwut Km. 6,5"
+    },
+    {
+      "id": "6473102",
+      "address": "Jl. Rta.Milono Km.2.5"
+    },
+    {
+      "id": "6473103",
+      "address": "Jl. G.O. Bos"
+    },
+    {
+      "id": "6473104",
+      "address": "Jl. S. Parman"
+    },
+    {
+      "id": "6473107",
+      "address": "Jl. Rajawali Km 6"
+    },
+    {
+      "id": "6473108",
+      "address": "Jl. Imam Bonjol"
+    }
+  ]
+}

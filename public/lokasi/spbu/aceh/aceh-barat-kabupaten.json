@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Barat (Kabupaten)",
+  "city_slug": "aceh-barat-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "14236100",
+      "address": "Jl. Manek Ro"
+    },
+    {
+      "id": "14236415",
+      "address": "Jl. Meulaboh - T.Tuan Km.2"
+    },
+    {
+      "id": "14236416",
+      "address": null
+    }
+  ]
+}

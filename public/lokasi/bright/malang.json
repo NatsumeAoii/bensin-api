@@ -1,0 +1,45 @@
+{
+  "family": "bright",
+  "city": "MALANG",
+  "city_slug": "malang",
+  "count": 5,
+  "stores": 5,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 117,
+      "kind": "store",
+      "name": "BRIGHT MALANG ARJOSARI",
+      "city": "MALANG",
+      "address": "JL. ARJOSARI NO. 55, MALANG"
+    },
+    {
+      "id": 114,
+      "kind": "store",
+      "name": "BRIGHT MALANG KAWI",
+      "city": "MALANG",
+      "address": "JL. KAWI NO. 77, MALANG"
+    },
+    {
+      "id": 113,
+      "kind": "store",
+      "name": "BRIGHT MALANG SOEKARNO HATTA",
+      "city": "MALANG",
+      "address": "JL. SOEKARNO HATTA NO. 3, MALANG"
+    },
+    {
+      "id": 116,
+      "kind": "store",
+      "name": "BRIGHT MALANG SUHAT",
+      "city": "MALANG",
+      "address": "JL. SOEKARNO HATTA NO. 18, MALANG"
+    },
+    {
+      "id": 115,
+      "kind": "store",
+      "name": "BRIGHT MALANG TLOGOMAS",
+      "city": "MALANG",
+      "address": "JL. TLOGOMAS NO. 120, MALANG"
+    }
+  ]
+}

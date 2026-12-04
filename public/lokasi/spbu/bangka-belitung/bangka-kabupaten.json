@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "city": "Bangka (Kabupaten)",
+  "city_slug": "bangka-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "24331153",
+      "address": "Jl. Raya Pangkalpinang Sungai Liat Bangka Induk"
+    }
+  ]
+}

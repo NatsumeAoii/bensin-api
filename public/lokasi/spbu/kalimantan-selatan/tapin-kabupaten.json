@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Tapin (Kabupaten)",
+  "city_slug": "tapin-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "61711001",
+      "address": "Jl. Brigjend. H. Hasan Basri"
+    },
+    {
+      "id": "64711006",
+      "address": "Jl. Jend. Sudirman"
+    },
+    {
+      "id": "6471103",
+      "address": "Jl. A. Yani Km. 94 Desa Pulau Pinang Kecamatan Binuang Kabupaten Tapin Kalimantan Selatan"
+    },
+    {
+      "id": "6471104",
+      "address": "Jl. H.Isbat Kelurahan Kupang"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "family": "lpg",
+  "province": "Kepulauan Riau",
+  "province_slug": "kepulauan-riau",
+  "count": 3,
+  "agent_count": 0,
+  "outlet_count": 3,
+  "locations": [
+    {
+      "id": "e09c79c2-431a-4b62-9b8d-de601d6d6f49",
+      "name": "OUTLET LPG NPSO - BINQUA",
+      "type": "Outlet",
+      "city": "Kota Tanjung Pinang",
+      "address": "Jalan Gatot Subroto No 9b"
+    },
+    {
+      "id": "a6b8be18-a5ec-4abf-9bb4-0dac8f22d4be",
+      "name": "OUTLET LPG NPSO - GOLDEN FUJI GAS",
+      "type": "Outlet",
+      "city": "Kota Tanjung Pinang",
+      "address": "Jalan Ir Sutami No 54"
+    },
+    {
+      "id": "ad99ff92-3dc4-4c5a-a603-44f0726e7a85",
+      "name": "OUTLET LPG NPSO - HANIFAH DJALAL",
+      "type": "Outlet",
+      "city": "Kota Tanjung Pinang",
+      "address": "Jalan Adi Sucipto Km 11 No 49"
+    }
+  ]
+}

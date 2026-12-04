@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Malang (Kota)",
+  "city_slug": "malang-kota",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "5165116",
+      "address": "Jl. Raya Langsep Malang"
+    },
+    {
+      "id": "5365178",
+      "address": "Jl. Raya Tlogomas 246"
+    },
+    {
+      "id": "5465104",
+      "address": "Jl. Raden Panji Soeroso Blimbing -Malang"
+    },
+    {
+      "id": "5465105",
+      "address": "Jl. Raya Tlogomas 45"
+    },
+    {
+      "id": "5465106",
+      "address": "Jl. Soekarno Hatta No 32"
+    },
+    {
+      "id": "5465115",
+      "address": "Jl. Raden Intan Kompleks Terminal Arjsoari Malang"
+    },
+    {
+      "id": "5465119",
+      "address": "Jl. Kolonel Sugiono 42"
+    },
+    {
+      "id": "5465121",
+      "address": "Jl. Trunojoyo No 01"
+    },
+    {
+      "id": "5465122",
+      "address": "Jl. Yulius Usman No 27"
+    },
+    {
+      "id": "5465123",
+      "address": "Jl. Bandung 5C"
+    },
+    {
+      "id": "5465131",
+      "address": "Jl. Bendungan Sutami No.1"
+    },
+    {
+      "id": "5465132",
+      "address": "Jl. Ki Ageng Gribig"
+    },
+    {
+      "id": "5465133",
+      "address": "Jl. Kolonel Sugiono Ex. Tpa"
+    },
+    {
+      "id": "5465147",
+      "address": "Jl. Mayjen Sungkono No.53"
+    },
+    {
+      "id": "5465149",
+      "address": "Jl. Raya Tutut Arjowinangun No 33"
+    },
+    {
+      "id": "5465160",
+      "address": "Jl. Puncak Mandala Tidar A1-A2"
+    },
+    {
+      "id": "5465170",
+      "address": "Jl. Terusan Sulfat"
+    },
+    {
+      "id": "5465176",
+      "address": "Jl. Kol. Sugiono 176B"
+    },
+    {
+      "id": "5465177",
+      "address": "Jl. Mayjend Sungkono"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Sarolangun (Kabupaten)",
+  "city_slug": "sarolangun-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "2437327",
+      "address": "Jl. Lintas Sumatera Km 3,5 Desa Bernai Sarolangun"
+    },
+    {
+      "id": "2437328",
+      "address": "Jl. Lintas Sumatera Km. 11 Desa Bukit - Sarolangun"
+    },
+    {
+      "id": "2437332",
+      "address": "Jl. Lintas Sumatra Desa Sei Gedang"
+    },
+    {
+      "id": "2437350",
+      "address": "Jl. Lintas Sumatera Kel.Gunung Kembang"
+    },
+    {
+      "id": "2437369",
+      "address": "Jl. Lintas Sumatra Sarolangun Bangko"
+    },
+    {
+      "id": "2437465",
+      "address": "Jl. Lintas Sarolangun-Tembesi Km 32.I"
+    }
+  ]
+}

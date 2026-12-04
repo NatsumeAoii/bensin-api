@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Jambi (Kota)",
+  "city_slug": "jambi-kota",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "2336101",
+      "address": "Jl. Kol. Pol. M Thaher No 66 Kota Jambi"
+    },
+    {
+      "id": "2336103",
+      "address": "Jl. Marsda Abdurahman Saleh"
+    },
+    {
+      "id": "2436103",
+      "address": "Jl. Arifrahman Hakim"
+    },
+    {
+      "id": "2436104",
+      "address": "Jl. Pangeran Hidayat"
+    },
+    {
+      "id": "2436108",
+      "address": "Jl. Jend. Sudirman"
+    },
+    {
+      "id": "2436111",
+      "address": "Jl. Kol. Pol M. Thaher"
+    },
+    {
+      "id": "2436142",
+      "address": "Jl. H. Adam Malik Berinhin"
+    },
+    {
+      "id": "2436151",
+      "address": "Jl. Kapt A Bakaruddin No 64"
+    }
+  ]
+}

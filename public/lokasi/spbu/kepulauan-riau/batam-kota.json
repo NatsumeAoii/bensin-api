@@ -1,0 +1,138 @@
+{
+  "family": "spbu",
+  "province": "Kepulauan Riau",
+  "province_slug": "kepulauan-riau",
+  "city": "Batam (Kota)",
+  "city_slug": "batam-kota",
+  "count": 32,
+  "outlets": [
+    {
+      "id": "11294701",
+      "address": "Jl. Baloi Taman Kota Mas Seiladi"
+    },
+    {
+      "id": "11294703",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "13294704",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "13294707",
+      "address": "Jl. Sudirman Komplek Spbu Gas Baloii Permai. Kel. Baloi Permai"
+    },
+    {
+      "id": "13294708",
+      "address": "Jl. Trans Barelang"
+    },
+    {
+      "id": "13294709",
+      "address": "Kel. Sungai Langkai, Sagulung"
+    },
+    {
+      "id": "14294702",
+      "address": "Jl. Gajah Mada Tiban 3"
+    },
+    {
+      "id": "14294705",
+      "address": "Jl. Ahmad Yani - Pandan Wangi"
+    },
+    {
+      "id": "14294713",
+      "address": "Jl. Yos Sudarso No. 01"
+    },
+    {
+      "id": "14294714",
+      "address": "Jl. Laksamana Bintan Sei Panas"
+    },
+    {
+      "id": "14294716",
+      "address": "Jl. Patimura No 2"
+    },
+    {
+      "id": "14294718",
+      "address": "Jl. Raja Isa No 19 Batan Centre"
+    },
+    {
+      "id": "14294719",
+      "address": "Jl. Jendral Sudirman"
+    },
+    {
+      "id": "14294720",
+      "address": "Jl. Letjen Suprapto"
+    },
+    {
+      "id": "14294721",
+      "address": "Jl. Kurnia Djaya Alam/Kda"
+    },
+    {
+      "id": "14294722",
+      "address": "Jl. Gajah Mada Tiban Centre"
+    },
+    {
+      "id": "14294723",
+      "address": "Jl. Ledjen R Suprapto"
+    },
+    {
+      "id": "14294725",
+      "address": "Jl. Sei Temiang"
+    },
+    {
+      "id": "14294726",
+      "address": "Jl. Brigjen Katamso"
+    },
+    {
+      "id": "14294727",
+      "address": "Jl. Boulevard Batam Center"
+    },
+    {
+      "id": "14294728",
+      "address": "Jl. Raya Aviari"
+    },
+    {
+      "id": "14294729",
+      "address": "Jl. Duyung"
+    },
+    {
+      "id": "14294732",
+      "address": "Jl. Abulyatama No 38, Batam Centre"
+    },
+    {
+      "id": "14294734",
+      "address": "Jl. Raya Bandara Hang Nadim"
+    },
+    {
+      "id": "14294735",
+      "address": "Jl. Sriwijaya No 3 Pelita Batam"
+    },
+    {
+      "id": "14294737",
+      "address": "Jl. Tanjung Piayu"
+    },
+    {
+      "id": "14294738",
+      "address": "Jl. Laksamana Bintan Teluk Tering - Batam"
+    },
+    {
+      "id": "14294739",
+      "address": "Jl. Raja Haji Fisabililah (Bundaran Tuah Madani) Batam Centre"
+    },
+    {
+      "id": "14294741",
+      "address": "Jl. Let.Jend.Soeprapto No21"
+    },
+    {
+      "id": "14294742",
+      "address": "Jl. Bunga Raya"
+    },
+    {
+      "id": "14294743",
+      "address": "Jl. Hang Jebat Batu Besar"
+    },
+    {
+      "id": "14294744",
+      "address": "Jl. Raden Patah"
+    }
+  ]
+}

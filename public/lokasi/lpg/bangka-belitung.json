@@ -1,0 +1,220 @@
+{
+  "family": "lpg",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "count": 30,
+  "agent_count": 2,
+  "outlet_count": 28,
+  "locations": [
+    {
+      "id": "7caccc4d-739d-4943-8b54-25187448d04f",
+      "name": "AGEN LPG KDMP TANJUNG BINGA",
+      "type": "Agen",
+      "city": "Kab. Belitung",
+      "address": "Jalan Padat Karya  RT015 RW 003 Desa Tanjung Binga Kecamatan Sijuk"
+    },
+    {
+      "id": "4d361668-1c95-4406-9eca-48141d207cf5",
+      "name": "AGEN LPG KDMP TGBINGA",
+      "type": "Agen",
+      "city": "Kab. Belitung",
+      "address": "Jalan Padat Karya  RT015 RW003  Dusun Pantai Selatan Desa Tanjung Binga"
+    },
+    {
+      "id": "677a8763-186f-4d5a-82b0-7dad1b75639b",
+      "name": "OUTLET LPG NPSO - 2P33532",
+      "type": "Outlet",
+      "city": "Kab. Belitung Timur",
+      "address": "Dusun Renggiang Kecamatan Simpang Renggiang"
+    },
+    {
+      "id": "d71f8c76-8b76-4bab-a06f-2da0b0a639f1",
+      "name": "OUTLET LPG NPSO - ABC MART",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Sijuk Desa Air Ketekok"
+    },
+    {
+      "id": "e9a2a7df-e68c-4362-807c-31089fd0e0ae",
+      "name": "OUTLET LPG NPSO - AFUI GAS",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalann Solihin Gp No 48"
+    },
+    {
+      "id": "e9a2a7df-e68c-4362-807c-31089fd0e0ae",
+      "name": "OUTLET LPG NPSO - AFUI GAS",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalann Solihin Gp No 48"
+    },
+    {
+      "id": "6d1e23c6-2cd2-4492-9a67-c3030906fc1f",
+      "name": "OUTLET LPG NPSO - ALRENJO",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Air Pelempang Timur"
+    },
+    {
+      "id": "c07f8d31-3836-4381-8ef7-ff316872eea0",
+      "name": "OUTLET LPG NPSO - BURHANUDDIN",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Kampung Melayu Kelurahan Bukit Merapin"
+    },
+    {
+      "id": "b8efacd9-bfb3-4b78-8793-24f232e73e3b",
+      "name": "OUTLET LPG NPSO - DAHRI",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Depati Amir No 12 Kelurahan Keramat"
+    },
+    {
+      "id": "99ed2774-f3a7-47b2-b2da-ae5cf1ddbb09",
+      "name": "OUTLET LPG NPSO - GAS SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Dokter Susilo No 001 RT 007 RW 003 Lingkungan I"
+    },
+    {
+      "id": "b67f3d8d-e1c2-4812-b9ad-088f0f517843",
+      "name": "OUTLET LPG NPSO - HJ SITI AMINAH",
+      "type": "Outlet",
+      "city": "Kab. Bengkulu Utara",
+      "address": "Jalan Ra Kartini RT 07 Kel PuRWodadi Kec Arga Makmur Bengkulu Utara"
+    },
+    {
+      "id": "52aa4ca8-5ea5-40f2-b26d-d4f6500cc113",
+      "name": "OUTLET LPG NPSO - ICAS",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Sijuk Desa Air Merbau"
+    },
+    {
+      "id": "83adb32a-7746-404c-b538-f96979c71a1d",
+      "name": "OUTLET LPG NPSO - INDRA STIAWAN",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Air Ketekok"
+    },
+    {
+      "id": "ef3102fa-3e4b-4fd9-966f-0f89fec7562a",
+      "name": "OUTLET LPG NPSO - MASDA YUNIAR",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Sijuk"
+    },
+    {
+      "id": "690b16b0-32c9-4155-b438-cae201fe3a9b",
+      "name": "OUTLET LPG NPSO - SPBU 2333111",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Yos Sudarso"
+    },
+    {
+      "id": "1f5c664d-2d3f-46b7-af14-7bfd6e2cfb4c",
+      "name": "OUTLET LPG NPSO - SPBU 24331115",
+      "type": "Outlet",
+      "city": "Kab. Bangka Tengah",
+      "address": "Desa Beluluk"
+    },
+    {
+      "id": "f1cb35a7-0827-48ae-9692-e2c95ddd9fc1",
+      "name": "OUTLET LPG NPSO - SPBU 24331116",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Depati Hamzah"
+    },
+    {
+      "id": "1ab6af76-7ca2-4e52-b1dd-60d9aeec2781",
+      "name": "OUTLET LPG NPSO - SPBU 24331135",
+      "type": "Outlet",
+      "city": "Kab. Bangka Tengah",
+      "address": "Jalan Selan"
+    },
+    {
+      "id": "100b9621-89c0-4cb0-99e8-8204e878abde",
+      "name": "OUTLET LPG NPSO - SPBU 24331144",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Kampak"
+    },
+    {
+      "id": "05785156-1d74-4dfb-ad16-5fd9fbe382a0",
+      "name": "OUTLET LPG NPSO - SPBU 24331151",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Alexander RT 02 RW 01"
+    },
+    {
+      "id": "e4f5d70d-2b73-4799-a950-971b52359d72",
+      "name": "OUTLET LPG NPSO - SPBU 2433169",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Jendral Sudirman"
+    },
+    {
+      "id": "e4f5d70d-2b73-4799-a950-971b52359d72",
+      "name": "OUTLET LPG NPSO - SPBU 2433169",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Jalan Jendral Sudirman"
+    },
+    {
+      "id": "17a0d1be-1a8e-47b6-926d-b338b01930f2",
+      "name": "OUTLET LPG NPSO - SPBU 2433273",
+      "type": "Outlet",
+      "city": "Kab. Bangka",
+      "address": "Jalan Jendral Sudirman"
+    },
+    {
+      "id": "71967b32-bfd3-413b-82fd-0dae963b6847",
+      "name": "OUTLET LPG NPSO - SPBU 24333125",
+      "type": "Outlet",
+      "city": "Kab. Bangka Barat",
+      "address": "Jalan Raya Pangkalpinang Muntok"
+    },
+    {
+      "id": "259e62a5-e1ad-434a-a04a-a8947dbb3222",
+      "name": "OUTLET LPG NPSO - SPBU 2433376",
+      "type": "Outlet",
+      "city": "Kab. Bangka Barat",
+      "address": "Jalan  Jendral Sudirman"
+    },
+    {
+      "id": "ccf76297-68b5-4bd8-9c5a-1f576e3fc7da",
+      "name": "OUTLET LPG NPSO - SPBU 24334164",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Merdeka Tanjung Pandan"
+    },
+    {
+      "id": "94cd4664-025f-445a-96c8-792aedc7864f",
+      "name": "OUTLET LPG NPSO - SUSI",
+      "type": "Outlet",
+      "city": "Kab. Belitung",
+      "address": "Jalan Sijuk Desa Air Merbau"
+    },
+    {
+      "id": "44332945-4698-49c9-b027-a26b0798d7a5",
+      "name": "OUTLET LPG NPSO - UB MART",
+      "type": "Outlet",
+      "city": "Kab. Bangka Selatan",
+      "address": "Jalan Damai"
+    },
+    {
+      "id": "99dd67b3-4394-4dbd-b066-bee7ee019940",
+      "name": "OUTLET LPG NPSO - YHONI",
+      "type": "Outlet",
+      "city": "Kota Pangkal Pinang",
+      "address": "Kampung Samak Kelurahan Sinar Bulan Kecamatan Bukit Intan"
+    },
+    {
+      "id": "d18fcc0b-1e4d-4e70-ba13-f2679e64dfc4",
+      "name": "OUTLET LPG NPSO - YUHANIZAR",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Cimanuk Ia No 8 RT 4 RW 2 Padang Harapan Kota Bengkulu"
+    }
+  ]
+}

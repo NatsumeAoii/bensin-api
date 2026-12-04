@@ -1,0 +1,110 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Sumedang (Kabupaten)",
+  "city_slug": "sumedang-kabupaten",
+  "count": 25,
+  "outlets": [
+    {
+      "id": "3445301",
+      "address": "Jl. Raya Bandung-Garut Km. 19,5 Cipacing"
+    },
+    {
+      "id": "3445302",
+      "address": "Jl. Mayor Abdulrahman"
+    },
+    {
+      "id": "3445303",
+      "address": "Jl. Pangeran Kornel No.122"
+    },
+    {
+      "id": "3445305",
+      "address": "Jl. Raya Tomo.Sumedang"
+    },
+    {
+      "id": "3445306",
+      "address": "Jl. Raya Sukatali Km 14"
+    },
+    {
+      "id": "3445307",
+      "address": "Jl. Ciburaleng Sumedang"
+    },
+    {
+      "id": "3445308",
+      "address": "Jl. Raya Sumedang-Bandung"
+    },
+    {
+      "id": "3445309",
+      "address": "Jl. Prabu Gajha Agung Sumedang"
+    },
+    {
+      "id": "3445310",
+      "address": "Jl. Raya Jatinangor Km. 20"
+    },
+    {
+      "id": "3445311",
+      "address": "Ds. Mandala Herang"
+    },
+    {
+      "id": "3445312",
+      "address": "Desa Kutamandiri"
+    },
+    {
+      "id": "3445313",
+      "address": "Jl. Raya Tanjungsari-Sumedang"
+    },
+    {
+      "id": "3445314",
+      "address": "Jl. Raya Tomo Sumedang"
+    },
+    {
+      "id": "3445315",
+      "address": "Jl. Ry Cipacing -Cileunyi No 32"
+    },
+    {
+      "id": "3445316",
+      "address": "Dusun Cibeureum Kulon"
+    },
+    {
+      "id": "3445317",
+      "address": "Jl. Raya Tomo Km 32,1"
+    },
+    {
+      "id": "3445318",
+      "address": "Jl. Raya Cijelag/Cikamurang"
+    },
+    {
+      "id": "3445319",
+      "address": "Jl. Cikamurang-Ujungjaya-Sumedang"
+    },
+    {
+      "id": "3445320",
+      "address": "Jl. Darmaraja"
+    },
+    {
+      "id": "3445321",
+      "address": "Jl. Raya Wado -Malangbong"
+    },
+    {
+      "id": "3445322",
+      "address": "Jl. Cirebon - Bandung No.58, Serang"
+    },
+    {
+      "id": "3445323",
+      "address": "Jl. Ciherang"
+    },
+    {
+      "id": "3445324",
+      "address": "Jl. Raya Sumedang-Cirebon Km 75"
+    },
+    {
+      "id": "3445325",
+      "address": "Jl. Raya Cicabe-Parakan Muncamg"
+    },
+    {
+      "id": "3445326",
+      "address": "Jl. Prabu Gajah Agung Barak Sumedang"
+    }
+  ]
+}

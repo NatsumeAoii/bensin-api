@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Binjai (Kota)",
+  "city_slug": "binjai-kota",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "142071163",
+      "address": "Jl. Soekarno Hatta Km 18,5"
+    },
+    {
+      "id": "14207169",
+      "address": "Jl. T.A Hamzah Km27,5"
+    },
+    {
+      "id": "14207177",
+      "address": "Jl. Perintis Kemerdekaan No 221"
+    }
+  ]
+}

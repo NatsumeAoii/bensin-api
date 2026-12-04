@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Jaya (Kabupaten)",
+  "city_slug": "aceh-jaya-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "14236419",
+      "address": "Jl. B. Aceh - Calang Gampong Gle Putoh"
+    },
+    {
+      "id": "14236420",
+      "address": "Jl. T. Umar"
+    },
+    {
+      "id": "14236495",
+      "address": "Jl. Banda Aceh- Meulaboh Km 148"
+    },
+    {
+      "id": "14236498",
+      "address": null
+    }
+  ]
+}

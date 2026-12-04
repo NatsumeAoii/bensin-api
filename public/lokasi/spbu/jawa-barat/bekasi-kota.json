@@ -1,0 +1,226 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bekasi (Kota)",
+  "city_slug": "bekasi-kota",
+  "count": 54,
+  "outlets": [
+    {
+      "id": "3117101",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "3117103",
+      "address": "Jl. Raya Narogong Km 12.5 Pkl 4"
+    },
+    {
+      "id": "3117104",
+      "address": "Jl. Pahlawan Duren Jaya Bekasi Timur"
+    },
+    {
+      "id": "3117105",
+      "address": "Jl. Sultan Agung Km. 28"
+    },
+    {
+      "id": "3317401",
+      "address": "Jl. Tol Jakarta Cikampek Rest Area Km 6B Jatibening"
+    },
+    {
+      "id": "3416902",
+      "address": "Jl. Raya Lingkar Utara No 26"
+    },
+    {
+      "id": "3417101",
+      "address": "Jl. Raya Narogong Km 04 Bekasi"
+    },
+    {
+      "id": "3417105",
+      "address": "Jl. Raya Jati Asih"
+    },
+    {
+      "id": "3417107",
+      "address": "Jl. Raya Perjuangan"
+    },
+    {
+      "id": "3417111",
+      "address": "Jl. Cut Mutia"
+    },
+    {
+      "id": "3417113",
+      "address": "Jl. Raya Narogong Km 7 No 40"
+    },
+    {
+      "id": "3417114",
+      "address": "Jl. Cut Mutia No 101"
+    },
+    {
+      "id": "3417116",
+      "address": "Jl. Bintara Raya"
+    },
+    {
+      "id": "3417117",
+      "address": "Jl. Sultan Agung Km 28"
+    },
+    {
+      "id": "3417119",
+      "address": "Jl. Joyomartono No.8 Bekasi Timur"
+    },
+    {
+      "id": "3417120",
+      "address": "Jl. Pengasinan Raya No.20"
+    },
+    {
+      "id": "3417122",
+      "address": "Jl. Raya Pekayon No 41 Rt/Rw 01/02 Pekayon Jaya Bekasi Selatan"
+    },
+    {
+      "id": "3417123",
+      "address": "Jl. Harapan Indah No.1"
+    },
+    {
+      "id": "3417124",
+      "address": "Jl. Cut Mutia Raya"
+    },
+    {
+      "id": "3417125",
+      "address": "Jl. Patriot Kp Dua"
+    },
+    {
+      "id": "3417127",
+      "address": "Jl. Chairil Anwar Margahayu-Kota Bekasi"
+    },
+    {
+      "id": "3417128",
+      "address": "Jl. Raya Jatiwaringin No 234"
+    },
+    {
+      "id": "3417129",
+      "address": "Jl. Raya Underpass Durenjaya"
+    },
+    {
+      "id": "3417130",
+      "address": "Jl. Raya Pondok Ungu Permai No. 2"
+    },
+    {
+      "id": "3417131",
+      "address": "Jl. Pramuka Rawalumbu"
+    },
+    {
+      "id": "3417132",
+      "address": "Jl. Bantar Gebang Padurenan Setu Bekasi"
+    },
+    {
+      "id": "3417133",
+      "address": "Jl. Nusantara Raya No.5"
+    },
+    {
+      "id": "3417135",
+      "address": "Jl. Kh. Agus Salim No. 108"
+    },
+    {
+      "id": "3417136",
+      "address": "Jl. Raya Lingkar Utara No 26"
+    },
+    {
+      "id": "3417137",
+      "address": "Jl. Pangeran Jayakarta No.5A"
+    },
+    {
+      "id": "3417138",
+      "address": "Jl. I Gusti Ngurah Rai"
+    },
+    {
+      "id": "3417139",
+      "address": "Jl. Perjuangan Km 03"
+    },
+    {
+      "id": "3417142",
+      "address": "Jl. Mustikasari No 212"
+    },
+    {
+      "id": "3417143",
+      "address": "Jl. Cikunir Raya"
+    },
+    {
+      "id": "3417144",
+      "address": "Jl. RA. Kartini"
+    },
+    {
+      "id": "3417145",
+      "address": "Jl. Raya Siliwangi Km.02 Bekasi"
+    },
+    {
+      "id": "3417148",
+      "address": "Jl. Raya Ujung Harapan Rt 005/028 No. 31 Kelurahan Kaliabang Tengah Kecamatan Bekasi Utara Kota Bekasi"
+    },
+    {
+      "id": "3417149",
+      "address": "Jl. Raya Cimuning"
+    },
+    {
+      "id": "3417150",
+      "address": "Jl. Bantar Gebang - Setu"
+    },
+    {
+      "id": "3417401",
+      "address": "Jl. Raya Jati Makmur"
+    },
+    {
+      "id": "3417402",
+      "address": "Jl. Jatikramat No.6"
+    },
+    {
+      "id": "3417403",
+      "address": "Jl. Raya Jatiwaringin No.10"
+    },
+    {
+      "id": "3417404",
+      "address": "Jl. Alternatif Cibubur"
+    },
+    {
+      "id": "3417405",
+      "address": "Jl. Raya Hankam No 31"
+    },
+    {
+      "id": "3417406",
+      "address": "Jl. Alternatif Cibubur-Cileungsi"
+    },
+    {
+      "id": "3417407",
+      "address": "Jl. Raya Wibawa Mukti Ii"
+    },
+    {
+      "id": "3417410",
+      "address": "Jl. Raya Hamkan Kranggan"
+    },
+    {
+      "id": "3417413",
+      "address": "Jl. Wibawamukti 1"
+    },
+    {
+      "id": "3417414",
+      "address": "Jl. Swatantra V Jatirasa Jatiasih Bekasi"
+    },
+    {
+      "id": "3417415",
+      "address": "Jl. Raya Hankam No. 246 Pondok Gede, Bekasi"
+    },
+    {
+      "id": "3417417",
+      "address": "Jl. Raya Jatiasih No. 120"
+    },
+    {
+      "id": "3417418",
+      "address": "Jl. Wibawa Mukti 2"
+    },
+    {
+      "id": "3417419",
+      "address": "Jl. Raya Pabuaran, Kampung Sawah"
+    },
+    {
+      "id": "3417518",
+      "address": "Jl. Raya Mustika Jaya.Kec Mustika Jaya.Kota Bekasi"
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "family": "lpg",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "count": 75,
+  "agent_count": 23,
+  "outlet_count": 52,
+  "locations": [
+    {
+      "id": "22bdd337-bd44-4901-b31f-c3eeb4b8ea83",
+      "name": "AGEN LPG BORNEO ENERGI SEJAHTERA TAMA",
+      "type": "Agen",
+      "city": "Kab. Kubu Raya",
+      "address": "Jalan Adisucipto Gang 78"
+    },
+    {
+      "id": "d8e44739-8ef7-4442-ad11-433b74fa9cd7",
+      "name": "AGEN LPG DIAN ELPINDO PRATAMA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Antasari No 44g Kota Pontianak Kalimantan Barat"
+    },
+    {
+      "id": "9bc1e9ba-ebe1-486d-8a70-ed6e1e7e1729",
+      "name": "AGEN LPG PERTA KALTARA JAYA",
+      "type": "Agen",
+      "city": "Kota Tarakan",
+      "address": "Jalan Bhayangkara No 1 RT 65"
+    },
+    {
+      "id": "cdac95fb-2da0-4491-91e1-24d4a71a93d2",
+      "name": "AGEN LPG PT ANUGERAH CAHAYA BIRAWA",
+      "type": "Agen",
+      "city": "Kab. Sekadau",
+      "address": "Jalan Merdeka Barat Km 6 Desa Sungairingin Kecamatan Sekadau Hilir"
+    },
+    {
+      "id": "2ae0eaf0-5139-4cf2-a55e-bb51cd5cc9c9",
+      "name": "AGEN LPG PT BERAU MITRA SEJATI",
+      "type": "Agen",
+      "city": "Kota Tarakan",
+      "address": "Jalan Bhayangkara RT 66 No 58"
+    },
+    {
+      "id": "b8996f54-8b75-4b19-af28-f456ac8629fb",
+      "name": "AGEN LPG PT BINTANG GASINDO TERANG",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Pak Kasih No A6 A7 Pontianak Kec Mariana Pontianak Kota"
+    },
+    {
+      "id": "7be2f0a0-5671-41e2-84d5-6a3f71a6ceae",
+      "name": "AGEN LPG PT BPJ",
+      "type": "Agen",
+      "city": "Kab. Barito Kuala",
+      "address": "Desa Puntik Dalam Kecamatan Mandastana"
+    },
+    {
+      "id": "dd5a5103-8e8b-43e7-aaf3-fd7c9ebe7acb",
+      "name": "AGEN LPG PT CJE",
+      "type": "Agen",
+      "city": "Kab. Banjar",
+      "address": "Jalan Asang Permai RT 01"
+    },
+    {
+      "id": "19c6c2e3-5e08-423f-847c-dc688c6146eb",
+      "name": "AGEN LPG PT FEGIVIDODI PUTRA BORNEO",
+      "type": "Agen",
+      "city": "Kota Singkawang",
+      "address": "Jalan Latsitarda Gang Lim Lie Kelurahan Sedau Kecamatan Singkawang Selatan"
+    },
+    {
+      "id": "677d3a98-102a-40b4-8a5d-46c60880367f",
+      "name": "AGEN LPG PT GEDUNG MAS SENTOSA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Gusti Hamzah Gg Nursalim No 13 Kelurahan Sungai Bangkong Kecamatan Pontianak Kota Kota Pontianak Provinsi Kalimantan Barat"
+    },
+    {
+      "id": "d64141ba-0ee2-4e5b-9029-c2da04667de1",
+      "name": "AGEN LPG PT INSAN MULIA RAYA",
+      "type": "Agen",
+      "city": "Kab. Katingan",
+      "address": "Jalan Tjilik Riwur Km 2 5 Kasongan"
+    },
+    {
+      "id": "3437ff29-c55b-4429-895d-d5fd04e29298",
+      "name": "AGEN LPG PT LANDAK AGUNG SEJAHTERA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Gusti Situt Mahmud No 8a"
+    },
+    {
+      "id": "3cc3cb9f-56ca-4837-b3ec-e081518afb4b",
+      "name": "AGEN LPG PT LAWINDO BUMI BORNEO",
+      "type": "Agen",
+      "city": "Kab. Landak",
+      "address": "Jalan Raya Plasma II Ngabang Dusun Tareng Plasma II Desa Amboyo Utara"
+    },
+    {
+      "id": "586487fb-3c97-4e7c-b45d-de4256673f11",
+      "name": "AGEN LPG PT LENTERA INTI USAHA",
+      "type": "Agen",
+      "city": "Kab. Bengkayang",
+      "address": "Jalan Basuki Rahmat Kelurahan Bumi Emas"
+    },
+    {
+      "id": "b16129a1-e06c-431c-8f1b-ec6df88f625d",
+      "name": "AGEN LPG PT MANDIRI GAS PRATAMA",
+      "type": "Agen",
+      "city": "Kota Singkawang",
+      "address": "Jalan Kridasana Kecamatan Singkawang Barat Keluarahan Pasiran Kota Singkawang"
+    },
+    {
+      "id": "c75025f8-e611-4fcb-82a1-71307a319ddf",
+      "name": "AGEN LPG PT MUSLIMAH SURIAN MUCHLIS",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan A Yani Km 5 Koma 7"
+    },
+    {
+      "id": "c8b24e8d-7b73-461f-a10e-f4a0587c3ddd",
+      "name": "AGEN LPG PT RR",
+      "type": "Agen",
+      "city": "Kab. Kapuas",
+      "address": "Jalan Trans Kalimantan RT 01"
+    },
+    {
+      "id": "50d98c9f-29d9-4da1-9ce9-c198c072c1c7",
+      "name": "AGEN LPG PT SINAR GAS MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Sambas",
+      "address": "Dusun Harapan Desa Semelagi Besar Kecamatan Selakau"
+    },
+    {
+      "id": "97567337-d5d4-4654-8a60-c8b571ab3f83",
+      "name": "AGEN LPG PT SOLA PETRA HARMONI",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Prof M Yamin No 1 RT 001 RW 018 Spbu Bundaran Kotabaru"
+    },
+    {
+      "id": "1e0328eb-1070-4e9c-b4ec-c8ec2d2831ba",
+      "name": "AGEN LPG PT TEGUH BASATU SONG",
+      "type": "Agen",
+      "city": "Kab. Kubu Raya",
+      "address": "Jalan Parit Sembin Desa Parit Dalam Kec Sungai Raya"
+    },
+    {
+      "id": "4b3ac87a-029c-4d7f-b5a6-8192876af25d",
+      "name": "AGEN LPG PT WINDUINTAN DELTATAMA",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Lingkar Selatan Komplek Pergudangan Haji Abas Blok B No 11"
+    },
+    {
+      "id": "8bf006fe-fccf-4798-86c7-35e26cdf2fe3",
+      "name": "AGEN LPG SINAR PRIMA KARUNIA",
+      "type": "Agen",
+      "city": "Kota Balikpapan",
+      "address": "Jalan Mt Haryono"
+    },
+    {
+      "id": "1cd1ecdc-c1a8-4352-8ba3-dbdd268c7acb",
+      "name": "PT M LPG ARTA GEMILANG CARAKA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Sungai Raya Dalam Komplek Disbun II No C5"
+    },
+    {
+      "id": "6dce8431-7b6a-4e21-a4e2-5fd1737eda83",
+      "name": "OUTLET LPG NPSO - ALIMUDDIN",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Sabanar Lama"
+    },
+    {
+      "id": "7c7823a7-d57c-479f-9843-15ef29ed0e44",
+      "name": "OUTLET LPG NPSO - ARYA MECCA",
+      "type": "Outlet",
+      "city": "Kota Balikpapan",
+      "address": "Jalan Ksatrian RT 38 Graha Indah Balikpapan"
+    },
+    {
+      "id": "3499a020-d19b-427e-b5e5-4da6df74dcee",
+      "name": "OUTLET LPG NPSO - BELGI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Palem"
+    },
+    {
+      "id": "b06db3a7-7080-4194-952c-dacef4b4a402",
+      "name": "OUTLET LPG NPSO - DIAN IRYADI",
+      "type": "Outlet",
+      "city": "Kota Pontianak",
+      "address": "Rasau Jaya Satu"
+    },
+    {
+      "id": "6574352d-fd8f-4d67-88e0-4331ce7aa001",
+      "name": "OUTLET LPG NPSO - ESTRA APUI",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Teluk Selimau"
+    },
+    {
+      "id": "22045e3f-0887-48c3-b7a2-ef6caaf0d696",
+      "name": "OUTLET LPG NPSO - FAHMI",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Binjai"
+    },
+    {
+      "id": "78bd29ed-1146-4bc1-bd70-8e5fae3377ff",
+      "name": "OUTLET LPG NPSO - FUGUH SETYO PRABOWO",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Selimau"
+    },
+    {
+      "id": "05916066-0f0c-47ef-8636-698cb8a133c3",
+      "name": "OUTLET LPG NPSO - HARDILAN",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Semangka"
+    },
+    {
+      "id": "01f59bb8-9862-42dc-955e-e155fd96741a",
+      "name": "OUTLET LPG NPSO - HERLIAN",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Batu Lidung RT 002 Kecamatan Malinau Kota"
+    },
+    {
+      "id": "a04dda29-1f5c-426b-9628-e33bebed8325",
+      "name": "OUTLET LPG NPSO - IBRAHIM",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Sengkawit"
+    },
+    {
+      "id": "cb71fd65-d655-438e-9749-1776379a1785",
+      "name": "OUTLET LPG NPSO - ISABEL ISLAMIAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P  Antasari No 15 RT 11 Kelurahan Pamusian Kecamatan Tarakan Tengah"
+    },
+    {
+      "id": "a24562f9-d6da-4816-8a5f-7fe8146cadf9",
+      "name": "OUTLET LPG NPSO - JUNITA BALANG",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Trans Kaltim RT 003 Desa Lubak Manis Kecamatan  Malinau Utara"
+    },
+    {
+      "id": "1caeae0d-c14f-41b9-b434-f026e09e140e",
+      "name": "OUTLET LPG NPSO - KIOS AKONG",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Kusuma Bangsa Gang Merpati RT 25 Pamusian"
+    },
+    {
+      "id": "9ac920e7-dc43-409f-b2ab-4313fb50d66b",
+      "name": "OUTLET LPG NPSO - KIOS ANDI GALIB",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Lumpuran"
+    },
+    {
+      "id": "b47d0e48-c25b-495e-81ba-ed9e3820ad14",
+      "name": "OUTLET LPG NPSO - KIOS DESY",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Perum Intraca"
+    },
+    {
+      "id": "923988ca-3146-4c55-b69c-212ad228f75f",
+      "name": "OUTLET LPG NPSO - KIOS DEWI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Juata Laut"
+    },
+    {
+      "id": "968121c0-3aa1-4571-bc50-f58cb4d1667a",
+      "name": "OUTLET LPG NPSO - KIOS ERNA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Dr Soetomo RT 06 Kelurahan Karang Balik Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "c0cdb366-5bb8-4792-987e-115666a19bff",
+      "name": "OUTLET LPG NPSO - KIOS H AMIR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Selumit Pantai"
+    },
+    {
+      "id": "c29b39cd-140b-4e82-b51c-a85874d92001",
+      "name": "OUTLET LPG NPSO - KIOS KIOS HIKMAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Selumit Pantai"
+    },
+    {
+      "id": "7c6400d5-21e3-49fa-89a0-1bebad0d5169",
+      "name": "OUTLET LPG NPSO - KIOS LILIS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Juata Permai"
+    },
+    {
+      "id": "0475e4e7-38c2-44d8-8f02-e0906c71e722",
+      "name": "OUTLET LPG NPSO - KIOS MUJI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalann Peningki Laid RT 10 Mamburungan"
+    },
+    {
+      "id": "33628e28-4549-4ddb-8cac-3728903c2264",
+      "name": "OUTLET LPG NPSO - KIOS PADAT KARYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Padat Karya"
+    },
+    {
+      "id": "785f43bb-9407-4460-9c1d-bbde11bb07f6",
+      "name": "OUTLET LPG NPSO - KIOS PANGUNTAD",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Dt Adil RT 1 Salimbatu"
+    },
+    {
+      "id": "d8b3fcbd-c688-4848-af6f-e8d534bd976b",
+      "name": "OUTLET LPG NPSO - KIOS RAISSA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Selumit Pantai"
+    },
+    {
+      "id": "d1f588a6-f8af-40bb-8467-f20d91fd2f57",
+      "name": "OUTLET LPG NPSO - KIOS RATNA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Mamburungan"
+    },
+    {
+      "id": "8e099e92-877e-4b4e-b1ea-5c5dbc2a74e8",
+      "name": "OUTLET LPG NPSO - KIOS SARIF",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Katamso"
+    },
+    {
+      "id": "9d1d9615-2194-480d-be05-a2a904c6ebca",
+      "name": "OUTLET LPG NPSO - KIOS SEKAR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Juata Laut"
+    },
+    {
+      "id": "5df18ea9-3c8f-42b6-bc31-e4e86505f5e2",
+      "name": "OUTLET LPG NPSO - KIOS USRAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Gunung Lingkas"
+    },
+    {
+      "id": "e8b992a4-ed54-470a-a1ba-5aab29431229",
+      "name": "OUTLET LPG NPSO - KOTATRI",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Raja Pandita RT 005 Desa Malinau Hulu Kecamatan Malinau Kota"
+    },
+    {
+      "id": "e8b992a4-ed54-470a-a1ba-5aab29431229",
+      "name": "OUTLET LPG NPSO - KOTATRI",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Raja Pandita RT 005 Desa Malinau Hulu Kecamatan Malinau Kota"
+    },
+    {
+      "id": "8870ea6d-7f48-43cc-8c19-a1c43a6e4aca",
+      "name": "OUTLET LPG NPSO - LISA",
+      "type": "Outlet",
+      "city": "Kab. Bengkayang",
+      "address": "Jalan Basuki Rahmat Kelurahan Bumi Emas"
+    },
+    {
+      "id": "4266caf0-6603-4de1-bc11-f7fb1d314c1b",
+      "name": "OUTLET LPG NPSO - LONG LORE",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Long Loreh RT 005 Kecamatan Malinau Selatan"
+    },
+    {
+      "id": "5b9bd5ed-bff5-42d8-8fad-b331e86ef9a8",
+      "name": "OUTLET LPG NPSO - MAJU SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Duyan RT 001 Desa Malinau Kota Kecamatan Malinau Kota"
+    },
+    {
+      "id": "95328202-cb4e-49b8-b4bd-ce58e50e6ec5",
+      "name": "OUTLET LPG NPSO - MISBAH",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Imam Bonjol Tanjung Selor Hulu"
+    },
+    {
+      "id": "bfd03577-c61a-4605-a665-bccb5181f317",
+      "name": "OUTLET LPG NPSO - MUHAMMAD AMIN",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Jelarai Raya"
+    },
+    {
+      "id": "b2b78473-8df9-4680-af31-7f8987082ba0",
+      "name": "OUTLET LPG NPSO - MUHAMMAD SUAIB",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Sabanar Lama"
+    },
+    {
+      "id": "3ddeb097-dbc6-4976-81af-6b622fe37508",
+      "name": "OUTLET LPG NPSO - OUTLET FAISAL",
+      "type": "Outlet",
+      "city": "Kab. Kubu Raya",
+      "address": "Jalan Raya Desa Kapur Komplek Ruko Spring Park No 1 Desa Mekar Baru Kecamatan Sungai Raya"
+    },
+    {
+      "id": "b7de8d0c-ee56-439d-b6b5-eb5aeac37730",
+      "name": "OUTLET LPG NPSO - OUTLET SPBU 647910",
+      "type": "Outlet",
+      "city": "Kab. Sambas",
+      "address": "Jalan Pembangunan RT 002 RW 014 Desa Harapan Kec Pemangkat Kelurahan Harapan Kec Pemangkat Kab Sambas Provinsi Kalimantan Barat"
+    },
+    {
+      "id": "e5e63f03-5981-42a1-b0c7-aeb0f657b23e",
+      "name": "OUTLET LPG NPSO - PAJAN GAS",
+      "type": "Outlet",
+      "city": "Kab. Bengkayang",
+      "address": "Jalan Raya Sanggau Ledo"
+    },
+    {
+      "id": "8e0017ed-4890-409a-962a-79712256b13c",
+      "name": "OUTLET LPG NPSO - PANGKALAN LINA A",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Pulau Bunyu"
+    },
+    {
+      "id": "ae780cf4-41e0-4bd3-9bbb-0ee0ff697ced",
+      "name": "OUTLET LPG NPSO - PASIATI",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Sultan Hasanuddin"
+    },
+    {
+      "id": "1c47ef32-d82b-471f-a97d-c7070c33cafa",
+      "name": "OUTLET LPG NPSO - PUTRA GAJAHMADA BERSAUDARA",
+      "type": "Outlet",
+      "city": "Kab. Blitar",
+      "address": "Dusun Bangsri RT 01 RW 05"
+    },
+    {
+      "id": "650c1aff-43fb-4f92-92f9-9aaa36c048a5",
+      "name": "OUTLET LPG NPSO - PUTRA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Jeruk"
+    },
+    {
+      "id": "63969098-80fc-44b8-94c8-51afae5dfc77",
+      "name": "OUTLET LPG NPSO - RAUDAH",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Gapensi"
+    },
+    {
+      "id": "a72e7b98-f6a3-47ad-8489-cba6d120f629",
+      "name": "OUTLET LPG NPSO - SEMPAYANG",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Sempayang"
+    },
+    {
+      "id": "7f983bf9-9123-424f-9fd1-2901fb05116b",
+      "name": "OUTLET LPG NPSO - SINAR CAHAYA",
+      "type": "Outlet",
+      "city": "Kota Singkawang",
+      "address": "Jalan Tani Komplek Ruko Wilka"
+    },
+    {
+      "id": "24ca7c60-a5ab-4b2a-881a-1d341930f642",
+      "name": "OUTLET LPG NPSO - SOLA GAS",
+      "type": "Outlet",
+      "city": "Kota Pontianak",
+      "address": "Jalan Prof M Yamin No 1 RT 001 RW 018 Spbu Bundaran Kotabaru"
+    },
+    {
+      "id": "b0bfb95e-08dc-4086-bda8-951a082ebb9f",
+      "name": "OUTLET LPG NPSO - SUGENG WAHONO",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Kemuning"
+    },
+    {
+      "id": "74e6f291-a904-42a9-b3ef-7b5ff5c02ada",
+      "name": "OUTLET LPG NPSO - SUMBER CAHAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 04 No 39 Kelurahan Selumit Pantai Kecamatan Tarakan Tengah"
+    },
+    {
+      "id": "ee68e7de-64ce-4c06-ae7d-703823de14f7",
+      "name": "OUTLET LPG NPSO - TOKO SETIA",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Desa Panca Agung RT 02 Tanjung Palas Utara"
+    },
+    {
+      "id": "9b10a4bd-fc93-44c2-8303-56eca703e77d",
+      "name": "OUTLET LPG NPSO - WARIS SUSANTO",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Sunan Giri"
+    },
+    {
+      "id": "0efa9ecc-b6b1-4a13-853b-47c0f9ed7cce",
+      "name": "OUTLET LPG NPSO - WASIAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Seroja 1 RT 39 No 53 Kelurahan Karang Anyar Kecamatan Tarakan Barat"
+    }
+  ]
+}

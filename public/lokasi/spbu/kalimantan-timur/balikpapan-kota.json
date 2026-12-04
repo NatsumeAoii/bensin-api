@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "city": "Balikpapan (Kota)",
+  "city_slug": "balikpapan-kota",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "6176101",
+      "address": "Jl. Yos Sudarso Kr. Anyar"
+    },
+    {
+      "id": "6176102",
+      "address": "Jl. Marsma R Iswahyudi"
+    },
+    {
+      "id": "6176103",
+      "address": "Jl. Mt. Haryono"
+    },
+    {
+      "id": "6476105",
+      "address": "Jl. Letjend Suprapto"
+    },
+    {
+      "id": "6476110",
+      "address": "Jl. Soekarno Hatta Km. 14"
+    },
+    {
+      "id": "6476112",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "6476114",
+      "address": "Jl. Mayor Tni Ad Imat Saili No.48"
+    },
+    {
+      "id": "6476115",
+      "address": "Jl. Soekarno Hatta Km. 9"
+    }
+  ]
+}

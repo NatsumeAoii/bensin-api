@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Ketapang (Kabupaten)",
+  "city_slug": "ketapang-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "64788018",
+      "address": "Jl. Hadi Ismail"
+    },
+    {
+      "id": "6478803",
+      "address": "Jl. Ketapang-Siduk Desa Sungai Awan Kanan"
+    },
+    {
+      "id": "6478806",
+      "address": "Jl. Rahadi Usman Desa Sri Segar Sei Jawi"
+    },
+    {
+      "id": "6478813",
+      "address": "Jl. Brigjend Katamso"
+    }
+  ]
+}

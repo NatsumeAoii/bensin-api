@@ -1,0 +1,19 @@
+{
+  "family": "ev",
+  "province": "Bali",
+  "province_slug": "bali",
+  "count": 1,
+  "spklu_count": 0,
+  "spbklu_count": 1,
+  "outlets": [
+    {
+      "id": "5480335",
+      "city": "Kab Badung",
+      "address": "Jl. Raya Uluwatu, No. 75X",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Kilats"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Tanah Bumbu (Kabupaten)",
+  "city_slug": "tanah-bumbu-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "6472101",
+      "address": "Jl. Brigjend. H.Hasan Basri"
+    },
+    {
+      "id": "6472102",
+      "address": "Jl. Provinsi Km.168"
+    },
+    {
+      "id": "6472103",
+      "address": "Jl. Raya Serongga Km. 4,5"
+    },
+    {
+      "id": "6472105",
+      "address": "Jl. Transmigrasi Km.2,5"
+    },
+    {
+      "id": "6472106",
+      "address": "Jl. Propinsi Km 161 Desa Sungai Cuka Kec. Satui Kab. Tanahbumbu"
+    },
+    {
+      "id": "6472107",
+      "address": "Jl. Raya Batulicin No.3"
+    },
+    {
+      "id": "6472112",
+      "address": "Jl. Raya Propinsi Km 192"
+    },
+    {
+      "id": "6472114",
+      "address": "Kel. Batulicin, Batu Licin"
+    },
+    {
+      "id": "6472115",
+      "address": "Jl. R aya Propinsi Rt.005/002 Desa Sungai Loban, Kecamatan Sungai Loban, Kabupaten Tanah Bumbu, Kalimantan Selatan"
+    },
+    {
+      "id": "6472117",
+      "address": "Jl. Provinsi, Km.1"
+    },
+    {
+      "id": "6472118",
+      "address": "Desa Sari Gadung, Simpang Empat"
+    }
+  ]
+}

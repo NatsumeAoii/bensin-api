@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Kepulauan Aru (Kabupaten)",
+  "city_slug": "kepulauan-aru-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497603",
+      "address": "Jl. Ali Moertopo"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "family": "ev",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "count": 6,
+  "spklu_count": 3,
+  "spbklu_count": 3,
+  "outlets": [
+    {
+      "id": "3116113",
+      "city": "Kota Bogor",
+      "address": "Jl. Tentara Pelajar",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3116401",
+      "city": "Kota Depok",
+      "address": "Jl. Margonda Raya No.346",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID"
+    },
+    {
+      "id": "3117101",
+      "city": "Kota Bekasi",
+      "address": "Jl. Ahmad Yani",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3140101",
+      "city": "Kota Bandung",
+      "address": null,
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": "Astra Oto Power",
+      "spbklu_brand": null
+    },
+    {
+      "id": "3145301",
+      "city": "Kab Sumedang",
+      "address": null,
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    },
+    {
+      "id": "3416407",
+      "city": "Kota Depok",
+      "address": "Jl. Raya Sawangan No. 1",
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": "Ultra Fast Charging",
+      "spbklu_brand": null
+    }
+  ]
+}

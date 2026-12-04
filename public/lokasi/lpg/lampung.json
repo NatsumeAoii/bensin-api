@@ -1,0 +1,423 @@
+{
+  "family": "lpg",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "count": 59,
+  "agent_count": 41,
+  "outlet_count": 18,
+  "locations": [
+    {
+      "id": "5e9b3779-85ac-44bb-b231-2315735456be",
+      "name": "AGEN LPG ADJI WASKITA PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Pesawaran",
+      "address": "Kabupaten Pesawaran"
+    },
+    {
+      "id": "74ab7bd7-2f28-49e3-8949-1ff92b48511e",
+      "name": "AGEN LPG CAHAYA GAS LAMPUNG",
+      "type": "Agen",
+      "city": "Kab. Tulang Bawang",
+      "address": "Jalan Lintas Rawajitu Kelurahan Makartitama"
+    },
+    {
+      "id": "31e35861-3bd3-4f57-950d-35bf342a81be",
+      "name": "AGEN LPG GAS PRIMA JAYA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Hos Cokroaminoto No 45 Rawa Laut"
+    },
+    {
+      "id": "8e5b8141-0b52-4b74-8bee-1bbcd843bbab",
+      "name": "AGEN LPG INDAH",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Pulau Buton Dalam Kl Jagabaya III Kc Way Halim"
+    },
+    {
+      "id": "347e0da5-174e-4c89-9c8a-f61b2b157fcb",
+      "name": "AGEN LPG PT AMERTA LESTARI PRATAMA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Hi Sohari Ds Sukamanjur Kelurahan Bumi Kedamaian Kecamatan Kedamaiana Bandar Lampung"
+    },
+    {
+      "id": "16687d1b-8841-4d53-8635-60607994cf10",
+      "name": "AGEN LPG PT AQILAH FAMILI ABADI",
+      "type": "Agen",
+      "city": "Kab. Pesawaran",
+      "address": "Dusun Tempel Rejo RT 001 RW 003 Desa Kagungan Ratu Negeri Katon"
+    },
+    {
+      "id": "fe314ef9-5a80-47bc-b9be-d9f916982e2e",
+      "name": "AGEN LPG PT ARISTO MITRA UTAMA",
+      "type": "Agen",
+      "city": "Kab. Tulang Bawang",
+      "address": "Jalan Mutiara Bunda RT 003 RW 006 Tunggal Warga Kec Banjar Agung Kab Tulang Bawang Provinsi Lampung"
+    },
+    {
+      "id": "650ce3bb-fe24-44e2-81ec-98a149e28316",
+      "name": "AGEN LPG PT ARNATA ZEWIN SEJATI",
+      "type": "Agen",
+      "city": "Kab. Pesisir Barat",
+      "address": "Pasar Way Heni Desa Kelurahan Penyandingan Kec Bangkunat Kab Pesisir Barat"
+    },
+    {
+      "id": "333fb43e-339e-40d0-9498-b6dac0ae17b3",
+      "name": "AGEN LPG PT ARSI AGUNG MANDIRI",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Pulau Seribu RT 02"
+    },
+    {
+      "id": "6dbf371c-4c3b-4087-9fbc-7e01518b8707",
+      "name": "AGEN LPG PT AVERI FLAMA NUZANTRHA",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Dusun Trimulyo Mataram Kecamatan Seputih Mataram Kabupaten Lampung Tengah"
+    },
+    {
+      "id": "9b547f39-d2cf-4e53-8b6c-3c506bb31c64",
+      "name": "AGEN LPG PT BERKAH GAS ELPIJI",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Dusun Adi Luhur RT 08 RW 002 Kampung Adi Jaya Kec Terbanggi Besar Kab Lampung Tengah"
+    },
+    {
+      "id": "2a1da03e-eccd-4352-a383-689b7343e69a",
+      "name": "AGEN LPG PT BERKAH YOGA PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Dusun Irian 2 RT 016 Desa Toto Katon"
+    },
+    {
+      "id": "1f855d51-6c08-440d-ad48-5f88ed6e10f8",
+      "name": "AGEN LPG PT BINTANG TIMUR DIMIYATI",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Jalan Dusun Sendang Agung RT 003 Kel Sendang Agung Mataram Kec Bandar Mataram Kab Lampung Tengah"
+    },
+    {
+      "id": "21bfe907-d98e-45d6-bafb-655aa8218190",
+      "name": "AGEN LPG PT CAHAYA GAS BUMI",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Endro Suratmin Gang Kalpataru Kelurahan Sukarame Kecamatan Sukarame Kota Bandar Lampung"
+    },
+    {
+      "id": "26c2f364-7739-4c63-8b8e-8a34e1906aed",
+      "name": "AGEN LPG PT DENTA FAMILI",
+      "type": "Agen",
+      "city": "Kab. Pesawaran",
+      "address": "Jalann Ahmad Yani No 507 Desa Wiyono"
+    },
+    {
+      "id": "21f84127-2231-4e48-8603-83dc8ae8136e",
+      "name": "AGEN LPG PT DIMIYATI",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Jalan Dusun II RT 008 RW 002 Kelurahan Karang Endah Kecamatan Terbanggi Besar"
+    },
+    {
+      "id": "cc95609d-77f7-4fdb-b9bb-455e46f77147",
+      "name": "AGEN LPG PT GALIH SUMBAI",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Raden Imba Kesuma Gg Tirtonadi No 36 Kemiling Raya Kemiling"
+    },
+    {
+      "id": "2c31c2e4-fd26-4974-a117-094794739668",
+      "name": "AGEN LPG PT HARAPAN PANCA SUKMA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Yos Sudarso Nomor 15 Kelurahan Way Lunik Kecamatan Panjang"
+    },
+    {
+      "id": "466fe94d-5afb-46b8-acc4-b5ad5b6462e8",
+      "name": "AGEN LPG PT KEMBAR KENCANA",
+      "type": "Agen",
+      "city": "Kab. Tanggamus",
+      "address": "Jalan Way Napal Dusun Cilancar Kelurahan Rantau Tijang Kecamatan Pugung Kabupaten Tanggamus"
+    },
+    {
+      "id": "5c15d5ad-5f54-41ad-aa5a-7fc4e0270524",
+      "name": "AGEN LPG PT KEMBAR KENCANA PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Lampung Utara",
+      "address": "Dusun Cendrawasih Kelurahan Semuli Jaya Kec Abung Semuli Kab Lampung Utara"
+    },
+    {
+      "id": "c15111b0-f0f2-4e23-9f05-9fd14d91e875",
+      "name": "AGEN LPG PT KEMBAR KENCANA PUTERA",
+      "type": "Agen",
+      "city": "Kab. Tanggamus",
+      "address": "Dusun Sukadana Pekon Sukamara Kec Bulok Kab Tanggamus"
+    },
+    {
+      "id": "3753d808-8aea-43ac-b6bb-a0452f21779b",
+      "name": "AGEN LPG PT LAMPUNG TENGAH BAROKAH",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Dusun Xv RT/RW 001/001 Kel Bumi Nabung Ilir Kec Bumi Nabung"
+    },
+    {
+      "id": "796f428e-d0ba-4fd4-ba88-3ef61c90c582",
+      "name": "AGEN LPG PT LAMPUNG TIMUR GAS",
+      "type": "Agen",
+      "city": "Kab. Lampung Timur",
+      "address": "Dusun V Manggarawan RT/RW 014/006 Desa Labuhan Ratu IV Kec Labuhan Ratu Kab Lampung Timur"
+    },
+    {
+      "id": "18b56712-e3bd-4830-a44e-4519666d7727",
+      "name": "AGEN LPG PT MITRASUKSES EKAMANDIRI",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Soekarno Hatta Gg Sawah Baru RT04 Lk 1 Kampung Baru Kec Labuhan Ratu Bandar Lampung"
+    },
+    {
+      "id": "ede2f0be-a5b3-4a84-ad8c-b92d1179f2ab",
+      "name": "AGEN LPG PT RACHMAT MULIA LESTARI",
+      "type": "Agen",
+      "city": "Kab. Lampung Barat",
+      "address": "Ds Lingkungan Mulya Sari Way Tenong Pajar Bulan"
+    },
+    {
+      "id": "7a81b8a6-e3b4-443d-b5bc-b7c02cc81ff5",
+      "name": "AGEN LPG PT RATNA PESONA",
+      "type": "Agen",
+      "city": "Kab. Lampung Tengah",
+      "address": "Jalan Pemuda RT 10 RW 04 Dusun IV Kel Wates Kec Bumi Ratu Nuban Kab Lampung Tengah"
+    },
+    {
+      "id": "a394488d-52ef-4e20-a14e-fb29318266da",
+      "name": "AGEN LPG PT RENALDI HIKMAH",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Pulau Seribu RT 02 Lk III Sukarame"
+    },
+    {
+      "id": "6657b7ab-a6cb-48a5-a2d2-1443f3771f05",
+      "name": "AGEN LPG PT SAFIRA JAYA SAMPURNA",
+      "type": "Agen",
+      "city": "Kab. Way Kanan",
+      "address": "Jalan Merdeka Lv IV No 21  Kelurahan Bali Sadar Kecamatan Banjit Kabupaten Waykanan Provinsi Lampung"
+    },
+    {
+      "id": "b211f3a4-f19e-4367-8947-95e8ad1de72a",
+      "name": "AGEN LPG PT SAVANA GLOBALINDO MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Pesawaran",
+      "address": "Dusun 1 Tanjung Agung RT 004 Tanjung Agung Teluk Pandan Pesawaran"
+    },
+    {
+      "id": "1299d6fc-ba43-417e-b8c5-e72ecf60b8ee",
+      "name": "AGEN LPG PT SILSI ENERGI GEMILANG",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Kh Hasyim Ashari No 75"
+    },
+    {
+      "id": "dfb2e0ad-4e0a-49b4-a76c-e747e10bf4c8",
+      "name": "AGEN LPG PT SONY PRAYUDHA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Endro Suratmin Gang Kalpataru Nomor 17"
+    },
+    {
+      "id": "d5bdee78-3e33-410c-8044-2454eb52e7a7",
+      "name": "AGEN LPG PT SRI JAYA SEMPURNA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan M Saleh Raja Kesuma Yudha"
+    },
+    {
+      "id": "5ad7367f-7d6c-4266-94fb-d34dc0d8952f",
+      "name": "AGEN LPG PT SURYA SERBA MULIA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Laks Malahayati No 83 Bandar Lampung"
+    },
+    {
+      "id": "f11cde43-05ca-4734-bbdb-606b395df5fe",
+      "name": "AGEN LPG PT TANGGAMUS BAROKAH BERSAMA",
+      "type": "Agen",
+      "city": "Kab. Tanggamus",
+      "address": "Dusun Bandung Jaya Pekon Kiluan Negeri Kec Klumbayan Kab Tanggamus"
+    },
+    {
+      "id": "c573d54d-9b53-4fa7-b08b-b937e091e095",
+      "name": "AGEN LPG PT TRIO ABADI",
+      "type": "Agen",
+      "city": "Kab. Pringsewu",
+      "address": "Jalan Gotong Royong RT 011 RW 003 Sidoharjo Pringsewu Lampung"
+    },
+    {
+      "id": "9c04d1ee-5996-49ca-b870-8ce3d730c5c5",
+      "name": "AGEN LPG PUTERA KIBANG CAHAYA MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Tulang Bawang",
+      "address": "Jalan Lintas Asia Bawang Latak"
+    },
+    {
+      "id": "149772d4-46c2-4abc-b2ab-2f5846beadf7",
+      "name": "AGEN LPG RAM SUGIH BERSAMO",
+      "type": "Agen",
+      "city": "Kab. Tulang Bawang Barat",
+      "address": "Jalan Siliwangi No 49 Kelurahan Mulya Asri"
+    },
+    {
+      "id": "58d3361d-0065-4e4e-a42f-bcdef43b6866",
+      "name": "AGEN LPG ROBIANTO RACHMAT MULIA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Tamin No 43 Kelurahan Sukajawa Kecamatan Tanjung Karang Barat Bandar Lampung"
+    },
+    {
+      "id": "b9c4f388-6616-48ac-8674-739633c54f59",
+      "name": "AGEN LPG SUCI RACHMAT PUTRI",
+      "type": "Agen",
+      "city": "Kab. Mesuji",
+      "address": "Jalan Gajah Mada Rk 05 RT 02 Kel Bukoposo Kec Way Serdang"
+    },
+    {
+      "id": "04ef1a7a-4255-4e5c-8bfd-65b5814612cc",
+      "name": "AGEN LPG SUMBER BUMI PRATAMA",
+      "type": "Agen",
+      "city": "Kota Bandar Lampung",
+      "address": "JalankarRTini No288 Tjkarang Kec Tanjung Karang Pusat"
+    },
+    {
+      "id": "6014a5c8-8577-42da-812f-144ba73f837e",
+      "name": "AGEN LPG TOKO ANIS SELLA",
+      "type": "Agen",
+      "city": "Kab. Tanggamus",
+      "address": "Jalan Raya Karang Rejo Desa Karang Rejo Kecamatan Ulubelu Kabupaten Tanggamus Lampung"
+    },
+    {
+      "id": "4db7f47c-ba26-47a4-a830-7838fa66ed8d",
+      "name": "OUTLET LPG NPSO - AFRIZAL SETIA BUDI",
+      "type": "Outlet",
+      "city": "Kab. Tulang Bawang Barat",
+      "address": "Jalan Siliwangi No 49 Mulya Asri"
+    },
+    {
+      "id": "b2ba82d3-add8-46cc-a6db-8d068f0adad2",
+      "name": "OUTLET LPG NPSO - AGUSTINA",
+      "type": "Outlet",
+      "city": "Kab. Lampung Timur",
+      "address": "RT 08 RW 02 Pugung Raharjo Kec Sekampung Udik"
+    },
+    {
+      "id": "32d85376-3002-4190-89a4-4fdd0e303a9a",
+      "name": "OUTLET LPG NPSO - AMIN",
+      "type": "Outlet",
+      "city": "Kab. Lampung Timur",
+      "address": "Jalan Raya Desa  Belimbing Sari Kecamatan Jabung Kabupaten Lampung Timur 34384"
+    },
+    {
+      "id": "87420999-d244-486d-b60d-ac80906ccc2a",
+      "name": "OUTLET LPG NPSO - HERI RACHMAT ABADI",
+      "type": "Outlet",
+      "city": "Kab. Lampung Barat",
+      "address": "Dusun Sidorejo Way Tenong Lampung Barat"
+    },
+    {
+      "id": "8a11abe0-b450-43a9-a691-0b72ea2846a8",
+      "name": "OUTLET LPG NPSO - KASNO",
+      "type": "Outlet",
+      "city": "Kab. Tulang Bawang Barat",
+      "address": "Mekar Asri RT 012 RW 003 Kecamatan Tulang Bawang Tengah Kabupaten Tulang Bawang Barat"
+    },
+    {
+      "id": "7d886cfc-0179-4afa-9184-185e8601ec30",
+      "name": "OUTLET LPG NPSO - MAQDALENA",
+      "type": "Outlet",
+      "city": "Kab. Lampung Utara",
+      "address": "Jalan Way Seputih"
+    },
+    {
+      "id": "97c5312c-658a-4c3d-a9e3-bc503b71d7ab",
+      "name": "OUTLET LPG NPSO - MEKAR UTAMA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Lampung Tengah",
+      "address": "Jalan Karang Bolong RT 034 RW 013 Simbar Waringin Kec Trimurjo Kabupaten Lampung Tengah"
+    },
+    {
+      "id": "df1eccda-6cfc-44dd-b466-5fb93cdf0d30",
+      "name": "OUTLET LPG NPSO - NOVAL",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "B Lampung"
+    },
+    {
+      "id": "f5f0db55-08a4-49f7-86a9-dc256321c5fd",
+      "name": "OUTLET LPG NPSO - NURMA LPG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalann Lintas Timur Km 157 RT 07"
+    },
+    {
+      "id": "3ad69903-9b7a-4a8a-a324-cd455ce37880",
+      "name": "OUTLET LPG NPSO - PT GUSNAINI JAYA PUTRI",
+      "type": "Outlet",
+      "city": "Kab. Mesuji",
+      "address": "Desa Gedung Ram RT 002 RW 001 Kecamatan Tanjung Raya"
+    },
+    {
+      "id": "1ba76a70-1400-43a1-bf39-c3444e8044e3",
+      "name": "OUTLET LPG NPSO - PT LANGGENG JAYA PERKASA",
+      "type": "Outlet",
+      "city": "Kab. Tulang Bawang",
+      "address": "Tulang Bawang"
+    },
+    {
+      "id": "e87a3d03-0bd6-4b42-867c-8f69e49343fe",
+      "name": "OUTLET LPG NPSO - PT PATRA BUMI SEJATRA",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Slamet Riyadi 2"
+    },
+    {
+      "id": "e87a3d03-0bd6-4b42-867c-8f69e49343fe",
+      "name": "OUTLET LPG NPSO - PT PATRA BUMI SEJATRA",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Slamet Riyadi 2"
+    },
+    {
+      "id": "cb3c0d5c-1298-4493-84bc-578ddc992277",
+      "name": "OUTLET LPG NPSO - PT PATRA SERBA GUNA",
+      "type": "Outlet",
+      "city": "Kab. Lampung Selatan",
+      "address": "Dsn Tanjung Sari"
+    },
+    {
+      "id": "ab1ad33e-bea1-4292-9776-482c5db4e808",
+      "name": "OUTLET LPG NPSO - PT TERANG MAJU PERKASA",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Hi Sohari Ds Sukamanjur Kelurahan Bumi Kedamaian Kecamatan Kedamaian"
+    },
+    {
+      "id": "ad20a1b6-5af5-4db3-bebc-276fb6ecb556",
+      "name": "OUTLET LPG NPSO - SLAMET HUSEN",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Durian 44"
+    },
+    {
+      "id": "cfed5b50-a9c5-4b54-8be1-faef64dc7173",
+      "name": "OUTLET LPG NPSO - SUMBER PELITA ABADI",
+      "type": "Outlet",
+      "city": "Kota Bandar Lampung",
+      "address": "Jalan Slamet Riyadi II Gang ARWana II No 33"
+    },
+    {
+      "id": "2d362053-d05e-4c39-9023-74c4e432359a",
+      "name": "OUTLET LPG NPSO - TIGOR LINGGA",
+      "type": "Outlet",
+      "city": "Kab. Tulang Bawang",
+      "address": "Gedung Karya Jitu RT 006 RW 003 Kec Rawajitu Selatan Kab Tulang Bawang"
+    }
+  ]
+}

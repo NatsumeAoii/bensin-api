@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Pagar Alam (Kota)",
+  "city_slug": "pagar-alam-kota",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "2331519",
+      "address": "Jl. Air Perikan No.51"
+    },
+    {
+      "id": "24315144",
+      "address": "Jl. Raya Pagar Alam - Lahat"
+    },
+    {
+      "id": "2431549",
+      "address": "Jl. Beringin Sakti No.24"
+    }
+  ]
+}

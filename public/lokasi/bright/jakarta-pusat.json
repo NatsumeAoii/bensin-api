@@ -1,0 +1,59 @@
+{
+  "family": "bright",
+  "city": "JAKARTA PUSAT",
+  "city_slug": "jakarta-pusat",
+  "count": 7,
+  "stores": 6,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 2,
+      "kind": "cafe",
+      "name": "REG 3 - BRIGHT CAFE GRHA PERTAMINA",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. MEDAN MERDEKA TIMUR KAV.11-13, JAKARTA PUSAT"
+    },
+    {
+      "id": 1,
+      "kind": "store",
+      "name": "BRIGHT GRHA PERTAMINA",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. MEDAN MERDEKA TIMUR KAV. 11-13 JAKARTA PUSAT"
+    },
+    {
+      "id": 3,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA ABDUL MUIS",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. RAYA ABDUL MUIS JAKARTA NO. 59, JAKARTA PUSAT"
+    },
+    {
+      "id": 6,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA CIKINI",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. RAYA CIKINI, GONDANGDIA, JAKARTA PUSAT"
+    },
+    {
+      "id": 13,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA INDUSTRI",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. RAYA INDUSTRI NO.1, KEMAYORAN, JAKARTA PUSAT"
+    },
+    {
+      "id": 21,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA MANGGA BESAR",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. RAYA MANGGA BESAR, GLODOK, JAKARTA PUSAT"
+    },
+    {
+      "id": 32,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA SAMANHUDI",
+      "city": "JAKARTA PUSAT",
+      "address": "JL. RAYA SAMANHUDI, GLODOK, JAKARTA PUSAT"
+    }
+  ]
+}

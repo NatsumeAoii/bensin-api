@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "city": "Bangka Barat (Kabupaten)",
+  "city_slug": "bangka-barat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2433385",
+      "address": "Jl. Air Kuang"
+    }
+  ]
+}

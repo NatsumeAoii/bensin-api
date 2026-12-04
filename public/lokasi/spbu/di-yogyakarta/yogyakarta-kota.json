@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "city": "Yogyakarta (Kota)",
+  "city_slug": "yogyakarta-kota",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "4155101",
+      "address": "Jl. Kompol Bambang Suprapto No 34, Baciro, Gondokusuman, Yogyakarta"
+    },
+    {
+      "id": "4155202",
+      "address": "Jl. Hoscokroaminoto No.148 Tegalrejo Yogyakarta"
+    },
+    {
+      "id": "4455101",
+      "address": "Jl. Bantul No 87"
+    },
+    {
+      "id": "4455104",
+      "address": "Jl. Sugeng Jeroni 65"
+    },
+    {
+      "id": "4455105",
+      "address": "Jl. Perintis Kemerdekaan Yogyakarta"
+    },
+    {
+      "id": "4455108",
+      "address": "Jl. Parangtritis 156 Yogyakarta"
+    },
+    {
+      "id": "4455109",
+      "address": "Jl. Kusumanegara 45"
+    },
+    {
+      "id": "4455111",
+      "address": "Jl. Ringroad Selatan No:9 Giwangan"
+    },
+    {
+      "id": "4455113",
+      "address": "Jl. Lowanu Sorosutan Umbulharjo Jogja"
+    },
+    {
+      "id": "4455115",
+      "address": "Jl. Sultan Agung No. 66"
+    },
+    {
+      "id": "4455117",
+      "address": "Jl. Kolonel Sugiyono No 100"
+    },
+    {
+      "id": "4455206",
+      "address": "Jl. C. Simanjuntak No.17, Terban, Gondokusuman, Yogyakarta"
+    },
+    {
+      "id": "4455211",
+      "address": "Jl. Kyai Mojo No 57"
+    },
+    {
+      "id": "4455214",
+      "address": "Jl. Letjen Suprasuprapto 100 Gedongedongtengegedongedongtengen Yogyakayogyakarta"
+    },
+    {
+      "id": "4455215",
+      "address": "Jl. Am Sangaji No 14"
+    },
+    {
+      "id": "4455216",
+      "address": "Jl. Munggur No. 42"
+    }
+  ]
+}

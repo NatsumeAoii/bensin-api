@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Barru (Kabupaten)",
+  "city_slug": "barru-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7490703",
+      "address": "Jl. Poros Makassar-Pare Pare,Km 85,Desa Lasitae"
+    },
+    {
+      "id": "7490704",
+      "address": "Jl. Bau Massepe, Poros Makassar - Barru"
+    },
+    {
+      "id": "7490705",
+      "address": "Jl. Poros Parepare - Makassar Km. 125"
+    },
+    {
+      "id": "7490757",
+      "address": "Jl. Poros Makassar-Pare"
+    },
+    {
+      "id": "7490771",
+      "address": "Jl. Poros Parepare-Makassar, Kupa Barru"
+    }
+  ]
+}

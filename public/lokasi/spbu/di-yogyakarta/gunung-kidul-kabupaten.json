@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "city": "Gunung Kidul (Kabupaten)",
+  "city_slug": "gunung-kidul-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "4355810",
+      "address": "Jl. Mokol, Selang, Wonosari"
+    },
+    {
+      "id": "4455801",
+      "address": "Jl. Wonosari - Yogya Km 3"
+    },
+    {
+      "id": "4455802",
+      "address": "Jl. Wukirsari, Baleharjo"
+    },
+    {
+      "id": "4455804",
+      "address": "Jl. Keringan Kidul Bulurejo Semin Gunungkidul"
+    },
+    {
+      "id": "4455806",
+      "address": "Jl. Wonosari - Jogja, Ds Bunder, Patuk, Gk"
+    },
+    {
+      "id": "4455807",
+      "address": "Jl. Baron Km 1 Tegalsari"
+    },
+    {
+      "id": "4455808",
+      "address": "Jl. Ngipak"
+    },
+    {
+      "id": "4455809",
+      "address": "Jl. Wonosari-Jogja Km 8, Gading, Playen, Gunungkidul"
+    },
+    {
+      "id": "4455811",
+      "address": "Jl. Sambirejo"
+    },
+    {
+      "id": "4455812",
+      "address": "Jl. Raya Wonosari - Baron Km.5"
+    },
+    {
+      "id": "4455813",
+      "address": "Jl. Kranggan"
+    },
+    {
+      "id": "4455814",
+      "address": "Jl. Manthous, Kel. Playen"
+    }
+  ]
+}

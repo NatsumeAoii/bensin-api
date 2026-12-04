@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Papua Barat",
+  "province_slug": "papua-barat",
+  "city": "Sorong (Kota)",
+  "city_slug": "sorong-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "8198401",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "8498401",
+      "address": "Jl. Sam Ratulangi"
+    },
+    {
+      "id": "8498402",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "8498404",
+      "address": "Jl. Basuki Basuki Rahmat Km. 9,5"
+    },
+    {
+      "id": "8498405",
+      "address": "Jl. Jend. Sudirman"
+    }
+  ]
+}

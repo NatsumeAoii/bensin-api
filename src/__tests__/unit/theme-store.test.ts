@@ -26,6 +26,9 @@ describe("Theme Store", () => {
 
   afterEach(() => {
     window.matchMedia = originalMatchMedia;
+    document.head
+      .querySelectorAll('meta[name="theme-color"]')
+      .forEach((meta) => meta.remove());
     vi.restoreAllMocks();
   });
 
@@ -126,6 +129,21 @@ describe("Theme Store", () => {
       expect(useThemeStore.getState().theme).toBe("light");
       expect(document.documentElement.classList.contains("dark")).toBe(false);
       expect(localStorage.getItem("theme")).toBe("light");
+    });
+
+    it("keeps the browser chrome in sync with the theme", () => {
+      const meta = document.createElement("meta");
+      meta.name = "theme-color";
+      meta.content = "#f97316";
+      document.head.appendChild(meta);
+
+      useThemeStore.getState().setTheme("dark");
+      expect(document.documentElement.style.colorScheme).toBe("dark");
+      expect(meta.content).toBe("#0c0a09");
+
+      useThemeStore.getState().setTheme("light");
+      expect(document.documentElement.style.colorScheme).toBe("light");
+      expect(meta.content).toBe("#f97316");
     });
 
     it("swallows localStorage write failures silently", () => {

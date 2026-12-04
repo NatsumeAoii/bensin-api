@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Sanggau (Kabupaten)",
+  "city_slug": "sanggau-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "6478502",
+      "address": "Jl. Jend. Sudirman No. 1"
+    },
+    {
+      "id": "6478506",
+      "address": "Jl. Lintas Sekayam No 25"
+    },
+    {
+      "id": "6478508",
+      "address": "Jl. Raya Bodok Km 248"
+    },
+    {
+      "id": "6478510",
+      "address": "Jl. Lintas Malindo No.1"
+    },
+    {
+      "id": "6478513",
+      "address": "Jl. Desa Binjai"
+    }
+  ]
+}

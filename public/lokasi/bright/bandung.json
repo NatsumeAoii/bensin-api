@@ -1,0 +1,101 @@
+{
+  "family": "bright",
+  "city": "BANDUNG",
+  "city_slug": "bandung",
+  "count": 13,
+  "stores": 13,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 38,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG ANTAPANI",
+      "city": "BANDUNG",
+      "address": "JL. RAYA TERUSAN JAKARTA NO. 185, ANTAPANI, BANDUNG"
+    },
+    {
+      "id": 39,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG ASIA AFRIKA",
+      "city": "BANDUNG",
+      "address": "JL. ASIA AFRIKA NO. 37, BALONGGEDE, LENGKONG, BANDUNG"
+    },
+    {
+      "id": 40,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG BUAH BATU",
+      "city": "BANDUNG",
+      "address": "JL. RAYA BUAH BATU NO. 75, BANDUNG"
+    },
+    {
+      "id": 41,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG CIJERAH",
+      "city": "BANDUNG",
+      "address": "JL. RAYA CIJERAH NO. 154, BANDUNG"
+    },
+    {
+      "id": 43,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG CIPAGANTI",
+      "city": "BANDUNG",
+      "address": "JL. CIPAGANTI NO. 130, BANDUNG"
+    },
+    {
+      "id": 45,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG CIUMBULEUIT",
+      "city": "BANDUNG",
+      "address": "JL. CIUMBULEUIT NO. 123, BANDUNG"
+    },
+    {
+      "id": 46,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG DAGO",
+      "city": "BANDUNG",
+      "address": "JL. IR. H. JUANDA NO. 200, DAGO, BANDUNG"
+    },
+    {
+      "id": 48,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG KEBON JATI",
+      "city": "BANDUNG",
+      "address": "JL. KEBON JATI NO. 30, BANDUNG"
+    },
+    {
+      "id": 49,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG KOPO",
+      "city": "BANDUNG",
+      "address": "JL. RAYA KOPO NO. 546, BANDUNG"
+    },
+    {
+      "id": 50,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG LEUWIPANJANG",
+      "city": "BANDUNG",
+      "address": "JL. LEUWIPANJANG NO. 12, BANDUNG"
+    },
+    {
+      "id": 51,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG PASTEUR",
+      "city": "BANDUNG",
+      "address": "JL. DR. DJUNJUNAN NO. 177, PASTEUR, BANDUNG"
+    },
+    {
+      "id": 52,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG RANCAEKEK",
+      "city": "BANDUNG",
+      "address": "JL. RAYA RANCAEKEK NO. 321, BANDUNG"
+    },
+    {
+      "id": 53,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG SUCI",
+      "city": "BANDUNG",
+      "address": "JL. PHH. MUSTOFA NO. 35, BANDUNG"
+    }
+  ]
+}

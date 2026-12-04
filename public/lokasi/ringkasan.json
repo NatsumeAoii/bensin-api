@@ -1,0 +1,82 @@
+{
+  "prices": {
+    "provinces": 40,
+    "products": 9,
+    "source_status": "fresh",
+    "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
+    "synced_at": "2026-12-04T08:04:00.794332Z",
+    "history_provinces": 40,
+    "history_points": 696
+  },
+  "totals": {
+    "spbu": 3750,
+    "lpg": 2408,
+    "ev": 54,
+    "bright": 144,
+    "outlets": 6356
+  },
+  "ev": {
+    "spklu": 17,
+    "spbklu": 48,
+    "provinces": 4
+  },
+  "provinces": {
+    "spbu": 34,
+    "lpg": 38,
+    "ev": 4
+  },
+  "cities": {
+    "bright": 40
+  },
+  "validation": {
+    "source": "MyPertamina API: /channel, /spbu, /spbu/ges, /spbu/statistics, /lpg-locations, /lpg-locations/stats, /bright-store, /bright-cafe",
+    "checks": [
+      {
+        "name": "SPBU rows",
+        "expected": 3752,
+        "actual": 3750,
+        "excluded": 2,
+        "note": "aggregate \"Sumbagut (Aceh & Sumut)\" is not one province",
+        "ok": true
+      },
+      {
+        "name": "LPG rows",
+        "expected": 2415,
+        "actual": 2408,
+        "excluded": 7,
+        "note": "unattributable province labels are reported, not guessed",
+        "ok": true
+      },
+      {
+        "name": "EV charging (SPKLU)",
+        "expected": 17,
+        "actual": 17,
+        "ok": true
+      },
+      {
+        "name": "Battery swap (SPBKLU)",
+        "expected": 48,
+        "actual": 48,
+        "ok": true
+      },
+      {
+        "name": "Bright Store + Cafe",
+        "expected": 144,
+        "actual": 144,
+        "ok": true
+      }
+    ],
+    "all_ok": true
+  },
+  "excluded": {
+    "spbu_unattributable": {
+      "Sumbagut (Aceh & Sumut)": 2
+    },
+    "lpg_unattributable": {
+      "Maluku Tengah": 2,
+      "Temanggung": 2,
+      "Bandar Lampung": 2,
+      "Kota Bengkulu": 1
+    }
+  }
+}

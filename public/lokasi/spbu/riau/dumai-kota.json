@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Dumai (Kota)",
+  "city_slug": "dumai-kota",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "11288601",
+      "address": "Jl. Putri Tujuh"
+    },
+    {
+      "id": "13288601",
+      "address": "Jl. Prof. Muhamad Yamin"
+    },
+    {
+      "id": "142886119",
+      "address": "Jl. Cut Nyak Dien"
+    }
+  ]
+}

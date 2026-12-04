@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Tanjung Jabung Barat (Kabupaten)",
+  "city_slug": "tanjung-jabung-barat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2436515",
+      "address": "Jl. Lintas Timur Km 120"
+    }
+  ]
+}

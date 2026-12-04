@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Indragiri Hulu (Kabupaten)",
+  "city_slug": "indragiri-hulu-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "13293617",
+      "address": "Jl. Lintas Timur Km.163"
+    },
+    {
+      "id": "14293651",
+      "address": "Jl. Jendral Sudirman"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Kubu Raya (Kabupaten)",
+  "city_slug": "kubu-raya-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "6478305",
+      "address": "Jl. Adisucipto Km 14"
+    },
+    {
+      "id": "6478308",
+      "address": "Jl. Trans Kalimantan Km 11,7"
+    },
+    {
+      "id": "6478309",
+      "address": "Jl. Trans Kalimantan Km 6,5"
+    },
+    {
+      "id": "6478311",
+      "address": "Jl. Trans Kalimantan Km.20"
+    },
+    {
+      "id": "6478314",
+      "address": "Jl. Mayor Alianyang"
+    },
+    {
+      "id": "6478317",
+      "address": "Jl. Arteri Supadio"
+    },
+    {
+      "id": "6478319",
+      "address": "Jl. Trans Kalimantan"
+    }
+  ]
+}

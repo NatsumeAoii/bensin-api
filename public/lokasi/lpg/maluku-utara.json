@@ -1,0 +1,66 @@
+{
+  "family": "lpg",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "count": 8,
+  "agent_count": 1,
+  "outlet_count": 7,
+  "locations": [
+    {
+      "id": "999d920e-69df-40f0-8e50-afa8e0d3d212",
+      "name": "AGEN LPG PT SSG",
+      "type": "Agen",
+      "city": "Kota Ternate",
+      "address": "Kelurahan Mangga Dua Kecamatan Ternate Selatan Kota Ternate Maluku Utara"
+    },
+    {
+      "id": "818dd7db-ad84-4d5b-a366-702fbd3d25a0",
+      "name": "OUTLET LPG NPSO - OUTLET BENGO GAS",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Jalan Kalumata Puncak"
+    },
+    {
+      "id": "4975ea5a-3931-41ed-86e4-5b7d73a35bb1",
+      "name": "OUTLET LPG NPSO - OUTLET KOPERASI JASA ONLINE DRIVER",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Maliaro"
+    },
+    {
+      "id": "ebb821a3-2985-4181-9cd6-6c316d57e300",
+      "name": "OUTLET LPG NPSO - PT MITAMAL UTARA",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Jalan Bosoiri No 53 Kelurahan Muhajirin Ternate Tengah Kota Ternate Provinsi Maluku Utara"
+    },
+    {
+      "id": "ebb821a3-2985-4181-9cd6-6c316d57e300",
+      "name": "OUTLET LPG NPSO - PT MITAMAL UTARA",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Jalan Bosoiri No 53 Kelurahan Muhajirin Ternate Tengah Kota Ternate Provinsi Maluku Utara"
+    },
+    {
+      "id": "439fa7ea-ccd2-494e-a615-7bb1aef33a75",
+      "name": "OUTLET LPG NPSO - TOKO ANUGRAH JAYA KALUMATA",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Jalan Tugu Makugawene Kalumata Lurus Setelah Kantor Bnn Samping Somel"
+    },
+    {
+      "id": "7141901f-b999-4899-84a8-1108348a6d01",
+      "name": "OUTLET LPG NPSO - TOKO MUSTIKA",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "Kelurahan Gambesi Ternate"
+    },
+    {
+      "id": "00992f36-4ebb-494d-9d60-d9759c244edb",
+      "name": "OUTLET LPG NPSO - TOKO SCS BUNDA",
+      "type": "Outlet",
+      "city": "Kota Ternate",
+      "address": "RT/RW 007/003 Kelurahan Tanah Tinggi Barat"
+    }
+  ]
+}

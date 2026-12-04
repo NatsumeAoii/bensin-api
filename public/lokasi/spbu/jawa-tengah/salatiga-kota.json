@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Salatiga (Kota)",
+  "city_slug": "salatiga-kota",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "4350716",
+      "address": "Jl. Gamol,Kecandran,Sidomukti"
+    },
+    {
+      "id": "4450117",
+      "address": "Jl. Osamaliki"
+    },
+    {
+      "id": "4450704",
+      "address": "Jl. Soekarno Hatta Km 4"
+    },
+    {
+      "id": "4450706",
+      "address": "Jl. Veteran 139 Salatiga"
+    },
+    {
+      "id": "4450711",
+      "address": "Jl. Imam Bonjol No.27 Salatiga"
+    },
+    {
+      "id": "4450713",
+      "address": "Jl. Brigjen Sudiarto No5-7"
+    },
+    {
+      "id": "4450714",
+      "address": "Jl. Patimura No 63"
+    },
+    {
+      "id": "4450715",
+      "address": "Jl. Raya Tingkir - Suruh Km.1"
+    }
+  ]
+}

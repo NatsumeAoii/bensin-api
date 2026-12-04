@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Banjarbaru (Kota)",
+  "city_slug": "banjarbaru-kota",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "6170701",
+      "address": "Jl. A. Yani Km. 34"
+    },
+    {
+      "id": "63707002",
+      "address": "Jl. Gubernur Syarkawi"
+    },
+    {
+      "id": "6370701",
+      "address": "Jl. Mistar Cokrokusumo"
+    },
+    {
+      "id": "6470607",
+      "address": "Jl. A Yani Km 24"
+    },
+    {
+      "id": "64707009",
+      "address": "Jl. Pondok Empat"
+    },
+    {
+      "id": "6470702",
+      "address": "Jl. A.Yani Km.19"
+    },
+    {
+      "id": "6470703",
+      "address": "Jl. Ahmad Yani Km. 36,100 No. 79"
+    },
+    {
+      "id": "6470704",
+      "address": "Jl. Gubernur Soebarjo Km.21 (Toll - Lingkar Selatan)"
+    },
+    {
+      "id": "6470705",
+      "address": "Jl. Trikora Rt 011 Rw 02"
+    },
+    {
+      "id": "6470706",
+      "address": "Jl. Jurusan Pelaihari Km 21.7"
+    },
+    {
+      "id": "6470708",
+      "address": "Jl. Trikora"
+    }
+  ]
+}

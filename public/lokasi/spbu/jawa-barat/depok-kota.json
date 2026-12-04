@@ -1,0 +1,166 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Depok (Kota)",
+  "city_slug": "depok-kota",
+  "count": 39,
+  "outlets": [
+    {
+      "id": "3116401",
+      "address": "Jl. Margonda Raya No.346"
+    },
+    {
+      "id": "3416401",
+      "address": "Jl. Tole Iskandar"
+    },
+    {
+      "id": "3416402",
+      "address": "Jl. Margonda Raya No.328"
+    },
+    {
+      "id": "3416403",
+      "address": "Jl. Raya Sawangan No 59"
+    },
+    {
+      "id": "3416405",
+      "address": "Jl. Raya Jakarta Bogor Km.37"
+    },
+    {
+      "id": "3416406",
+      "address": "Jl. Margonda Raya No 206"
+    },
+    {
+      "id": "3416407",
+      "address": "Jl. Raya Sawangan No. 1"
+    },
+    {
+      "id": "3416408",
+      "address": "Jl. Raya Citayam - Depok"
+    },
+    {
+      "id": "3416409",
+      "address": "Jl. Raya Meruyung No 64"
+    },
+    {
+      "id": "3416411",
+      "address": "Jl. Kartini No 7"
+    },
+    {
+      "id": "3416413",
+      "address": "Jl. Raya Pitara"
+    },
+    {
+      "id": "3416415",
+      "address": "Jl. Raya Proklamasi No. 22"
+    },
+    {
+      "id": "3416416",
+      "address": "Jl. Tole Iskandar No.49"
+    },
+    {
+      "id": "3416417",
+      "address": "Jl. Raya Tanah Baru Rt. 03 Rw. 02 Kel. Tanah Baru Kec. Beji Kota Depok"
+    },
+    {
+      "id": "3416418",
+      "address": "Jl. Raya Radar Auri Cisalak Pasar Cimanggis Depok"
+    },
+    {
+      "id": "3416419",
+      "address": "Jl. Raya Gas Alam"
+    },
+    {
+      "id": "3416420",
+      "address": "Jl. Cipayung"
+    },
+    {
+      "id": "3416501",
+      "address": "Jl. Ciputat Parung Km 31,2"
+    },
+    {
+      "id": "3416503",
+      "address": "Jl. Cinere Raya No.1 Pangkalan Jati, Cinere-Depok"
+    },
+    {
+      "id": "3416504",
+      "address": "Jl. Jati Raya Timur"
+    },
+    {
+      "id": "3416505",
+      "address": "Jl. Cinere Raya No 12 B"
+    },
+    {
+      "id": "3416506",
+      "address": "Jl. Raya Bojong Sawangan, Depok"
+    },
+    {
+      "id": "3416507",
+      "address": "Jl. Raya Parung"
+    },
+    {
+      "id": "3416508",
+      "address": "Jl. Raya Gandul No. 1 B Cinere Depok"
+    },
+    {
+      "id": "3416509",
+      "address": "Jl. Raya Muhtar"
+    },
+    {
+      "id": "3416510",
+      "address": "Jl. Pramuka Raya No. 35"
+    },
+    {
+      "id": "3416511",
+      "address": "Jl. Muchtar Raya Rt:03 Rw:07 Kel.Sawangan Baru Kec.Sawangan Kota Depok Provinsi Jawa Barat"
+    },
+    {
+      "id": "3416512",
+      "address": "Jl. Limo Raya No.36"
+    },
+    {
+      "id": "3416908",
+      "address": "Jl. Komjen Pol M.Yassin"
+    },
+    {
+      "id": "3416909",
+      "address": "Jl. Raya Bogor Km.34"
+    },
+    {
+      "id": "3416910",
+      "address": "Jl. Akses UI"
+    },
+    {
+      "id": "3416912",
+      "address": "Jl. Raya Bogor Km 30"
+    },
+    {
+      "id": "3416915",
+      "address": "Jl. Akses Baru Buperta, Harjamukti, Cimaggis, Depok"
+    },
+    {
+      "id": "3416917",
+      "address": "Jl. Raya Tapos Kebayunan"
+    },
+    {
+      "id": "3416919",
+      "address": "Jl. Raya Tapos Rt 004 Rw 003 Kelurahan Cimpaeun Kecamatan Tapos Kota Depok"
+    },
+    {
+      "id": "3416920",
+      "address": "Jl. Raya Bogor Km 39,5"
+    },
+    {
+      "id": "3416924",
+      "address": "Jl. Raya Bogor Km.28,5 Cimanggis Depok"
+    },
+    {
+      "id": "3416932",
+      "address": "Jl. Putri Tunggal No 3"
+    },
+    {
+      "id": "3416937",
+      "address": "Jl. Leuwinanggung"
+    }
+  ]
+}

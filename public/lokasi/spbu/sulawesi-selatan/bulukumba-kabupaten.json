@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Bulukumba (Kabupaten)",
+  "city_slug": "bulukumba-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7492508",
+      "address": "Jl. Desa Palambarae"
+    }
+  ]
+}

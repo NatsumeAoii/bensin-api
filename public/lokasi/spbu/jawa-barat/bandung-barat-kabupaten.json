@@ -1,0 +1,82 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bandung Barat (Kabupaten)",
+  "city_slug": "bandung-barat-kabupaten",
+  "count": 18,
+  "outlets": [
+    {
+      "id": "3140501",
+      "address": "Jl. Panyawangan Kav3 Komplek Bale Pare Kota Baru Parahyangan"
+    },
+    {
+      "id": "3440229",
+      "address": "Jl. Kk Raya Batujajar"
+    },
+    {
+      "id": "3440318",
+      "address": "Jl. Kolonel Masturi"
+    },
+    {
+      "id": "3440321",
+      "address": "Jl. Tangkuban Parahu"
+    },
+    {
+      "id": "3440501",
+      "address": "Jl. Rajamandala"
+    },
+    {
+      "id": "3440503",
+      "address": "Jl. Raya . Padalarang No 514"
+    },
+    {
+      "id": "3440504",
+      "address": "Jl. Kp. Warung Jati"
+    },
+    {
+      "id": "3440505",
+      "address": "Jl. Raya Gadobangkong No.170-173"
+    },
+    {
+      "id": "3440506",
+      "address": "Jl. Cipatik Bbs"
+    },
+    {
+      "id": "3440507",
+      "address": "Jl. Gadobangkong No.67"
+    },
+    {
+      "id": "3440508",
+      "address": "Jl. Raya Ciburui Km 17.5"
+    },
+    {
+      "id": "3440509",
+      "address": "Jl. Raya Purwakarta Cikamuning Padalarang"
+    },
+    {
+      "id": "3440512",
+      "address": "Jl. Kampung Gugunungan Cempaka Mekar"
+    },
+    {
+      "id": "3440513",
+      "address": "Jl. Raya Caringin No. 357 Padalarang"
+    },
+    {
+      "id": "3440514",
+      "address": "Jl. Raya Cipatat, Km. 33 No.163"
+    },
+    {
+      "id": "3440523",
+      "address": "Jl. Kampung Tagog Munding"
+    },
+    {
+      "id": "3440525",
+      "address": "Jl. Kp. Manapa"
+    },
+    {
+      "id": "3440528",
+      "address": "Jl. Raya Cililin-Sindangkerta"
+    }
+  ]
+}

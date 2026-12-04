@@ -1,0 +1,410 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bogor (Kabupaten)",
+  "city_slug": "bogor-kabupaten",
+  "count": 100,
+  "outlets": [
+    {
+      "id": "3116801",
+      "address": "Jl. Perum Citra Indah Jonggol"
+    },
+    {
+      "id": "3116901",
+      "address": "Jl. Mayor Oking Jaya Atmaja Km2 No 1"
+    },
+    {
+      "id": "3316301",
+      "address": "Jl. Lebak Wangi Pemagar Sari"
+    },
+    {
+      "id": "3316701",
+      "address": "Jl. Kp. Kopo Cisarua Bogor"
+    },
+    {
+      "id": "3316702",
+      "address": "Jl. Ence Soemantadireja - Cihideung, Kel. Cipelang, Kec. Cijeruk, Kab. Bogor"
+    },
+    {
+      "id": "3416123",
+      "address": "Jl. Raya Bojong Gede"
+    },
+    {
+      "id": "3416301",
+      "address": "Jl. Raya Kemang (Sebelum Perum Bilabong)"
+    },
+    {
+      "id": "3416302",
+      "address": "Jl. Raya Gunungsindur Km 5"
+    },
+    {
+      "id": "3416303",
+      "address": "Jl. Raya Parung"
+    },
+    {
+      "id": "3416304",
+      "address": "Jl. Baru Sala Benda Parakan Jaya Kemang Bogor"
+    },
+    {
+      "id": "3416305",
+      "address": "Jl. Raya Pahlawan Sentul No 377"
+    },
+    {
+      "id": "3416308",
+      "address": "Jl. Raya Putat Nutug Kec Ciseeng Kab Bogor"
+    },
+    {
+      "id": "3416309",
+      "address": "Jl. Raya Parung Kav.3"
+    },
+    {
+      "id": "3416310",
+      "address": "Jl. Raya Desa Cogreg"
+    },
+    {
+      "id": "3416311",
+      "address": "Jl. Raya Bogor -Parung"
+    },
+    {
+      "id": "3416312",
+      "address": "Jl. Sudamanik Parung Panjang"
+    },
+    {
+      "id": "3416314",
+      "address": "Jl. Raya Pasar Cicangkal Sukamulya Rumpin"
+    },
+    {
+      "id": "3416315",
+      "address": "Jl. Raya Gunung Sindur Curug-Bogor"
+    },
+    {
+      "id": "3416317",
+      "address": "Jl. Raya Gunungsindur"
+    },
+    {
+      "id": "3416318",
+      "address": "Jl. Raya Pasar Ciseeng"
+    },
+    {
+      "id": "3416319",
+      "address": "Jl. Parung Arco No 23"
+    },
+    {
+      "id": "3416320",
+      "address": "Jl. Raya Tenjo-Jasinga"
+    },
+    {
+      "id": "3416321",
+      "address": "Jl. Atang Sanjaya"
+    },
+    {
+      "id": "3416322",
+      "address": "Jl. Raya Rawakalong-Bsd"
+    },
+    {
+      "id": "3416601",
+      "address": "Jl. Raya Kalongsari Jasinga"
+    },
+    {
+      "id": "3416602",
+      "address": "Jl. Raya Cibanteng Km.11"
+    },
+    {
+      "id": "3416603",
+      "address": "Jl. Kp. Sawah"
+    },
+    {
+      "id": "3416604",
+      "address": "Jl. Kp. Cemplang"
+    },
+    {
+      "id": "3416605",
+      "address": "Jl. Raya Dramaga Km.7"
+    },
+    {
+      "id": "3416606",
+      "address": "Jl. Raya Kapten Yusuf No. 11"
+    },
+    {
+      "id": "3416607",
+      "address": "Jl. Kp. Mekar Jaya Desa Girimulya"
+    },
+    {
+      "id": "3416608",
+      "address": "Jl. Kp. Sadeng Kaum"
+    },
+    {
+      "id": "3416609",
+      "address": "Jl. Raya Panjaungan"
+    },
+    {
+      "id": "3416610",
+      "address": "Jl. Raya Cigudeg"
+    },
+    {
+      "id": "3416611",
+      "address": "Jl. Raya Cibungbulang Kp. Pos Rt. 01 Rw.06 Des. Leuweungkolot Kec. Cibungbulang Kab. Bogor"
+    },
+    {
+      "id": "3416612",
+      "address": "Jl. Raya Ace Tabrani"
+    },
+    {
+      "id": "3416613",
+      "address": "Jl. Kapten Dasuki Bakri Cibatok Ii Cibungbulang Bogor"
+    },
+    {
+      "id": "3416701",
+      "address": "Jl. Raya Puncak"
+    },
+    {
+      "id": "3416703",
+      "address": "Jl. Mayjen H.E Sukma Kp Harjasari"
+    },
+    {
+      "id": "3416704",
+      "address": "Jl. Kp. Bubulak Rt 01 Rw 02 Ds.Cadasngampar Kec.Sukaraja Kab.Bogor"
+    },
+    {
+      "id": "3416705",
+      "address": "Jl. Raya Cipayung Desa Pondok Rajeg"
+    },
+    {
+      "id": "3416706",
+      "address": "Jl. Raya Puncak Km 73.6"
+    },
+    {
+      "id": "3416707",
+      "address": "Jl. Alternatif Sirkuit Sentul"
+    },
+    {
+      "id": "3416708",
+      "address": "Jl. Tol Jagorawi Km 45 Ciawi"
+    },
+    {
+      "id": "3416709",
+      "address": "Jl. Raya Puncak Km 85`1 Tugu Utara"
+    },
+    {
+      "id": "3416710",
+      "address": "Jl. Raya Puncak No.20"
+    },
+    {
+      "id": "3416711",
+      "address": "Jl. Raya Gadog, Ciawi, Bogor"
+    },
+    {
+      "id": "3416712",
+      "address": "Jl. Alternatif Sentul"
+    },
+    {
+      "id": "3416714",
+      "address": "Jl. Puncak No 601"
+    },
+    {
+      "id": "3416717",
+      "address": "Jl. Raya Sukabumi Ciherang Caringin"
+    },
+    {
+      "id": "3416719",
+      "address": "Jl. Veteran Iii No.8"
+    },
+    {
+      "id": "3416720",
+      "address": "Jl. Plahlar Cikahuripan Kelapa Nunggal"
+    },
+    {
+      "id": "3416801",
+      "address": "Jl. Kp. Momonot Rt 002 Rw 016, Tlajung Udik,Gunung Putri"
+    },
+    {
+      "id": "3416802",
+      "address": "Jl. Letkol Murlina Menan Pasar Lama Suka Maju Jonggol-Bogor"
+    },
+    {
+      "id": "3416803",
+      "address": "Jl. Mayor Oking Cibinong Bogor"
+    },
+    {
+      "id": "3416804",
+      "address": "Jl. Raya Narogong Km21 Kp Rawahingkik Cileungsi Bogor"
+    },
+    {
+      "id": "3416805",
+      "address": "Jl. Cileungsi Jonggol"
+    },
+    {
+      "id": "3416806",
+      "address": "Jl. Raya Narogong Km.26 Desa Dayeuh"
+    },
+    {
+      "id": "3416807",
+      "address": "Jl. Raya Cariu"
+    },
+    {
+      "id": "3416808",
+      "address": "Jl. Raya Narogong Pangkalan 10"
+    },
+    {
+      "id": "3416809",
+      "address": "Jl. Raya Narogong Ds. Klapanunggal Rt/Rw 02/01 Kec. Klapanunggal, Kab. Bogor Propinsi Jawa Barat"
+    },
+    {
+      "id": "3416811",
+      "address": "Jl. Raya Cileungsi - Jonggol Km 3"
+    },
+    {
+      "id": "3416813",
+      "address": "Jl. Mh. Thamrin. Sentul City"
+    },
+    {
+      "id": "3416814",
+      "address": "Jl. Alternatif Cibubur Cileungsi Km9"
+    },
+    {
+      "id": "3416815",
+      "address": "Jl. Raya Cileung Jonggol Km 2.5"
+    },
+    {
+      "id": "3416816",
+      "address": "Jl. Raya Narogong Pangkalan 9 Limusnunggal Cileungsi Bogor"
+    },
+    {
+      "id": "3416817",
+      "address": "Jl. Raya Cileungsi Jonggol Km2"
+    },
+    {
+      "id": "3416818",
+      "address": "Jl. Sabilillah Rt 01/04 Citeureup-Bogor"
+    },
+    {
+      "id": "3416819",
+      "address": "Jl. Raya Narogong Km. 19,5 Cileungsi Kab. Bogor"
+    },
+    {
+      "id": "3416820",
+      "address": "Jl. Raya Cileungsi - Jonggol Km.9"
+    },
+    {
+      "id": "3416821",
+      "address": "Jl. Raya Babakan Madang Sentul Bogor"
+    },
+    {
+      "id": "3416822",
+      "address": "Jl. Dusun Pasir Angin, Rt 001/ Rw 003, Desa Pasir Angin, Kec. Cileungsi, Kab. Bogor"
+    },
+    {
+      "id": "3416823",
+      "address": "Jl. Cijayanti Kp. Pasir Maung Kec. Babakan Madang, Kabupaten Bogor"
+    },
+    {
+      "id": "3416901",
+      "address": "Jl. Raya Jakarta Bogpr Km 47.9"
+    },
+    {
+      "id": "3416903",
+      "address": "Jl. Desa Gunung Putri"
+    },
+    {
+      "id": "3416904",
+      "address": "Jl. Mayor Oking"
+    },
+    {
+      "id": "3416905",
+      "address": "Jl. Tol Jagorawi Km 35"
+    },
+    {
+      "id": "3416906",
+      "address": "Jl. Raya Jakarta Bogor Km 44"
+    },
+    {
+      "id": "3416907",
+      "address": "Jl. Raya Gunung Putri Nomor 14"
+    },
+    {
+      "id": "3416911",
+      "address": "Jl. Raya Pemda Karadenan"
+    },
+    {
+      "id": "3416913",
+      "address": "Jl. Tlajung Udik No 90"
+    },
+    {
+      "id": "3416914",
+      "address": "Jl. Letda Natsir"
+    },
+    {
+      "id": "3416916",
+      "address": "Jl. Raya Jakarta Bogor Km.48 Nanggewer Cibinong Bogor"
+    },
+    {
+      "id": "3416918",
+      "address": "Jl. Kp Gelonggong Prapatan Desa Kedung Waringin"
+    },
+    {
+      "id": "3416921",
+      "address": "Jl. Raya Bojonggede-Citayam"
+    },
+    {
+      "id": "3416922",
+      "address": "Jl. Raya Keradenan, Pasir Jambu Sukaraja, Bogor"
+    },
+    {
+      "id": "3416923",
+      "address": "Jl. Letda Natsir No. 10 A Rt 002 Rw 003 Bojong Kulur, Gunung Putri, Bogor"
+    },
+    {
+      "id": "3416925",
+      "address": "Jl. Mercedes Benz Wanaherang Gunung Putri Bogor"
+    },
+    {
+      "id": "3416926",
+      "address": "Jl. Dedi Kusmayadi Cibinong Bogor"
+    },
+    {
+      "id": "3416927",
+      "address": "Jl. Raya Letda Natsir, Ds .Cikeas Udik"
+    },
+    {
+      "id": "3416928",
+      "address": "Jl. Raya Ciangsana"
+    },
+    {
+      "id": "3416929",
+      "address": "Jl. Raya Gunung Putri"
+    },
+    {
+      "id": "3416930",
+      "address": "Jl. Kp. Cipayung"
+    },
+    {
+      "id": "3416933",
+      "address": "Jl. Tegar Beriman"
+    },
+    {
+      "id": "3416934",
+      "address": "Jl. Kp Cikaret Kelas Harapan Kaya Kecamatan Cibinong"
+    },
+    {
+      "id": "3416935",
+      "address": "Jl. Raya Jakarta Bogor Km 45"
+    },
+    {
+      "id": "3416936",
+      "address": "Jl. Cagak Pt.Ifi"
+    },
+    {
+      "id": "3416938",
+      "address": "Jl. Raya Tonjong"
+    },
+    {
+      "id": "3416939",
+      "address": "Jl. Raya Karanggan Gunung Putri"
+    },
+    {
+      "id": "3416940",
+      "address": "Jl. Bojong Nangka No 73"
+    }
+  ]
+}

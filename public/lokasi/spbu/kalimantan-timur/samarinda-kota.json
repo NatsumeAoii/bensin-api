@@ -1,0 +1,82 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "city": "Samarinda (Kota)",
+  "city_slug": "samarinda-kota",
+  "count": 18,
+  "outlets": [
+    {
+      "id": "6175101",
+      "address": "Jl. Kesuma Bangsa"
+    },
+    {
+      "id": "6175102",
+      "address": "Jl. Slamet Riadi"
+    },
+    {
+      "id": "6475101",
+      "address": "Jl. Jend. A. Yani 2 No 6"
+    },
+    {
+      "id": "6475102",
+      "address": "Jl. Re.Martadinata"
+    },
+    {
+      "id": "6475104",
+      "address": "Jl. Untung Suropati"
+    },
+    {
+      "id": "6475110",
+      "address": "Jl. P. Suryanata No 09"
+    },
+    {
+      "id": "6475114",
+      "address": "Jl. Urip Sumoharjo No 111 Samarinda"
+    },
+    {
+      "id": "6475115",
+      "address": "Jl. Rapak Indah No. 15"
+    },
+    {
+      "id": "6475116",
+      "address": "Jl. Teuku Umar"
+    },
+    {
+      "id": "6475117",
+      "address": "Jl. Sentosa"
+    },
+    {
+      "id": "6475118",
+      "address": "Jl.H.M.Rifaddin"
+    },
+    {
+      "id": "6475119",
+      "address": "Jl. Kh.Mas Mansyur"
+    },
+    {
+      "id": "6475120",
+      "address": "Jl. Sultan Sulaiman Pelita 7"
+    },
+    {
+      "id": "6475121",
+      "address": "Jl. Wahid Hasyim 2"
+    },
+    {
+      "id": "6475122",
+      "address": "Jl. Aw. Syahranie No.199"
+    },
+    {
+      "id": "6475202",
+      "address": "Jl. Bung Tomo"
+    },
+    {
+      "id": "6475203",
+      "address": "Jl. Trikora No.1 Palaran"
+    },
+    {
+      "id": "6475302",
+      "address": "Jl. Soekarno Hatta"
+    }
+  ]
+}

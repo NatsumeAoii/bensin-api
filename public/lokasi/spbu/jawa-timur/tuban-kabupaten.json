@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Tuban (Kabupaten)",
+  "city_slug": "tuban-kabupaten",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "5362323",
+      "address": "Jl. Tuban - Gersik Desa Kradenan. Kec Palang Tuban Jawa Timur"
+    },
+    {
+      "id": "5362324",
+      "address": "Jl. Plumpang"
+    },
+    {
+      "id": "5362325",
+      "address": "Jl. Desa Lajolor"
+    },
+    {
+      "id": "5362326",
+      "address": "Jl. Tuban-Merakurak Ds. Bogorejo Kec. Merakurak Kab. Tuban"
+    },
+    {
+      "id": "5462304",
+      "address": "Jl. Tuban - Semarang Km 40"
+    },
+    {
+      "id": "5462315",
+      "address": "Jl. Raya Ds. Pekuwon"
+    },
+    {
+      "id": "5462317",
+      "address": "Jl. Manunggal"
+    },
+    {
+      "id": "5462319",
+      "address": "Jl. Raya Ds. Sendangrejo"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Kupang (Kabupaten)",
+  "city_slug": "kupang-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5485117",
+      "address": "Jl. Timor Raya Km.18"
+    }
+  ]
+}

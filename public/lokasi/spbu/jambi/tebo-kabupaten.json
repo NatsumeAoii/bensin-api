@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Tebo (Kabupaten)",
+  "city_slug": "tebo-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2437231",
+      "address": "Jl. Pahlawan"
+    }
+  ]
+}

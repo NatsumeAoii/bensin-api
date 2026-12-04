@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Lamongan (Kabupaten)",
+  "city_slug": "lamongan-kabupaten",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "5362226",
+      "address": "Jl. Raya Babat - Jombang Km. 10800"
+    },
+    {
+      "id": "5462201",
+      "address": "Jl. Raya Brondong"
+    },
+    {
+      "id": "5462202",
+      "address": "Jl. Desa Sendangrejo, Kec. Ngimbang, Kab. Lamongan"
+    },
+    {
+      "id": "5462205",
+      "address": "Jl. Raya Bojonegoro 79 Banaran Babat"
+    },
+    {
+      "id": "5462206",
+      "address": "Jl. Raya Deket 112 Lamongan"
+    },
+    {
+      "id": "5462207",
+      "address": "Jl. Raya Karanglangit Km. 4 Lamongan"
+    },
+    {
+      "id": "5462211",
+      "address": "Jl. Raya Babat - Jombang Km. 4"
+    },
+    {
+      "id": "5462213",
+      "address": "Jl. Desa Siman"
+    },
+    {
+      "id": "5462215",
+      "address": "Jl. Raya Babatan - Mantup, Sumberdadi, Mantup, Lamongan"
+    },
+    {
+      "id": "5462216",
+      "address": "Jl. Raya Paciran"
+    },
+    {
+      "id": "5462219",
+      "address": "Jl. Raya Sukoanyar Dsn. Kruwul Kec. Turi Kab. Lamongan"
+    },
+    {
+      "id": "5462220",
+      "address": "Jl. Raya Mantup Km. 31"
+    },
+    {
+      "id": "5462221",
+      "address": "Jl. Raya Talun 01 Ds. Sidogembul"
+    },
+    {
+      "id": "5462224",
+      "address": "Jl. Basuki Rachmad No. 174"
+    }
+  ]
+}

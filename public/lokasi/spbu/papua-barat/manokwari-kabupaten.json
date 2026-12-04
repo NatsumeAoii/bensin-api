@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Papua Barat",
+  "province_slug": "papua-barat",
+  "city": "Manokwari (Kabupaten)",
+  "city_slug": "manokwari-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "8398301",
+      "address": "Kel. Sanggeng, Manokwari Barat"
+    },
+    {
+      "id": "8498301",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "8498302",
+      "address": "Jl. Drs Esau Sesa"
+    }
+  ]
+}

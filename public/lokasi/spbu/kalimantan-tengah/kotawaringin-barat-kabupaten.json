@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Kotawaringin Barat (Kabupaten)",
+  "city_slug": "kotawaringin-barat-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6374101",
+      "address": "Desa Pandu Sanjaya, Pangkalan Lada"
+    },
+    {
+      "id": "6474101",
+      "address": "Jl. Iskandar Km5 Pangkalanbun"
+    },
+    {
+      "id": "6474106",
+      "address": "Jl. Ahmad Yani Km 35"
+    }
+  ]
+}

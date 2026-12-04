@@ -1,0 +1,254 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bekasi (kabupaten)",
+  "city_slug": "bekasi-kabupaten",
+  "count": 61,
+  "outlets": [
+    {
+      "id": "3117501",
+      "address": "Jl. Azalea Raya No 1 Lippo Cikarang"
+    },
+    {
+      "id": "3117502",
+      "address": "Jl. Majapahit No.Kav 7"
+    },
+    {
+      "id": "3117503",
+      "address": "Jl. Menjangan Row 12"
+    },
+    {
+      "id": "3117504",
+      "address": "Jl. Biie Kawasan Hyundai Lippo Cikarang"
+    },
+    {
+      "id": "3117505",
+      "address": "Jl. Kp. Pasir Konci"
+    },
+    {
+      "id": "3117506",
+      "address": "Jl. Setia Mekar Kampung Bulu"
+    },
+    {
+      "id": "3317801",
+      "address": "Jl. Teuku Umar No 27"
+    },
+    {
+      "id": "3417126",
+      "address": "Jl. Inspeksi Kalimalang"
+    },
+    {
+      "id": "3417201",
+      "address": "Jl. Taruma Jaya, Desa Pantai Makmur, Bekasi"
+    },
+    {
+      "id": "3417202",
+      "address": "Jl. Tarumajaya Nm. 24"
+    },
+    {
+      "id": "3417205",
+      "address": "Jl. Bulevard Raya Blok Sn 6-8 Kota Harapan Indah"
+    },
+    {
+      "id": "3417301",
+      "address": "Jl. Raya Lapngkap Lancar"
+    },
+    {
+      "id": "3417302",
+      "address": "Jl. Raya Serang - Cibarusah"
+    },
+    {
+      "id": "3417306",
+      "address": "Jl. Raya Setu"
+    },
+    {
+      "id": "3417309",
+      "address": "Jl. Desa Kebon Kopi"
+    },
+    {
+      "id": "3417310",
+      "address": "Jl. Alternatif Setu - Serang"
+    },
+    {
+      "id": "3417501",
+      "address": "Jl. Raya Industri Tegal Gede"
+    },
+    {
+      "id": "3417502",
+      "address": "Jl. Diponegoro No 17"
+    },
+    {
+      "id": "3417503",
+      "address": "Jl. Gatot Subroto Kaliulu Cikarang"
+    },
+    {
+      "id": "3417504",
+      "address": "Jl. Industri Pasir Gombong"
+    },
+    {
+      "id": "3417506",
+      "address": "Jl. Sultan Hasanudin No 1"
+    },
+    {
+      "id": "3417507",
+      "address": "Jl. Fatahillah No 56"
+    },
+    {
+      "id": "3417509",
+      "address": "Jl. Urip Sumoharjo"
+    },
+    {
+      "id": "3417511",
+      "address": "Jl. Desa Gandasari"
+    },
+    {
+      "id": "3417512",
+      "address": "Jl. Kp. Cibeber Desa Simpangan"
+    },
+    {
+      "id": "3417513",
+      "address": "Jl. Teuku Umar No. 02"
+    },
+    {
+      "id": "3417515",
+      "address": "Jl. Raya Cikarang Cibarusah"
+    },
+    {
+      "id": "3417517",
+      "address": "Jl. Raya Setu Cibitung - Bekasi Timur"
+    },
+    {
+      "id": "3417519",
+      "address": "Jl. Desa Mekarsari - Tambun Selatan"
+    },
+    {
+      "id": "3417520",
+      "address": "Jl. Raya Industri, Pasir Gombong"
+    },
+    {
+      "id": "3417521",
+      "address": "Jl. Pangeran Diponegoro No.109"
+    },
+    {
+      "id": "3417522",
+      "address": "Jl. Jababeka Raya Kav. A 1 C, Kawasan Industri Jababeka I"
+    },
+    {
+      "id": "3417523",
+      "address": "Jl. Alteri Tol Cibitung"
+    },
+    {
+      "id": "3417524",
+      "address": "Jl. Raya Industri Tegal Gede No.3"
+    },
+    {
+      "id": "3417526",
+      "address": "Jl. Niaga Raya No 1 Jababeka"
+    },
+    {
+      "id": "3417528",
+      "address": "Jl. Tol Jakarta Cikampek Rest Area Km.19"
+    },
+    {
+      "id": "3417529",
+      "address": "Jl. Raya Cibarusah"
+    },
+    {
+      "id": "3417530",
+      "address": "Jl. Raya Karang Satria Kp Komp"
+    },
+    {
+      "id": "3417531",
+      "address": "Jl. Kp. Parean Pasir"
+    },
+    {
+      "id": "3417532",
+      "address": "Jl. Raya Sukatani No 28 Kp Blokang"
+    },
+    {
+      "id": "3417533",
+      "address": "Jl. Kh. Mas'Ud Kp. Sasak Tiga"
+    },
+    {
+      "id": "3417534",
+      "address": "Jl. Bosih Raya"
+    },
+    {
+      "id": "3417535",
+      "address": "Jl. Raya Deltamas"
+    },
+    {
+      "id": "3417537",
+      "address": "Jl. Setiamekar Tambun Selatan"
+    },
+    {
+      "id": "3417538",
+      "address": "Jl. Raya Legenda Kampung Kalijambe No 60 Rt 004 Rw 004 Desa Lambang Sari Tambun Selatan"
+    },
+    {
+      "id": "3417539",
+      "address": "Jl. Mangunjaya Tambun Selatan"
+    },
+    {
+      "id": "3417540",
+      "address": "Jl. Rengasbandung."
+    },
+    {
+      "id": "3417541",
+      "address": "Jl. Inspeksi Kalimalang No.27"
+    },
+    {
+      "id": "3417542",
+      "address": "Jl. Karang Satria"
+    },
+    {
+      "id": "3417543",
+      "address": "Jl. Raya Imam Bonjol"
+    },
+    {
+      "id": "3417544",
+      "address": "Jl. Imam Bonjol No. 8"
+    },
+    {
+      "id": "3417546",
+      "address": "Jl. Raya Tegal Danas"
+    },
+    {
+      "id": "3417547",
+      "address": "Jl. Cikarang Cibarusah"
+    },
+    {
+      "id": "3417548",
+      "address": "Jl. Bosi"
+    },
+    {
+      "id": "3417550",
+      "address": "Jl. Raya Gabus Desa Srimukti"
+    },
+    {
+      "id": "3417551",
+      "address": "Jl. Kh. Fudholi No.68"
+    },
+    {
+      "id": "3417601",
+      "address": "Jl. Pilar Sukatani Cikarang"
+    },
+    {
+      "id": "3417603",
+      "address": "Jl. Kp. Ujung Harapan"
+    },
+    {
+      "id": "3417604",
+      "address": "Jl. Raya Kebalen - Babelan, Bekasi"
+    },
+    {
+      "id": "3417605",
+      "address": "Jl. Raya Sukatani-Muaragembong"
+    },
+    {
+      "id": "3417606",
+      "address": "Jl. Raya Tambelang"
+    }
+  ]
+}

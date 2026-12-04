@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Tidore Kepulauan (Kota)",
+  "city_slug": "tidore-kepulauan-kota",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497801",
+      "address": "Jl. Desa Galala"
+    }
+  ]
+}

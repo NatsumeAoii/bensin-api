@@ -1,0 +1,80 @@
+{
+  "family": "lpg",
+  "province": "Papua",
+  "province_slug": "papua",
+  "count": 10,
+  "agent_count": 6,
+  "outlet_count": 4,
+  "locations": [
+    {
+      "id": "7ce37d12-ca27-42a3-9338-2d7bfc200639",
+      "name": "AGEN LPG ENERGI GAS SENTANI",
+      "type": "Agen",
+      "city": "Kab. Jayapura",
+      "address": "Jalan Raya Kemiri Sentani Blok A No 0"
+    },
+    {
+      "id": "31e01d70-8647-46ee-bdf0-02dfc4cdff70",
+      "name": "AGEN LPG PT ELCONY PANASUMI",
+      "type": "Agen",
+      "city": "Kota Jayapura",
+      "address": "Jalan Pantai Kelapa No 21 Argapura"
+    },
+    {
+      "id": "a86d2977-0167-4823-bf7d-8a8a9bc090d1",
+      "name": "AGEN LPG PT INTI GASINDO PRIMA",
+      "type": "Agen",
+      "city": "Kab. Jayapura",
+      "address": "Jalan Stadion Barnabas Youwe Sentani"
+    },
+    {
+      "id": "427cb587-119d-42da-8b4a-df63e4c1f349",
+      "name": "AGEN LPG PT PIONER PAPUA SEJATI",
+      "type": "Agen",
+      "city": "Kab. Jayapura",
+      "address": "Jalann Polres Doyo Baru"
+    },
+    {
+      "id": "2526c342-9eff-4e9e-9645-fc040458fdf1",
+      "name": "AGEN LPG PT SINAR MURNI PAPUA",
+      "type": "Agen",
+      "city": "Kab. Mimika",
+      "address": "Jalan Cendrawasih RT 008 Kelurahan Timika Indah Mimika"
+    },
+    {
+      "id": "ad4381dc-20ee-4ea3-80c3-efe1ecbeaeed",
+      "name": "AGEN LPG PT TANJUNG TOREA INDAH",
+      "type": "Agen",
+      "city": "Kota Jayapura",
+      "address": "Jalan Ahmad Yani No 55"
+    },
+    {
+      "id": "de8c76a3-b26a-486c-b706-03fe10de8b7a",
+      "name": "OUTLET LPG NPSO - ANEKA RITEL MAKMUR",
+      "type": "Outlet",
+      "city": "Kab. Biak Numfor",
+      "address": "Jalan Jendral Sudirman No 43 Biak Papua"
+    },
+    {
+      "id": "7bf2952e-50a1-4768-9946-db50f7b7f8e6",
+      "name": "OUTLET LPG NPSO - MANISAPROP",
+      "type": "Outlet",
+      "city": "Kab. Biak Numfor",
+      "address": "Jalan Jendral Sudirman No 43 Biak Papua"
+    },
+    {
+      "id": "0b729d10-9eb6-4b90-b756-881374832c68",
+      "name": "OUTLET LPG NPSO - PT INTI GASINDO PRIMA",
+      "type": "Outlet",
+      "city": "Kota Jayapura",
+      "address": "Jalan Labu Tanah Hitam"
+    },
+    {
+      "id": "c54c37f0-b458-4289-a174-6373e3799690",
+      "name": "OUTLET LPG NPSO - TOKO GETSEMANI",
+      "type": "Outlet",
+      "city": "Kab. Manokwari",
+      "address": "Jalan Trikora"
+    }
+  ]
+}

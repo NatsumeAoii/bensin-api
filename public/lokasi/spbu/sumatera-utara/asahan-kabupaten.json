@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Asahan (Kabupaten)",
+  "city_slug": "asahan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14212220",
+      "address": "Jl. Cokroaminoto No. 193A"
+    }
+  ]
+}

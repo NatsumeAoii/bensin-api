@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Kampar (Kabupaten)",
+  "city_slug": "kampar-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "142846104",
+      "address": "Jl. Bangkinang Petapaan Km 8,5"
+    },
+    {
+      "id": "142846111",
+      "address": "Jl. Raya Teratak Buluh"
+    },
+    {
+      "id": "14284612",
+      "address": "Jl. Raya Pekanbaru Bangkinang Km.28"
+    },
+    {
+      "id": "14284647",
+      "address": "Jl. Kan Lintas Persoalan Simpang Gelombang"
+    },
+    {
+      "id": "14284657",
+      "address": "Jl. Raya Pekanbaru Bangkinang Km 16"
+    },
+    {
+      "id": "14284687",
+      "address": "Jl. Desa Kota Garo"
+    },
+    {
+      "id": "14284697",
+      "address": "Jl. Raya Pekanbaru-Bangkinang Km.52 Desa Naumbai"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Minahasa Selatan (Kabupaten)",
+  "city_slug": "minahasa-selatan-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7495301",
+      "address": "Jl. Kapiitu"
+    },
+    {
+      "id": "7495302",
+      "address": "Jl. Trans Sulawesi Kec. Tumpaan"
+    }
+  ]
+}

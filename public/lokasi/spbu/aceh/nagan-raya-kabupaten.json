@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Nagan Raya (Kabupaten)",
+  "city_slug": "nagan-raya-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14236423",
+      "address": "Jl. Meulaboh Blangpidie Km 60"
+    },
+    {
+      "id": "14236487",
+      "address": "Jl. Nasional Meulaboh - Tapak Tuan Km 13"
+    }
+  ]
+}

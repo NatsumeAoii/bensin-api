@@ -1,0 +1,102 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Jombang (Kabupaten)",
+  "city_slug": "jombang-kabupaten",
+  "count": 23,
+  "outlets": [
+    {
+      "id": "5161424",
+      "address": "Jl. Raya Tejo"
+    },
+    {
+      "id": "5461402",
+      "address": "Jl. Raya Mojoagung 159"
+    },
+    {
+      "id": "5461403",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "5461404",
+      "address": "Jl. Raya Ceweng"
+    },
+    {
+      "id": "5461405",
+      "address": "Jl. Raya Bawangan"
+    },
+    {
+      "id": "5461406",
+      "address": "Jl. Soekarno Hatta No.04 Jombang"
+    },
+    {
+      "id": "5461408",
+      "address": "Jl. Bupati Ismail Ds. Kauman Kec. Ngoro Kab. Jombang"
+    },
+    {
+      "id": "5461411",
+      "address": "Jl. Brigjen Kretarto"
+    },
+    {
+      "id": "5461412",
+      "address": "Jl. Ds. Tembelang Kecamatan Tembelang Kabupaten Jombang"
+    },
+    {
+      "id": "5461413",
+      "address": "Jl. Ds. Blimbing"
+    },
+    {
+      "id": "5461414",
+      "address": "Jl. Raya Bandung Diwek Ombang"
+    },
+    {
+      "id": "5461416",
+      "address": "Jl. Merdeka"
+    },
+    {
+      "id": "5461419",
+      "address": "Jl. Basuki Rahmat"
+    },
+    {
+      "id": "5461420",
+      "address": "Jl. Raya Mojoagung-Peterongan"
+    },
+    {
+      "id": "5461421",
+      "address": "Jl. Raya Propinsi"
+    },
+    {
+      "id": "5461422",
+      "address": "Jl. Gatot Soebroto 48 Jombang"
+    },
+    {
+      "id": "5461423",
+      "address": "Jl. Ds. Karangpakis- Kec.Kabuh- Jombang"
+    },
+    {
+      "id": "5461425",
+      "address": "Jl. Yos Sudarso Ds.Selorejo Kec.Mojowarno Kab.Jombang"
+    },
+    {
+      "id": "5461426",
+      "address": "Jl. Sumberboto Ds. Japanan Kec. Mojowarno Kab. Jombang"
+    },
+    {
+      "id": "5461427",
+      "address": "Jl. Raya Petak"
+    },
+    {
+      "id": "5461428",
+      "address": "Jl. Parimono Plandi Jombang"
+    },
+    {
+      "id": "5461429",
+      "address": "Jl. Raya Sumobito Kesamben"
+    },
+    {
+      "id": "5461430",
+      "address": "Jl. Pattimura Ds. Kesamben Kec. Ngoro Kab. Jombang"
+    }
+  ]
+}

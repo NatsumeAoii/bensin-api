@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Pontianak (Kota)",
+  "city_slug": "pontianak-kota",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "6178101",
+      "address": "Jl. Ahmad Yani Sebelah Kantor Dprd Kota Pontianak"
+    },
+    {
+      "id": "63781002",
+      "address": "Jl. 28 Oktober"
+    },
+    {
+      "id": "6478101",
+      "address": "Jl. Adisucipto Km 4.4"
+    },
+    {
+      "id": "6478103",
+      "address": "Jl. Kh.Achmad Dahlan, Pontianak"
+    },
+    {
+      "id": "6478104",
+      "address": "Jl. Komyos Sudarso"
+    },
+    {
+      "id": "6478106",
+      "address": "Jl. Prof M. Yamin Pontianak"
+    },
+    {
+      "id": "6478110",
+      "address": "Jl. Tritura"
+    },
+    {
+      "id": "6478112",
+      "address": "Jl. Gusti Hamzah"
+    },
+    {
+      "id": "6478114",
+      "address": "Jl. Husen Hamzah"
+    },
+    {
+      "id": "6478115",
+      "address": "Jl. R.E.Martadinata"
+    },
+    {
+      "id": "6478116",
+      "address": "Jl. Sungai Raya Dalam"
+    },
+    {
+      "id": "6478117",
+      "address": "Jl. Kom Yos Sudarso No 9"
+    },
+    {
+      "id": "6478119",
+      "address": "Jl. Hos Cokroaminoto"
+    },
+    {
+      "id": "6478203",
+      "address": "Jl. Khatulistiwa Siantar Hilir"
+    }
+  ]
+}

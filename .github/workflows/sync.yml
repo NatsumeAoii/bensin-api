@@ -1,8 +1,16 @@
-name: Sync Pertamina Prices
+name: Sync Pertamina Data
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # every 6 hours
+    - cron: "0 */6 * * *" # every 6 hours; GitHub may coalesce delayed runs
+  # Exercise the live refresh whenever the update path itself changes.
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/sync.yml"
+      - "pipeline/**"
+      - "requirements.lock"
   workflow_dispatch: {}
 
 # Prevent overlapping scheduled + manual runs from racing on the git push.
@@ -13,7 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -30,6 +38,12 @@ jobs:
       - name: Run generator (fetch upstream)
         run: |
           python pipeline/fetch_normalize.py --fetch
+      - name: Generate location directory (fetch upstream)
+        run: |
+          python -m pipeline.locations --fetch
+      - name: Validate location directory
+        run: |
+          python -m pipeline.locations --check
       - name: Run tests
         run: |
           python -m pytest pipeline/tests/
@@ -42,16 +56,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          unexpected="$(git status --porcelain | awk '{print $2}' | grep -Ev '^(price\.json|v1/)' || true)"
+          unexpected="$(git status --porcelain | awk '{print $2}' | grep -Ev '^(price\.json|v1/|public/lokasi/)' || true)"
           if [ -n "$unexpected" ]; then
             echo "Unexpected files changed:"
             printf '%s\n' "$unexpected"
             exit 1
           fi
           if [ -n "$(git status --porcelain)" ]; then
-            git diff --exit-code -- . ':!price.json' ':!v1/'
-            git add price.json v1/
-            git commit -m "chore: update v1 snapshots"
+            git diff --exit-code -- . ':!price.json' ':!v1/' ':!public/lokasi/'
+            git add price.json v1/ public/lokasi/
+            git commit -m "chore: update price and location snapshots"
+            git pull --rebase origin main
             git push origin HEAD:main
           else
             echo "No changes to commit"

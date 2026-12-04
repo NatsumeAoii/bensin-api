@@ -4,8 +4,10 @@ on:
   push:
     branches:
       - main
+  # sync.yml pushes with GITHUB_TOKEN, which does not trigger a new `push`
+  # workflow run, so deployment is also hooked to the sync completion.
   workflow_run:
-    workflows: ["Sync Pertamina Prices"]
+    workflows: ["Sync Pertamina Data"]
     types:
       - completed
   workflow_dispatch: {}
@@ -37,6 +39,12 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm run test
 
       - name: Build
         run: npm run build

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Jeneponto (Kabupaten)",
+  "city_slug": "jeneponto-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7492341",
+      "address": "Jl. Pahlawan No.23"
+    }
+  ]
+}

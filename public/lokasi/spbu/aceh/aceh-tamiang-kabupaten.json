@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Tamiang (Kabupaten)",
+  "city_slug": "aceh-tamiang-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "13244403",
+      "address": null
+    },
+    {
+      "id": "14244434",
+      "address": null
+    },
+    {
+      "id": "14244456",
+      "address": null
+    },
+    {
+      "id": "14244475",
+      "address": "Jl. Medan - Banda Aceh - Desa Seumadam - Kecamatan Kejuruan Muda - Kabupaten Aceh Tamiang"
+    },
+    {
+      "id": "14244497",
+      "address": null
+    }
+  ]
+}

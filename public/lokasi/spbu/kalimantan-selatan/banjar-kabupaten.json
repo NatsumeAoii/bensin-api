@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Banjar (Kabupaten)",
+  "city_slug": "banjar-kabupaten",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "6370601",
+      "address": "Jl. A. Yani Km. 49"
+    },
+    {
+      "id": "6370602",
+      "address": "Jl. Gubernur Syarkawi Km. 8"
+    },
+    {
+      "id": "6370603",
+      "address": "Jl. Gubernur Soebarjo Km.19 (Toll Bypas-Lingkar Selatan)"
+    },
+    {
+      "id": "6470602",
+      "address": "Jl. A.Yani Km 14"
+    },
+    {
+      "id": "6470608",
+      "address": "Jl. A Yani Km 81 Desa Sungkai Baru Rt 01 Kecamatan Simpang Empat Kabupaten Banjar"
+    },
+    {
+      "id": "6470609",
+      "address": "Jl. A.Yani Km.74 Batu Balian"
+    },
+    {
+      "id": "6470611",
+      "address": "Jl. Jend. Achmad Yani Km. 70"
+    },
+    {
+      "id": "6470612",
+      "address": "Jl. A.Yani Km.66, Desa Cabi, Kecamatan Simpang Empat, Kabupaten Banjar, Kalimantan Selatan"
+    },
+    {
+      "id": "6470613",
+      "address": "Jl. Veteran"
+    },
+    {
+      "id": "6470614",
+      "address": "Jl. Martapura Lama Km.12"
+    }
+  ]
+}

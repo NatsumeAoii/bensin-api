@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Muara Enim (Kabupaten)",
+  "city_slug": "muara-enim-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "24311133",
+      "address": "Jl. Lintas Palembang-Prabumulih"
+    },
+    {
+      "id": "24311143",
+      "address": "Jl. Raya Palembang-Prabumulih"
+    },
+    {
+      "id": "2431343",
+      "address": "Jl. Jendral Sudirman No. 36"
+    },
+    {
+      "id": "2432159",
+      "address": "Jl. Raya Baturaja"
+    }
+  ]
+}

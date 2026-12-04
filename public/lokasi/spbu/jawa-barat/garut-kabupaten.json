@@ -1,0 +1,82 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Garut (Kabupaten)",
+  "city_slug": "garut-kabupaten",
+  "count": 18,
+  "outlets": [
+    {
+      "id": "3444102",
+      "address": "Jl. Cimanuk No. 307"
+    },
+    {
+      "id": "3444104",
+      "address": "Jl. Raya Limbangan Barat"
+    },
+    {
+      "id": "3444105",
+      "address": "Jl. Raya Kadungora"
+    },
+    {
+      "id": "3444106",
+      "address": "Jl. Raya Bayongbong Km 05"
+    },
+    {
+      "id": "3444107",
+      "address": "Jl. Garut-Tasikmalaya Km 2"
+    },
+    {
+      "id": "3444109",
+      "address": "Jl. Jend Sudirman"
+    },
+    {
+      "id": "3444112",
+      "address": "Jl. Karangpawitan"
+    },
+    {
+      "id": "3444113",
+      "address": "Jl. Karangpawitan - Wanaraja - Garut"
+    },
+    {
+      "id": "3444114",
+      "address": "Jl. Raya Bayongbong Km 11 Garut"
+    },
+    {
+      "id": "3444115",
+      "address": "Jl. Raya Bayongbong"
+    },
+    {
+      "id": "3444116",
+      "address": "Jl. Otto Iskandardinata No. 3"
+    },
+    {
+      "id": "3444117",
+      "address": "Jl. Balewangi, Cisurupan, Kabupaten Garut, Jawa Barat"
+    },
+    {
+      "id": "3444118",
+      "address": "Jl. Raya Cilaut Eureun"
+    },
+    {
+      "id": "3444119",
+      "address": "Jl. Samarang"
+    },
+    {
+      "id": "3444120",
+      "address": "Jl. Kp. Cijambe"
+    },
+    {
+      "id": "3444121",
+      "address": "Jl. Pembangunan"
+    },
+    {
+      "id": "3444122",
+      "address": "Jl. Raya Leles No.8"
+    },
+    {
+      "id": "3444123",
+      "address": "Jl. Raya Bayongbong"
+    }
+  ]
+}

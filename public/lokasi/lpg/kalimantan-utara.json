@@ -1,0 +1,843 @@
+{
+  "family": "lpg",
+  "province": "Kalimantan Utara",
+  "province_slug": "kalimantan-utara",
+  "count": 119,
+  "agent_count": 0,
+  "outlet_count": 119,
+  "locations": [
+    {
+      "id": "27a5d3e5-acbc-45d9-93d7-39a39dc9d32a",
+      "name": "OUTLET LPG NPSO - AGROWISATA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Agrowisata Karungan RT 01 Mamburungan Timur"
+    },
+    {
+      "id": "885e6a4a-eb4a-4f9f-bde6-4e8b9988fc2c",
+      "name": "OUTLET LPG NPSO - ALWI R",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Binalatung RT 10 Kelurahan Pantai Amal Kecamatan Tarakan Timur"
+    },
+    {
+      "id": "5975bf35-3a1a-4dbc-849d-e7a7bd62c599",
+      "name": "OUTLET LPG NPSO - AMERTA ENERGI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Aji Iskandar RT 09 Kelurahan Juata Kerikil Kecamatan Tarakan Utara"
+    },
+    {
+      "id": "39bcfb71-2f37-4df7-b045-1180a523181e",
+      "name": "OUTLET LPG NPSO - ANDRE MALINAU",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Batu Lidung RT 004 Malinau Kota"
+    },
+    {
+      "id": "1528ae41-afc7-4aff-b9a3-2e01f067686b",
+      "name": "OUTLET LPG NPSO - APMS 660711",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan  Patimura"
+    },
+    {
+      "id": "70f5e821-19b5-46b1-995d-80643a1d9006",
+      "name": "OUTLET LPG NPSO - APMS 660724",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Tanjung RT 05 Nunukan Barat"
+    },
+    {
+      "id": "de9c6694-57ca-48a6-a5b8-fe113f00c694",
+      "name": "OUTLET LPG NPSO - ARETHA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Lingkar Paras Perbatasan Nunukan RT08 RW01"
+    },
+    {
+      "id": "03dfb6c0-7eb9-489f-9082-05eda8d4ac8b",
+      "name": "OUTLET LPG NPSO - ARU INDAH BAROKAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Mulawarman"
+    },
+    {
+      "id": "12982f40-c414-4fb9-8c8f-5973b2ae2882",
+      "name": "OUTLET LPG NPSO - ASAKA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Sanusi RT 03"
+    },
+    {
+      "id": "5f3808f2-bb58-4de7-bb70-e30a4c543c86",
+      "name": "OUTLET LPG NPSO - BANYU BIRU",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Seranai II RT 20 Blok B No 105 Kelurahan Juata Permai Kecamatan Tarakan Utara"
+    },
+    {
+      "id": "61ac4c95-2769-4edf-ade8-9586186b4222",
+      "name": "OUTLET LPG NPSO - BERKAH ABADI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Swaran Jaya RT 12 Karang Harapan"
+    },
+    {
+      "id": "1a9814a8-3ca0-4f1d-8d15-99f0911d7f25",
+      "name": "OUTLET LPG NPSO - BERKAH BERSAMA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Keramat RT 06"
+    },
+    {
+      "id": "86f93a72-644d-4929-8470-7e74e3bcdd4e",
+      "name": "OUTLET LPG NPSO - BUDI MAS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 7 No 26"
+    },
+    {
+      "id": "ecc0d290-6c8a-41cf-9abd-f1bb30e7fdbe",
+      "name": "OUTLET LPG NPSO - CAHAYA BAROKAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Keramat RT05"
+    },
+    {
+      "id": "ecc0d290-6c8a-41cf-9abd-f1bb30e7fdbe",
+      "name": "OUTLET LPG NPSO - CAHAYA BAROKAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Keramat RT05"
+    },
+    {
+      "id": "11aa346d-debe-4e2c-973c-35f88ba4fede",
+      "name": "OUTLET LPG NPSO - CAHAYA NUR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Aki Balak RT 3 Kelurahan Karang Harapan Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "7f308dc4-5cf5-46f5-bc51-93f627042ebb",
+      "name": "OUTLET LPG NPSO - CAHAYA SETIA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Mulawarman RT 01 No 02 Kelurahan Karang Anyar Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "549abe51-f58f-4cb6-ba2e-2864608360a7",
+      "name": "OUTLET LPG NPSO - DIRGA JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Jembatan Bongkok RT 25  Kelurahan Karang Anyar Pantai Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "433be270-08e0-4da9-8df8-1e3423ae317c",
+      "name": "OUTLET LPG NPSO - DJOHAN",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Cendrawasi RT 06 Karang Anyar Pantai"
+    },
+    {
+      "id": "3b9e960a-f491-4188-870d-669123b24131",
+      "name": "OUTLET LPG NPSO - DUTA RAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Kenanga RT 35 No 12 Kelurahan Karang Anyar Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "60a6c3db-c3be-4b23-9d67-37eb9aec0de9",
+      "name": "OUTLET LPG NPSO - DYA PERMATA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Aji Iskandar RT 19 Kelurahan Juwata Permai"
+    },
+    {
+      "id": "e01b4f4f-0a93-4720-ab5c-6d1980ecd843",
+      "name": "OUTLET LPG NPSO - EDY KISWANTO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Antasri RT 20 Pamusian"
+    },
+    {
+      "id": "8462464e-9fa5-4e88-94f1-2a10b881b1f4",
+      "name": "OUTLET LPG NPSO - GARUDA PERKASA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Hasanuddin"
+    },
+    {
+      "id": "8c0f1222-b8b2-4a5c-9a7e-906f4875a781",
+      "name": "OUTLET LPG NPSO - GUNUNG LINGKAS JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Kusuma Bangsa Gunung Lingkas RT 15"
+    },
+    {
+      "id": "3a7a8ddf-f57b-4879-bdb5-8fb08fed7787",
+      "name": "OUTLET LPG NPSO - H DALE",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Selumit Pantai Belakan  Bri RT 18 No 93 Kelurahan Selumit Pantai Kecamatan Tarakan Tengah"
+    },
+    {
+      "id": "c0c68b40-a434-41b2-a570-e4772de0022d",
+      "name": "OUTLET LPG NPSO - H SAWEDI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Dermaga Pancang"
+    },
+    {
+      "id": "0edcd2fd-e9c1-45cb-a26a-1a6645ad8383",
+      "name": "OUTLET LPG NPSO - HAMDALLAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Tien SuhaRTo"
+    },
+    {
+      "id": "55ada063-d4fd-4109-ae7e-df96c36ce176",
+      "name": "OUTLET LPG NPSO - HARIANTI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan H Kambolong"
+    },
+    {
+      "id": "6bc0df67-0897-43d2-bf64-151abd37e0ba",
+      "name": "OUTLET LPG NPSO - HASANUDDIN",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Jendral Suparman"
+    },
+    {
+      "id": "3d20b5e9-2268-4466-acb1-cdca99b572d7",
+      "name": "OUTLET LPG NPSO - HJ MULIATI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Dermaga"
+    },
+    {
+      "id": "2f621787-debc-4482-bf38-435b7d85dca9",
+      "name": "OUTLET LPG NPSO - IDRIS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Aji Iskandar RT 06 Juata Kerikil"
+    },
+    {
+      "id": "116543f8-8ede-41e9-b04e-b419a84bc37b",
+      "name": "OUTLET LPG NPSO - IKA MANDIRI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Aji Iskandar RT 12 Juata Laut"
+    },
+    {
+      "id": "ea725291-355d-4af0-b3a7-09b62b800c67",
+      "name": "OUTLET LPG NPSO - ILYAS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajahmada Kompleks Guser Blok F1 Karang Rejo"
+    },
+    {
+      "id": "ea725291-355d-4af0-b3a7-09b62b800c67",
+      "name": "OUTLET LPG NPSO - ILYAS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajahmada Kompleks Guser Blok F1 Karang Rejo"
+    },
+    {
+      "id": "abaa2c2a-cb25-4c3a-9354-85301786377a",
+      "name": "OUTLET LPG NPSO - IMAM",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 29 Selumit Pantai"
+    },
+    {
+      "id": "09b607c0-26c2-4288-a5a4-8263478a0eae",
+      "name": "OUTLET LPG NPSO - INTAN",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Belayan RT 004 Kecamatan Malinau Utara"
+    },
+    {
+      "id": "669386f1-fe3a-41de-92d8-086c2e48d161",
+      "name": "OUTLET LPG NPSO - IRWANTO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Lingkas Ujung RT 17 RW 004 Kelurahan Lingkas Ujung Kecamatan Timur"
+    },
+    {
+      "id": "4b579187-4a0e-4da1-9c8e-21e0e23bc4fd",
+      "name": "OUTLET LPG NPSO - KEDAI 88",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Pulau Flores RT 8 No 4 Kelurahan Kampung I Kecamatan Tarakan Tengah"
+    },
+    {
+      "id": "2bcc6f4a-0da5-40d4-ba17-f2f273315d5b",
+      "name": "OUTLET LPG NPSO - KIOS ABADI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Kh Agus Salim RT 05 Kelurahan Selumit Kota Tarakan"
+    },
+    {
+      "id": "22de1edb-60f1-4b88-bb39-4965af9b5f8b",
+      "name": "OUTLET LPG NPSO - KIOS ABANG",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Merpati Selimau 1"
+    },
+    {
+      "id": "485adfce-85cb-4f8a-8e0f-9a17908eddec",
+      "name": "OUTLET LPG NPSO - KIOS AISYAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Perumahan Pns Blok A/93 RT 21 Juata Utara"
+    },
+    {
+      "id": "15f45435-e836-47cf-a450-f88dc415bac0",
+      "name": "OUTLET LPG NPSO - KIOS AMIR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Jendral Sudirman RT 04 Pamusian"
+    },
+    {
+      "id": "982b734c-e1ad-42cc-a8f2-573ffbc1a774",
+      "name": "OUTLET LPG NPSO - KIOS ANWAR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Binalatung RT 6 Pantai Amal"
+    },
+    {
+      "id": "8d573c0f-199d-46c0-ad12-a07a86c2f734",
+      "name": "OUTLET LPG NPSO - KIOS BACHTIAR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Karang Rejo RT 05"
+    },
+    {
+      "id": "1f71e3ed-0d25-4819-8ae7-8709ac3fdf8f",
+      "name": "OUTLET LPG NPSO - KIOS BAITURRAHIM",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Tanjung Pasir No 21 RT 17 Kelurahan Mamburungan Kecamatan Tarakan Timur"
+    },
+    {
+      "id": "37aef59a-e359-4cf1-a08f-b5a5df9406a4",
+      "name": "OUTLET LPG NPSO - KIOS BMG",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Binalatung RT 05 Kelurahan Pantai Amal Kecamatan Tarakan Timur"
+    },
+    {
+      "id": "1622b391-06f7-41d7-ad66-5a4571960e8a",
+      "name": "OUTLET LPG NPSO - KIOS BUENA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Juata Harapan RT 10 Karang Harapan"
+    },
+    {
+      "id": "5d856dac-ff2a-4537-aa3b-06feb7c0587a",
+      "name": "OUTLET LPG NPSO - KIOS CAHYONO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Agatis RT 05 Karang Harapan"
+    },
+    {
+      "id": "559c97f5-d999-4bd7-aaa9-b2b842fbd536",
+      "name": "OUTLET LPG NPSO - KIOS EKA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Sei Ngingitan RT 15 Kelurahan Mamburungan Kecamatan Tarakan Timur"
+    },
+    {
+      "id": "e5778e21-f534-4c46-9a58-4b81309c2ca4",
+      "name": "OUTLET LPG NPSO - KIOS FERY",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Ujang Dewa"
+    },
+    {
+      "id": "b8064862-64aa-4b58-a806-4255757da0e3",
+      "name": "OUTLET LPG NPSO - KIOS HAFIZ RUSNADI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Mulawarman Gang Rahmat RT 44 Karang Anyar"
+    },
+    {
+      "id": "b7a00f87-daf2-4ef1-86eb-f873421407ba",
+      "name": "OUTLET LPG NPSO - KIOS ISRAIL",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 02"
+    },
+    {
+      "id": "01178a3f-d9e3-4ca4-91cb-3eee31fdbd93",
+      "name": "OUTLET LPG NPSO - KIOS JEN",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Mulawarman Gang Nipah Indah RT 27 Karang Anyar Pantai"
+    },
+    {
+      "id": "d383a701-988d-4e57-8509-307628205a24",
+      "name": "OUTLET LPG NPSO - KIOS MEMEY",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Mulawarman Gang Rukun RT 29 No 06 Karang Anyar Pantai"
+    },
+    {
+      "id": "66eeff47-4526-4e26-b8be-94ea54d0419e",
+      "name": "OUTLET LPG NPSO - KIOS MIFTAHUL",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Karungan RT 07 Mamburungan Timur"
+    },
+    {
+      "id": "974a5323-a856-4650-9804-a2861772a7f9",
+      "name": "OUTLET LPG NPSO - KIOS MUGI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Aji Iskandar RT 12 Juata Laut"
+    },
+    {
+      "id": "53e4e661-4ad9-4f46-a333-a86e4d06f980",
+      "name": "OUTLET LPG NPSO - KIOS MULYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Tanjung Batu RT 23 Mamburungan"
+    },
+    {
+      "id": "294fd557-9c2e-4479-8514-3d9e9e456d84",
+      "name": "OUTLET LPG NPSO - KIOS PAPI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gegerkalong"
+    },
+    {
+      "id": "f255b12d-20da-4394-b9b7-22b8327bfd14",
+      "name": "OUTLET LPG NPSO - KIOS RIYANTO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Gunung Lingkas"
+    },
+    {
+      "id": "5a4d812a-6711-470c-9ce8-30c3e8a8caaf",
+      "name": "OUTLET LPG NPSO - KIOS RYAN",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Ujang Dewa"
+    },
+    {
+      "id": "9064dadb-50e4-4882-9da5-6d77dba66336",
+      "name": "OUTLET LPG NPSO - KIOS SAM",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Btn Intraca Sektor C RT 004 Kelurahan Juata Permai"
+    },
+    {
+      "id": "df1825bb-b34d-4fad-968e-852daa60330f",
+      "name": "OUTLET LPG NPSO - KIOS SHINTA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Aki Babu RT 20"
+    },
+    {
+      "id": "62ecff33-a0ed-4e42-81e2-53a1f1ef4dbf",
+      "name": "OUTLET LPG NPSO - KIOS SRI ASTUTI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Binalatung RT 12 Pantai Amal"
+    },
+    {
+      "id": "24752ead-2553-4118-9d10-ced847a7a2c6",
+      "name": "OUTLET LPG NPSO - KIOS SUCIPTO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Sukar Lampani RT 029 Kelurahan Pamusian"
+    },
+    {
+      "id": "caf94739-5241-442f-846e-5069491efdd9",
+      "name": "OUTLET LPG NPSO - KIOS SUHUD",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajah Mada RT 04 Karang Rejo"
+    },
+    {
+      "id": "9c9b20e8-eaf9-4377-9663-a08bbbe629d3",
+      "name": "OUTLET LPG NPSO - KIOS SUPRAYITNO",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajah Mada RT 22 RW 00 Kelurahan Karang Anyar Pantai Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "7a7674bc-5ee8-499e-8a4d-d2e8b3dc13d1",
+      "name": "OUTLET LPG NPSO - KIOS TAMINS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Sembakung RT 7 No 19 Kelurahan Mamburungan Kecamatan Tarakan Timur"
+    },
+    {
+      "id": "62550aac-6bd8-45fa-a915-27bbce1e50af",
+      "name": "OUTLET LPG NPSO - KIOS TEMBONG",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Cendrawasi RT 10 Kel Karang Anyar Pantai Kota Tarakan Kalimantan Utara"
+    },
+    {
+      "id": "e962ba10-7adc-4323-915b-302d3faaa0c0",
+      "name": "OUTLET LPG NPSO - KIOS YETI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Karya Bersama RT 18 No 5 Kelurahan Juata Laut Kecamatan Tarakan Utara"
+    },
+    {
+      "id": "e962ba10-7adc-4323-915b-302d3faaa0c0",
+      "name": "OUTLET LPG NPSO - KIOS YETI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Karya Bersama RT 18 No 5 Kelurahan Juata Laut Kecamatan Tarakan Utara"
+    },
+    {
+      "id": "9bf2f95d-f5bf-4e17-aaaf-47042fd1be6b",
+      "name": "OUTLET LPG NPSO - KOPERASI KARTIKA RAJA ALAM",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Aki Balak RT 04 Kelurahan Juata Kerikil Kecamatan Tarakan Utara"
+    },
+    {
+      "id": "1c847cf1-9bb1-4ed4-9a32-17b4a7873e7e",
+      "name": "OUTLET LPG NPSO - LOGAM JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT Selumit Pantai"
+    },
+    {
+      "id": "5a5107e6-be7c-44aa-9136-33565a043edd",
+      "name": "OUTLET LPG NPSO - MAHANI SETIAWATI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Ahmad Yani"
+    },
+    {
+      "id": "3c4aa948-b124-4652-83fb-fdae1768ad9c",
+      "name": "OUTLET LPG NPSO - MALIKA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajah Mada RT 31 Kelurahan Anyar Pantai Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "0f0aad34-b9d0-46d6-98b1-901e1beaf205",
+      "name": "OUTLET LPG NPSO - MANDIRI ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Hasanudin RT 09"
+    },
+    {
+      "id": "9fc18e56-bad1-477b-b8e8-b59ab34e43d7",
+      "name": "OUTLET LPG NPSO - MASPUL BERJAYA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Maspul"
+    },
+    {
+      "id": "de7314e8-1930-4fb6-9fb4-a343dc4eb73f",
+      "name": "OUTLET LPG NPSO - MUH KHAIDIR",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Ahmad Yani"
+    },
+    {
+      "id": "d42aa9b3-da31-4b5b-acf6-e8e527277fb0",
+      "name": "OUTLET LPG NPSO - MUSLIMIN",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Cendawan RT 10 Kelurahan Selumit Pantai"
+    },
+    {
+      "id": "aa3fe0b9-1ee1-431b-a8d2-1ed6d0f45744",
+      "name": "OUTLET LPG NPSO - MUSTAMIN",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Kusuma Bangsa RT 31 Kelurahan Pamusian"
+    },
+    {
+      "id": "413434ad-fb87-40dd-848d-78c22c94f155",
+      "name": "OUTLET LPG NPSO - NADIA NADILA",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Cendana Nomor 65 RT 071 RW 026"
+    },
+    {
+      "id": "d6ac0075-23b6-408a-b8a7-eb041b67e864",
+      "name": "OUTLET LPG NPSO - NANI YULIANI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Cahaya Baru RT 04 Kelurahan Karang Anyar Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "35181c74-1ce5-4ab7-9dfe-969213c097ac",
+      "name": "OUTLET LPG NPSO - NOVELIN",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Camar RT 4 No 168 Juata Permai"
+    },
+    {
+      "id": "1d8baf0d-1cfc-4ac2-95c2-dcad4c1f5750",
+      "name": "OUTLET LPG NPSO - NUR EKA VACHMI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Perum Griya Sejahtera Permai Blok I 12 RT 004"
+    },
+    {
+      "id": "4895fc93-6e0b-4cca-8ecc-dbd514070aa6",
+      "name": "OUTLET LPG NPSO - PANGKALAN NELAYAN KIOS CEMPAKA BUANA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Jembatan Bongkok RT 22 Karang Anyar Pantai"
+    },
+    {
+      "id": "30e37d7a-b66e-4902-be8a-75601c36ba3e",
+      "name": "OUTLET LPG NPSO - PANGKALAN RAHMAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Ujang Dewa RT002 Sedadap"
+    },
+    {
+      "id": "098aed31-2667-4d60-9135-9a175a6603db",
+      "name": "OUTLET LPG NPSO - PESISIR INDAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajah Mada RT 22 Kelurahan Karang Anyar Pantai Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "91387a2f-1007-4db4-8f09-cd03f215793b",
+      "name": "OUTLET LPG NPSO - PUTRA BANDUNG JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Matahari RT 63 Karang Anyar"
+    },
+    {
+      "id": "3894eded-1e4b-4375-b701-8185d2b2045b",
+      "name": "OUTLET LPG NPSO - RAHMAH",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Pattimura RT02 RW01"
+    },
+    {
+      "id": "0a7b64f3-143f-46ed-9d15-ace0120772b0",
+      "name": "OUTLET LPG NPSO - RASDIANA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Sultan Hasanuddin"
+    },
+    {
+      "id": "766a5c68-ae11-4201-b454-e6708516f1b6",
+      "name": "OUTLET LPG NPSO - REJEKI JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Bhakti RT 40 RW 000 Kelurahan  Karang Anyar Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "2521c405-9827-49cb-b928-a1644177cf9d",
+      "name": "OUTLET LPG NPSO - RIA JAYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Niaga 2 RT 13 No 77 Kelurahan Karang Balik"
+    },
+    {
+      "id": "a07c43de-f5d8-4c40-9973-e3db8f535924",
+      "name": "OUTLET LPG NPSO - SABRI",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Pangkalan"
+    },
+    {
+      "id": "c9545ac8-b2f6-423a-9883-3cc6bcf3c402",
+      "name": "OUTLET LPG NPSO - SAHRUL",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Latimojong RT 13 Kampung Enam"
+    },
+    {
+      "id": "2ba276ef-a485-4a15-81c4-3b777ce2fd9f",
+      "name": "OUTLET LPG NPSO - SAREH",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Padat Karya"
+    },
+    {
+      "id": "13365579-4890-4c43-9622-c2a616536bef",
+      "name": "OUTLET LPG NPSO - SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan P Antasari"
+    },
+    {
+      "id": "b1c9299e-27ea-4bb7-9d13-94baa19e0642",
+      "name": "OUTLET LPG NPSO - SEMOGA MAKMUR",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 04 Selumit Pantai"
+    },
+    {
+      "id": "ac498809-1fbb-4aca-83a3-51c3787616af",
+      "name": "OUTLET LPG NPSO - SERLITA",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Raja Pandita Teluk Sanggan RT 2"
+    },
+    {
+      "id": "589e22a7-a040-485f-8eb5-95c1f4f45528",
+      "name": "OUTLET LPG NPSO - SINAR MAS",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gegerkalong"
+    },
+    {
+      "id": "7620427b-a87e-4f24-89ae-8f5e4d66b6ec",
+      "name": "OUTLET LPG NPSO - SINAR MULYA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Dermaga"
+    },
+    {
+      "id": "39d8fe8d-08a9-4422-984d-a18031a5384b",
+      "name": "OUTLET LPG NPSO - SITI NURLISA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Diponegoro"
+    },
+    {
+      "id": "839431ba-7d57-4b5a-8244-c9d61bd6e8f4",
+      "name": "OUTLET LPG NPSO - SMS MJ",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Padat Karya RT 01 Pantai Amal"
+    },
+    {
+      "id": "a0b2526c-c4b4-4ab5-9d99-25622d255d9e",
+      "name": "OUTLET LPG NPSO - SRI PARYANTI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Pulau Banda No 54 RT 11 RW 2 Kelurahan Kampung I Skip Kecamatan Tarakan Tengah"
+    },
+    {
+      "id": "115149f5-d07a-4ce0-aa00-f2c74f46dc08",
+      "name": "OUTLET LPG NPSO - SUHARIATY",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan P Nias RT 4 Kampung Satu"
+    },
+    {
+      "id": "9b1e6d7f-3a05-4987-b0b8-95c5420baecf",
+      "name": "OUTLET LPG NPSO - SUMBER ES 2",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Jalan Kuala Lapang"
+    },
+    {
+      "id": "b1bed456-222f-4779-b56f-69f36544ccd3",
+      "name": "OUTLET LPG NPSO - SUNGAI BOLONG",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalann Hasanuddin RT 08"
+    },
+    {
+      "id": "6bf888f5-15ee-47ec-91b1-ba899e1cc873",
+      "name": "OUTLET LPG NPSO - SUNU",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Dg Mappuji"
+    },
+    {
+      "id": "a89e2c8e-ab7f-487f-9abc-3a03ccb89549",
+      "name": "OUTLET LPG NPSO - SURIYANSYAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan  Gunung Amal RT 15 No 19"
+    },
+    {
+      "id": "5bb32d35-763d-4e7c-9ef6-44c067458d34",
+      "name": "OUTLET LPG NPSO - SURYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Gajahmada RT 017 Juata Laut"
+    },
+    {
+      "id": "9864e3e8-d873-4076-93ec-e5f17a590720",
+      "name": "OUTLET LPG NPSO - SURYAMAN",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Pedelo"
+    },
+    {
+      "id": "c6c531c7-8b15-40c8-a33c-4982ca4d0741",
+      "name": "OUTLET LPG NPSO - TOKO BAHAGIA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Radio"
+    },
+    {
+      "id": "5c7d813f-4b67-4a26-b0ae-7c49b4e4ff66",
+      "name": "OUTLET LPG NPSO - TOKO DEWI",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Pasar Beringin 2 RT 6 Selumit Pantai"
+    },
+    {
+      "id": "4a897bf7-1670-4c34-9c9c-f8c441e6a4be",
+      "name": "OUTLET LPG NPSO - TOKO JIWA SENANG",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Mulawarman Gang Salak RT 54 No 64 Kelurahan Karang Anyar Kecamatan Tarakan Barat"
+    },
+    {
+      "id": "a33348d7-5719-4a80-875f-1c1c2504bf66",
+      "name": "OUTLET LPG NPSO - TOKO NUR HIKMA",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Hasanudin Nunukan Utara"
+    },
+    {
+      "id": "796b8c5d-3232-43e3-82cc-85f7b8d33691",
+      "name": "OUTLET LPG NPSO - TOKO SONY",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 15 Lingkas Ujung"
+    },
+    {
+      "id": "a91bcfb8-6193-43a6-a81f-6d8dcc3a4c7e",
+      "name": "OUTLET LPG NPSO - TORAJA",
+      "type": "Outlet",
+      "city": "Kab. Malinau",
+      "address": "Desa Putat  RT 004 Kecamatan Malinau Utara"
+    },
+    {
+      "id": "16e355b0-bf13-4311-af3c-7ed1fea5fcda",
+      "name": "OUTLET LPG NPSO - USAHA BAROKAH",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Yos Sudarso RT 26 Selumit Pantai"
+    },
+    {
+      "id": "020116c0-eded-4db7-9649-0f766bbafda5",
+      "name": "OUTLET LPG NPSO - USMAN",
+      "type": "Outlet",
+      "city": "Kab. Nunukan",
+      "address": "Jalan Pangkalan"
+    },
+    {
+      "id": "32ac467a-55b6-4304-9db2-b9cda1c84237",
+      "name": "OUTLET LPG NPSO - ZIYA",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Belimbing RT 07 Kelurahan Kampung Empat"
+    },
+    {
+      "id": "1d753933-483b-4c0f-8751-b8cae7eeb107",
+      "name": "OUTLET LPG NPSO -TOKO NURUL",
+      "type": "Outlet",
+      "city": "Kota Tarakan",
+      "address": "Jalan Pulau Flores RT8 No 37 Kelurahan Kampung Satu Kec Tarakan Tengah Kota Tarakan"
+    }
+  ]
+}

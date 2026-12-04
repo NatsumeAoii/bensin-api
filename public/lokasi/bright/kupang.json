@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "KUPANG",
+  "city_slug": "kupang",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 135,
+      "kind": "store",
+      "name": "BRIGHT KUPANG EL TARI",
+      "city": "KUPANG",
+      "address": "JL. EL TARI NO. 88, KUPANG"
+    },
+    {
+      "id": 136,
+      "kind": "store",
+      "name": "BRIGHT KUPANG SOEHARTO",
+      "city": "KUPANG",
+      "address": "JL. JEND. SOEHARTO NO. 45, KUPANG"
+    }
+  ]
+}

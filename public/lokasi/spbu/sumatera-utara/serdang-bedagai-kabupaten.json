@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Serdang Bedagai (Kabupaten)",
+  "city_slug": "serdang-bedagai-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14206190",
+      "address": "Jl. Medan Tebing Tinggi Km 69"
+    },
+    {
+      "id": "14206198",
+      "address": "Jl. Besar Kisaran Dusun 4 Desa Paya Pasir"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Ogan Komering Ilir (Kabupaten)",
+  "city_slug": "ogan-komering-ilir-kabupaten",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "24306124",
+      "address": "Jl. Lintas Timur Km 100 Mulyaguna Oki"
+    },
+    {
+      "id": "24306127",
+      "address": "Jl. Desa Pampangan"
+    },
+    {
+      "id": "24306148",
+      "address": "Jl. Desa Lubuk Makmur Kec.Lempuing Jaya Kabupaten Oki"
+    },
+    {
+      "id": "24306169",
+      "address": "Jl. Lintas Timur Palembang-Lampung"
+    },
+    {
+      "id": "2430625",
+      "address": "Jl. Lintas Timur Desa Ulak Ketapang"
+    },
+    {
+      "id": "2430630",
+      "address": "Jl. Muchtar Saleh Kayuagung"
+    },
+    {
+      "id": "2430631",
+      "address": "Jl. Lintas Timur Km 138"
+    },
+    {
+      "id": "2430632",
+      "address": "Jl. Pematang Panggang"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Way Kanan (Kabupaten)",
+  "city_slug": "way-kanan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2434521",
+      "address": "Jl. Lintas Sumatra Km 190 Bumi Ratu"
+    }
+  ]
+}

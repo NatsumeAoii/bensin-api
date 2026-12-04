@@ -1,0 +1,106 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Tasikmalaya (Kota)",
+  "city_slug": "tasikmalaya-kota",
+  "count": 24,
+  "outlets": [
+    {
+      "id": "3146102",
+      "address": "Jl. Re Martadinata No.202"
+    },
+    {
+      "id": "3446101",
+      "address": "Jl. Letjend Ibrahim Ajie Sukamajukaler"
+    },
+    {
+      "id": "3446102",
+      "address": "Jl. Gunung Putri"
+    },
+    {
+      "id": "3446103",
+      "address": "Jl. RM. Martadinata"
+    },
+    {
+      "id": "3446104",
+      "address": "Jl. Sl Tobing Padayungan Tasikmalaya"
+    },
+    {
+      "id": "3446106",
+      "address": "Jl. Ir. H. Juanda (Rancabango) Kota Tasikmalaya"
+    },
+    {
+      "id": "3446107",
+      "address": "Jl. Moch Hatta Karangresik"
+    },
+    {
+      "id": "3446109",
+      "address": "Jl. Perintis Kemerdekaan Kawalu"
+    },
+    {
+      "id": "3446110",
+      "address": "Jl. Sutisna Senjaya,No 195"
+    },
+    {
+      "id": "3446113",
+      "address": "Jl. Bojong Limus"
+    },
+    {
+      "id": "3446114",
+      "address": "Jl. Ir H Juanda Tasikmalaya"
+    },
+    {
+      "id": "3446115",
+      "address": "Jl. Gubernur Sewaka"
+    },
+    {
+      "id": "3446117",
+      "address": "Jl. Kh Khoer Afandi"
+    },
+    {
+      "id": "3446118",
+      "address": "Jl. Letkol Re Djaelani"
+    },
+    {
+      "id": "3446119",
+      "address": "Jl. Letnan Harun"
+    },
+    {
+      "id": "3446123",
+      "address": "Jl. Raya Letnan Mashudi"
+    },
+    {
+      "id": "3446124",
+      "address": "Jl. Perintis Kemerdekaan"
+    },
+    {
+      "id": "3446127",
+      "address": "Jl. Dr Moch Hatta No 273 B"
+    },
+    {
+      "id": "3446128",
+      "address": "Jl. Kh Ez Mutaqien"
+    },
+    {
+      "id": "3446129",
+      "address": "Jl. Brigjend Warsita Kusuma"
+    },
+    {
+      "id": "3446130",
+      "address": "Jl. Ahmad Yani No 100"
+    },
+    {
+      "id": "3446131",
+      "address": "Jl. Siliwangi No 29"
+    },
+    {
+      "id": "3446132",
+      "address": "Jl. Ah Nasution Km 1"
+    },
+    {
+      "id": "3446403",
+      "address": "Jl. Cikunir Hilir Jl. Raya Singaparna Km. 9"
+    }
+  ]
+}

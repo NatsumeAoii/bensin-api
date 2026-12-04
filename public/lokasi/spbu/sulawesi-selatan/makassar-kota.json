@@ -1,0 +1,138 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Makassar (Kota)",
+  "city_slug": "makassar-kota",
+  "count": 32,
+  "outlets": [
+    {
+      "id": "7190202",
+      "address": "Jl. Gatot Subroto Makassar"
+    },
+    {
+      "id": "7190277",
+      "address": "Jl. Perintis Kemerdekaan Km. 16"
+    },
+    {
+      "id": "7390202",
+      "address": "Jl. Andi Pangeran Pettarani"
+    },
+    {
+      "id": "7490102",
+      "address": "Jl. Ujung"
+    },
+    {
+      "id": "7490104",
+      "address": "Jl. Tentara Pelajar No 79"
+    },
+    {
+      "id": "7490108",
+      "address": "Jl. Veteran Selatan"
+    },
+    {
+      "id": "7490109",
+      "address": "Jl. Andalas No. 147A"
+    },
+    {
+      "id": "7490110",
+      "address": "Jl. Sultan Hasanuddin No 1"
+    },
+    {
+      "id": "7490113",
+      "address": "Jl. Mesjid Raya No.148C"
+    },
+    {
+      "id": "7490115",
+      "address": "Jl. Ratulangi No 122"
+    },
+    {
+      "id": "7490122",
+      "address": "Jl. Sungai Saddang"
+    },
+    {
+      "id": "7490202",
+      "address": "Jl. Hertasning"
+    },
+    {
+      "id": "7490208",
+      "address": "Jl. Perintis Kemerdekaan Km. 19"
+    },
+    {
+      "id": "7490209",
+      "address": "Jl. Sultan Alauddin No 55 Makassar"
+    },
+    {
+      "id": "7490213",
+      "address": "Jl. Gunung Ciremai No 101"
+    },
+    {
+      "id": "7490214",
+      "address": "Jl. Urip Sumiharjo Km 9"
+    },
+    {
+      "id": "7490217",
+      "address": "Jl. Ir. Sutami 25"
+    },
+    {
+      "id": "7490221",
+      "address": "Jl. Dg Tata No 70 Makasar"
+    },
+    {
+      "id": "7490222",
+      "address": "Jl. Perintis Kemerdekaan Km 10 No 55"
+    },
+    {
+      "id": "7490225",
+      "address": "Jl. Pengayoman No.10"
+    },
+    {
+      "id": "7490226",
+      "address": "Jl. Toddopuli Raya Timur No.7A"
+    },
+    {
+      "id": "7490228",
+      "address": "Jl. Antang Raya"
+    },
+    {
+      "id": "7490232",
+      "address": "Jl. Urip Sumoharjo Km.06 (Depan Kantor Gubernur Sul-Sel)"
+    },
+    {
+      "id": "7490233",
+      "address": "Jl. Paccerakang Raya No 123"
+    },
+    {
+      "id": "7490234",
+      "address": "Jl. Tamangapa Raya"
+    },
+    {
+      "id": "7490236",
+      "address": "Jl. Gunung Bawakaraeng No. 120"
+    },
+    {
+      "id": "7490238",
+      "address": "Jl. Perintis Kemerdekaan Km 9"
+    },
+    {
+      "id": "7490239",
+      "address": "Jl. Abdullah Dg. Sirua No. 362 / 18"
+    },
+    {
+      "id": "7490250",
+      "address": "Jl. Aroepala No. 10"
+    },
+    {
+      "id": "7490278",
+      "address": "Jl. Ap. Pettarani-Rappocini"
+    },
+    {
+      "id": "7490288",
+      "address": "Jl. Perintis Kemerdekaan Km.11"
+    },
+    {
+      "id": "7490295",
+      "address": "Jl. Sultan Alauddin No. 258"
+    }
+  ]
+}

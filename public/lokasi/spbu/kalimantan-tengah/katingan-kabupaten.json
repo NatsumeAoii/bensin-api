@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Katingan (Kabupaten)",
+  "city_slug": "katingan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6474401",
+      "address": "Jl. Cilik Riwut Km 0,5 Kasongan"
+    }
+  ]
+}

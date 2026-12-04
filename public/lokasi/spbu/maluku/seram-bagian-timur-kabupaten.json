@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Seram Bagian Timur (Kabupaten)",
+  "city_slug": "seram-bagian-timur-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497506",
+      "address": "Jl. Raya Airport Bula"
+    }
+  ]
+}

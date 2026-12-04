@@ -6,6 +6,18 @@ import type {
   NationalResponse,
   ProvinceResponse,
 } from "../types/api";
+import type {
+  BrightCityResponse,
+  BrightIndexResponse,
+  EvIndexResponse,
+  EvProvinceResponse,
+  LocationCatalogResponse,
+  LocationSummaryResponse,
+  LpgIndexResponse,
+  LpgProvinceResponse,
+  SpbuCityResponse,
+  SpbuIndexResponse,
+} from "../types/location";
 import {
   historyIndexResponseSchema,
   historyResponseSchema,
@@ -13,6 +25,18 @@ import {
   nationalResponseSchema,
   provinceResponseSchema,
 } from "../types/schemas";
+import {
+  brightCityResponseSchema,
+  brightIndexSchema,
+  evIndexSchema,
+  evProvinceResponseSchema,
+  locationCatalogSchema,
+  locationSummarySchema,
+  lpgIndexSchema,
+  lpgProvinceResponseSchema,
+  spbuCityResponseSchema,
+  spbuIndexSchema,
+} from "../types/location-schemas";
 import { isValidSlug } from "../utils/slug";
 
 /**
@@ -103,6 +127,15 @@ async function fetchJson<T>(
       );
     }
 
+    // Vite and some static hosts answer a missing JSON file with the SPA
+    // index page and a 200 status. Treat that HTML fallback as a missing
+    // endpoint so callers can render a not-found state instead of a parse
+    // error.
+    const contentType = response.headers.get("content-type") ?? "";
+    if (contentType.includes("text/html")) {
+      throw new ApiError("HTTP 404", "HTTP_ERROR", 404);
+    }
+
     let data: unknown;
     try {
       data = await response.json();
@@ -143,12 +176,11 @@ async function fetchJson<T>(
 function fetchBySlug<T>(
   slug: string,
   buildPath: (slug: string) => string,
-  schema: ZodType<T>
+  schema: ZodType<T>,
+  invalidMessage = "Slug provinsi tidak valid"
 ): Promise<T> {
   if (!isValidSlug(slug)) {
-    return Promise.reject(
-      new ApiError("Slug provinsi tidak valid", "INVALID_INPUT")
-    );
+    return Promise.reject(new ApiError(invalidMessage, "INVALID_INPUT"));
   }
   return fetchJson<T>(buildPath(slug), schema);
 }
@@ -188,4 +220,67 @@ export const apiClient = {
     }
     return results;
   },
+
+  getLocationCatalog: () =>
+    fetchJson<LocationCatalogResponse>(
+      "/lokasi/catalog.json",
+      locationCatalogSchema
+    ),
+
+  getLocationSummary: () =>
+    fetchJson<LocationSummaryResponse>(
+      "/lokasi/ringkasan.json",
+      locationSummarySchema
+    ),
+
+  getSpbuIndex: () =>
+    fetchJson<SpbuIndexResponse>("/lokasi/spbu-index.json", spbuIndexSchema),
+
+  getLpgIndex: () =>
+    fetchJson<LpgIndexResponse>("/lokasi/lpg-index.json", lpgIndexSchema),
+
+  getEvIndex: () =>
+    fetchJson<EvIndexResponse>("/lokasi/ev-index.json", evIndexSchema),
+
+  getBrightIndex: () =>
+    fetchJson<BrightIndexResponse>(
+      "/lokasi/bright-index.json",
+      brightIndexSchema
+    ),
+
+  getSpbuCity: (province: string, city: string) => {
+    if (!isValidSlug(province) || !isValidSlug(city)) {
+      return Promise.reject(
+        new ApiError("Slug lokasi tidak valid", "INVALID_INPUT")
+      );
+    }
+    return fetchJson<SpbuCityResponse>(
+      `/lokasi/spbu/${province}/${city}.json`,
+      spbuCityResponseSchema
+    );
+  },
+
+  getLpgProvince: (slug: string) =>
+    fetchBySlug<LpgProvinceResponse>(
+      slug,
+      (s) => `/lokasi/lpg/${s}.json`,
+      lpgProvinceResponseSchema,
+      "Slug lokasi tidak valid"
+    ),
+
+  getEvProvince: (slug: string) =>
+    fetchBySlug<EvProvinceResponse>(
+      slug,
+      (s) => `/lokasi/ev/${s}.json`,
+      evProvinceResponseSchema,
+      "Slug lokasi tidak valid"
+    ),
+
+  getBrightCity: (slug: string) =>
+    fetchBySlug<BrightCityResponse>(
+      slug,
+      (s) => `/lokasi/bright/${s}.json`,
+      brightCityResponseSchema,
+      "Slug lokasi tidak valid"
+    ),
 };

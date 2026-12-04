@@ -1,0 +1,402 @@
+{
+  "family": "lpg",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "count": 56,
+  "agent_count": 13,
+  "outlet_count": 43,
+  "locations": [
+    {
+      "id": "06bc717b-7cac-410b-9ab5-ef2468cb31e0",
+      "name": "AGEN LPG KUMALA JAYA GROUP",
+      "type": "Agen",
+      "city": "Kab. Tebo",
+      "address": "Jalan Padang Lamo"
+    },
+    {
+      "id": "83168a2e-f194-4541-a10c-2086b9d36168",
+      "name": "AGEN LPG PT ANUGRAH ENERGI JAMBI",
+      "type": "Agen",
+      "city": "Kab. Merangin",
+      "address": "Jalan Lintas Sumatera RT 02 Desa Mensango"
+    },
+    {
+      "id": "0d039ca3-2ef3-404b-bc64-2c6af2411574",
+      "name": "AGEN LPG PT ARTHA GENISYA",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Slamet Riyadi (Depan Kantor Bpjs Broni)Kel Solok Sipin Kec Danau Sipin Kota Jambi"
+    },
+    {
+      "id": "a23664b6-fb95-4a96-93b5-2108f3e68d27",
+      "name": "AGEN LPG PT BANGUN JAYA PADAENGKA SUKSES",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Pangeran Hidayat RT06 No 06 Kelurahan Suka Karya Kecamatan Kota Baru Kota Jambi"
+    },
+    {
+      "id": "cd602082-07ba-4507-a3d6-4293f77c16fe",
+      "name": "AGEN LPG PT BERKAH DALLEK FAMMASE",
+      "type": "Agen",
+      "city": "Kab. Muaro Jambi",
+      "address": "Jalan Sei Beluru RT 01 Desa Talang Belido"
+    },
+    {
+      "id": "37f74425-747c-429b-886e-d318128a64bb",
+      "name": "AGEN LPG PT CARPOTAMA",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Emprit Raya IV No 6"
+    },
+    {
+      "id": "168ac068-651a-4816-a61e-93490d3a0f64",
+      "name": "AGEN LPG PT FIRMAN JAYA LESTARI",
+      "type": "Agen",
+      "city": "Kab. Batanghari",
+      "address": "Jalan Lintas Jambi  Muara Bulian Kel Jembatan Mas Kec Pemayung Batang Hari"
+    },
+    {
+      "id": "93bcbbfe-b124-43a6-89ff-aeecf3dafc9b",
+      "name": "AGEN LPG PT JAMBI TONGAM",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Prof Moh Yamin"
+    },
+    {
+      "id": "df8ab752-2231-4678-bf7e-b4d03e544492",
+      "name": "AGEN LPG PT MURNI JULITA",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Kampung Bugis No 75a"
+    },
+    {
+      "id": "e154e600-cd90-4bae-ad88-f32297906117",
+      "name": "AGEN LPG PT PERDATA KURNIA",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Orang Kayo Pingai RT 27"
+    },
+    {
+      "id": "00de77a4-1113-4d40-b67d-d1bd511a99b4",
+      "name": "AGEN LPG PT TEMBESU JAYA",
+      "type": "Agen",
+      "city": "Kab. Tebo",
+      "address": "Jalan Pahlawan"
+    },
+    {
+      "id": "e1e7093b-bdde-4a14-8c16-b18566214524",
+      "name": "AGEN LPG US US UTAMA",
+      "type": "Agen",
+      "city": "Kota Jambi",
+      "address": "Jalan Depati Purbo"
+    },
+    {
+      "id": "b3f0d63d-6e57-439b-9127-9af474d50d62",
+      "name": "PT LPG PT SURYA NDOKUM SIROGA",
+      "type": "Agen",
+      "city": "Kab. Bungo",
+      "address": "Jalann Lintas Sumatera Km 4 Arah Padang"
+    },
+    {
+      "id": "2f7e2bcd-ae04-4cd2-8995-6d85d6706dfe",
+      "name": "OUTLET LPG NPSO - ABEL MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Jalan Teuku Umar Kel Sarana Agung Kec Rimbo Bujang"
+    },
+    {
+      "id": "e76457d9-8ee4-45a5-8883-630e9c12a267",
+      "name": "OUTLET LPG NPSO - ABU ROHMAN LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Desa Ladang Peris Kec Bajubang"
+    },
+    {
+      "id": "6c2d9975-a1a1-4793-8905-29b34a4a3e92",
+      "name": "OUTLET LPG NPSO - AYUB",
+      "type": "Outlet",
+      "city": "Kab. Merangin",
+      "address": "Griya Al Akma Jalan Akasia Lr Zakaria Blok C No 4 RT 014 RW 000 Kelurahan Sungai Ulak Kecamatan Nalo Tantan"
+    },
+    {
+      "id": "20b49835-adbd-4bea-829c-a15f54dbf46e",
+      "name": "OUTLET LPG NPSO - BETARA GAS",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "PRT Hyakub Kuala Tungkalmekar Jayakecbetarakabupaten Tanjung Jabung Barat Jambi 36514"
+    },
+    {
+      "id": "9b96b062-d6a1-4239-93eb-d25bd2b204ea",
+      "name": "OUTLET LPG NPSO - BUKIT SETANGIS ELPIJI",
+      "type": "Outlet",
+      "city": "Kab. Kerinci",
+      "address": "Jalann Raya Lempur Tengah"
+    },
+    {
+      "id": "a1a131eb-d4b6-4844-9fab-39d4d2869a5f",
+      "name": "OUTLET LPG NPSO - CHANJAYA",
+      "type": "Outlet",
+      "city": "Kab. Bungo",
+      "address": "Jalan Barang Hari"
+    },
+    {
+      "id": "53197594-9808-4f5f-a49a-f66ab510a411",
+      "name": "OUTLET LPG NPSO - DINA",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Raya Yamin RT 26"
+    },
+    {
+      "id": "504b660e-9523-4684-a67e-d189c0f81805",
+      "name": "OUTLET LPG NPSO - DNR",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Jalan Patimura"
+    },
+    {
+      "id": "eba1fa01-caf7-4a01-97d8-588df16289b4",
+      "name": "OUTLET LPG NPSO - FIRMAN ALONG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalan Kemakmuran RT 02"
+    },
+    {
+      "id": "eba1fa01-caf7-4a01-97d8-588df16289b4",
+      "name": "OUTLET LPG NPSO - FIRMAN ALONG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalan Kemakmuran RT 02"
+    },
+    {
+      "id": "9bf5ede0-2994-4249-9042-43c8bc470a28",
+      "name": "OUTLET LPG NPSO - GINANJAR KARTASASMITA",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Dusun Durian Rajo Muaro Sebo Kab Muaro Jambi"
+    },
+    {
+      "id": "74baf855-735e-4280-9f57-cfcfc04a0ff0",
+      "name": "OUTLET LPG NPSO - HERMANSYAH LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Desa Buu Kasab Maro Sebo Ulu"
+    },
+    {
+      "id": "75e0c343-5f8b-4a59-b285-72146ceab891",
+      "name": "OUTLET LPG NPSO - HJ HANI",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Ar Shaleh"
+    },
+    {
+      "id": "a3544898-09a2-4d44-98e2-2117bdaf950e",
+      "name": "OUTLET LPG NPSO - IBRAHIM JAMBI",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Soekarno Hatta RT 24 Kec Jambi Selatan Kel Pasir Putih"
+    },
+    {
+      "id": "a4ad8e7e-41c5-411b-ba2c-d6af836013fa",
+      "name": "OUTLET LPG NPSO - INFINITE GAS",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Jalan Dr Wahidin"
+    },
+    {
+      "id": "f60167d7-c658-4df9-9b1f-8154ec7e6e75",
+      "name": "OUTLET LPG NPSO - ISMAIL M NOOR",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Peltu Sipatuhar RT 012 Kel Talang Bakung Kec Paal Merah"
+    },
+    {
+      "id": "5cd2299c-349c-4735-b733-356079dc1b7e",
+      "name": "OUTLET LPG NPSO - KADIR LPG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalan Lintas Tungkal Jambi Desa Pembengis Kecamatan Bram Itam"
+    },
+    {
+      "id": "df44f100-2183-419f-99e5-3c98141fa9ff",
+      "name": "OUTLET LPG NPSO - KURNIAWAN",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Danau Raya"
+    },
+    {
+      "id": "7ccbfa85-f567-47e6-9b38-6959ff3f7eb0",
+      "name": "OUTLET LPG NPSO - MASNAWATI",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Sengeti RT 16 Kec Sekernan Kab Muaro Jambi"
+    },
+    {
+      "id": "1167a678-41ab-4ee8-b3de-30bcd71546e2",
+      "name": "OUTLET LPG NPSO - MAT KARSUDI LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Desa Kaos Pemayung"
+    },
+    {
+      "id": "5aa31608-ce99-49fd-a37e-376664e77d39",
+      "name": "OUTLET LPG NPSO - MERAPI JAYA",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Jalan Pahlawan"
+    },
+    {
+      "id": "a3b9232b-6762-486a-90d3-193a25241514",
+      "name": "OUTLET LPG NPSO - MISAT 2336612 LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Bajubang"
+    },
+    {
+      "id": "7b5db50f-eb61-44cf-ad9b-9115a14f9ead",
+      "name": "OUTLET LPG NPSO - MUBAIDILAH HAMDI 2436618 LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Muara Tembesi"
+    },
+    {
+      "id": "5bee2a45-45cc-4455-89e4-d26e3251aa68",
+      "name": "OUTLET LPG NPSO - MUSTAPA",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Jalan Lintas Candi Muaro Jambi Desa Kedemangan Kab Muaro Jambi"
+    },
+    {
+      "id": "57dfa4bc-13df-47ca-85d6-7666649f5748",
+      "name": "OUTLET LPG NPSO - NASARUDIN LPG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalan Manunggal II RT 03 Kelurahan Kampung Nelayan Kec Tungkal Ilir"
+    },
+    {
+      "id": "d41ad2fe-27a5-491a-8ffc-c5b958af2aa7",
+      "name": "OUTLET LPG NPSO - NETTY WARTINI",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Pattimura 2 Kelurahan Kenali Besar Kecamatan Alam Barajo"
+    },
+    {
+      "id": "5e23f5e7-006e-4555-a5db-7ee7456b1936",
+      "name": "OUTLET LPG NPSO - NURHUSNI",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Jalann Jendral Sudirman RT 29/08 Muara Bulian"
+    },
+    {
+      "id": "4b6432b3-f502-4b81-897d-08ac0b4a7c53",
+      "name": "OUTLET LPG NPSO - NURMAYANI",
+      "type": "Outlet",
+      "city": "Kab. Bungo",
+      "address": "Jalan Ternate"
+    },
+    {
+      "id": "e46cd9e9-83de-4cd1-be7e-7b16902879f0",
+      "name": "OUTLET LPG NPSO - OKTAVILIA FRASTIKA",
+      "type": "Outlet",
+      "city": "Kab. Bungo",
+      "address": "Sungai Kerjan"
+    },
+    {
+      "id": "e46cd9e9-83de-4cd1-be7e-7b16902879f0",
+      "name": "OUTLET LPG NPSO - OKTAVILIA FRASTIKA",
+      "type": "Outlet",
+      "city": "Kab. Bungo",
+      "address": "Sungai Kerjan"
+    },
+    {
+      "id": "b0055ec2-2399-43ae-8499-4757e46c4df3",
+      "name": "OUTLET LPG NPSO - PARTIAH",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Kelurahan Tempino RT 17"
+    },
+    {
+      "id": "60cb7d8c-3e52-4638-af92-98512de2e4a6",
+      "name": "OUTLET LPG NPSO - PGN TOKO MUTIA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Kp Cemplang RT 22 RW 06 Kec Cibungbulang Kab Bogor 16630"
+    },
+    {
+      "id": "0e6b4265-6f18-4e5d-a390-2549f43adb4c",
+      "name": "OUTLET LPG NPSO - QAIS ELPIJI",
+      "type": "Outlet",
+      "city": "Kab. Tebo",
+      "address": "Jalan Sulthan Thaha"
+    },
+    {
+      "id": "4100815c-9642-4c12-8b68-a0046becdd82",
+      "name": "OUTLET LPG NPSO - RUBI HARTATIK",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Jalan Raya Kasang Pudak"
+    },
+    {
+      "id": "5d7733f9-accf-4e64-a977-373e9d2fa218",
+      "name": "OUTLET LPG NPSO - SAFRAH LPG",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalann Kh Hasan Anang RT 04 Kelurahan Olak Kemang"
+    },
+    {
+      "id": "8d3711cd-05b2-4f58-af2e-346eb99bdcfe",
+      "name": "OUTLET LPG NPSO - SRI YANI",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Dusu Ponco Rejo Desa Betara Kanan"
+    },
+    {
+      "id": "a98edefe-0bc5-4437-84fa-dd8e4a446006",
+      "name": "OUTLET LPG NPSO - TARMIDI SABRAN LPG",
+      "type": "Outlet",
+      "city": "Kab. Batanghari",
+      "address": "Desa Penerokan Bajubang"
+    },
+    {
+      "id": "b757844a-bccd-4886-aafb-e54f8ce458e1",
+      "name": "OUTLET LPG NPSO - TINI",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Letkol Saman Idris"
+    },
+    {
+      "id": "6095b0ac-66f8-4552-ade4-5ab933177937",
+      "name": "OUTLET LPG NPSO - UD WISKA",
+      "type": "Outlet",
+      "city": "Kab. Kerinci",
+      "address": "Pasar Sungai Tanduk RT 001"
+    },
+    {
+      "id": "5a338c99-fb09-4d56-80d0-fb502be9f214",
+      "name": "OUTLET LPG NPSO - UMAR LPG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Barat",
+      "address": "Jalan Kh Dewantara Kel Tungkal 4 Kota Kec Tungkal Ilir"
+    },
+    {
+      "id": "50b3c996-b230-46bc-9ff8-c422eccfece0",
+      "name": "OUTLET LPG NPSO - WENDRI",
+      "type": "Outlet",
+      "city": "Kab. Muaro Jambi",
+      "address": "Dusun Seroja"
+    },
+    {
+      "id": "77fd30c2-2418-430d-bee8-e1cb212fadc5",
+      "name": "OUTLET LPG NPSO - YULI ASTUTI LPG",
+      "type": "Outlet",
+      "city": "Kab. Tanjung Jabung Timur",
+      "address": "Jalan Jendral Sudirman"
+    },
+    {
+      "id": "6f3a3cd0-5567-4395-9485-8e5fa228bd06",
+      "name": "OUTLET LPG NPSO - ZAINAL ABIDIN",
+      "type": "Outlet",
+      "city": "Kota Jambi",
+      "address": "Jalan Hmo Bafadhal No 70 RT 006 Kel Cempaka Putih Kec Jelutung Jambi"
+    }
+  ]
+}

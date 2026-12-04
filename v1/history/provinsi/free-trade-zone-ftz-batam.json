@@ -10,6 +10,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 18700
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 22500
       }
     ],
     "PERTALITE": [
@@ -58,6 +62,10 @@
       {
         "date": "2026-07-31",
         "price_rupiah": 17400
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 18550
       }
     ],
     "BIOSOLAR": [
@@ -74,6 +82,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 20100
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 23950
       }
     ]
   }

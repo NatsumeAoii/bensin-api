@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Bengkulu Tengah (Kabupaten)",
+  "city_slug": "bengkulu-tengah-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2438306",
+      "address": "Jl. Kepahiang Timur Desa Kembangseri"
+    }
+  ]
+}

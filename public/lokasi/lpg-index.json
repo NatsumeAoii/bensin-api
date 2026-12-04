@@ -1,0 +1,273 @@
+{
+  "family": "lpg",
+  "total": 2408,
+  "province_count": 38,
+  "provinces": {
+    "aceh": {
+      "name": "Aceh",
+      "province_slug": "aceh",
+      "count": 51,
+      "agent_count": 2,
+      "outlet_count": 49
+    },
+    "bali": {
+      "name": "Bali",
+      "province_slug": "bali",
+      "count": 27,
+      "agent_count": 12,
+      "outlet_count": 15
+    },
+    "bangka-belitung": {
+      "name": "Bangka Belitung",
+      "province_slug": "bangka-belitung",
+      "count": 30,
+      "agent_count": 2,
+      "outlet_count": 28
+    },
+    "banten": {
+      "name": "Banten",
+      "province_slug": "banten",
+      "count": 91,
+      "agent_count": 22,
+      "outlet_count": 69
+    },
+    "bengkulu": {
+      "name": "Bengkulu",
+      "province_slug": "bengkulu",
+      "count": 15,
+      "agent_count": 6,
+      "outlet_count": 9
+    },
+    "di-yogyakarta": {
+      "name": "DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "count": 126,
+      "agent_count": 13,
+      "outlet_count": 113
+    },
+    "dki-jakarta": {
+      "name": "DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "count": 47,
+      "agent_count": 8,
+      "outlet_count": 39
+    },
+    "gorontalo": {
+      "name": "Gorontalo",
+      "province_slug": "gorontalo",
+      "count": 10,
+      "agent_count": 2,
+      "outlet_count": 8
+    },
+    "jambi": {
+      "name": "Jambi",
+      "province_slug": "jambi",
+      "count": 56,
+      "agent_count": 13,
+      "outlet_count": 43
+    },
+    "jawa-barat": {
+      "name": "Jawa Barat",
+      "province_slug": "jawa-barat",
+      "count": 309,
+      "agent_count": 60,
+      "outlet_count": 249
+    },
+    "jawa-tengah": {
+      "name": "Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "count": 349,
+      "agent_count": 61,
+      "outlet_count": 288
+    },
+    "jawa-timur": {
+      "name": "Jawa Timur",
+      "province_slug": "jawa-timur",
+      "count": 418,
+      "agent_count": 90,
+      "outlet_count": 328
+    },
+    "kalimantan-barat": {
+      "name": "Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "count": 75,
+      "agent_count": 23,
+      "outlet_count": 52
+    },
+    "kalimantan-selatan": {
+      "name": "Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "count": 18,
+      "agent_count": 11,
+      "outlet_count": 7
+    },
+    "kalimantan-tengah": {
+      "name": "Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "count": 40,
+      "agent_count": 16,
+      "outlet_count": 24
+    },
+    "kalimantan-timur": {
+      "name": "Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "count": 14,
+      "agent_count": 3,
+      "outlet_count": 11
+    },
+    "kalimantan-utara": {
+      "name": "Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "count": 119,
+      "agent_count": 0,
+      "outlet_count": 119
+    },
+    "kepulauan-riau": {
+      "name": "Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "count": 3,
+      "agent_count": 0,
+      "outlet_count": 3
+    },
+    "lampung": {
+      "name": "Lampung",
+      "province_slug": "lampung",
+      "count": 59,
+      "agent_count": 41,
+      "outlet_count": 18
+    },
+    "maluku": {
+      "name": "Maluku",
+      "province_slug": "maluku",
+      "count": 1,
+      "agent_count": 1,
+      "outlet_count": 0
+    },
+    "maluku-utara": {
+      "name": "Maluku Utara",
+      "province_slug": "maluku-utara",
+      "count": 8,
+      "agent_count": 1,
+      "outlet_count": 7
+    },
+    "nusa-tenggara-barat": {
+      "name": "Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "count": 23,
+      "agent_count": 4,
+      "outlet_count": 19
+    },
+    "nusa-tenggara-timur": {
+      "name": "Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "count": 3,
+      "agent_count": 3,
+      "outlet_count": 0
+    },
+    "papua": {
+      "name": "Papua",
+      "province_slug": "papua",
+      "count": 10,
+      "agent_count": 6,
+      "outlet_count": 4
+    },
+    "papua-barat": {
+      "name": "Papua Barat",
+      "province_slug": "papua-barat",
+      "count": 3,
+      "agent_count": 1,
+      "outlet_count": 2
+    },
+    "papua-barat-daya": {
+      "name": "Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "count": 2,
+      "agent_count": 0,
+      "outlet_count": 2
+    },
+    "papua-pegunungan": {
+      "name": "Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "count": 1,
+      "agent_count": 1,
+      "outlet_count": 0
+    },
+    "papua-selatan": {
+      "name": "Papua Selatan",
+      "province_slug": "papua-selatan",
+      "count": 2,
+      "agent_count": 1,
+      "outlet_count": 1
+    },
+    "papua-tengah": {
+      "name": "Papua Tengah",
+      "province_slug": "papua-tengah",
+      "count": 2,
+      "agent_count": 1,
+      "outlet_count": 1
+    },
+    "riau": {
+      "name": "Riau",
+      "province_slug": "riau",
+      "count": 93,
+      "agent_count": 7,
+      "outlet_count": 86
+    },
+    "sulawesi-barat": {
+      "name": "Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "count": 7,
+      "agent_count": 5,
+      "outlet_count": 2
+    },
+    "sulawesi-selatan": {
+      "name": "Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "count": 26,
+      "agent_count": 12,
+      "outlet_count": 14
+    },
+    "sulawesi-tengah": {
+      "name": "Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "count": 16,
+      "agent_count": 9,
+      "outlet_count": 7
+    },
+    "sulawesi-tenggara": {
+      "name": "Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "count": 22,
+      "agent_count": 6,
+      "outlet_count": 16
+    },
+    "sulawesi-utara": {
+      "name": "Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "count": 74,
+      "agent_count": 6,
+      "outlet_count": 68
+    },
+    "sumatera-barat": {
+      "name": "Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "count": 102,
+      "agent_count": 19,
+      "outlet_count": 83
+    },
+    "sumatera-selatan": {
+      "name": "Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "count": 66,
+      "agent_count": 19,
+      "outlet_count": 47
+    },
+    "sumatera-utara": {
+      "name": "Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "count": 90,
+      "agent_count": 21,
+      "outlet_count": 69
+    }
+  }
+}

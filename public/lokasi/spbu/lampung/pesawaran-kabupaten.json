@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Pesawaran (Kabupaten)",
+  "city_slug": "pesawaran-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2435355",
+      "address": "Jl. Sido Basuki"
+    },
+    {
+      "id": "2435358",
+      "address": "Jl. Terusan Imam Bonjol"
+    }
+  ]
+}

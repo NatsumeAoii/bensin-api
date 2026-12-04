@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Banjar (Kota)",
+  "city_slug": "banjar-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "3446302",
+      "address": "Jl. Siliwangi No.181 Parungsari"
+    },
+    {
+      "id": "3446309",
+      "address": "Jl. Banjar Pangandaran"
+    },
+    {
+      "id": "3446314",
+      "address": "Jl. Siliwangi"
+    },
+    {
+      "id": "3446316",
+      "address": "Jl. Mayjend Didi Kartasasmita Parunglesang"
+    },
+    {
+      "id": "3446317",
+      "address": "Jl. Dr Husein Kartasasmita No 20 Banjar Kota Banjar"
+    }
+  ]
+}

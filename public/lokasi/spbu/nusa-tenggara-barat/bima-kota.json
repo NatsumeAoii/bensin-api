@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Bima (Kota)",
+  "city_slug": "bima-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "5484101",
+      "address": "Jl. Pantai Lawata Amahami Kota Bima"
+    },
+    {
+      "id": "5484103",
+      "address": "Jl. Gajahmada"
+    }
+  ]
+}

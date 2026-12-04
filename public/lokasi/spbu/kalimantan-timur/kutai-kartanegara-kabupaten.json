@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "city": "Kutai Kartanegara (Kabupaten)",
+  "city_slug": "kutai-kartanegara-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "6375201",
+      "address": "Jl. Gerbang Dayaku"
+    },
+    {
+      "id": "6475205",
+      "address": "Jl. Desa Batuah Km 19"
+    },
+    {
+      "id": "6475207",
+      "address": "Jl. Raya Bukit Biru"
+    },
+    {
+      "id": "64755014",
+      "address": "Jl. Pesut"
+    },
+    {
+      "id": "64755016",
+      "address": "Jl. Soekarno Hatta Km28"
+    },
+    {
+      "id": "6475504",
+      "address": "Jl. Belida"
+    }
+  ]
+}

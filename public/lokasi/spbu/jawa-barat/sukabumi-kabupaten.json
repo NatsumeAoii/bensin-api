@@ -1,0 +1,98 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Sukabumi (Kabupaten)",
+  "city_slug": "sukabumi-kabupaten",
+  "count": 22,
+  "outlets": [
+    {
+      "id": "3143301",
+      "address": "Jl. Raya Cisolok"
+    },
+    {
+      "id": "3343102",
+      "address": "Jl. Lingkar Selatan Rt.09/Rw.03 Desa Babakan Kecamatan Cisaat Kabupaten Sukabumi"
+    },
+    {
+      "id": "3443102",
+      "address": "Jl. Raya Sukabumi-Cianjur Km. 07 Sukaraja Sukabumi"
+    },
+    {
+      "id": "3443103",
+      "address": "Jl. Raya Cibolang Kaler No 22"
+    },
+    {
+      "id": "3443106",
+      "address": "Jl. Raya Cimangkok Km 14 Sukabumi"
+    },
+    {
+      "id": "3443108",
+      "address": "Jl. Raya Sukaraja No.89 Cimahpar Sukaraja Sukabumi"
+    },
+    {
+      "id": "3443110",
+      "address": "Jl. Raya Cibolang No.35 Desa Cicantayan Kec.Cicantayan Kab Sukabumi"
+    },
+    {
+      "id": "3443112",
+      "address": "Jl. Pelabuan Ii Km 12"
+    },
+    {
+      "id": "3443113",
+      "address": "Jl. Perintis Kemerdekaan Km.9"
+    },
+    {
+      "id": "3443117",
+      "address": "Jl. Raya Purabaya Km.36 Sukabumi"
+    },
+    {
+      "id": "3443119",
+      "address": "Jl. Raya Bojong Lopang"
+    },
+    {
+      "id": "3443120",
+      "address": "Jl. Citamiang"
+    },
+    {
+      "id": "3443301",
+      "address": "Jl. Kp. Kadupugur"
+    },
+    {
+      "id": "3443302",
+      "address": "Jl. Raya Karang Tengah"
+    },
+    {
+      "id": "3443304",
+      "address": "Jl. Kidang Kencana No 63"
+    },
+    {
+      "id": "3443306",
+      "address": "Jl. Raya Pelabuhan Ratu Km 22"
+    },
+    {
+      "id": "3443307",
+      "address": "Jl. Siliwangi"
+    },
+    {
+      "id": "3443309",
+      "address": "Jl. Raya Siliwangi, Cicurug"
+    },
+    {
+      "id": "3443311",
+      "address": "Desa Parungkuda, Parungkuda"
+    },
+    {
+      "id": "3443312",
+      "address": "Jl. Ahmad Yani 312 Palabuhanratu"
+    },
+    {
+      "id": "3443314",
+      "address": "Jl. Bojonggenteng Km.8 Bojonggenteng - Sukabumi"
+    },
+    {
+      "id": "3443315",
+      "address": "Jl. Kp. Neglasari"
+    }
+  ]
+}

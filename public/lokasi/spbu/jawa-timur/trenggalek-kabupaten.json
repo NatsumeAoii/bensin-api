@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Trenggalek (Kabupaten)",
+  "city_slug": "trenggalek-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "5466302",
+      "address": "Jl. Soekarno - Hatta"
+    },
+    {
+      "id": "5466305",
+      "address": "Jl. Raya Gandusari - Kampak Dsn. Duren Ds. Wonorejo Kec. Gandusari Kab. Trenggalek, Jatim"
+    },
+    {
+      "id": "5466306",
+      "address": "Jl. Raya Pantai Prigi"
+    },
+    {
+      "id": "5466308",
+      "address": "Jl. Ds. Bendorejo Kec.Pogalan Kab.Trenggalek"
+    },
+    {
+      "id": "5466310",
+      "address": "Jl. Ds. Karangsoko"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Kuantan Singingi (Kabupaten)",
+  "city_slug": "kuantan-singingi-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14293644",
+      "address": "Jl. Lintas Sumatera Km 166"
+    }
+  ]
+}

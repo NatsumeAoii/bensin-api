@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Sumenep (Kabupaten)",
+  "city_slug": "sumenep-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "5369410",
+      "address": "Jl. Raya Lenteng Km.3-4 Batuan Kec. Batuan"
+    },
+    {
+      "id": "5469401",
+      "address": "Jl. Raya Trunojoyo 125 Kolor"
+    },
+    {
+      "id": "5469402",
+      "address": "Jl. Raya Manding Km3"
+    },
+    {
+      "id": "5469403",
+      "address": "Jl. Raya Trunojoyo Nomor 110"
+    },
+    {
+      "id": "5469404",
+      "address": "Jl. Raya Ambunten Desa Tambaagyng Tengah Kec Ambunten Kab Sumenep"
+    },
+    {
+      "id": "5469405",
+      "address": "Jl. Ds. Pakamban Laok Pragaan Sumenep"
+    },
+    {
+      "id": "5469406",
+      "address": "Jl. Raya Bluto Pakandangan Tegah"
+    },
+    {
+      "id": "5469407",
+      "address": "Jl. Raya Gapura Paberasan"
+    },
+    {
+      "id": "5469408",
+      "address": "Jl. Arya Wiraraja"
+    },
+    {
+      "id": "5469409",
+      "address": "Jl. Dusun Karpenang"
+    },
+    {
+      "id": "5469411",
+      "address": "Jl. Raya Sumenep -Pelabuhan Kalianget"
+    }
+  ]
+}

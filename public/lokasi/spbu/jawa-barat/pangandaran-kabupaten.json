@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Pangandaran (Kabupaten)",
+  "city_slug": "pangandaran-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "3446304",
+      "address": "Jl. Raya Cijulang - Pangandaran - Sukaresik - Sidamulih - Pangandaran"
+    },
+    {
+      "id": "3446310",
+      "address": "Jl. Pangandaran"
+    },
+    {
+      "id": "3446318",
+      "address": "Jl. Raya Pangandaran Padaherang Pangandaran"
+    },
+    {
+      "id": "3446319",
+      "address": "Jl. Raya Merdeka Pangandaran"
+    }
+  ]
+}

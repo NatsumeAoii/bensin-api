@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Ogan Komering Ulu Selatan (Kabupaten)",
+  "city_slug": "ogan-komering-ulu-selatan-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2432162",
+      "address": "Jl. Raya Ranau Kel. Batu Belang Jaya Kab. Oku Selatan"
+    },
+    {
+      "id": "24322146",
+      "address": "Jl. Ds. Gunung Terang"
+    }
+  ]
+}

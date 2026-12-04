@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Musi Rawas Utara (Kabupaten)",
+  "city_slug": "musi-rawas-utara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2431689",
+      "address": "Jl. Lintas Sumatera Km 100"
+    }
+  ]
+}

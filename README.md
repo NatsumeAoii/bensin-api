@@ -5,6 +5,8 @@ parts:
 
 - A static JSON API under `v1/`, generated from a MyPertamina price payload.
 - A React dashboard that reads those static JSON files from GitHub Pages.
+- A text-first location directory for SPBU, LPG, EV charging, and Bright
+  Store/Cafe outlets under `public/lokasi/`.
 
 The repository has no application backend server. The Python code is a data
 generation pipeline, and the frontend is a Vite single-page app.
@@ -19,14 +21,15 @@ npm run dev
 Open the Vite dev server URL shown in your terminal. The default Vite port is
 `http://localhost:5173`.
 
-The frontend API client fetches generated `v1/` JSON from the same deployment
-by default. It can be overridden with the `VITE_API_BASE_URL` environment
-variable (see `.env.example`) to point the dashboard at another static API
-host.
+The frontend API client fetches generated `v1/` JSON and the location directory
+JSON from the same deployment by default. It can be overridden with the
+`VITE_API_BASE_URL` environment variable (see `.env.example`) to point the
+dashboard at another static API host.
 
 ## Requirements
 
-- Node.js `>=20.0.0`, as declared in `package.json`.
+- Node.js `^20.19.0 || >=22.12.0`, as declared in `package.json` and required
+  by Vite 8.
 - npm, because this repository includes `package-lock.json`.
 - Python `3.12` for pipeline work; `requirements.lock` pins the CI/test
   environment.
@@ -87,11 +90,24 @@ Fetch the upstream MyPertamina payload before generating:
 python pipeline/fetch_normalize.py --fetch
 ```
 
+Fetch and normalize the SPBU, LPG, EV, and Bright location feeds:
+
+```bash
+python -m pipeline.locations --fetch
+```
+
+The location command validates the upstream headline counts, writes a complete
+staged tree, and swaps it into `public/lokasi/` only after validation passes.
+
 The generator writes `v1/index.json`, `v1/nasional.json`,
 `v1/provinsi/*.json`, and `v1/history/` through a temporary staging tree. The
 published tree is replaced only after schema, cross-file, history, and sanity
 validation pass. With `--fetch`, it also writes a timestamped file under
 `raw/` and overwrites `price.json` only after upstream validation succeeds.
+
+The price refresh follows MyPertamina's `PRICING_SOURCE` flag: `NOPROFIT`
+reads `/price`, while `PROFIT` reads `/v2/price`. If the flag probe fails, the
+pipeline falls back to `/price` so a metadata outage does not stop the refresh.
 
 ## Public API
 
@@ -121,6 +137,65 @@ if (!response.ok) {
 const province = await response.json();
 console.log(province.province, province.products);
 ```
+
+## Location Directory
+
+The dashboard also publishes a text-first directory for four location families.
+The files live under `public/lokasi/` and are copied unchanged to `dist/lokasi/`
+during the Vite build:
+
+| Family              | Partition       | Records |
+| ------------------- | --------------- | ------- |
+| SPBU                | province → city | 3,750   |
+| LPG                 | province        | 2,408   |
+| EV Charging         | province        | 54      |
+| Bright Store & Cafe | city            | 144     |
+
+### Upstream sources
+
+Each family comes from its own MyPertamina JSON feed. The location pages are
+Nuxt shells whose tables are populated on mount, so their server-rendered HTML
+can show an empty table before the client request completes; that is not an
+empty upstream feed.
+
+| Family       | MyPertamina page                      | JSON feed                                |
+| ------------ | ------------------------------------- | ---------------------------------------- |
+| SPBU         | `/spbu-location/spbu-pertamina`       | `/spbu`                                  |
+| EV / GES     | `/spbu-location/green-energy-station` | `/spbu/ges`, `/spbu/statistics`          |
+| LPG          | `/spbu-location/lpg`                  | `/lpg-locations`, `/lpg-locations/stats` |
+| Bright Store | `/spbu-location/bright-store`         | `/bright-store`                          |
+| Bright Cafe  | `/spbu-location/bright-cafe`          | `/bright-cafe`                           |
+
+`/channel` supplies the headline totals used to validate the SPBU, GES, Bright
+Store, and Bright Cafe row counts. `/spbu/pertamax-green` is a filtered view of
+SPBU availability, not a separate outlet family, so it is not published as its
+own directory.
+
+The directory root contains `catalog.json`, `ringkasan.json`, and one index per
+family (`spbu-index.json`, `lpg-index.json`, `ev-index.json`,
+`bright-index.json`). Record payloads are partitioned under `spbu/{province}/{city}.json`,
+`lpg/{province}.json`, `ev/{province}.json`, and `bright/{city}.json`.
+
+Dashboard routes:
+
+- `/lokasi` — overview of all four families.
+- `/lokasi/{family}` — family index (`spbu`, `lpg`, `ev`, `bright`).
+- `/lokasi/spbu/{province}` — SPBU cities in a province.
+- `/lokasi/spbu/{province}/{city}` — SPBU records in a city.
+- `/lokasi/{family}/{slug}` — LPG, EV, or Bright records for one province or
+  city.
+
+Location data has no coordinates. Address links open a Google Maps text search,
+and `Buka rute` builds a destination-only route URL. There are no map embeds,
+geocoding calls, or location network requests at page load. A record detail
+sheet can be shared with `?record=` carrying a compact JSON key such as
+`["spbu","14231450"]`.
+
+The JSON deliberately lives under `public/lokasi/` rather than `v1/lokasi/`:
+the price sync replaces the whole `v1/` tree, while the location refresh swaps
+`public/lokasi/` separately and Vite copies it into the Pages artifact.
+`scripts/validate-pages-artifact.mjs` checks the location catalog, summary,
+family indexes, every family payload, and cross-file totals before deployment.
 
 ## Data Shape
 
@@ -160,8 +235,8 @@ Observed configuration values:
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `src/api/client.ts`                                       | Fetch base URL, overridable via `VITE_API_BASE_URL`; defaults to the dashboard's same-origin Vite base path. |
 | `src/api/client.ts`                                       | Fetch timeout is 10 seconds; responses are validated against Zod schemas.                                    |
-| `pipeline/config.py`                                      | Upstream URL is `https://api.web.mypertamina.id/price`.                                                      |
-| `pipeline/fetch_normalize.py`                             | Upstream fetch timeout is 15 seconds with 3 attempts.                                                        |
+| `pipeline/config.py`                                      | Price endpoint follows `PRICING_SOURCE`: `/price` for `NOPROFIT`, `/v2/price` for `PROFIT`; probe uses `/v2/price/check-source`. |
+| `pipeline/fetch_normalize.py`                             | Upstream fetch timeout is 15 seconds with 3 attempts; source probe failure falls back to `/price`.          |
 | `scripts/check-bundle-size.js`                            | JS chunk limit is 200 KB gzipped; CSS limit is 75 KB gzipped.                                                |
 | `vite.config.ts`, `vitest.config.ts`, `tsconfig.app.json` | `@/` resolves to `src/`.                                                                                     |
 
@@ -225,7 +300,7 @@ relying on hardcoded counts. CI also runs `npm audit --audit-level=high` and
 
 Three GitHub Actions workflows are present:
 
-`.github/workflows/sync.yml` regenerates the data. It runs every 6 hours
+`.github/workflows/sync.yml` regenerates all public data. It runs every 6 hours
 (cron `0 */6 * * *`) and on manual dispatch. The job:
 
 1. Checks out the repository.
@@ -233,13 +308,15 @@ Three GitHub Actions workflows are present:
 3. Installs the pinned `requirements.lock` dependencies.
 4. Runs `python pipeline/fetch_normalize.py --fetch` (validates the upstream
    payload before overwriting `price.json`).
-5. Runs `python -m pytest pipeline/tests/`.
-6. Runs the shared data sanity check via `python -m pipeline.sanity_check`:
+5. Runs `python -m pipeline.locations --fetch` to fetch and normalize SPBU,
+   LPG, EV, and Bright Store/Cafe feeds into `public/lokasi/`.
+6. Validates both generated trees and runs `python -m pytest pipeline/tests/`.
+7. Runs the shared data sanity check via `python -m pipeline.sanity_check`:
    - `v1/index.json` must contain at least 30 provinces.
    - At least 50% of product entries must have non-null `price_rupiah`.
    - `v1/nasional.json` must be between 10 KB and 10 MB.
-7. Verifies that only `price.json` and `v1/` changed, then commits and pushes
-   only those generated paths directly to `main`.
+8. Verifies that only `price.json`, `v1/`, and `public/lokasi/` changed, then
+   commits and pushes those generated paths directly to `main`.
 
 `.github/workflows/ci.yml` enforces code quality on push and pull request: a
 frontend job (`npm ci`, lint, typecheck, format check, test, build), a pipeline
@@ -247,7 +324,19 @@ job (pytest), and a dependency audit job.
 
 `.github/workflows/deploy-pages.yml` builds the dashboard and deploys it to
 GitHub Pages on push to `main`, after a successful sync run, or on manual
-dispatch.
+dispatch. Before uploading, it runs lint, the frontend tests, and the production
+build, copies `index.html` to `404.html`, refreshes `dist/v1` from the committed
+snapshots, and validates the required metadata assets plus every location
+payload. GitHub Pages retains prior deployments, so rollback is a `git revert`
+on `main` (or re-running the last successful deploy workflow); there is no
+database or server-side state to migrate.
+
+Because GitHub Pages cannot rewrite deep links to `index.html`, the build also
+writes a static shell for every known province, SPBU, LPG, EV, and Bright route
+and regenerates `dist/sitemap.xml` from the committed data. Direct visits and
+crawlers therefore receive a 200 for known routes instead of the 404 document;
+unknown routes still fall back to `404.html` and render the in-app not-found
+page.
 
 ## Project Structure
 
@@ -257,8 +346,14 @@ bensin-api/
   .github/workflows/ci.yml         Frontend + pipeline CI on push/PR
   .github/workflows/deploy-pages.yml  GitHub Pages deploy
   pipeline/                        Python data generator and schemas
+  pipeline/fetch_normalize.py      Price fetch, normalize, history, and atomic publish
+  pipeline/locations.py            Location feed fetch, normalize, and atomic publish
   pipeline/tests/                  pytest and Hypothesis tests
   public/                          Static browser assets
+  public/fonts/OFL.txt             Plus Jakarta Sans license text
+  public/icons/                    PWA install icons (192, 512, maskable)
+  public/og-image.png              Social preview card
+  public/lokasi/                   Location directory JSON (SPBU, LPG, EV, Bright)
   raw/                             Ignored upstream payload output directory
   scripts/check-bundle-size.js     Post-build JS gzip size check
   scripts/validate-pages-artifact.mjs  Pages artifact integrity check
@@ -266,11 +361,17 @@ bensin-api/
   src/                             React dashboard source
   src/__tests__/                   Vitest unit and property tests
   src/api/client.ts                Fixed-base-url JSON client
+  src/assets/fonts/                Self-hosted Plus Jakarta Sans (SIL OFL)
   src/components/                  Reusable UI components
+  src/components/Location*.tsx     Location list, sheet, badges, and empty state
   src/pages/                       Route pages
+  src/pages/Location*.tsx          Location overview, family, province, and records
   src/stores/                      Zustand stores
+  src/stores/location-store.ts     Location fetch, cache, and retry state
   src/types/                       TypeScript API response types
+  src/types/location*.ts           Location types and Zod boundary schemas
   src/utils/                       Format, search, sort, slug, and hook utilities
+  src/utils/location.ts            Location normalization, filters, and Maps links
   v1/                              Committed generated static JSON API snapshots
   index.html                       Vite HTML entry
   package.json                     Node dependencies and scripts
@@ -308,9 +409,17 @@ Do not open a public issue for suspected vulnerabilities. Use the repository's
 GitHub Security Advisories page or contact the maintainer via the visible
 GitHub profile `@nasgunawann`.
 
+The production build injects a Content-Security-Policy meta tag with
+`script-src 'self'` and a SHA-256 hash for the inline theme bootstrap. Plus
+Jakarta Sans is self-hosted, and Zod's eval-based JIT compilation is disabled,
+so the policy does not need `'unsafe-eval'`.
+
 ## License
 
 MIT. See `LICENSE`.
+
+Plus Jakarta Sans is distributed under the SIL Open Font License 1.1; the
+license text ships at `public/fonts/OFL.txt`.
 
 ## Q&A
 
@@ -341,8 +450,9 @@ built-in `GITHUB_TOKEN`.
 <details><summary><strong>Which files are generated and safe to regenerate?</strong></summary>
 
 The pipeline writes `v1/index.json`, `v1/nasional.json`, `v1/provinsi/*.json`,
-and `v1/history/`. With `--fetch`, it also writes `raw/raw-*.json` and
-overwrites `price.json`. `dist/` and `coverage/` are generated by build/test.
+`v1/history/`, and `public/lokasi/`. With `--fetch`, it also writes
+`raw/raw-*.json` and overwrites `price.json`. `dist/` and `coverage/` are
+generated by build/test.
 
 </details>
 
@@ -380,7 +490,7 @@ JS chunk over 200 KB gzipped causes a build failure.
 
 It validates generated data with pytest, the generated-tree validator, and the
 sanity check. The workflow rejects unexpected source/config changes and stages
-only `price.json` and `v1/`.
+only `price.json`, `v1/`, and `public/lokasi/`.
 
 </details>
 

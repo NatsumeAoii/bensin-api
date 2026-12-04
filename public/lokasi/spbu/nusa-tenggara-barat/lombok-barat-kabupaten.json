@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Lombok Barat (Kabupaten)",
+  "city_slug": "lombok-barat-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "5483301",
+      "address": "Jl. Dr. Soetomo"
+    },
+    {
+      "id": "5483302",
+      "address": "Jl. Raya Narmada Km. 02"
+    },
+    {
+      "id": "5483303",
+      "address": "Jl. Tgh. Faisal"
+    },
+    {
+      "id": "5483310",
+      "address": "Jl. Raya Tanjung"
+    }
+  ]
+}

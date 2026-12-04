@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Batanghari (Kabupaten)",
+  "city_slug": "batanghari-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2436617",
+      "address": "Jl. Gajah Mada"
+    },
+    {
+      "id": "2436672",
+      "address": "Jl. Jambi - Padang Km 43"
+    }
+  ]
+}

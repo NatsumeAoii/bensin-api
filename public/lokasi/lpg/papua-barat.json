@@ -1,0 +1,31 @@
+{
+  "family": "lpg",
+  "province": "Papua Barat",
+  "province_slug": "papua-barat",
+  "count": 3,
+  "agent_count": 1,
+  "outlet_count": 2,
+  "locations": [
+    {
+      "id": "1e48aa70-8532-4edf-b697-1d734028611f",
+      "name": "AGEN LPG PT AGUNG IRIAN PERMAI",
+      "type": "Agen",
+      "city": "Kab. Manokwari",
+      "address": "Jalan Drs Esau Sesa"
+    },
+    {
+      "id": "8fd1e83b-b71d-4c78-8b0d-37d66c3890ac",
+      "name": "OUTLET LPG NPSO - DEVAN MART",
+      "type": "Outlet",
+      "city": "Kab. Manokwari",
+      "address": "Jalan Angkasa Mulyono Samping Las Vegas 98312"
+    },
+    {
+      "id": "1c1e07ed-dc50-4b3d-96f0-e1d79d0c2704",
+      "name": "OUTLET LPG NPSO - KIOS AISYAHH",
+      "type": "Outlet",
+      "city": "Kab. Manokwari",
+      "address": "Perumahan Green Falley"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Barito Kuala (Kabupaten)",
+  "city_slug": "barito-kuala-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "64705005",
+      "address": "Jl. Trans Kalimantan"
+    },
+    {
+      "id": "64705007",
+      "address": "Jl. Brigjen Hasan Basri"
+    },
+    {
+      "id": "6470501",
+      "address": "Jl. Trans Kalimantan"
+    },
+    {
+      "id": "6470502",
+      "address": "Jl. Trans Kalimantan Km.14.5 Anjir Pasar Lama Batolar Pasar Lama Batola"
+    },
+    {
+      "id": "6470503",
+      "address": "Jl. Trans Kalimantan"
+    },
+    {
+      "id": "6470504",
+      "address": "Jl. Gubernur Syarkawi"
+    }
+  ]
+}

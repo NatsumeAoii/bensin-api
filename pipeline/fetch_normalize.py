@@ -42,6 +42,8 @@ from pipeline.config import (
     ROOT,
     PRICE_FILE,
     RAW_DIR,
+    PRICING_SOURCE_URL,
+    PRICE_URL_BY_SOURCE,
     UPSTREAM_URL,
     OUT_DIR,
     PROV_DIR,
@@ -198,7 +200,7 @@ def build_province_file(prov_obj: Dict[str, Any]) -> Dict[str, Any]:
             'availability': availability,
         }
         
-        if updated and updated != pertamina_updated_at:
+        if updated:
             prod_item['pertamina_updated_at'] = updated
             
         products.append(prod_item)
@@ -244,12 +246,27 @@ def extract_provinces(src: Any) -> List[Dict[str, Any]]:
     return []
 
 
-def is_valid_upstream_payload(raw_text: str, minimum_provinces: int = 1) -> bool:
+def is_valid_upstream_payload(
+    raw_text: str,
+    minimum_provinces: int = 1,
+    minimum_available_ratio: float = 0.5,
+) -> bool:
     """Validate a fetched upstream payload before it overwrites ``price.json``.
 
-    A hijacked or malformed upstream response should never clobber the trusted
-    committed snapshot, so we require the payload to parse as JSON and to yield
-    at least one province with a ``list_price`` array.
+    A hijacked or malformed upstream response must never clobber the trusted
+    committed snapshot, so the payload has to parse as JSON and yield at least
+    ``minimum_provinces`` provinces, each carrying a non-empty ``list_price``
+    array of uniquely named products.
+
+    Prices are judged by parse *outcome*, not raw shape. A value that resolves
+    to ``unavailable`` — an empty string, ``null``, or the upstream's ``"0"``
+    sentinel — is legitimate data and is accepted. Only values the parser
+    cannot classify at all (``unknown``) mark the payload as malformed. As a
+    final guard, at least ``minimum_available_ratio`` of all product entries
+    must resolve to a concrete price, so an all-zero or mostly-empty response
+    cannot replace a healthy snapshot. This mirrors the publication-time ratio
+    gate in ``pipeline.sanity_check`` so a payload accepted here also passes
+    the post-generation sanity check.
     """
     try:
         parsed = json.loads(raw_text)
@@ -261,6 +278,8 @@ def is_valid_upstream_payload(raw_text: str, minimum_provinces: int = 1) -> bool
         print('Upstream payload rejected: no provinces found')
         return False
     seen_slugs = set()
+    total_prices = 0
+    available_prices = 0
     for province in provinces:
         if not isinstance(province, dict):
             print('Upstream payload rejected: province is not an object')
@@ -285,11 +304,44 @@ def is_valid_upstream_payload(raw_text: str, minimum_provinces: int = 1) -> bool
                 print('Upstream payload rejected: duplicate product')
                 return False
             products.add(canonical)
-            parsed_price, _ = parse_price(product.get('price'))
-            if product.get('price') not in (None, '', 'N/A', 'NA', 'null') and parsed_price is None:
+            parsed_price, availability = parse_price(product.get('price'))
+            if availability == 'unknown':
                 print('Upstream payload rejected: invalid price')
                 return False
+            total_prices += 1
+            if parsed_price is not None:
+                available_prices += 1
+    if total_prices and (available_prices / total_prices) < minimum_available_ratio:
+        print('Upstream payload rejected: too few concrete prices')
+        return False
     return True
+
+
+def get_pricing_source() -> Optional[str]:
+    """Read the active MyPertamina pricing source.
+
+    The public price page switches between ``/price`` (NOPROFIT) and
+    ``/v2/price`` (PROFIT). If this probe fails, callers fall back to the
+    long-standing ``/price`` endpoint so a transient metadata error cannot
+    stop the daily refresh.
+    """
+    import httpx
+
+    try:
+        with httpx.Client(timeout=FETCH_TIMEOUT_SECONDS) as client:
+            resp = client.get(PRICING_SOURCE_URL)
+            resp.raise_for_status()
+            payload = resp.json()
+            return payload.get('data', {}).get('data', {}).get('pricingSource')
+    except Exception as exc:  # noqa: BLE001 - metadata probe only
+        print('Warning: failed to read pricing source, using default endpoint:', exc)
+        return None
+
+
+def resolve_upstream_url() -> str:
+    """Choose the price endpoint the MyPertamina site is currently using."""
+    source = get_pricing_source()
+    return PRICE_URL_BY_SOURCE.get(source or '', UPSTREAM_URL)
 
 
 def fetch_upstream() -> Optional[str]:
@@ -300,11 +352,12 @@ def fetch_upstream() -> Optional[str]:
     import httpx
     import time
 
-    print('Fetching upstream:', UPSTREAM_URL)
+    url = resolve_upstream_url()
+    print('Fetching upstream:', url)
     for attempt in range(1, FETCH_MAX_RETRIES + 1):
         try:
             with httpx.Client(timeout=FETCH_TIMEOUT_SECONDS) as client:
-                resp = client.get(UPSTREAM_URL)
+                resp = client.get(url)
                 resp.raise_for_status()
                 return resp.text
         except Exception as exc:  # noqa: BLE001 - network boundary
@@ -431,11 +484,52 @@ def generate_outputs(provinces: List[Dict[str, Any]], output_root: Optional[str]
     return nasional_list
 
 
+def _replace_tree(staged_v1: str, out_dir: str) -> None:
+    """Swap ``staged_v1`` into ``out_dir``, tolerating a cross-device staging dir.
+
+    ``os.replace`` on a directory is only an atomic rename when both paths live
+    on the same filesystem. When the staging tree sits on a different device
+    (commonly ``/tmp`` tmpfs versus the mounted workspace) the rename fails with
+    ``OSError`` errno 18 / ``EXDEV``. In that case fall back to a copy-and-swap
+    that keeps the published tree absent-then-complete rather than half-written.
+    """
+    import errno
+
+    backup = f'{out_dir}.previous'
+    if os.path.exists(backup):
+        shutil.rmtree(backup)
+    if os.path.exists(out_dir):
+        os.replace(out_dir, backup)
+    try:
+        os.replace(staged_v1, out_dir)
+    except OSError as exc:
+        if exc.errno != errno.EXDEV:
+            if os.path.exists(backup):
+                os.replace(backup, out_dir)
+            raise
+        # Cross-device: copy into place instead of renaming.
+        try:
+            shutil.copytree(staged_v1, out_dir)
+        except Exception:
+            if os.path.exists(out_dir):
+                shutil.rmtree(out_dir, ignore_errors=True)
+            if os.path.exists(backup):
+                os.replace(backup, out_dir)
+            raise
+    finally:
+        if os.path.exists(backup):
+            shutil.rmtree(backup)
+
+
 def publish_outputs(provinces: List[Dict[str, Any]], source_status: str,
                     source_snapshot_at: Optional[str], source_fetched_at: Optional[str],
                     source_hash: Optional[str]) -> List[Dict[str, Any]]:
     """Generate and validate a complete tree, then replace the published tree."""
-    with tempfile.TemporaryDirectory(prefix='bensin-api-stage-') as stage:
+    # Stage inside the destination's parent so the final swap is a same-device
+    # rename. TemporaryDirectory still guarantees cleanup on failure.
+    out_parent = os.path.dirname(os.path.abspath(OUT_DIR)) or ROOT
+    os.makedirs(out_parent, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix='.bensin-api-stage-', dir=out_parent) as stage:
         staged_v1 = os.path.join(stage, 'v1')
         os.makedirs(staged_v1, exist_ok=True)
         existing_history = os.path.join(OUT_DIR, 'history')
@@ -461,20 +555,7 @@ def publish_outputs(provinces: List[Dict[str, Any]], source_status: str,
         from pipeline.generated_tree_check import validate_generated_tree
         validate_generated_tree(staged_v1)
 
-        backup = f'{OUT_DIR}.previous'
-        if os.path.exists(backup):
-            shutil.rmtree(backup)
-        if os.path.exists(OUT_DIR):
-            os.replace(OUT_DIR, backup)
-        try:
-            os.replace(staged_v1, OUT_DIR)
-        except Exception:
-            if os.path.exists(backup):
-                os.replace(backup, OUT_DIR)
-            raise
-        finally:
-            if os.path.exists(backup):
-                shutil.rmtree(backup)
+        _replace_tree(staged_v1, OUT_DIR)
         return nasional_list
 
 

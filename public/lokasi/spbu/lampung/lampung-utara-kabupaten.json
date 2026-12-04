@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Lampung Utara (Kabupaten)",
+  "city_slug": "lampung-utara-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "24345106",
+      "address": "Jl. Desa Cahaya Negeri Kecamatan Abung Barat Kabupaten Lampung Utara"
+    },
+    {
+      "id": "24345135",
+      "address": "Jl. Abung Raya Timur No 347"
+    },
+    {
+      "id": "2434519",
+      "address": "Jl. Negara Simpang Propau Desa Bandar Kagungan Raya Rt 05 Rw 07 Kec Abung Selatan Kab Lampung Utara"
+    },
+    {
+      "id": "2434524",
+      "address": "Jl. Alamsyah Dan No. 8"
+    }
+  ]
+}

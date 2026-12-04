@@ -1,0 +1,87 @@
+{
+  "family": "bright",
+  "city": "JAKARTA SELATAN",
+  "city_slug": "jakarta-selatan",
+  "count": 11,
+  "stores": 11,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 9,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA FATMAWATI",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA FATMAWATI , NO 6, CILANDAK SELATAN, JAKARTA SELATAN"
+    },
+    {
+      "id": 10,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA FATMAWATI EX PETRONAS",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA RS. FATMAWATI NO. 16 DAN 69, CIPETE SELATAN, JAKARTA SELATAN"
+    },
+    {
+      "id": 12,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA GANDARIA CITY",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. GANDARIA NO. 25 - 27, KRAMAT PELA, KEBAYORAN BARU, JAKSEL 12240"
+    },
+    {
+      "id": 16,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KEMANG",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA KEMANG SELATAN 105A, KEMANG, JAKARTA SELATAN"
+    },
+    {
+      "id": 19,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KUNINGAN",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA HR. RASUNA SAID KAV. X2/2 RT 07/04, KUNINGAN, JAKARTA SELATAN"
+    },
+    {
+      "id": 20,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA LENTENG AGUNG",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA LENTENG AGUNG, TANJUNG BARAT, JAKARTA SELATAN"
+    },
+    {
+      "id": 22,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA MT. HARYONO",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA MT. HARYONO, TEBET, JAKARTA SELATAN"
+    },
+    {
+      "id": 24,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PERMATA HIJAU",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA TENTARA PELAJAR, PERMATA HIJAU, JAKARTA SELATAN"
+    },
+    {
+      "id": 27,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PONDOK INDAH",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA SULTAN ISKANDAR MUDA, ARTERI PONDOK INDAH, JAKARTA SELATAN"
+    },
+    {
+      "id": 34,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA TENDEAN",
+      "city": "JAKARTA SELATAN",
+      "address": "JL. RAYA KAPT. TENDEAN, MAMPANG PRAPATAN, JAKARTA SELATAN"
+    },
+    {
+      "id": 2,
+      "kind": "store",
+      "name": "BRIGHT WISMA TUGU - PERTAMINA PATRA NIAGA",
+      "city": "JAKARTA SELATAN",
+      "address": "WISMA TUGU II, JL. H. R. RASUNA SAID NO.9 KAVLING C7, KUNINGAN, DAERAH KHUSUS IBUKOTA JAKARTA 12920"
+    }
+  ]
+}

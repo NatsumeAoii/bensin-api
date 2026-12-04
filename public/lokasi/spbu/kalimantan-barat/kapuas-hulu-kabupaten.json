@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Kapuas Hulu (Kabupaten)",
+  "city_slug": "kapuas-hulu-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6478702",
+      "address": "Jl. Lintas Selatan"
+    }
+  ]
+}

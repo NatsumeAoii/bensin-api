@@ -1,0 +1,162 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Malang (Kabupaten)",
+  "city_slug": "malang-kabupaten",
+  "count": 38,
+  "outlets": [
+    {
+      "id": "5465101",
+      "address": "Jl. Genengan"
+    },
+    {
+      "id": "5465102",
+      "address": "Jl. Raya Pakisaji"
+    },
+    {
+      "id": "5465103",
+      "address": "Jl. Raya Bululawang Malang"
+    },
+    {
+      "id": "5465108",
+      "address": "Jl. Dr. Cipto No. 99"
+    },
+    {
+      "id": "5465110",
+      "address": "Jl. Raya Banjararum No.50"
+    },
+    {
+      "id": "5465117",
+      "address": "Jl. Semeru Selatan"
+    },
+    {
+      "id": "5465124",
+      "address": "Jl. Raya Pagentan No.182"
+    },
+    {
+      "id": "5465125",
+      "address": "Jl. Gatot Subroto"
+    },
+    {
+      "id": "5465126",
+      "address": "Jl. Raya Asrikaton Pakis Malang"
+    },
+    {
+      "id": "5465127",
+      "address": "Jl. Raya Perusahaan No.33"
+    },
+    {
+      "id": "5465128",
+      "address": "Jl. Raya Putat Lor"
+    },
+    {
+      "id": "5465136",
+      "address": "Jl. Ds. Talangsuko Turen"
+    },
+    {
+      "id": "5465138",
+      "address": "Jl. Raya Ngijo, Karangploso"
+    },
+    {
+      "id": "5465139",
+      "address": "Jl. Desa Bantur Kec.Bantur Kab.Malang"
+    },
+    {
+      "id": "5465140",
+      "address": "Jl. Raya Talangagung"
+    },
+    {
+      "id": "5465142",
+      "address": "Jl. Raya Banjarejo"
+    },
+    {
+      "id": "5465144",
+      "address": "Jl. Raya Malangsuko"
+    },
+    {
+      "id": "5465145",
+      "address": "Jl. Trunojoyo"
+    },
+    {
+      "id": "5465146",
+      "address": "Jl. Raya Talangagung No.1"
+    },
+    {
+      "id": "5465154",
+      "address": "Jl. Raya Karangpandan Pakisaji Malang"
+    },
+    {
+      "id": "5465155",
+      "address": "Jl. Raya Karangpandan Km. 13 Pakisaji Malang"
+    },
+    {
+      "id": "5465156",
+      "address": "Jl. Raya Mulyorejo Ngantang"
+    },
+    {
+      "id": "5465157",
+      "address": "Jl. Raya Desa Sumber Pasir Pakis"
+    },
+    {
+      "id": "5465158",
+      "address": "Jl. Gatot Subroto"
+    },
+    {
+      "id": "5465159",
+      "address": "Jl. Raya Ngebrug"
+    },
+    {
+      "id": "5465162",
+      "address": "Jl. Raya Bakalan"
+    },
+    {
+      "id": "5465164",
+      "address": "Jl. A. Yani"
+    },
+    {
+      "id": "5465165",
+      "address": "Jl. Raya Sengguruh"
+    },
+    {
+      "id": "5465166",
+      "address": "Jl. Raya Bandung No.35"
+    },
+    {
+      "id": "5465168",
+      "address": "Jl. Raya Ampeldento No 1A"
+    },
+    {
+      "id": "5465171",
+      "address": "Jl. Desa Pamotan"
+    },
+    {
+      "id": "5465172",
+      "address": "Jl. Raya Sumawe 88 Malang"
+    },
+    {
+      "id": "5465174",
+      "address": "Jl. Doktor Wahidin 22"
+    },
+    {
+      "id": "5465175",
+      "address": "Jl. Raya Karanglo"
+    },
+    {
+      "id": "5465179",
+      "address": "Jl. Raya Codo"
+    },
+    {
+      "id": "5465180",
+      "address": "Jl. Raya Sukoraharjo Kepanjen"
+    },
+    {
+      "id": "5465181",
+      "address": "Jl. Pabrikan Sanan"
+    },
+    {
+      "id": "5465330",
+      "address": "Jl. Brigjen Abdul Mannan W"
+    }
+  ]
+}

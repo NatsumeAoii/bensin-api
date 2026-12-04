@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "city": "Belitung (Kabupaten)",
+  "city_slug": "belitung-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "24334126",
+      "address": "Jl. Gatot Subroto"
+    },
+    {
+      "id": "2433480",
+      "address": "Jl. Sudirman, Depan Sd 16 Tanjungpandan"
+    }
+  ]
+}

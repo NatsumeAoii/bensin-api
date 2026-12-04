@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Gowa (Kabupaten)",
+  "city_slug": "gowa-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "7492102",
+      "address": "Jl. Poros Malino Km 9"
+    },
+    {
+      "id": "7492107",
+      "address": "Jl. Poros Gowa Takalar"
+    },
+    {
+      "id": "7492108",
+      "address": "Jl. Andi Tonro No 47"
+    },
+    {
+      "id": "7492109",
+      "address": "Jl. Poros Malino Desa Bili-Bili"
+    },
+    {
+      "id": "7492119",
+      "address": "Jl. Poros Gowa Takalar"
+    },
+    {
+      "id": "7492120",
+      "address": "Jl. Poros Malino Km 12"
+    },
+    {
+      "id": "7492179",
+      "address": "Jl. Poros Gowa Takalar"
+    }
+  ]
+}

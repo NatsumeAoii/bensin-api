@@ -1,0 +1,62 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Bandar Lampung (Kota)",
+  "city_slug": "bandar-lampung-kota",
+  "count": 13,
+  "outlets": [
+    {
+      "id": "2135103",
+      "address": "Jl. By Pass Soekarno Hatta No.256 Sukarame Bandarlampung"
+    },
+    {
+      "id": "2135105",
+      "address": "Jl. Sultan Hasanuddin"
+    },
+    {
+      "id": "2335124",
+      "address": "Jl. Ratu Di Balau"
+    },
+    {
+      "id": "24351126",
+      "address": "Jl. Pangeran Antasar"
+    },
+    {
+      "id": "2435130",
+      "address": "Jl. Sukarno Hatta"
+    },
+    {
+      "id": "2435133",
+      "address": "Jl. Soekarno Hatta No 17, Sumur Waru"
+    },
+    {
+      "id": "2435136",
+      "address": "Jl. Teuku Umar"
+    },
+    {
+      "id": "2435174",
+      "address": "Jl. Z. A. Pagar Alam Rajabasa"
+    },
+    {
+      "id": "2435177",
+      "address": "Jl. Zainal Abidin Pagar Alam Labuhanratu Bandar Lampung"
+    },
+    {
+      "id": "2435187",
+      "address": "Jl. Teuku Cik Ditiro"
+    },
+    {
+      "id": "24352127",
+      "address": "Jl. Rw. Monginsidi , Pengajaran Bandar Lampung"
+    },
+    {
+      "id": "2435238",
+      "address": "Jl. Jenderal Sudirman"
+    },
+    {
+      "id": "2435353",
+      "address": "Jl. Pattimura"
+    }
+  ]
+}

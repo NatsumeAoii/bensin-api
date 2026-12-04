@@ -1,0 +1,70 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Manado (Kota)",
+  "city_slug": "manado-kota",
+  "count": 15,
+  "outlets": [
+    {
+      "id": "7195103",
+      "address": "Jl. Pierre Tendean"
+    },
+    {
+      "id": "7395106",
+      "address": "Jl. Ringroad Km 4-5 Paal Iv"
+    },
+    {
+      "id": "7495101",
+      "address": "Jl. Kel. Ranotana Kec. Sario"
+    },
+    {
+      "id": "7495102",
+      "address": "Jl. Raya Tanawangko"
+    },
+    {
+      "id": "7495104",
+      "address": "Jl. Lumimuut No.7 Kel Tikala Kumaraka Lingk V Kec. Wenang"
+    },
+    {
+      "id": "7495105",
+      "address": "Jl. Pingkan Matindas Dendengan Dalam"
+    },
+    {
+      "id": "7495109",
+      "address": "Jl. Sam Ratulangi"
+    },
+    {
+      "id": "7495110",
+      "address": "Jl. Raya Manado Tomohon"
+    },
+    {
+      "id": "7495118",
+      "address": "Jl. Piere Tendean"
+    },
+    {
+      "id": "7495119",
+      "address": "Jl. Martadinata No 74"
+    },
+    {
+      "id": "7495201",
+      "address": "Jl. Hasanudin"
+    },
+    {
+      "id": "7495207",
+      "address": "Jl. Santiago No. 13"
+    },
+    {
+      "id": "7495211",
+      "address": "Jl. A A Maramis Politeknik"
+    },
+    {
+      "id": "7495213",
+      "address": "Jl. Arie Lasut"
+    },
+    {
+      "id": "7495505",
+      "address": "Jl. Samratulangi 29/1"
+    }
+  ]
+}

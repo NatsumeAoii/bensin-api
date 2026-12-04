@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Pelalawan (Kabupaten)",
+  "city_slug": "pelalawan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "142836109",
+      "address": "Jl. Lintas Timur"
+    }
+  ]
+}

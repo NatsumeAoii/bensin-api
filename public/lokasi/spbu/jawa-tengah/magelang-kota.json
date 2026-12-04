@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Magelang (Kota)",
+  "city_slug": "magelang-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "4156101",
+      "address": "Jl. A. Yani 138 Menowo"
+    },
+    {
+      "id": "4456105",
+      "address": "Jl. Urip Sumoharjo No 210"
+    }
+  ]
+}

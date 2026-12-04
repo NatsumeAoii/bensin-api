@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Ciamis (Kabupaten)",
+  "city_slug": "ciamis-kabupaten",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "3446201",
+      "address": "Jl. Pamalayan-Ciamis"
+    },
+    {
+      "id": "3446202",
+      "address": "Jl. Raya Kawali Baregbeg Desa Sukamaju Ciamis"
+    },
+    {
+      "id": "3446204",
+      "address": "Jl. Raya Kawali Ciamis No 126"
+    },
+    {
+      "id": "3446205",
+      "address": "Jl. Raya Margaluyu- Ciamis Desa Margaluyu Kec. Cikoneng Kab. Ciamis"
+    },
+    {
+      "id": "3446206",
+      "address": "Jl. A. Yani No. 30"
+    },
+    {
+      "id": "3446207",
+      "address": "Jl. Ry. Gn. Cupu"
+    },
+    {
+      "id": "3446209",
+      "address": "Jl. Raya Panawangan"
+    },
+    {
+      "id": "3446212",
+      "address": "Jl. Mr Iwa Kusuma Somantri Kertasari Ciamis Deakat Rs Permata Bunda Ciamis"
+    },
+    {
+      "id": "3446213",
+      "address": "Jl. Raya Ciamis Banjar Km 16,1"
+    },
+    {
+      "id": "3446215",
+      "address": "Desa Kawalimukti, Kawali"
+    },
+    {
+      "id": "3446217",
+      "address": "Jl. Raya Rajadesa Rancah"
+    },
+    {
+      "id": "3446307",
+      "address": "Jl. Raya Ciamis-Banjar"
+    },
+    {
+      "id": "3446312",
+      "address": "Jl. Raya Rancah Cisaga Km 2 Rancah"
+    },
+    {
+      "id": "3446315",
+      "address": "Jl. Tamansari"
+    }
+  ]
+}

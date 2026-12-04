@@ -1,0 +1,290 @@
+{
+  "family": "lpg",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "count": 40,
+  "agent_count": 16,
+  "outlet_count": 24,
+  "locations": [
+    {
+      "id": "6f0152bf-4ef0-4f2b-a4c4-9d1c84eacd0a",
+      "name": "AGEN LPG ASRI SEJAHTERA PR",
+      "type": "Agen",
+      "city": "Kota Palangkaraya",
+      "address": "Cilik Riwut Km 15 Kel Petuk Ketimpun Kec Jekan Raya Palangka Raya"
+    },
+    {
+      "id": "aa20c781-01b5-44e1-9f20-1fc94e12c219",
+      "name": "AGEN LPG BERKAH INDAH ANUGRAH",
+      "type": "Agen",
+      "city": "Kab. Gunung Mas",
+      "address": "Jalan Brigjen Katamso Kuala Kurun"
+    },
+    {
+      "id": "593f51f0-36e5-44c5-b6d2-83e9e99f9d8e",
+      "name": "AGEN LPG CIPTA HUMA ARTHA",
+      "type": "Agen",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan RTA Milono Km 35  Desa/Kelurahan Menteng Kec Jekan Raya Kota Palangkaraya Provinsi Kalimantan Tengah"
+    },
+    {
+      "id": "68e4da3f-c061-47b4-a6d6-cc602874dc65",
+      "name": "AGEN LPG PENDA KATAPI SEJAHTERA",
+      "type": "Agen",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Rajawali"
+    },
+    {
+      "id": "ca4b5060-efde-47dd-b24e-6d75e031c945",
+      "name": "AGEN LPG PT BERDIKARI ENERGI BARUTAMA",
+      "type": "Agen",
+      "city": "Kab. Barito Utara",
+      "address": "Jalan Merak RT 18 Kel Melayu Kec Teweh Tengah Kab Barito Utara"
+    },
+    {
+      "id": "e41ca632-25bb-4098-8929-979ed3c68658",
+      "name": "AGEN LPG PT BINTARA INDAH ENERGI",
+      "type": "Agen",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan Kelurahan Baru RT 24 Pelingkau"
+    },
+    {
+      "id": "155ba04b-6092-4435-ab57-81cb9c91d115",
+      "name": "AGEN LPG PT BUDI BHAKTI KALIMANTAN",
+      "type": "Agen",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Ir Soekarno Km 05"
+    },
+    {
+      "id": "369139a2-9b2b-46fd-9b8c-1f2783eecf36",
+      "name": "AGEN LPG PT DUN",
+      "type": "Agen",
+      "city": "Kab. Barito Utara",
+      "address": "Jalan Negara Muara Teweh  Banjarmasin Km 7 Kelurahan Jingah, Kec Teweh Baru Kab Barito Utara Provinsi Kalimantan Tengah"
+    },
+    {
+      "id": "080a5bf5-41a4-412d-91f7-a662822a552d",
+      "name": "AGEN LPG PT MEDIKA PARAMITHA FARMA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jalan Jeranding No 10 D Sungai Jawi Dalam Kota Pontianak Kalimatan Barat"
+    },
+    {
+      "id": "b98ccffa-5f81-4e43-acdc-361a5cb428e1",
+      "name": "AGEN LPG PT MEGA ENERGI SENTOSA",
+      "type": "Agen",
+      "city": "Kota Pontianak",
+      "address": "Jolan Kom Yos Sudarso No 12 Pontianak"
+    },
+    {
+      "id": "36aedd83-dbfb-47c2-b0d5-1700a567ddf4",
+      "name": "AGEN LPG PT PUTRA ARUT SELATAN",
+      "type": "Agen",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan  Pangeran Sukma Arianingrat Kelurahan Baru Kec Arut Selatan Kab Kotawaringin Barat Provinsi Kalimantan Tengah Kode Pos 74113"
+    },
+    {
+      "id": "f36cf748-49ae-4ea8-8efe-23893883168a",
+      "name": "AGEN LPG PT SARI NASKATI UTAMA",
+      "type": "Agen",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Metro TV RT 16 RW 04 Sampit"
+    },
+    {
+      "id": "20c90000-363e-48df-a918-545ae1512882",
+      "name": "AGEN LPG PT SARI SINAR MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Lamandau",
+      "address": "Di Jalan Lintas Kalimantan Desa Purwareja Kecamatan Sematu Jaya Kabupaten Lamandau Kalimantan Tengah"
+    },
+    {
+      "id": "0119c57a-7d66-419a-8318-e70c43489e02",
+      "name": "AGEN LPG PT TIGA SRIKANDI BORNEO",
+      "type": "Agen",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Cilik Riwut Km 2 Sampit"
+    },
+    {
+      "id": "3b39f715-83eb-4c5d-aae8-f6f0c31f99d8",
+      "name": "AGEN LPG PUTRA BORNEO",
+      "type": "Agen",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Beruk Angis No 06"
+    },
+    {
+      "id": "210efb63-44e4-4b60-b661-48657ce9b7b1",
+      "name": "AGEN LPG WAHANA ENERGI SEJATI",
+      "type": "Agen",
+      "city": "Kab. Barito Selatan",
+      "address": "Jalan Soekarno Hatta"
+    },
+    {
+      "id": "a7579cef-90ea-4c12-aeda-6b4a06606c6c",
+      "name": "OUTLET LPG NPSO - CLARA GIO",
+      "type": "Outlet",
+      "city": "Kab. Katingan",
+      "address": "Jalan Katunen Kasongan Lama"
+    },
+    {
+      "id": "6dd87c5f-7b27-4ab8-8b42-7689eeb33bca",
+      "name": "OUTLET LPG NPSO - DANAU INDAH",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Junjung Buih IV No 4"
+    },
+    {
+      "id": "304cee8a-3164-4227-ae09-d7dad0615643",
+      "name": "OUTLET LPG NPSO - DIDI GAS",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Junjung Buih IV No 4"
+    },
+    {
+      "id": "f4526a3c-f773-4a55-a537-565b7963bf14",
+      "name": "OUTLET LPG NPSO - ELVIN HARTONO",
+      "type": "Outlet",
+      "city": "Kab. Kapuas",
+      "address": "Jalan Trans Kalimantan Km 1"
+    },
+    {
+      "id": "377f681f-4b34-46c8-9485-b069a57864cc",
+      "name": "OUTLET LPG NPSO - FAJAR",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Junjung Buih IV No 4"
+    },
+    {
+      "id": "de95134a-a091-410b-a2c0-7d678e2c3c7b",
+      "name": "OUTLET LPG NPSO - KIOS AZFAR",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan Kelurahan Baru RT 24 Pelingkau"
+    },
+    {
+      "id": "202d2aee-77c7-4f6f-bb15-9dbf31f26512",
+      "name": "OUTLET LPG NPSO - KIOS SINAR BERSAMA",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan Matnor Kel Baru Kec Arut Selatan"
+    },
+    {
+      "id": "c1bc817f-41d1-46b2-bcef-fe398b7adaee",
+      "name": "OUTLET LPG NPSO - KIOS TENOT",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan Kelurahan Baru RT 24 Pelingkau"
+    },
+    {
+      "id": "bfc34faa-eb11-4272-805c-8952b1e89f74",
+      "name": "OUTLET LPG NPSO - MAMA ELLSYA",
+      "type": "Outlet",
+      "city": "Kab. Barito Utara",
+      "address": "Jalan Wonorejo RT 29 Kel Melayu Kec Teweh Tengah Kab Barito Utara"
+    },
+    {
+      "id": "bcf53263-0d54-4c62-bbd5-5cb0f845cff8",
+      "name": "OUTLET LPG NPSO - MISRANSYAH",
+      "type": "Outlet",
+      "city": "Kab. Barito Utara",
+      "address": "Desa Malawaken Kec Teweh Baru Kab Barito Utara"
+    },
+    {
+      "id": "ca41ba5e-aeb1-4854-8eaa-71a28ca10f97",
+      "name": "OUTLET LPG NPSO - PT ASAM BARU CITRA SERUYAN",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Sudirman Seruyan"
+    },
+    {
+      "id": "62f2c5e9-fed1-4786-a9a9-e1749106d4b8",
+      "name": "OUTLET LPG NPSO - RIDHO",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Christopel Mihing No 36"
+    },
+    {
+      "id": "e7d1d3b4-7117-4394-a590-420e76f9694d",
+      "name": "OUTLET LPG NPSO - SPBU 6474307",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Hm Arsyad Km 5"
+    },
+    {
+      "id": "e7d1d3b4-7117-4394-a590-420e76f9694d",
+      "name": "OUTLET LPG NPSO - SPBU 6474307",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Hm Arsyad Km 5"
+    },
+    {
+      "id": "f713825c-9524-43e9-a8c6-7a79a42f64b4",
+      "name": "OUTLET LPG NPSO - SPBU6474309",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Mt Haryono No 101"
+    },
+    {
+      "id": "35698703-c2f7-41aa-8ed5-f42b60757a7e",
+      "name": "OUTLET LPG NPSO - SUMBER MEGAH",
+      "type": "Outlet",
+      "city": "Kota Pontianak",
+      "address": "Jalan Gajahmada Komp Flamboyan Block C No 5"
+    },
+    {
+      "id": "d7fff070-7d1e-4cba-b51c-16de29bd9963",
+      "name": "OUTLET LPG NPSO - TITI WIDYAWATI",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Ais Nasution No  6 Palangkaraya"
+    },
+    {
+      "id": "c3529661-af28-4752-b8c4-98eab2e5077d",
+      "name": "OUTLET LPG NPSO - TOKO BARAT",
+      "type": "Outlet",
+      "city": "Kab. Katingan",
+      "address": "Jalan Tumbang Samba Km 26 Desa Karya Unggang"
+    },
+    {
+      "id": "3f5eb1e4-7203-4fcf-a433-53947e930fee",
+      "name": "OUTLET LPG NPSO - TOKO HARTONO",
+      "type": "Outlet",
+      "city": "Kota Palangkaraya",
+      "address": "Jalan Rajawali No 26 RT 006 RW 007"
+    },
+    {
+      "id": "eebf3698-2f5e-430e-8e5d-688b42081cd7",
+      "name": "OUTLET LPG NPSO - TOKO RIFQI",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Barat",
+      "address": "Jalan Matnoor No 22 Kelurahan Baru Pangkalan Bun Kalimantan Tengah"
+    },
+    {
+      "id": "1de08c8a-3b9d-42fc-a3df-df0d84682bc8",
+      "name": "OUTLET LPG NPSO - TOKO SULTAN",
+      "type": "Outlet",
+      "city": "Kab. Barito Utara",
+      "address": "Jalan Negara Km 7 RT 04 Kelurahan Jingah Kecamatan Teweh Baru Kabupaten Barito Utara"
+    },
+    {
+      "id": "5a91d2c3-e0bb-477b-8c03-20960dab5f76",
+      "name": "OUTLET LPG NPSO - UD ANGGI JELITA",
+      "type": "Outlet",
+      "city": "Kab. Seruyan",
+      "address": "Jalan A Yani"
+    },
+    {
+      "id": "1d38d526-3098-4668-9bba-c2e434186596",
+      "name": "OUTLET LPG NPSO - UD DANI",
+      "type": "Outlet",
+      "city": "Kab. Kotawaringin Timur",
+      "address": "Jalan Suprapto No 02"
+    },
+    {
+      "id": "8d78be09-b0b4-4fa7-aff8-1792789029ef",
+      "name": "OUTLET LPG NPSO - UD RIZKIA MAKMUR",
+      "type": "Outlet",
+      "city": "Kab. Lamandau",
+      "address": "Jalan Trans Kalimantan Desa PuRWareja Sematu Jaya"
+    }
+  ]
+}

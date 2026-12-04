@@ -1,0 +1,106 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Kendal (Kabupaten)",
+  "city_slug": "kendal-kabupaten",
+  "count": 24,
+  "outlets": [
+    {
+      "id": "4151301",
+      "address": "Jl. Wungurejo Ringinarum Kendal"
+    },
+    {
+      "id": "4451301",
+      "address": "Jl. Desa Kebumen"
+    },
+    {
+      "id": "4451302",
+      "address": "Jl. Raya Gambilangu Km 18"
+    },
+    {
+      "id": "4451303",
+      "address": "Jl. Raya Tlahab - Kendal"
+    },
+    {
+      "id": "4451304",
+      "address": "Jl. Raya Tampingan Boja Kendal"
+    },
+    {
+      "id": "4451305",
+      "address": "Jl. Desa Jambearum"
+    },
+    {
+      "id": "4451306",
+      "address": "Jl. Rejosari Brangsong Kendal"
+    },
+    {
+      "id": "4451307",
+      "address": "Jl. Raya Letnan Suyono Brangsong"
+    },
+    {
+      "id": "4451308",
+      "address": "Jl. Desa Weleri"
+    },
+    {
+      "id": "4451309",
+      "address": "Jl. Soekarno Hatta Jenarsari"
+    },
+    {
+      "id": "4451310",
+      "address": "Jl. Tentara Pelajar"
+    },
+    {
+      "id": "4451311",
+      "address": "Jl. Lingkar Utara Km.23"
+    },
+    {
+      "id": "4451312",
+      "address": "Jl. Raya Soekarno Hatta"
+    },
+    {
+      "id": "4451313",
+      "address": "Jl. Lingkar Weleri-Jakarta"
+    },
+    {
+      "id": "4451314",
+      "address": "Jl. Lingkar Weleri, Desa Montongsari, Weleri"
+    },
+    {
+      "id": "4451315",
+      "address": "Jl. Lingkar Kaliwungu Kendal"
+    },
+    {
+      "id": "4451316",
+      "address": "Jl. Sunan Abinawa Ds. Lanji"
+    },
+    {
+      "id": "4451317",
+      "address": "Jl. Raya Desa Sukorejo Kecamatan Sukorejo Kabupaten Kendal"
+    },
+    {
+      "id": "4451318",
+      "address": "Jl. Raya Weleri Sukorejo Desa Penyangkringan Kec Weleri Kab Kendal"
+    },
+    {
+      "id": "4451319",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "4451321",
+      "address": "Jl. Cepiring Gemuh Km 3,5 Ds.Tamangede"
+    },
+    {
+      "id": "4451322",
+      "address": "Jl. Pangeran Djuminah,Km3"
+    },
+    {
+      "id": "4451323",
+      "address": "Jl. Utama Barat 337 Weleri Kendal"
+    },
+    {
+      "id": "4451324",
+      "address": "Jl. Raya Sidorejo Ds. Blorok Kec. Brangsong"
+    }
+  ]
+}

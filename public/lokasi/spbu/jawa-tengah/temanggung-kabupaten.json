@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Temanggung (Kabupaten)",
+  "city_slug": "temanggung-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "4456203",
+      "address": "Jl. Raya Km 1 - Parakan Maron, Temanggung"
+    },
+    {
+      "id": "4456204",
+      "address": "Jl. Suwandi Suwardi"
+    },
+    {
+      "id": "4456205",
+      "address": "Jl. Raya Kedu Parakan"
+    },
+    {
+      "id": "4456206",
+      "address": "Jl. Raya Secang Temanggung"
+    },
+    {
+      "id": "4456207",
+      "address": "Jl. Parakan Wonosobo Km 2 Paraka Temanggung"
+    },
+    {
+      "id": "4456208",
+      "address": "Jl. Raya Temanggung - Bulu Km.04 Temanggung"
+    },
+    {
+      "id": "4456209",
+      "address": "Jl. Raya Candiroto - Parakan"
+    },
+    {
+      "id": "4456211",
+      "address": "Jl. Raya Parakan Kledung"
+    },
+    {
+      "id": "4456212",
+      "address": "Jl. Tembus Kranggan Pringsurat"
+    },
+    {
+      "id": "4456214",
+      "address": "Jl. Raya Parakan - Ngadirejo Km6 Ngadirejo Temanggung"
+    },
+    {
+      "id": "4456215",
+      "address": "Jl. Raya Maron - Kandangan Km.4 Caruban Kandangan"
+    }
+  ]
+}

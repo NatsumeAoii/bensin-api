@@ -1,0 +1,59 @@
+{
+  "family": "lpg",
+  "province": "Sulawesi Barat",
+  "province_slug": "sulawesi-barat",
+  "count": 7,
+  "agent_count": 5,
+  "outlet_count": 2,
+  "locations": [
+    {
+      "id": "666e4e7f-2f67-466e-a8cb-ceba686633c8",
+      "name": "AGEN LPG HJ MUNIRA MUKHTA",
+      "type": "Agen",
+      "city": "Kab. Mamasa",
+      "address": "Jalan Poros Polewali Mamasa"
+    },
+    {
+      "id": "51316b8b-9ef9-472b-93a6-cf4f71cf9872",
+      "name": "AGEN LPG PT ALMAIYANA",
+      "type": "Agen",
+      "city": "Kab. Mamasa",
+      "address": "Jalan Poros Mamasa"
+    },
+    {
+      "id": "dc696105-bc0e-464c-b688-9569b8bef482",
+      "name": "AGEN LPG PT KALSUM GAS MAMUJU",
+      "type": "Agen",
+      "city": "Kab. Mamuju",
+      "address": "Jalan Jend Sudirman No 44"
+    },
+    {
+      "id": "b3619d4c-683c-44f5-b562-19ff982e9b98",
+      "name": "AGEN LPG PT RESKYNAKA GUNA JAYA ABADI",
+      "type": "Agen",
+      "city": "Kab. Mamuju Tengah",
+      "address": "Jalan Poros Topoyo Palu"
+    },
+    {
+      "id": "b8974456-171e-4c7f-a5e1-0009222790d8",
+      "name": "AGEN LPG PT RESKYNAKAGUNA JAYA ABADI",
+      "type": "Agen",
+      "city": "Kab. Mamuju Tengah",
+      "address": "Jalan Poros Mamuju Palu"
+    },
+    {
+      "id": "016a10f7-f9eb-4c32-95bc-41957937df36",
+      "name": "OUTLET LPG NPSO - OLPASH KEMBAR MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Mamuju",
+      "address": "Jalan Ir Juanda"
+    },
+    {
+      "id": "dc39fd0a-6acf-4230-87ff-7b7938890ced",
+      "name": "OUTLET LPG NPSO - YOHANA PUTRI ENJELIKA",
+      "type": "Outlet",
+      "city": "Kab. Mamasa",
+      "address": "Buntu Buda"
+    }
+  ]
+}

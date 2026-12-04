@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Sukamara (Kabupaten)",
+  "city_slug": "sukamara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6474701",
+      "address": "Jl. Tjilik Riwut"
+    }
+  ]
+}

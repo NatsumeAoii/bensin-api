@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Maluku Tenggara (Kabupaten)",
+  "city_slug": "maluku-tenggara-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "8497401",
+      "address": "Jl. Trans Yamdena"
+    },
+    {
+      "id": "8497402",
+      "address": "Jl. Bhineka No 5 Saumlaki"
+    },
+    {
+      "id": "8497403",
+      "address": "Jl. Ir Soekarno Saumlaki"
+    },
+    {
+      "id": "8497601",
+      "address": "Jl. Telaver"
+    }
+  ]
+}

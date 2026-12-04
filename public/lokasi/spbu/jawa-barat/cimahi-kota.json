@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Cimahi (Kota)",
+  "city_slug": "cimahi-kota",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "3440502",
+      "address": "Jl. Raya Amir Mahmud"
+    },
+    {
+      "id": "3440510",
+      "address": "Jl. Hms Mintareja Sarjana Hukum"
+    },
+    {
+      "id": "3440517",
+      "address": "Jl. Encep Kertawiria No 69"
+    },
+    {
+      "id": "3440518",
+      "address": "Jl. Daeng M Ardiwinata Km 0.7"
+    },
+    {
+      "id": "3440519",
+      "address": "Jl. Jendral Amir Mahmud"
+    },
+    {
+      "id": "3440520",
+      "address": "Jl. Raya Barat No. 698"
+    },
+    {
+      "id": "3440521",
+      "address": "Jl. Raya Amir Machmud No.560"
+    },
+    {
+      "id": "3440522",
+      "address": "Jl. Baros No. E47"
+    },
+    {
+      "id": "3440524",
+      "address": "Jl. Sangkuriang No.45 Cimahi"
+    },
+    {
+      "id": "3440527",
+      "address": "Jl. Padat Karya Cibeber/Cimahi Rest Area Km125B Tol Padaleunyi"
+    }
+  ]
+}

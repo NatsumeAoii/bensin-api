@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Tanah Laut (Kabupaten)",
+  "city_slug": "tanah-laut-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "6370801",
+      "address": "Jl. A.Yani Km 81 Tajau Pecah"
+    },
+    {
+      "id": "6370802",
+      "address": "Jl. Jend. Achmad Yani"
+    },
+    {
+      "id": "6470801",
+      "address": "Jl. A Yani Km 1"
+    },
+    {
+      "id": "64708010",
+      "address": "Jl. Achmad Yani Km. 131"
+    },
+    {
+      "id": "64708012",
+      "address": "Jl. H. Mistar Cokrokusumo Km 35"
+    },
+    {
+      "id": "6470803",
+      "address": "Jl. Ahmad Yani Km 33, Nusa Indah, Bati Bati, Kab. Tanah Laut - Kalimantan Selatan"
+    },
+    {
+      "id": "6470804",
+      "address": "Jl. Raya Asam-Asam"
+    },
+    {
+      "id": "6470805",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "6470807",
+      "address": "Jl. A.Yani Km 67 Sarang Halang"
+    },
+    {
+      "id": "6470808",
+      "address": "Jl. Ahmad Yani Km 99 Desa Jorong Kec:Jorong Kab:Tanah Laut Prov:Kalimantan Selatan"
+    },
+    {
+      "id": "6470809",
+      "address": "Jl. Achmad Yani Km. 43"
+    },
+    {
+      "id": "6470810",
+      "address": "Jl. A. Yani"
+    }
+  ]
+}

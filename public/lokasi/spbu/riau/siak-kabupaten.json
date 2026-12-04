@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Siak (Kabupaten)",
+  "city_slug": "siak-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14284617",
+      "address": "Jl. Raya Perawang - Minas Km 5"
+    },
+    {
+      "id": "14286662",
+      "address": "Jl. Raya Perawang Km.9"
+    }
+  ]
+}

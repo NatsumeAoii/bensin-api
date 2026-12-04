@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Semarang (Kabupaten)",
+  "city_slug": "semarang-kabupaten",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "4350717",
+      "address": "Jl. Tol Semarang Solo Km429"
+    },
+    {
+      "id": "4450501",
+      "address": "Jl. Soekarno Hatta Tegalsari Rt 002 Rw 008 Kec Bergas"
+    },
+    {
+      "id": "4450502",
+      "address": "Jl. Candi Rejo"
+    },
+    {
+      "id": "4450503",
+      "address": "Jl. Semarang Bawen Km 25 Bergas"
+    },
+    {
+      "id": "4450504",
+      "address": "Jl. Soekarno-Hatta Km.29 Bergas"
+    },
+    {
+      "id": "4450506",
+      "address": "Jl. A Yani No.22"
+    },
+    {
+      "id": "4450507",
+      "address": "Jl. Raya Karangjati-Pringapus Km 01"
+    },
+    {
+      "id": "4450508",
+      "address": "Jl. Diponegoro 204 Ungaran"
+    },
+    {
+      "id": "4450509",
+      "address": "Jl. Halmahera"
+    },
+    {
+      "id": "4450601",
+      "address": "Jl. Soekarno-Hatta Km 30 Bawen"
+    },
+    {
+      "id": "4450602",
+      "address": "Jl. Raya Magelang - Ambarawa Km 04 Jambu Ambarawa"
+    },
+    {
+      "id": "4450603",
+      "address": "Jl. Palagan No 72 Bawen"
+    },
+    {
+      "id": "4450604",
+      "address": "Jl. Gatot Subroto No. 14"
+    },
+    {
+      "id": "4450605",
+      "address": "Jl. Raya Bandungan Sumowono Km3"
+    },
+    {
+      "id": "4450607",
+      "address": "Jl. Raya Wijaya Kusuma Km 4 Banyubiru"
+    },
+    {
+      "id": "4450608",
+      "address": "Jl. Mayor Soeyoto Km.5 Bandungan"
+    },
+    {
+      "id": "4450609",
+      "address": "Jl. Alrenatif Bawen Ambarawa"
+    },
+    {
+      "id": "4450610",
+      "address": "Jl. Lingkar Ambarawa Km 40,4"
+    },
+    {
+      "id": "4450701",
+      "address": "Jl. Solo-Semarang Km 58 Tengaran Kab Semarang."
+    },
+    {
+      "id": "4450702",
+      "address": "Jl. Fatmawati No 213 Lopait-Tuntang"
+    },
+    {
+      "id": "4450703",
+      "address": "Jl. Salatiga-Solo Km 8"
+    },
+    {
+      "id": "4450707",
+      "address": "Jl. Raya Salatiga - Ungaran"
+    },
+    {
+      "id": "4450709",
+      "address": "Jl. Solo-Smg Km8 Salatiga"
+    },
+    {
+      "id": "4450710",
+      "address": "Jl. Raya Suruh,Desa Suruh,Kab.Semarang"
+    },
+    {
+      "id": "4450712",
+      "address": "Jl. Salatiga - Beringin Km 4"
+    },
+    {
+      "id": "4450718",
+      "address": "Jl. Salatiga - Magelang Km. 13"
+    }
+  ]
+}

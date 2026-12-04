@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Jembrana (Kabupaten)",
+  "city_slug": "jembrana-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "5482201",
+      "address": "Jl. Denpasar - Gilimanuk"
+    },
+    {
+      "id": "5482202",
+      "address": "Jl. Gilimanuk"
+    },
+    {
+      "id": "5482203",
+      "address": "Jl. Ngurah Rai No 56"
+    },
+    {
+      "id": "5482204",
+      "address": "Jl. Pekutatan"
+    },
+    {
+      "id": "5482205",
+      "address": "Jl. Raya Denpasar - Gilimanuk"
+    },
+    {
+      "id": "5482206",
+      "address": "Jl. Gajah Mada"
+    },
+    {
+      "id": "5482207",
+      "address": "Jl. Raya Denpasar-Gilimanuk"
+    },
+    {
+      "id": "5482208",
+      "address": "Jl. Raya Denpasar-Gilimanuk, Desa Kaliakah."
+    },
+    {
+      "id": "5482209",
+      "address": "Jl. Yehembang Kangin"
+    },
+    {
+      "id": "5482212",
+      "address": "Jl. Denpasar Gilimanuk, Banjar Cepaka"
+    },
+    {
+      "id": "5482214",
+      "address": "Jl. Raya Gilimanuk Km 5"
+    },
+    {
+      "id": "5482215",
+      "address": "Jl. Raya Denpasar Gilimanuk"
+    }
+  ]
+}

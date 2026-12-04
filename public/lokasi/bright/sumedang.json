@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "SUMEDANG",
+  "city_slug": "sumedang",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 47,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG JATINANGOR",
+      "city": "SUMEDANG",
+      "address": "JL. RAYA JATINANGOR NO. 120, SUMEDANG"
+    },
+    {
+      "id": 54,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG SUMEDANG",
+      "city": "SUMEDANG",
+      "address": "JL. RAYA SUMEDANG – MAJALENGKA, SUMEDANG"
+    }
+  ]
+}

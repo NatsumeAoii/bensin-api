@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Bitung (Kota)",
+  "city_slug": "bitung-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7495501",
+      "address": "Jl. Raya Bitung"
+    },
+    {
+      "id": "7495506",
+      "address": "Jl. Wolter Monginsidi Wangurer"
+    },
+    {
+      "id": "7495511",
+      "address": "Jl. Raya Madidir Ure"
+    },
+    {
+      "id": "7495512",
+      "address": "Jl. Samratulangi Ling. I"
+    },
+    {
+      "id": "7495522",
+      "address": "Jl. Raya Manado-Bitung"
+    }
+  ]
+}

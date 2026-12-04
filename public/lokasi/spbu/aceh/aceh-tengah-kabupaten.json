@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Tengah (Kabupaten)",
+  "city_slug": "aceh-tengah-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14245438",
+      "address": null
+    },
+    {
+      "id": "14245445",
+      "address": null
+    }
+  ]
+}

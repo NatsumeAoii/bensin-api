@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Buol (Kabupaten)",
+  "city_slug": "buol-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7494509",
+      "address": "Jl. Trans Sulawesi"
+    }
+  ]
+}

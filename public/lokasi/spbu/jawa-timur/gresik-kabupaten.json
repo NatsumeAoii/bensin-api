@@ -1,0 +1,130 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Gresik (Kabupaten)",
+  "city_slug": "gresik-kabupaten",
+  "count": 30,
+  "outlets": [
+    {
+      "id": "5161141",
+      "address": "Tip Ruas Toll Trans Jawa Km725A (Mojokerto - Surabaya)"
+    },
+    {
+      "id": "5361137",
+      "address": "Jl. Tol Surabaya - Gresik Km. 13-500"
+    },
+    {
+      "id": "5361140",
+      "address": "Jl. Dusun Kauman Desa Wates Tanjung"
+    },
+    {
+      "id": "5461101",
+      "address": "Jl. Dr. Wahidin Sudirohusodo 124"
+    },
+    {
+      "id": "5461102",
+      "address": "Jl. Raya Golokan"
+    },
+    {
+      "id": "5461103",
+      "address": "Jl. Raya Bambe Km 19.3"
+    },
+    {
+      "id": "5461104",
+      "address": "Jl. Raya Veteran 11"
+    },
+    {
+      "id": "5461105",
+      "address": "Jl. Raya Sukomulyo Manyar Gresik"
+    },
+    {
+      "id": "5461109",
+      "address": "Jl. Ds. Ambeng-Ambeng Watangrejo"
+    },
+    {
+      "id": "5461110",
+      "address": "Jl. Raya Sembayat"
+    },
+    {
+      "id": "5461111",
+      "address": "Jl. Raya Bringkang"
+    },
+    {
+      "id": "5461112",
+      "address": "Jl. Raya Duduk Sampeyan"
+    },
+    {
+      "id": "5461115",
+      "address": "Jl. Veteran 168A"
+    },
+    {
+      "id": "5461118",
+      "address": "Jl. Raya Kemangi"
+    },
+    {
+      "id": "5461120",
+      "address": "Jl. Ds. Banjarsari Kec. Cerme Gresik"
+    },
+    {
+      "id": "5461121",
+      "address": "Jl. Wadeng Kecamatan Sidayu"
+    },
+    {
+      "id": "5461122",
+      "address": "Jl. Raya Sidowungu Menganti"
+    },
+    {
+      "id": "5461124",
+      "address": "Jl. Kh. Syafi'I Suci Manyar"
+    },
+    {
+      "id": "5461125",
+      "address": "Jl. Raya Tebaloan Duduk Sampeyan"
+    },
+    {
+      "id": "5461126",
+      "address": "Jl. Raya Benjeng Mantup"
+    },
+    {
+      "id": "5461127",
+      "address": "Jl. Raya Roomo No. 364 Manyar Gresik"
+    },
+    {
+      "id": "5461128",
+      "address": "Jl. Melirang Bungah Gresik"
+    },
+    {
+      "id": "5461129",
+      "address": "Jl. Raya Tambak Beras"
+    },
+    {
+      "id": "5461130",
+      "address": "Jl. Mayjen Sungkono"
+    },
+    {
+      "id": "5461132",
+      "address": "Jl. Raya Abar Abir"
+    },
+    {
+      "id": "5461133",
+      "address": "Jl. Raya Krikilan No 400 Driyorejo Gresik"
+    },
+    {
+      "id": "5461134",
+      "address": "Jl. Raya Perumnas Ds Randegansari"
+    },
+    {
+      "id": "5461135",
+      "address": "Jl. Raya Manyar Sidomukti"
+    },
+    {
+      "id": "5461136",
+      "address": "Jl. Raya Sidojangkung Menganti"
+    },
+    {
+      "id": "5461138",
+      "address": "Jl. Roomo Meduran No.76 Gresik"
+    }
+  ]
+}

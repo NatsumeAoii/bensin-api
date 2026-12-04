@@ -1,0 +1,94 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Klaten (Kabupaten)",
+  "city_slug": "klaten-kabupaten",
+  "count": 21,
+  "outlets": [
+    {
+      "id": "4457401",
+      "address": "Jl. Raya Yogya - Klaten, Pandansimping, Ds Geneng, Prambanan ."
+    },
+    {
+      "id": "4457403",
+      "address": "Jl. Perintis Kemerdekaan No 12 Jonggrangan Klaten"
+    },
+    {
+      "id": "4457405",
+      "address": "Jl. Karang Delanggu"
+    },
+    {
+      "id": "4457407",
+      "address": "Jl. Bonyokan, Jl. Alternatif Jatinom-Boyolali Km. 1"
+    },
+    {
+      "id": "4457409",
+      "address": "Jl. Jogja Solo"
+    },
+    {
+      "id": "4457410",
+      "address": "Jl. Klepu Ceper Klaten"
+    },
+    {
+      "id": "4457411",
+      "address": "Jl. Raya Yogya-Solo"
+    },
+    {
+      "id": "4457412",
+      "address": "Jl. Raya-Karangwuni Pedan Km. 5"
+    },
+    {
+      "id": "4457413",
+      "address": "Jl. Jogja Solo Km 22"
+    },
+    {
+      "id": "4457414",
+      "address": "Jl. Raya Solo-Jogja Km 4 Belangwetan Klaten Utara"
+    },
+    {
+      "id": "4457417",
+      "address": "Jl. Ki Ageng Gribig"
+    },
+    {
+      "id": "4457418",
+      "address": "Jl. Dukuh Jumeneng Desa Teloyo Wonosari Klaten"
+    },
+    {
+      "id": "4457419",
+      "address": "Jl. Raya Kebonalas Manisrenggo Klaten"
+    },
+    {
+      "id": "4457420",
+      "address": "Jl. Cokro Daleman Tulung Klaten"
+    },
+    {
+      "id": "4457421",
+      "address": "Jl. Dukuh Kauman"
+    },
+    {
+      "id": "4457422",
+      "address": "Jl. Raya Plosowangi - Cawas, Cawas"
+    },
+    {
+      "id": "4457423",
+      "address": "Jl. Dk. Kenatan"
+    },
+    {
+      "id": "4457424",
+      "address": "Jl. Tlogorandu Juwiring Klaten"
+    },
+    {
+      "id": "4457425",
+      "address": "Jl. Deles Indah"
+    },
+    {
+      "id": "4457426",
+      "address": "Jl. Klaten-Boyolali Km.8"
+    },
+    {
+      "id": "4457427",
+      "address": "Jl. Raya Juwiring-Solo Baru"
+    }
+  ]
+}

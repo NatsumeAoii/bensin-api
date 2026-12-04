@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Luwu (Kabupaten)",
+  "city_slug": "luwu-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "7491902",
+      "address": "Jl. Trans Sulawesi"
+    },
+    {
+      "id": "7491904",
+      "address": "Jl. Lingkungan Rotto"
+    },
+    {
+      "id": "7491993",
+      "address": "Jl. Karang Karangan"
+    }
+  ]
+}

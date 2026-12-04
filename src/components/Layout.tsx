@@ -1,5 +1,13 @@
 import { Outlet, NavLink } from "react-router";
-import { Fuel, BarChart3, History } from "lucide-react";
+import {
+  BarChart3,
+  Fuel,
+  Globe2,
+  History,
+  Landmark,
+  LayoutDashboard,
+  MapPin,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { LocaleToggle } from "@/components/LocaleToggle";
@@ -16,17 +24,21 @@ interface NavItem {
 }
 
 const primaryNav: NavItem[] = [
-  { to: "/", label: "nav.provinces", icon: Fuel, end: true },
-  { to: "/nasional", label: "nav.national", icon: BarChart3 },
+  { to: "/", label: "nav.overview", icon: LayoutDashboard, end: true },
+  { to: "/harga", label: "nav.prices", icon: BarChart3 },
   { to: "/perubahan", label: "nav.changes", icon: History },
+  { to: "/lokasi", label: "nav.locations", icon: MapPin },
 ];
 
-const secondaryNav: NavItem[] = [];
+const secondaryNav: NavItem[] = [
+  { to: "/provinsi", label: "nav.provinces", icon: Landmark },
+  { to: "/nasional", label: "nav.national", icon: Globe2 },
+];
 
 /**
- * App shell layout — sticky header with nav, main content via Outlet,
- * footer, and mobile bottom nav. Uses React Router's NavLink for
- * SPA navigation without full page reloads.
+ * App shell layout — sticky header with prototype-style nav pills, main
+ * content via Outlet, footer, and mobile bottom nav. Uses React Router's
+ * NavLink for SPA navigation without full page reloads.
  */
 export function Layout() {
   const { t } = useTranslation();
@@ -36,56 +48,48 @@ export function Layout() {
       {/* Skip to main content — first focusable element for keyboard/SR users */}
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[500] focus:rounded-xl focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-orange-700 focus:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:focus:bg-stone-800 dark:focus:text-orange-400"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[500] focus:rounded-xl focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-orange-700 focus:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:focus:bg-stone-800 dark:focus:text-orange-400"
       >
         {t("layout.skipToMain")}
       </a>
 
       {/* Header */}
-      <header className="sticky top-0 z-100 border-b border-stone-200/60 bg-white/80 backdrop-blur-xl dark:border-stone-800/60 dark:bg-stone-950/80">
+      <header className="sticky top-0 z-100 border-b border-stone-200 bg-stone-50/90 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/90">
         <nav
           aria-label={t("layout.mainNav")}
-          className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
+          className="mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 py-3"
         >
-          {/* Logo + Desktop nav */}
-          <div className="flex items-center gap-6">
+          <div className="flex min-w-0 items-center gap-5">
             <NavLink
               to="/"
-              className="group inline-flex min-h-[44px] min-w-[44px] items-center gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:hover:bg-stone-800"
-              aria-label={t("nav.homeLabel")}
+              className="group inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center gap-2.5 rounded-[10px] px-1 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
             >
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-orange-500 to-red-500 shadow-sm shadow-orange-500/20">
+              <span className="flex h-8 w-8 items-center justify-center rounded-[9px] bg-gradient-to-br from-orange-500 to-orange-600 shadow-[0_1px_2px_rgba(28,25,23,0.06)]">
                 <Fuel size={16} className="text-white" aria-hidden="true" />
-              </div>
-              <span className="text-base font-bold tracking-tight text-stone-900 dark:text-white">
-                BBM<span className="text-gradient">.id</span>
+              </span>
+              <span className="flex flex-col leading-[1.15]">
+                <span className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">
+                  BBM<span className="text-orange-600">.id</span>
+                </span>
+                <span className="text-[11px] font-medium text-stone-500 dark:text-stone-400">
+                  {t("layout.brandSub")}
+                </span>
               </span>
             </NavLink>
 
             <ul className="hidden items-center gap-1 sm:flex" role="list">
-              {primaryNav.map((item) => {
-                const Icon = item.icon;
-                return (
-                  <li key={item.to}>
-                    <NavLink
-                      to={item.to}
-                      end={item.end}
-                      className={desktopNavClass}
-                      aria-label={t(item.label)}
-                    >
-                      {({ isActive }) => (
-                        <span
-                          className="inline-flex items-center gap-2"
-                          aria-current={isActive ? "page" : undefined}
-                        >
-                          <Icon size={16} aria-hidden="true" />
-                          {t(item.label)}
-                        </span>
-                      )}
-                    </NavLink>
-                  </li>
-                );
-              })}
+              {primaryNav.map((item) => (
+                <li key={item.to}>
+                  <NavLink
+                    to={item.to}
+                    end={item.end}
+                    className={desktopNavClass}
+                    aria-label={t(item.label)}
+                  >
+                    {t(item.label)}
+                  </NavLink>
+                </li>
+              ))}
               {secondaryNav.length > 0 && (
                 <li>
                   <DesktopOverflowMenu
@@ -98,7 +102,7 @@ export function Layout() {
           </div>
 
           {/* Settings cluster */}
-          <div className="flex items-center gap-1">
+          <div className="flex shrink-0 items-center gap-1">
             <LocaleToggle />
             <ThemeToggle />
           </div>
@@ -107,7 +111,7 @@ export function Layout() {
 
       {/* Main content */}
       <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
-        <div className="mx-auto max-w-6xl px-4 py-6 text-sm sm:px-6 sm:py-8 sm:text-base animate-fade-in">
+        <div className="mx-auto max-w-[1180px] px-5 py-7 text-sm sm:py-9 sm:text-base animate-fade-in">
           <Outlet />
         </div>
       </main>
@@ -118,9 +122,9 @@ export function Layout() {
       {/* Mobile bottom nav */}
       <nav
         aria-label={t("layout.mobileNav")}
-        className="fixed inset-x-0 bottom-0 z-100 border-t border-stone-200/80 bg-white/90 backdrop-blur-xl sm:hidden dark:border-stone-800/80 dark:bg-stone-950/90"
+        className="fixed inset-x-0 bottom-0 z-100 border-t border-stone-200 bg-stone-50/95 backdrop-blur-xl sm:hidden dark:border-stone-800 dark:bg-stone-950/95"
       >
-        <div className="mx-auto flex max-w-md items-center justify-around px-4 py-2">
+        <div className="mx-auto flex max-w-md items-center justify-around px-3 py-2">
           {primaryNav.map((item) => {
             const Icon = item.icon;
             return (
@@ -158,13 +162,14 @@ export function Layout() {
 }
 
 /**
- * Active-aware className for desktop nav items.
+ * Active-aware className for desktop nav items — dark pill active state,
+ * matching the prototype.
  */
 function desktopNavClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";
+    "inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[13.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
   const active =
-    "bg-orange-50 text-orange-700 dark:bg-orange-950/30 dark:text-orange-400";
+    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
   const inactive =
     "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
   return `${base} ${isActive ? active : inactive}`;
@@ -175,8 +180,9 @@ function desktopNavClass({ isActive }: { isActive: boolean }): string {
  */
 function mobileNavClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-4 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";
-  const active = "text-orange-600 dark:text-orange-400";
+    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-3.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  const active =
+    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
   const inactive = "text-stone-500 dark:text-stone-400";
   return `${base} ${isActive ? active : inactive}`;
 }

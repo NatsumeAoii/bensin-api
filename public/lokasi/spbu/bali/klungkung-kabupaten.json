@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Klungkung (Kabupaten)",
+  "city_slug": "klungkung-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "5480701",
+      "address": "Jl. I Gusti Ngurah Rai Semarapura"
+    },
+    {
+      "id": "5480702",
+      "address": "Jl. Raya Gunaksa"
+    },
+    {
+      "id": "5480704",
+      "address": "Jl. Ida Bagus Puja"
+    },
+    {
+      "id": "5480706",
+      "address": "Jl. Rama Semarapura Kelod Kangin Klungkung"
+    }
+  ]
+}

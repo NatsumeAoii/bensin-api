@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "JAKARTA UTARA",
+  "city_slug": "jakarta-utara",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 26,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PLUMPANG",
+      "city": "JAKARTA UTARA",
+      "address": "JL. RAYA PLUMPANG, JAKARTA UTARA"
+    },
+    {
+      "id": 33,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA SUMMARECON KELAPA GADING",
+      "city": "JAKARTA UTARA",
+      "address": "JL. RAYA BOULEVARD GADING ORCHAD, PEGANGSAAN 2, KELAPA GADING, JAKARTA UTARA"
+    }
+  ]
+}

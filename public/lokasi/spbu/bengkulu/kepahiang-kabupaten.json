@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Kepahiang (Kabupaten)",
+  "city_slug": "kepahiang-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2139111",
+      "address": "Jl. Lintas Kepahiang-Curup, Desa Taba Tebelet, Kec. Kepahiang, Kab. Kepahiang, Prov. Bengkulu"
+    },
+    {
+      "id": "2439112",
+      "address": "Jl. Merdeka No.14 Kel.Ps.Baru - Cur"
+    }
+  ]
+}

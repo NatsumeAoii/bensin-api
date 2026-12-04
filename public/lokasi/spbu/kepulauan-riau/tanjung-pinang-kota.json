@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Kepulauan Riau",
+  "province_slug": "kepulauan-riau",
+  "city": "Tanjung Pinang (Kota)",
+  "city_slug": "tanjung-pinang-kota",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "13291702",
+      "address": "Jl. Wr. Supratman"
+    },
+    {
+      "id": "13291706",
+      "address": "Jl. R.H. Fisabillilah Km. 8 Atas"
+    },
+    {
+      "id": "14291706",
+      "address": "Jl. M.T. Haryono Km 3,5"
+    },
+    {
+      "id": "14291710",
+      "address": "Jl. Di Panjaitan Km7"
+    },
+    {
+      "id": "14291717",
+      "address": "Jl. Adi Sucipto"
+    },
+    {
+      "id": "14291736",
+      "address": "Jl. Soekarno Hatta Tanjungpinang"
+    },
+    {
+      "id": "14292740",
+      "address": "Jl. Ir. Sutami No. 1A"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Pidie Jaya (Kabupaten)",
+  "city_slug": "pidie-jaya-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14241469",
+      "address": null
+    },
+    {
+      "id": "14241483",
+      "address": null
+    }
+  ]
+}

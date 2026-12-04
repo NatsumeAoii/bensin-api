@@ -1,0 +1,90 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Deli Serdang (Kabupaten)",
+  "city_slug": "deli-serdang-kabupaten",
+  "count": 20,
+  "outlets": [
+    {
+      "id": "14201133",
+      "address": "Jl. Kapten Sumarsono No 87"
+    },
+    {
+      "id": "142031101",
+      "address": "Jl. Medan -Lubuk Pakam Km 22 Pasar 6"
+    },
+    {
+      "id": "142031104",
+      "address": "Jl. Irian Barat Pasar Vii Desa Sampali"
+    },
+    {
+      "id": "142031113",
+      "address": "Jl. Besar Delitua Biru-Biru"
+    },
+    {
+      "id": "142031116",
+      "address": "Jl. Medan Binjai Km 11.8 Muliorejo.Sunggal"
+    },
+    {
+      "id": "142031117",
+      "address": "Jl. Medan-Binjai Km.13,8"
+    },
+    {
+      "id": "142031123",
+      "address": "Jl. Desa Ajibaho"
+    },
+    {
+      "id": "142031138",
+      "address": "Jl. Medan Tj.Pura Km.30"
+    },
+    {
+      "id": "142031143",
+      "address": "Jl. Besar Tanjung Anom"
+    },
+    {
+      "id": "142031146",
+      "address": "Jl. Medan-Lubuk Pakam Km.23,5"
+    },
+    {
+      "id": "142031149",
+      "address": "Jl. Perhubungan"
+    },
+    {
+      "id": "142031199",
+      "address": "Jl. H. Anif No.1"
+    },
+    {
+      "id": "14203155",
+      "address": "Jl. Medan Tanjung Morawa Km11.8"
+    },
+    {
+      "id": "14203158",
+      "address": "Jl. Binjai Km.12,5"
+    },
+    {
+      "id": "14203163",
+      "address": "Jl. Besar Tanjung Morawa Km 17"
+    },
+    {
+      "id": "14203176",
+      "address": "Jl. Medan Binjai Km 10,3"
+    },
+    {
+      "id": "14203179",
+      "address": "Jl. Raya Medan-Lubuk Pakam. Km 17,5"
+    },
+    {
+      "id": "14203180",
+      "address": "Jl. Pertahanan Patumbak"
+    },
+    {
+      "id": "142051105",
+      "address": "Jl. Lintas Medan-Perbaungan Desa Pagar"
+    },
+    {
+      "id": "14205164",
+      "address": "Jl. Medan - Lubuk Pakam Km. 26,5"
+    }
+  ]
+}

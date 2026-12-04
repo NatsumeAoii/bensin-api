@@ -1,0 +1,66 @@
+{
+  "family": "bright",
+  "city": "JAKARTA TIMUR",
+  "city_slug": "jakarta-timur",
+  "count": 8,
+  "stores": 8,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 5,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA CAKUNG",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA BEKASI KM.22 KEL. RAWA TERATE CAKUNG, JAKARTA TIMUR"
+    },
+    {
+      "id": 11,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA GANDARIA",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA BOGOR KM 28 PASAR REBO JAKARTA TIMUR"
+    },
+    {
+      "id": 15,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KALIMALANG EX PETRONAS",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA KALIMALANG, DUREN SAWIT, JAKARTA TIMUR"
+    },
+    {
+      "id": 23,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA OTISTA",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA OTTO ISKANDAR DINATA, KAMP. MELAYU, JAKARTA TIMUR"
+    },
+    {
+      "id": 28,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PRAMUKA",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA PRAMUKA, JATINEGARA, JAKARTA TIMUR"
+    },
+    {
+      "id": 29,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PULO GADUNG",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA BEKASI KM.21, PULO GADUNG, JAKARTA TIMUR"
+    },
+    {
+      "id": 30,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA RADEN INTEN",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA RADEN INTEN, DUREN SAWIT, JAKARTA TIMUR"
+    },
+    {
+      "id": 37,
+      "kind": "store",
+      "name": "BRIGHT NEW CILILITAN JAKARTA",
+      "city": "JAKARTA TIMUR",
+      "address": "JL. RAYA LETJEND SUTOYO, SAMPING PUSAT GROSIR CILILITAN, JAKARTA TIMUR"
+    }
+  ]
+}

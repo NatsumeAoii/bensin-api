@@ -1,0 +1,472 @@
+{
+  "family": "lpg",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "count": 66,
+  "agent_count": 19,
+  "outlet_count": 47,
+  "locations": [
+    {
+      "id": "05c7aadb-d4c9-4d6f-a09d-b798783c2452",
+      "name": "AGEN LPG AGEN CINTYA",
+      "type": "Agen",
+      "city": "Kab. Musi Rawas",
+      "address": "Jalan Sekayu Linggau Desa Mangan Jaya Kec Muara Kelingi Kab Musi Rawas"
+    },
+    {
+      "id": "cc442ecc-5ec3-409f-8a91-1b7f1fcbb2ef",
+      "name": "AGEN LPG AWALLUDDIN",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Sultan Syahrir No 1328 RT 15 RW 06"
+    },
+    {
+      "id": "e6d83fb0-28ab-45e6-ba34-1a34430b6498",
+      "name": "AGEN LPG CV PALOGADA",
+      "type": "Agen",
+      "city": "Kab. Lahat",
+      "address": "Desa Tunggul Bute Kecamatan Kota Agung Kabupaten Lahat Id 31462 Prov Sumatera Selatan"
+    },
+    {
+      "id": "8c89eeb3-738a-42f7-883f-6e5d14453b12",
+      "name": "AGEN LPG IDA AMRI",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Surya Sakti RT 33 RW 11 No 1953 Sukarami Palembang"
+    },
+    {
+      "id": "23c4426b-288f-4888-a843-64e34102f223",
+      "name": "AGEN LPG MURAGAS",
+      "type": "Agen",
+      "city": "Kota Lubuk Linggau",
+      "address": "Jalan Yos Sudarso No  26 RT 10 Kec  Taba Jemekeh Lubuk Linggau Timur 1 Kota Lubuk Linggau"
+    },
+    {
+      "id": "407c2230-d3e7-473b-ae40-9f204a346e26",
+      "name": "AGEN LPG PRESOL INDO PRIMA",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Basuki Rahmat No 26 Gh"
+    },
+    {
+      "id": "d0ca19bc-4bd8-49c9-9570-2dd6dfa53971",
+      "name": "AGEN LPG PT AIR MAS MUDA",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Angkatan No 763"
+    },
+    {
+      "id": "1cc5d728-4b4f-48dc-9a6c-20b52fc0debd",
+      "name": "AGEN LPG PT DMG",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Lubuk Kawah Kel Kebun Bunga Kec Sukarami Palembang"
+    },
+    {
+      "id": "4370f986-c742-4120-b0f6-a0ebe12f89d5",
+      "name": "AGEN LPG PT FAREZ MAKMUR ABADI",
+      "type": "Agen",
+      "city": "Kab. Banyuasin",
+      "address": "Jalan Palembang  Betung Km 28 Sembawa"
+    },
+    {
+      "id": "84b12b90-a1e1-402f-af5e-71fe7b63eb77",
+      "name": "AGEN LPG PT KHARISMA MUSI SINERGI",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Letda A Rozak Lrg Bakti Jaya No 53e"
+    },
+    {
+      "id": "5c9fc625-627c-4e60-9b7b-9ef3e85b2f54",
+      "name": "AGEN LPG PT MECCA JAYA UTAMA",
+      "type": "Agen",
+      "city": "Kab. Banyuasin",
+      "address": "Jalan Tanjung Api Api Swadaya Kelurahan Talang Keramat Kec Talang Kelapa"
+    },
+    {
+      "id": "f6d97a7e-e160-405e-b2ae-12a748278b5e",
+      "name": "AGEN LPG PT RAJAGAS ENERGI GEMILANG",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan  Re Martadinata 03  Kel Kalidoni  Kec  Kalidoni Kota Palembang"
+    },
+    {
+      "id": "4edc9e2b-9621-4359-b207-0ae572da019c",
+      "name": "AGEN LPG PT REJEKI TIGA SAUDARA",
+      "type": "Agen",
+      "city": "Kab. Lahat",
+      "address": "Jalann Let A Hamzah No 01 Kel Lahat Tengah Kec Lahat Kab Lahat Sumsel"
+    },
+    {
+      "id": "76a438fb-b6ec-4d7b-8e3c-17c8c8c9c8b7",
+      "name": "AGEN LPG PT RICAR GUNA",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Akses Bandara Internasional Smb 2 Lorong Perjuangan"
+    },
+    {
+      "id": "55218e10-d825-4bc3-8ff4-5f4cc3f925a3",
+      "name": "AGEN LPG PT YA AMANAH STORE",
+      "type": "Agen",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Dusun VI RT 000 RW 000 Kel Gedung Pekuon Kec Lengkiti"
+    },
+    {
+      "id": "61545f47-b731-4294-b519-064207f8cba6",
+      "name": "AGEN LPG SEPATAH MAKMUR ENERGI",
+      "type": "Agen",
+      "city": "Kab. Musi Rawas",
+      "address": "Jalan H Syueb Tamat"
+    },
+    {
+      "id": "15d86eb0-62dc-40f5-ae2c-f296f531e08b",
+      "name": "AGEN LPG SURYA KHARISMA HARTIWI",
+      "type": "Agen",
+      "city": "Kota Palembang",
+      "address": "Jalan Husin Basri Perumahan Dreams Land 1 RT06 RW01"
+    },
+    {
+      "id": "d54a363e-910d-49d4-83b4-836625b84477",
+      "name": "AGEN LPG TUNGGUL BUTE",
+      "type": "Agen",
+      "city": "Kab. Lahat",
+      "address": "Desa Tunggul Bute Kecamatan Kota Agung"
+    },
+    {
+      "id": "4e4d6467-9d4a-4aa5-aa19-9f8bad69e3bd",
+      "name": "AGEN LPG YERRYCO PUTRA PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Jalann  Akmal No776 RT015 RW005 Pasar Baru Baturaja Timur Kab Oku Sumatra Selatan"
+    },
+    {
+      "id": "49286154-f88c-4f53-8ea9-92ad28656bbd",
+      "name": "OUTLET LPG NPSO - A AFANDI",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Perum Grand Wijaya Persada/Mbr Blok D16"
+    },
+    {
+      "id": "bd3e251a-283b-4d6d-aa28-d45e9f14f3a7",
+      "name": "OUTLET LPG NPSO - AJI KURNIADI",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Desa Lubuk Dalam"
+    },
+    {
+      "id": "bad45e4d-814a-4ae9-af1c-8e2d3f682e77",
+      "name": "OUTLET LPG NPSO - ANDRA GAS",
+      "type": "Outlet",
+      "city": "Kota Pagar Alam",
+      "address": "Jalan Gunung Sebelah Gg Swakarya No 48 RT 11 RW 05"
+    },
+    {
+      "id": "444bf268-6e3e-443d-bb1f-1817982fc022",
+      "name": "OUTLET LPG NPSO - ARINA",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Blok G Dusun Setia Tama RT001/004 Desa Tanjung Makmur"
+    },
+    {
+      "id": "915bc4e0-3d5a-499e-8536-5f599772e6d1",
+      "name": "OUTLET LPG NPSO - ASMAWATI LAHAT",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Letnan Amir Hamzah No 56"
+    },
+    {
+      "id": "8ae72eec-8f4d-4e13-a8d6-c5340fd47292",
+      "name": "OUTLET LPG NPSO - AYUT",
+      "type": "Outlet",
+      "city": "Kab. Musi Rawas",
+      "address": "Lingkungan 2 Pasar Muara Beliti"
+    },
+    {
+      "id": "5d2a08d1-edcd-46cb-95c1-bc458db83dc2",
+      "name": "OUTLET LPG NPSO - AZIZA",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Jembatan Sungai Lematang Tanjung Payang"
+    },
+    {
+      "id": "75d29aaa-07e1-4861-82fb-8cac27ebbfac",
+      "name": "OUTLET LPG NPSO - DANTI",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Letnan Amir Hamzah Lahat Tengah"
+    },
+    {
+      "id": "a2f45f7a-f04b-414a-85d2-4c5bbe046e37",
+      "name": "OUTLET LPG NPSO - DIANA THENG",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Bypass Alang Alang Lebar No 73 Palembang"
+    },
+    {
+      "id": "69fe3573-d219-4121-a13c-b0e7b8e825d3",
+      "name": "OUTLET LPG NPSO - EDY APRIYANTO",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Perum Pondok Lembayung Blok D6 Bandar Agung"
+    },
+    {
+      "id": "e5696139-ea5b-4d15-8d32-8b658f6b1349",
+      "name": "OUTLET LPG NPSO - ERWAN PUTRA",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Letnan Munandar Gg Cempaka Kota Baru"
+    },
+    {
+      "id": "e5696139-ea5b-4d15-8d32-8b658f6b1349",
+      "name": "OUTLET LPG NPSO - ERWAN PUTRA",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Letnan Munandar Gg Cempaka Kota Baru"
+    },
+    {
+      "id": "a9054c8b-1904-4c68-9f03-cd202b6393a7",
+      "name": "OUTLET LPG NPSO - FEBY FEBRYANTI",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Jalan Limas RT 02 RW 01"
+    },
+    {
+      "id": "05316f2f-806b-47ba-9117-2e5c590f263d",
+      "name": "OUTLET LPG NPSO - FITRIANI BANYUASIN",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Km 17 Desa Sebokor RT 003 RW 001"
+    },
+    {
+      "id": "ec6e2650-c5b0-4744-b3ec-f5062e1a1565",
+      "name": "OUTLET LPG NPSO - GAS PRESTA",
+      "type": "Outlet",
+      "city": "Kab. Musi Rawas",
+      "address": "Jalan Syahri Wahab"
+    },
+    {
+      "id": "ec6e2650-c5b0-4744-b3ec-f5062e1a1565",
+      "name": "OUTLET LPG NPSO - GAS PRESTA",
+      "type": "Outlet",
+      "city": "Kab. Musi Rawas",
+      "address": "Jalan Syahri Wahab"
+    },
+    {
+      "id": "9ff5495e-11ec-47e7-9229-f60971a34235",
+      "name": "OUTLET LPG NPSO - HARIS DAHLAN",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Kh Azhari RT9 RW05 Kelurahan Tangga Takat Kacamatan Seberang Ulu 2"
+    },
+    {
+      "id": "b9b7f3f2-5643-4d29-9518-502affaed28c",
+      "name": "OUTLET LPG NPSO - HENDY",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Jalan Lintas Sumatera Batu Kuning"
+    },
+    {
+      "id": "847bbdc1-53db-4dd0-877c-1780c42921cb",
+      "name": "OUTLET LPG NPSO - I KADEK SUKAYASA",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Blok D RT 02/02 Desa Penilikan Kecamatan Peninjauan"
+    },
+    {
+      "id": "95b6a19a-2718-4a7e-80a0-ed06b4ae55df",
+      "name": "OUTLET LPG NPSO - L2A",
+      "type": "Outlet",
+      "city": "Kota Prabumulih",
+      "address": "Jalan Jendral Sudirman No 06"
+    },
+    {
+      "id": "87b37f9e-b6ed-435b-8a86-479f98c53e06",
+      "name": "OUTLET LPG NPSO - LENI",
+      "type": "Outlet",
+      "city": "Kota Prabumulih",
+      "address": "Jalan Prof M Yamin"
+    },
+    {
+      "id": "b82e8d09-00a0-4e16-853a-c0d22540fd75",
+      "name": "OUTLET LPG NPSO - LIM LIE KIAN",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Pangeran Antasari"
+    },
+    {
+      "id": "907e8d49-287f-442a-9789-ef79ebd946ec",
+      "name": "OUTLET LPG NPSO - M RIZKI",
+      "type": "Outlet",
+      "city": "Kab. Musi Rawas",
+      "address": "Jalan Jend Sudirman Gg Mataram Desa Wonorejo Kec Tugu Mulyo Kab Musi Rawas"
+    },
+    {
+      "id": "ba60ad59-dc0d-410f-80f4-6dbd75b64323",
+      "name": "OUTLET LPG NPSO - M SYAIF AL IKHSAN",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Jalan Dr Sutomo Lorong Ampera No 05 RT 014 RW 006 Kelurahan Sukajadi Kecamatan Baturaja Timur"
+    },
+    {
+      "id": "54209e7d-4c3a-47d0-a75b-0e773f28dfa6",
+      "name": "OUTLET LPG NPSO - MERAH PUTIH SUKO DADI",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Lukman Idri RT 13 RW 03"
+    },
+    {
+      "id": "bbcb16f2-1ab5-4949-8043-3b3e10e971cc",
+      "name": "OUTLET LPG NPSO - MONALISA",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Ahmad Yani Nomor 1064 Palembang"
+    },
+    {
+      "id": "baec6c63-8ba2-4e3b-9b3d-10dfe8037671",
+      "name": "OUTLET LPG NPSO - MULYADI SUMATERA",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Jalan Kebun Jeruk No 040 RT 34 RW 08"
+    },
+    {
+      "id": "03dcd87f-b49a-43a7-84b3-6a61f6ca06cd",
+      "name": "OUTLET LPG NPSO - NOORJANA YUNUS",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Let Simanjuntak No 36 RT 17 RW 04 Kelurahan Pahlawan Kecamatan Kemuning"
+    },
+    {
+      "id": "5be42674-ae30-4c85-b3b6-6e6e5b938703",
+      "name": "OUTLET LPG NPSO - NOVIARIANDIKA",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Ds Sido Rejo RT 006 RW 002 Desa Sido Rejo Kecamatan Muara Padang"
+    },
+    {
+      "id": "c788131c-fb7d-4de5-aa4f-732b86e5aaea",
+      "name": "OUTLET LPG NPSO - NOVIN",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Perintis Kemerdakaan Lorong Produksim No 129"
+    },
+    {
+      "id": "5886173b-776c-4583-9782-c4269d24bdbc",
+      "name": "OUTLET LPG NPSO - OKTA SARI EPIANI",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Ds Nantal"
+    },
+    {
+      "id": "30279284-b625-495e-9bf8-134818886a80",
+      "name": "OUTLET LPG NPSO - PANGKALAN ILHAM PIRNANDO",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Tanjung Barangan"
+    },
+    {
+      "id": "a7c20428-6308-48c3-afd8-e1dd175a6266",
+      "name": "OUTLET LPG NPSO - POPPY ARI",
+      "type": "Outlet",
+      "city": "Kota Pagar Alam",
+      "address": "Jalan Pesirah Yohan"
+    },
+    {
+      "id": "098ff966-9bbc-4552-b6b4-d5e5f4811810",
+      "name": "OUTLET LPG NPSO - RUDIN",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Dusun I Taja Raya II"
+    },
+    {
+      "id": "aba83795-1fd3-49d9-9b57-b6c90f1bc704",
+      "name": "OUTLET LPG NPSO - SANDAWI",
+      "type": "Outlet",
+      "city": "Kota Pagar Alam",
+      "address": "Jalan Dempo Raya Pagar Jaya"
+    },
+    {
+      "id": "cf64a4a1-362c-4ec6-97b4-78032345e871",
+      "name": "OUTLET LPG NPSO - SOMAD JAUHARI",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Pertanian  RT 029 RW 005 Talang Jambe"
+    },
+    {
+      "id": "80453958-53f1-47fa-9f2a-f255f0007283",
+      "name": "OUTLET LPG NPSO - SPBU 2430738",
+      "type": "Outlet",
+      "city": "Kab. Musi Banyuasin",
+      "address": "Jalan Raya Palembang Jambi Km 206 Kelurahan Bayung Lencir Kecamatan Bayung Lencir"
+    },
+    {
+      "id": "b542f44c-1822-4223-9f35-5e5e47c166d3",
+      "name": "OUTLET LPG NPSO - SRI RAHMI ARDIYANI",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Kapten Cek Syeh No 32"
+    },
+    {
+      "id": "ab25a6a8-3ba6-46a9-aa73-bcaa799dbaba",
+      "name": "OUTLET LPG NPSO - SRI WAHYUNI",
+      "type": "Outlet",
+      "city": "Kab. Lahat",
+      "address": "Jalan Lembayung Komp Pu No 31 Dusun II Manggul"
+    },
+    {
+      "id": "2c1ed4cc-e3a6-488f-9442-448375c53d13",
+      "name": "OUTLET LPG NPSO - SUBAGIO",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Masuji Raya"
+    },
+    {
+      "id": "89d7ba49-b3b5-49dc-a8c2-ead1620149eb",
+      "name": "OUTLET LPG NPSO - SUBHAN",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Kolonel Dani Efendi"
+    },
+    {
+      "id": "0f9a4f2d-bd2d-4279-a0cc-f608cf4c9a17",
+      "name": "OUTLET LPG NPSO - SUGIRAN",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Talangjaya Raya 1"
+    },
+    {
+      "id": "4370df1d-a88d-44f8-a982-44f87161de3c",
+      "name": "OUTLET LPG NPSO - SYUKRI",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Pangeran Ayin 19 B"
+    },
+    {
+      "id": "ee7c6766-2e6f-41f3-b567-0bc149c36a02",
+      "name": "OUTLET LPG NPSO - TIANG BESAR",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu",
+      "address": "Jalan Dr Sutomo No 700"
+    },
+    {
+      "id": "21e8bb81-517f-4279-8c49-eb611eea2bec",
+      "name": "OUTLET LPG NPSO - WENDI",
+      "type": "Outlet",
+      "city": "Kab. Banyuasin",
+      "address": "Pulau Harapan Km32"
+    },
+    {
+      "id": "b2ff2e43-a705-4dc0-817f-81a68aca3b55",
+      "name": "OUTLET LPG NPSO - WINI MUDRIKAH",
+      "type": "Outlet",
+      "city": "Kota Palembang",
+      "address": "Jalan Kemas Rindo RT 25 RW 06 Palembang"
+    },
+    {
+      "id": "ddc5c501-831b-4e1f-a2c5-1896c0b1d676",
+      "name": "OUTLET LPG NPSO - YONO WALUYO",
+      "type": "Outlet",
+      "city": "Kab. Ogan Komering Ulu Selatan",
+      "address": "Dusun PuRWodono RT 004 RW 001 Kelurahan Batu Marta II Kecamatan Lubuk Raja"
+    }
+  ]
+}

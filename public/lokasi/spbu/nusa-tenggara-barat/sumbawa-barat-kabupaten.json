@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Sumbawa Barat (Kabupaten)",
+  "city_slug": "sumbawa-barat-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "5484304",
+      "address": "Jl. Dusun Sumber Sari"
+    },
+    {
+      "id": "5484306",
+      "address": "Jl. Raya Brang Rea Kel.Menala"
+    },
+    {
+      "id": "5484310",
+      "address": "Jl. Langsesat 17 Taliwang -Ksb"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Purbalingga (Kabupaten)",
+  "city_slug": "purbalingga-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "4453301",
+      "address": "Jl. Mayjend. Sungkono Km 2"
+    },
+    {
+      "id": "4453302",
+      "address": "Jl. Raya Bobotsari Purbalingga"
+    },
+    {
+      "id": "4453303",
+      "address": "Jl. Raya Bajong Bukateja Km 8 Purbalingga"
+    },
+    {
+      "id": "4453304",
+      "address": "Jl. Letjen S Parman No.81 Purbalingga"
+    },
+    {
+      "id": "4453305",
+      "address": "Jl. Raya Bobotsari Km. 5 Bojongsari"
+    },
+    {
+      "id": "4453306",
+      "address": "Jl. Mayjend. Sungkono Km.4,5"
+    },
+    {
+      "id": "4453307",
+      "address": "Jl. Raya Letnan Yusuf-Babakan -Purbalungga"
+    },
+    {
+      "id": "4453308",
+      "address": "Jl. Karangreja"
+    },
+    {
+      "id": "4453309",
+      "address": "Jl. Raya Wali Perkasa"
+    },
+    {
+      "id": "4453310",
+      "address": "Jl. Raya Kaligondang Km.6"
+    },
+    {
+      "id": "4453311",
+      "address": "Jl. Raya Padamara"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Kotawaringin Timur (Kabupaten)",
+  "city_slug": "kotawaringin-timur-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "6374301",
+      "address": "Jl. Tjilik Riwut Km 5,5"
+    },
+    {
+      "id": "6474301",
+      "address": "Jl. Pelita No.15A"
+    },
+    {
+      "id": "6474302",
+      "address": "Jl. Cilik Riwut Km. 2"
+    },
+    {
+      "id": "6474303",
+      "address": "Jl. Jend. Sudirman Km.3"
+    },
+    {
+      "id": "6474305",
+      "address": "Jl. Cilik Riwut Km 74"
+    },
+    {
+      "id": "6474306",
+      "address": "Jl. Tjilik Riwut Km 18"
+    },
+    {
+      "id": "6474307",
+      "address": "Jl. Hm. Arsyad Km. 05"
+    },
+    {
+      "id": "6474308",
+      "address": "Jl. Jendral Sudirman Km 2"
+    },
+    {
+      "id": "6474309",
+      "address": "Jl. Mt. Haryono"
+    },
+    {
+      "id": "6474310",
+      "address": "Jl. Tjilik Riwut Km 40 Ds. Jemaras"
+    },
+    {
+      "id": "6474311",
+      "address": "Jl. Jendral Sudirman Km 17.800"
+    },
+    {
+      "id": "6474312",
+      "address": "Jl. Tjilik Riwut Km 8"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Tapanuli Selatan (Kabupaten)",
+  "city_slug": "tapanuli-selatan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14227333",
+      "address": "Jl. Lintas Sipirok"
+    }
+  ]
+}

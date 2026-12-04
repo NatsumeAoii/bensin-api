@@ -1,0 +1,62 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Lumajang (Kabupaten)",
+  "city_slug": "lumajang-kabupaten",
+  "count": 13,
+  "outlets": [
+    {
+      "id": "5167309",
+      "address": "Jl. Raya Nogosari Rowokangkung"
+    },
+    {
+      "id": "5467302",
+      "address": "Jl. Gatot Subroto 31"
+    },
+    {
+      "id": "5467303",
+      "address": "Jl. Raya Klakah"
+    },
+    {
+      "id": "5467304",
+      "address": "Jl. Raya Wonorejo No.46"
+    },
+    {
+      "id": "5467306",
+      "address": "Jl. Mayor Kamari Sampurno No.419"
+    },
+    {
+      "id": "5467307",
+      "address": "Jl. Raya Tempeh Km.8 Lumajang"
+    },
+    {
+      "id": "5467308",
+      "address": "Jl. Banyuputih Lor"
+    },
+    {
+      "id": "5467310",
+      "address": "Jl. Raya Kalibening Pronojiwo"
+    },
+    {
+      "id": "5467311",
+      "address": "Jl. Raya Senduro Petahunan Sumbersuko Lumajang"
+    },
+    {
+      "id": "5467312",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "5467314",
+      "address": "Jl. Raya Tunjung Desa Tunjung Kec. Randuagung Kab. Lumajang"
+    },
+    {
+      "id": "5467315",
+      "address": "Jl. Mahameru Dusun Krajan Desa Sentul"
+    },
+    {
+      "id": "5467316",
+      "address": "Jl. Ds. Sumbejati, Kec.Tempeh, Kab.Lumajang"
+    }
+  ]
+}

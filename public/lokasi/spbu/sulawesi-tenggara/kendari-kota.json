@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tenggara",
+  "province_slug": "sulawesi-tenggara",
+  "city": "Kendari (Kota)",
+  "city_slug": "kendari-kota",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "7393201",
+      "address": "Jl. Banawula Sinapoy"
+    },
+    {
+      "id": "7493101",
+      "address": "Jl. Saranani No. 18 A Kendari"
+    },
+    {
+      "id": "7493102",
+      "address": "Jl. Konggoasa, No. 12"
+    },
+    {
+      "id": "7493103",
+      "address": "Jl. Teratai By Pass"
+    },
+    {
+      "id": "7493104",
+      "address": "Jl. Brigjend Z. A. Sugianto No 2"
+    },
+    {
+      "id": "7493105",
+      "address": "Jl. Ahmad Yani No. 121 Kendari"
+    },
+    {
+      "id": "7493106",
+      "address": "Jl. R. Suprapto No. 16 Kendari"
+    },
+    {
+      "id": "7493107",
+      "address": "Jl. A. Yani No. 57 Kendari"
+    },
+    {
+      "id": "7493110",
+      "address": "Jl. Prof.Muh.Yamin"
+    },
+    {
+      "id": "7493112",
+      "address": "Jl. Kapten Piere Tendean"
+    },
+    {
+      "id": "7493211",
+      "address": "Jl. Malaka No. 9"
+    }
+  ]
+}

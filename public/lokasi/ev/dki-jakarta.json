@@ -1,0 +1,397 @@
+{
+  "family": "ev",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "count": 43,
+  "spklu_count": 13,
+  "spbklu_count": 41,
+  "outlets": [
+    {
+      "id": "3110202",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Abdul Muis Nomor 68",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Ultra Fast Charging",
+      "spbklu_brand": "SGB & Electrum"
+    },
+    {
+      "id": "3110303",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Cikini Raya No 113-115",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Ultra Fast Charging",
+      "spbklu_brand": "Swap ID, SGB & Electrum"
+    },
+    {
+      "id": "3110701",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Industri Raya No.1",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3110702",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Samanhudi No 20",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID"
+    },
+    {
+      "id": "3111401",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Letjend S. Parman Kav.70",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB & Electrum"
+    },
+    {
+      "id": "3111403",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Daan Mogot Km 1 Kav 2",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3111802",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Daan Mogot Km.16",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID"
+    },
+    {
+      "id": "3112401",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Fatmawati No.06",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Ultra Fast Charging",
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3112402",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Rs Fatmawati No. 16 - 19",
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    },
+    {
+      "id": "3112601",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Lenteng Agung Raya No 8",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3112701",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Kemang Selatan Raya 105A",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3112702",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Kapten Tendean No. 38",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": null
+    },
+    {
+      "id": "3112802",
+      "city": "Kota Jakarta Selatan",
+      "address": null,
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": "Swap ID & SGB"
+    },
+    {
+      "id": "3112902",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Hr Rasuna Said",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": "Cazgo",
+      "spbklu_brand": "Swap ID, SGB & Electrum"
+    },
+    {
+      "id": "3113101",
+      "city": "Kota Jakarta Timur",
+      "address": "Jl. Ptamuka Raya No. 18A",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3113401",
+      "city": "Kota Jakarta Timur",
+      "address": "Jl. Raya Bekasi Timur Klender",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID & SGB"
+    },
+    {
+      "id": "3113402",
+      "city": "Kota Jakarta Timur",
+      "address": "Jl. Raya Kalimalang",
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Swap ID & SGB"
+    },
+    {
+      "id": "3113901",
+      "city": "Kota Jakarta Timur",
+      "address": null,
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "SGB"
+    },
+    {
+      "id": "3114301",
+      "city": "Kota Jakarta Utara",
+      "address": null,
+      "spklu": true,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    },
+    {
+      "id": "3410201",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Bendungan Hilir",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3410205",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Cideng Timur No.50",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3410206",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Hanglekir 1 No.4",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3410301",
+      "city": "Kota Jakarta Pusat",
+      "address": null,
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3410401",
+      "city": "Kota Jakarta Pusat",
+      "address": "Jl. Kramat Raya No.116",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3411201",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Kh.Moh. Mansyur No.133",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3411507",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Arteri Kelapa Dua Kebon Jeruk",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    },
+    {
+      "id": "3411510",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Raya Panjang No 38",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3411511",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Kemanggisan Raya No.14",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3411714",
+      "city": "Kota Jakarta Barat",
+      "address": "Jl. Lingkar Luar Barat No 11",
+      "spklu": true,
+      "spbklu": false,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    },
+    {
+      "id": "3412113",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Pangeran Antasari No.10A",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412411",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Margaguna Raya No.11",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412412",
+      "city": "Kota Jakarta Selatan",
+      "address": null,
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412512",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Taman Margasatwa Raya No 28",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412703",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Raya Pasar Minggu No. 14 A",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412706",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Mampang Prapatan Raya No. 98",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412805",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Casablanca Menteng Dalam",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412901",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Minangkabau Timur No.33",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3412902",
+      "city": "Kota Jakarta Selatan",
+      "address": "Jl. Jend Gatot Subroto Kav31",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3413306",
+      "city": "Kota Jakarta Timur",
+      "address": "Jl. Jatinegara Timur No.54",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3413604",
+      "city": "Kota Jakarta Timur",
+      "address": "Jl. Dewi Sartika 232",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3414201",
+      "city": "Kota Jakarta Utara",
+      "address": "Jl. Boulevard Barat Blok XB",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3414204",
+      "city": "Kota Jakarta Utara",
+      "address": null,
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": "Electrum"
+    },
+    {
+      "id": "3414416",
+      "city": "Kota Jakarta Utara",
+      "address": "Jl. Pluit Permai Raya",
+      "spklu": false,
+      "spbklu": true,
+      "spklu_brand": null,
+      "spbklu_brand": null
+    }
+  ]
+}

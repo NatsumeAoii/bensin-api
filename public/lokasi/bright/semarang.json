@@ -1,0 +1,66 @@
+{
+  "family": "bright",
+  "city": "SEMARANG",
+  "city_slug": "semarang",
+  "count": 8,
+  "stores": 8,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 71,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG BANYUMANIK",
+      "city": "SEMARANG",
+      "address": "JL. RAYA BANYUMANIK KM. 10, SEMARANG"
+    },
+    {
+      "id": 72,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG GAJAH MADA",
+      "city": "SEMARANG",
+      "address": "JL. GAJAH MADA NO. 125, SEMARANG"
+    },
+    {
+      "id": 73,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG JOHAR",
+      "city": "SEMARANG",
+      "address": "JL. JOHAR NO. 45, SEMARANG"
+    },
+    {
+      "id": 74,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG MAJAPAHIT",
+      "city": "SEMARANG",
+      "address": "JL. MAJAPAHIT NO. 168, SEMARANG"
+    },
+    {
+      "id": 75,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG PANDANARAN",
+      "city": "SEMARANG",
+      "address": "JL. PANDANARAN NO. 58, SEMARANG"
+    },
+    {
+      "id": 76,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG SIMPANG LIMA",
+      "city": "SEMARANG",
+      "address": "JL. AHMAD YANI NO. 67, SEMARANG"
+    },
+    {
+      "id": 77,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG TANJUNG MAS",
+      "city": "SEMARANG",
+      "address": "JL. RAYA TANJUNG MAS NO. 5, SEMARANG"
+    },
+    {
+      "id": 78,
+      "kind": "store",
+      "name": "BRIGHT SEMARANG TUGU MUDA",
+      "city": "SEMARANG",
+      "address": "JL. TUGU MUDA NO. 2, SEMARANG"
+    }
+  ]
+}

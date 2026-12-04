@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Blora (Kabupaten)",
+  "city_slug": "blora-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "4458201",
+      "address": "Jl. Raya Blora - Ngawen Km3"
+    },
+    {
+      "id": "4458202",
+      "address": "Jl. Blora Cepu Km 2"
+    },
+    {
+      "id": "4458203",
+      "address": "Jl. Ayani Blora"
+    },
+    {
+      "id": "4458204",
+      "address": "Jl. Raya Blora Purwodadi Km.22"
+    },
+    {
+      "id": "4458205",
+      "address": "Jl. Raya Randublatung-Cepu Km 1"
+    },
+    {
+      "id": "4458207",
+      "address": "Jl. Brebak"
+    },
+    {
+      "id": "4458208",
+      "address": "Jl. Raya Blora - Cepu Km 12"
+    },
+    {
+      "id": "4458209",
+      "address": "Jl. Raya Blora - Randublatung Km 1 Blora"
+    },
+    {
+      "id": "4458210",
+      "address": "Jl. Pemuda"
+    },
+    {
+      "id": "4458301",
+      "address": "Jl. Rsu Cepu"
+    },
+    {
+      "id": "4458302",
+      "address": "Jl. Raya Cepu - Blora Km.3, Ds. Pojokwatu, Kecamatan Sambong Kab.Blora, Prop. Jawa Tengah"
+    },
+    {
+      "id": "4458303",
+      "address": "Jl. Ngraho"
+    }
+  ]
+}

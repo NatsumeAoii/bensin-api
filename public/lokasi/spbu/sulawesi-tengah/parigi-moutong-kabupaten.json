@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Parigi Moutong (Kabupaten)",
+  "city_slug": "parigi-moutong-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7494304",
+      "address": "Jl. Trans Sulawesi"
+    },
+    {
+      "id": "7494312",
+      "address": "Jl. Trans Sulawesi"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bogor (Kota)",
+  "city_slug": "bogor-kota",
+  "count": 22,
+  "outlets": [
+    {
+      "id": "3116113",
+      "address": "Jl. Tentara Pelajar"
+    },
+    {
+      "id": "3316101",
+      "address": "Jl. Dr.Semeru No.67 Kota Bogor"
+    },
+    {
+      "id": "3316102",
+      "address": "Jl. Perumahan Bogor Nirwana Residence"
+    },
+    {
+      "id": "3416102",
+      "address": "Jl. Raya Pajajaran No 127"
+    },
+    {
+      "id": "3416103",
+      "address": "Jl. Letjen Ibrahim Adjie"
+    },
+    {
+      "id": "3416104",
+      "address": "Jl. Raya Ks. Tubun No. 174"
+    },
+    {
+      "id": "3416105",
+      "address": "Jl. Raya Tajur No.243 Bogor"
+    },
+    {
+      "id": "3416107",
+      "address": "Jl. Siliwangi No 95"
+    },
+    {
+      "id": "3416108",
+      "address": "Jl. Raya Pajajaran No 28"
+    },
+    {
+      "id": "3416109",
+      "address": "Jl. Raya Kedung Halang Bogor"
+    },
+    {
+      "id": "3416110",
+      "address": "Jl. Letjend Ibrahim Adjie"
+    },
+    {
+      "id": "3416111",
+      "address": "Jl. Raya Tajur No 106"
+    },
+    {
+      "id": "3416112",
+      "address": "Jl. Kh Abdullah Bin Nuh 117"
+    },
+    {
+      "id": "3416113",
+      "address": "Jl. Brigjen Saptadji Hadiprawira"
+    },
+    {
+      "id": "3416114",
+      "address": "Jl. Raya Batu Tulis No 30A Bogor Selatan,Kota Bogor"
+    },
+    {
+      "id": "3416115",
+      "address": "Jl. Veteran No. 62 Bogor"
+    },
+    {
+      "id": "3416120",
+      "address": "Jl. Kh. Soleh Iskandar No. 28"
+    },
+    {
+      "id": "3416121",
+      "address": "Jl. Pahlawan No. 103"
+    },
+    {
+      "id": "3416122",
+      "address": "Jl. Raya Dramga Km7"
+    },
+    {
+      "id": "3416614",
+      "address": "Jl. Raya Ciomas No.11"
+    },
+    {
+      "id": "3416715",
+      "address": "Jl. Raya Pemda"
+    },
+    {
+      "id": "3416716",
+      "address": "Jl. Raya Bogor No. 219"
+    }
+  ]
+}

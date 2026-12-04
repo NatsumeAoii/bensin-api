@@ -69,6 +69,39 @@ def test_changed_price_appends_new_point():
     ]
 
 
+def test_product_update_date_dates_the_change_not_the_sync_day():
+    existing = {
+        'province': 'Prov. Aceh', 'province_slug': 'aceh',
+        'products': {'PERTAMAX': [{'date': '2026-06-01', 'price_rupiah': 12600}]},
+    }
+    products = [{
+        'product': 'PERTAMAX',
+        'price_rupiah': 13000,
+        'pertamina_updated_at': '2026-09-02T00:01:00.000Z',
+    }]
+    merged = merge_history(existing, 'Prov. Aceh', 'aceh', products, '2026-12-04')
+    assert merged['products']['PERTAMAX'] == [
+        {'date': '2026-06-01', 'price_rupiah': 12600},
+        {'date': '2026-09-02', 'price_rupiah': 13000},
+    ]
+
+
+def test_stale_product_update_date_does_not_reorder_history():
+    existing = {
+        'province': 'Prov. Aceh', 'province_slug': 'aceh',
+        'products': {'PERTAMAX': [{'date': '2026-07-31', 'price_rupiah': 16300}]},
+    }
+    products = [{
+        'product': 'PERTAMAX',
+        'price_rupiah': 17000,
+        'pertamina_updated_at': '2026-06-01T00:00:00.000Z',
+    }]
+    merged = merge_history(existing, 'Prov. Aceh', 'aceh', products, '2026-12-04')
+    assert merged['products']['PERTAMAX'] == [
+        {'date': '2026-07-31', 'price_rupiah': 16300},
+    ]
+
+
 def test_same_day_resync_updates_latest_price_without_duplicating():
     existing = {
         'province': 'Prov. Aceh', 'province_slug': 'aceh',

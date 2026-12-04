@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Bengkulu Utara (Kabupaten)",
+  "city_slug": "bengkulu-utara-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2438321",
+      "address": "Jl. Raya Kota Bani"
+    },
+    {
+      "id": "2438610",
+      "address": "Jl. Desa Datar Ruyung"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Semarang (Kota)",
+  "city_slug": "semarang-kota",
+  "count": 59,
+  "outlets": [
+    {
+      "id": "4150128",
+      "address": "Jl. Brigjend Sudhiarto 542"
+    },
+    {
+      "id": "4150201",
+      "address": "Jl. Ahmad Yani No157-159"
+    },
+    {
+      "id": "4150202",
+      "address": "Jl. Sisingamangaraja No.24"
+    },
+    {
+      "id": "4150214",
+      "address": "Jl. Kaligarang No.16"
+    },
+    {
+      "id": "4150220",
+      "address": "Jl. Setiabudi No 205 Srondol Kulon Semarang"
+    },
+    {
+      "id": "4350201",
+      "address": "Jl. Lamper Tengah No 1 Semarang"
+    },
+    {
+      "id": "4450101",
+      "address": "Jl. Brigjend.Sudiarto Km.11"
+    },
+    {
+      "id": "4450102",
+      "address": "Jl. Arteri Utara Bandarharjo"
+    },
+    {
+      "id": "4450103",
+      "address": "Jl. Kaligawe Km.7"
+    },
+    {
+      "id": "4450107",
+      "address": "Jl. Yos Sudarso No.6"
+    },
+    {
+      "id": "4450109",
+      "address": "Jl. Siliwangi No.440"
+    },
+    {
+      "id": "4450110",
+      "address": "Jl. Cendrawasih 1"
+    },
+    {
+      "id": "4450111",
+      "address": "Jl. Kaligawe Km 6 Genuk"
+    },
+    {
+      "id": "4450112",
+      "address": "Jl. Imambonjol 122-114"
+    },
+    {
+      "id": "4450113",
+      "address": "Jl. Prof Dr Hamka No 60"
+    },
+    {
+      "id": "4450114",
+      "address": "Jl. Raya Tugu No.781"
+    },
+    {
+      "id": "4450115",
+      "address": "Jl. Brigjend Sudiarto 264"
+    },
+    {
+      "id": "4450116",
+      "address": "Jl. Pengapon No 2"
+    },
+    {
+      "id": "4450118",
+      "address": "Jl. Arteri Soekarno Hatta"
+    },
+    {
+      "id": "4450119",
+      "address": "Jl. Pamularsih No. 50 Semarang"
+    },
+    {
+      "id": "4450120",
+      "address": "Jl. Abdurrahman Saleh Manyaran Semarang"
+    },
+    {
+      "id": "4450121",
+      "address": "Jl. Dr Cipto No 152 Semarang"
+    },
+    {
+      "id": "4450122",
+      "address": "Jl. Kelud Raya No. 13"
+    },
+    {
+      "id": "4450123",
+      "address": "Jl. Siliwangi No.576"
+    },
+    {
+      "id": "4450124",
+      "address": "Jl. Indraprasta 20-22"
+    },
+    {
+      "id": "4450125",
+      "address": "Jl. Woltermonginsidi Banget Ayu"
+    },
+    {
+      "id": "4450126",
+      "address": "Jl. Soekarno Hatta 282"
+    },
+    {
+      "id": "4450127",
+      "address": "Jl. Karanganyar Rt6/Rw 2 Kel.Karanganyar Kec.Tugu Kota Semarang"
+    },
+    {
+      "id": "4450129",
+      "address": "Jl. Raya Semarang - Kendal Km.14 Semarang"
+    },
+    {
+      "id": "4450130",
+      "address": "Jl. Raya Simongan Kav 6"
+    },
+    {
+      "id": "4450131",
+      "address": "Jl. Gajah Raya No 108 Gayamsari Semarang"
+    },
+    {
+      "id": "4450133",
+      "address": "Jl. Untung Suropati Kav. 173 Smg"
+    },
+    {
+      "id": "4450134",
+      "address": "Jl. Brigjen. Sudiarto 601"
+    },
+    {
+      "id": "4450135",
+      "address": "Jl. Raya Kaligawe No.25"
+    },
+    {
+      "id": "4450136",
+      "address": "Jl. Industri 2 No. 14"
+    },
+    {
+      "id": "4450137",
+      "address": "Jl. Dr Cipto No 29 Semarang"
+    },
+    {
+      "id": "4450138",
+      "address": "Jl. Sarwo Edi Wibowo 70 Semarang"
+    },
+    {
+      "id": "4450139",
+      "address": "Jl. Yos Sudarso No.1"
+    },
+    {
+      "id": "4450140",
+      "address": "Jl. Jenderal Sudirman No. 31"
+    },
+    {
+      "id": "4450141",
+      "address": "Jl. Pemuda"
+    },
+    {
+      "id": "4450201",
+      "address": "Jl. S. Parman No. 40 Semarang"
+    },
+    {
+      "id": "4450202",
+      "address": "Jl. Perintis Kemerdekaan 198"
+    },
+    {
+      "id": "4450203",
+      "address": "Jl. Perintis Kemerdekaan Km.16"
+    },
+    {
+      "id": "4450207",
+      "address": "Jl. Sriwijaya No 6"
+    },
+    {
+      "id": "4450208",
+      "address": "Jl. Kedung Mundu Raya"
+    },
+    {
+      "id": "4450209",
+      "address": "Jl. Rm Hadi Subeno Km 6"
+    },
+    {
+      "id": "4450210",
+      "address": "Jl. Raya Fatmawati"
+    },
+    {
+      "id": "4450211",
+      "address": "Jl. Profesor Sudarto 102A Semarang"
+    },
+    {
+      "id": "4450212",
+      "address": "Jl. Perintis Kemerdekaan 21"
+    },
+    {
+      "id": "4450213",
+      "address": "Jl. Raya Ungaran Gunungpati"
+    },
+    {
+      "id": "4450216",
+      "address": "Jl. Imam Soeparto"
+    },
+    {
+      "id": "4450217",
+      "address": "Jl. Raya Boja-Semarang"
+    },
+    {
+      "id": "4450218",
+      "address": "Jl. Semarang - Kendal Km 15 Semarang"
+    },
+    {
+      "id": "4450219",
+      "address": "Jl. Perintis Kemerdekaan"
+    },
+    {
+      "id": "4450221",
+      "address": "Jl. Muntal Raya Ds. Patemon"
+    },
+    {
+      "id": "4450222",
+      "address": "Jl. Dr Wahidin 58"
+    },
+    {
+      "id": "4450223",
+      "address": "Jl. Prof Soedarto"
+    },
+    {
+      "id": "4450224",
+      "address": "Jl. Rm. Soebagiyono Tjondro Koesumo Bubakan - Mijen - Semarang"
+    },
+    {
+      "id": "4450225",
+      "address": "Jl. Raya Manyaran Gunungpati"
+    }
+  ]
+}

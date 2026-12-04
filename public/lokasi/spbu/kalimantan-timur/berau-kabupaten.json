@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "city": "Berau (Kabupaten)",
+  "city_slug": "berau-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6477301",
+      "address": "Kel. Rinding, Teluk Bayur"
+    },
+    {
+      "id": "6477305",
+      "address": "Jl. Bujangga"
+    },
+    {
+      "id": "6477308",
+      "address": "Jl. Marsma Iswahyudi"
+    }
+  ]
+}

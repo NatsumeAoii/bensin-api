@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "DKI JAKARTA 12940",
+  "city_slug": "dki-jakarta-12940",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 4,
+      "kind": "cafe",
+      "name": "REG 3 - BRIGHT CAFE WISMA TUGU KUNINGAN",
+      "city": "DKI JAKARTA 12940",
+      "address": "WISMA TUGU 2 KAV. C NO.7-9, JL. H. R. RASUNA SAID, RT.3/RW.1, KARET, SETIABUDI, JAKARTA SELATAN, DKI JAKARTA 12940"
+    }
+  ]
+}

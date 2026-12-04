@@ -148,10 +148,10 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
     return (
       <section
         aria-busy="true"
-        className="rounded-2xl border border-stone-200 bg-white p-5 dark:border-stone-800 dark:bg-stone-900"
+        className="rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       >
         <div className="h-5 w-40 rounded-md shimmer" />
-        <div className="mt-4 h-[220px] w-full rounded-lg shimmer" />
+        <div className="mt-4 h-[220px] w-full rounded-[9px] shimmer" />
       </section>
     );
   }
@@ -159,7 +159,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
   if (error) {
     const canRetry = isTransientError(error);
     return (
-      <section className="flex flex-col items-center gap-3 rounded-2xl border border-stone-200 bg-white p-6 text-center dark:border-stone-800 dark:bg-stone-900">
+      <section className="flex flex-col items-center gap-3 rounded-[14px] border border-stone-200 bg-stone-50 p-6 text-center shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
         <AlertCircle size={24} className="text-amber-500" aria-hidden="true" />
         <p className="text-sm text-stone-600 dark:text-stone-400">
           {getApiErrorMessageKey(error)
@@ -170,7 +170,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           <button
             type="button"
             onClick={() => setReloadToken((token) => token + 1)}
-            className="inline-flex min-h-[44px] items-center rounded-lg bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500"
+            className="inline-flex min-h-[36px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {t("error.retry")}
           </button>
@@ -181,7 +181,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
   if (products.length === 0) {
     return (
-      <section className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-stone-300 bg-stone-50/50 p-6 text-center dark:border-stone-700 dark:bg-stone-900/50">
+      <section className="flex flex-col items-center gap-2 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
         <TrendingUp size={24} className="text-stone-400" aria-hidden="true" />
         <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
           {t("history.notAvailable")}
@@ -196,11 +196,11 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
   const dataPointCount = firstSeries.length;
 
   return (
-    <section className="rounded-2xl border border-stone-200 bg-white p-5 dark:border-stone-800 dark:bg-stone-900">
+    <section className="rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-sm font-bold text-stone-900 dark:text-stone-100">
+        <h2 className="flex items-center gap-2 text-[19px] font-bold tracking-tight text-stone-900 dark:text-stone-100">
           <TrendingUp
-            size={16}
+            size={17}
             className="text-orange-500"
             aria-hidden="true"
           />
@@ -211,9 +211,9 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
             type="button"
             onClick={handleExport}
             aria-label={t("history.export")}
-            className="inline-flex min-h-[44px] items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:text-stone-400 dark:hover:bg-stone-800"
+            className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-stone-200 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
           >
-            <Download size={14} aria-hidden="true" />
+            <Download size={13} aria-hidden="true" />
             {t("history.export")}
           </button>
         </div>
@@ -232,10 +232,10 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
               onClick={() => setRange(r.key)}
               aria-pressed={range === r.key}
               className={
-                "rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 " +
+                "rounded-full px-3 py-1.5 text-[12px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 " +
                 (range === r.key
-                  ? "bg-orange-500 text-white"
-                  : "bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-400 dark:hover:bg-stone-700")
+                  ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+                  : "border border-stone-200 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white")
               }
             >
               {r.label}
@@ -262,10 +262,10 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
               onClick={() => toggleProduct(p)}
               aria-pressed={selectedProducts.includes(p)}
               className={
-                "rounded-full px-3 py-1 text-xs font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 " +
+                "rounded-full px-3 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 " +
                 (selectedProducts.includes(p)
                   ? "bg-stone-900 text-white dark:bg-white dark:text-stone-900"
-                  : "bg-stone-100 text-stone-600 hover:bg-stone-200 dark:bg-stone-800 dark:text-stone-400 dark:hover:bg-stone-700")
+                  : "border border-stone-200 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-white")
               }
             >
               {p}
@@ -301,7 +301,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
       </div>
 
       {stats && stats.pointCount > 0 && (
-        <div className="mt-3 flex flex-wrap items-center gap-2 rounded-lg bg-stone-50 px-3 py-2 text-xs dark:bg-stone-800/50">
+        <div className="mt-3 flex flex-wrap items-center gap-2 rounded-[9px] border border-stone-200 bg-stone-100/70 px-3 py-2 text-xs dark:border-stone-700 dark:bg-stone-800/50">
           <span className="text-stone-500 dark:text-stone-400">
             {t("history.startPrice")}:
           </span>

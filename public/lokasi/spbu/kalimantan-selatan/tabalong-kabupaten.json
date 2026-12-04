@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Tabalong (Kabupaten)",
+  "city_slug": "tabalong-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "6471501",
+      "address": "Jl. Ir. Phm. Noor Mabuun Raya"
+    },
+    {
+      "id": "6471502",
+      "address": "Jl. Kelua- Tamiang Layang"
+    },
+    {
+      "id": "6471506",
+      "address": "Jl. Nasional Trans Kalimantan"
+    },
+    {
+      "id": "6471507",
+      "address": "Jl. Jend.A. Yani"
+    },
+    {
+      "id": "6471508",
+      "address": "Jl. Desa Kasiau"
+    }
+  ]
+}

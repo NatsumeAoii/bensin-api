@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Wonosobo (Kabupaten)",
+  "city_slug": "wonosobo-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "4456301",
+      "address": "Jl. Banyumas Km. 5"
+    },
+    {
+      "id": "4456302",
+      "address": "Jl. Mayjend Bambang Sugeng Km. 2"
+    },
+    {
+      "id": "4456303",
+      "address": "Jl. Raya Dieng Km 05 Krasak, Wonosobo"
+    },
+    {
+      "id": "4456307",
+      "address": "Jl. A.Yani No. 85 Sapen - Wonosobo"
+    },
+    {
+      "id": "4456309",
+      "address": "Jl. Sarwo Edhi Wibowo Km.20 Wonosobo"
+    }
+  ]
+}

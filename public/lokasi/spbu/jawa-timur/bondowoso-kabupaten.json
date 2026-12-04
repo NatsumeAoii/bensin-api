@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Bondowoso (Kabupaten)",
+  "city_slug": "bondowoso-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "5468201",
+      "address": "Jl. Mastrip 38"
+    },
+    {
+      "id": "5468203",
+      "address": "Jl. Diponegoro"
+    },
+    {
+      "id": "5468204",
+      "address": "Jl. Raya Jember Maesan"
+    },
+    {
+      "id": "5468205",
+      "address": "Jl. Kis Mangunsarkoro 88"
+    },
+    {
+      "id": "5468206",
+      "address": "Jl. Raya Situbondo Km.12 Tapen Bondowoso"
+    },
+    {
+      "id": "5468207",
+      "address": "Jl. Raya Situbondo Dusun Malang"
+    },
+    {
+      "id": "5468208",
+      "address": "Jl. Raya Tamanan Ds. Grujugan Kidul Kec. Grujugan - Bondowoso"
+    }
+  ]
+}

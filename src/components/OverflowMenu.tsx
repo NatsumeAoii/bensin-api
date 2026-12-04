@@ -103,7 +103,7 @@ export function OverflowMenu({ items, triggerLabel }: OverflowMenuProps) {
       {open && (
         <div
           role="menu"
-          className="absolute bottom-full left-1/2 z-50 mb-2 min-w-[160px] -translate-x-1/2 overflow-hidden rounded-xl border border-stone-200 bg-white shadow-lg dark:border-stone-700 dark:bg-stone-900"
+          className="absolute bottom-full left-1/2 z-50 mb-2 min-w-[160px] -translate-x-1/2 overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] dark:border-stone-700 dark:bg-stone-900 dark:shadow-none"
         >
           {items.map((item) => {
             const Icon = item.icon;
@@ -217,7 +217,7 @@ export function DesktopOverflowMenu({
       {open && (
         <div
           role="menu"
-          className="absolute right-0 top-full z-50 mt-1 min-w-[160px] overflow-hidden rounded-xl border border-stone-200 bg-white shadow-lg dark:border-stone-700 dark:bg-stone-900"
+          className="absolute right-0 top-full z-50 mt-1 min-w-[160px] overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] dark:border-stone-700 dark:bg-stone-900 dark:shadow-none"
         >
           {items.map((item) => {
             const Icon = item.icon;
@@ -228,9 +228,9 @@ export function DesktopOverflowMenu({
                 role="menuitem"
                 end={item.end}
                 className={({ isActive }) =>
-                  `flex min-h-[44px] items-center gap-2 px-4 py-2.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
+                  `flex min-h-[40px] items-center gap-2 px-4 py-2.5 text-[13px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
                     isActive
-                      ? "bg-orange-50 text-orange-700 dark:bg-orange-950/30 dark:text-orange-400"
+                      ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
                       : "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white"
                   }`
                 }
@@ -249,9 +249,9 @@ export function DesktopOverflowMenu({
 
 function desktopNavClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "inline-flex min-h-[44px] items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";
+    "inline-flex min-h-[36px] items-center gap-2 rounded-full px-3.5 py-1.5 text-[13.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
   const active =
-    "bg-orange-50 text-orange-700 dark:bg-orange-950/30 dark:text-orange-400";
+    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
   const inactive =
     "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
   return `${base} ${isActive ? active : inactive}`;
@@ -259,8 +259,9 @@ function desktopNavClass({ isActive }: { isActive: boolean }): string {
 
 function mobileNavClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-4 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500";
-  const active = "text-orange-600 dark:text-orange-400";
+    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-4 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  const active =
+    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
   const inactive = "text-stone-500 dark:text-stone-400";
   return `${base} ${isActive ? active : inactive}`;
 }

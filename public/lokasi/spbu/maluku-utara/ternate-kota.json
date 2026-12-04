@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Ternate (Kota)",
+  "city_slug": "ternate-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "8397702",
+      "address": "Jl. Sultan Djabir Syah"
+    },
+    {
+      "id": "8497701",
+      "address": "Jl. Santo Pedro No.1"
+    },
+    {
+      "id": "8497702",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "8497703",
+      "address": "Jl. Cengkeh Afo. Ternate"
+    }
+  ]
+}

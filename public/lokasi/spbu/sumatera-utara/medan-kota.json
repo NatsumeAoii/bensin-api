@@ -1,0 +1,194 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Medan (Kota)",
+  "city_slug": "medan-kota",
+  "count": 46,
+  "outlets": [
+    {
+      "id": "11201101",
+      "address": "Jl. Kl. Yos Sudarso No. 6 Medan"
+    },
+    {
+      "id": "11201102",
+      "address": "Jl. Putri Merak Jingga"
+    },
+    {
+      "id": "11201103",
+      "address": "Jl. Brigjen Katamso No575 Medan"
+    },
+    {
+      "id": "11201104",
+      "address": "Jl. Gatot Subroto Km 5,2"
+    },
+    {
+      "id": "11201106",
+      "address": "Jl. Imam Bonjol"
+    },
+    {
+      "id": "11201107",
+      "address": "Jl. Prof Hm. Yamin No 65 Medan"
+    },
+    {
+      "id": "14201103",
+      "address": "Jl. Setiabudi No.203 Medan"
+    },
+    {
+      "id": "14201106",
+      "address": "Jl. Ah Nasution Medan"
+    },
+    {
+      "id": "142011102",
+      "address": "Jl. Klambir V No.130"
+    },
+    {
+      "id": "14201111",
+      "address": "Jl. Kapten Muslim No.105"
+    },
+    {
+      "id": "142011125",
+      "address": "Jl. Cemara/Kol. Bejo"
+    },
+    {
+      "id": "142011126",
+      "address": "Jl. Brigjend Katamso No.266"
+    },
+    {
+      "id": "142011129",
+      "address": "Jl. Arteri Ringroad"
+    },
+    {
+      "id": "142011134",
+      "address": "Jl. Setia Budi Ujung"
+    },
+    {
+      "id": "142011147",
+      "address": "Jl. Sunggal"
+    },
+    {
+      "id": "142011148",
+      "address": "Jl. Dr Mansyur No.80-B"
+    },
+    {
+      "id": "142011150",
+      "address": "Jl. Kasuari No 56 B"
+    },
+    {
+      "id": "142011151",
+      "address": "Jl. mentengrayano265"
+    },
+    {
+      "id": "142011152",
+      "address": "Jl. Karyawisata No 27 A"
+    },
+    {
+      "id": "142011153",
+      "address": "Jl. Mandala By Pass"
+    },
+    {
+      "id": "142011155",
+      "address": "Jl. Jend Gatot Subroto"
+    },
+    {
+      "id": "142011157",
+      "address": "Jl. Setia Budi No. 82 Simpang Selayang"
+    },
+    {
+      "id": "142011159",
+      "address": "Jl. Sisingamangaraja"
+    },
+    {
+      "id": "14201121",
+      "address": "Jl. Sempakata"
+    },
+    {
+      "id": "14201125",
+      "address": "Jl. Gatot Subroto Km 5.5"
+    },
+    {
+      "id": "14201127",
+      "address": "Jl. Sm Raja Km 6,5 No.28 A"
+    },
+    {
+      "id": "14201135",
+      "address": "Jl. Flamboyan Raya No 9"
+    },
+    {
+      "id": "14201145",
+      "address": "Jl. Karya No 140"
+    },
+    {
+      "id": "14201147",
+      "address": "Jl. Ah. Nasution No.28"
+    },
+    {
+      "id": "14201167",
+      "address": "Jl Ah Nasution No 6A Medan"
+    },
+    {
+      "id": "14201186",
+      "address": "Jl. Jend. Gatot Subroto"
+    },
+    {
+      "id": "14201192",
+      "address": "Jl. Gajah Mada No.16/18"
+    },
+    {
+      "id": "14202108",
+      "address": "Jl. Willem Iskandar No..79"
+    },
+    {
+      "id": "142021119",
+      "address": "Jl. Sutomo Ujung No. 6"
+    },
+    {
+      "id": "142021137",
+      "address": "Jl. Kl. Yos Sudarso Km 8,7"
+    },
+    {
+      "id": "142021140",
+      "address": "Jl. Platina Raya"
+    },
+    {
+      "id": "142021141",
+      "address": "Jl. Marelan Raya Psr 3"
+    },
+    {
+      "id": "14202122",
+      "address": "Jl. Merbabu No 11"
+    },
+    {
+      "id": "14202126",
+      "address": "Jl. Sisingamangaraja No.45"
+    },
+    {
+      "id": "14202130",
+      "address": "Jl. Perintis Kemerdekaan No 34"
+    },
+    {
+      "id": "14202132",
+      "address": "Jl. Gunung Krakatau Simp.Cemara No.235"
+    },
+    {
+      "id": "14202134",
+      "address": "Jl. Aluminium Raya No.21"
+    },
+    {
+      "id": "14202140",
+      "address": "Jl. A.R.Hakim No.118 Medan"
+    },
+    {
+      "id": "14202141",
+      "address": "Jl. Medan Tenggara"
+    },
+    {
+      "id": "14202143",
+      "address": "Jl. Marelan Raya No.55"
+    },
+    {
+      "id": "14202148",
+      "address": "Jl. Kl.Yos Sudarso Km.16"
+    }
+  ]
+}

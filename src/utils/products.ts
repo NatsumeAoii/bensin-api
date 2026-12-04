@@ -1,6 +1,34 @@
 import type { ProvinceResponse } from "@/types/api";
 
 /**
+ * Canonical display order for fuel products, mirroring the prototype matrix.
+ * Unknown products sort after the known set, alphabetically.
+ */
+export const PRODUCT_ORDER = [
+  "PERTALITE",
+  "PERTAMAX",
+  "PERTAMAX TURBO",
+  "PERTAMAX GREEN 95",
+  "PERTAMAX PERTASHOP",
+  "DEXLITE",
+  "PERTAMINA DEX",
+  "BIOSOLAR",
+  "BIOSOLAR NON SUBSIDI",
+] as const;
+
+export function productRank(name: string): number {
+  const index = (PRODUCT_ORDER as readonly string[]).indexOf(name);
+  return index === -1 ? PRODUCT_ORDER.length : index;
+}
+
+export function sortProductNames(names: string[]): string[] {
+  return [...names].sort((a, b) => {
+    const rank = productRank(a) - productRank(b);
+    return rank !== 0 ? rank : a.localeCompare(b, "id");
+  });
+}
+
+/**
  * Extracts distinct product names from an array of province responses.
  * Uses a Set for O(1) lookup deduplication and returns the names
  * in insertion order (first-seen order across provinces).

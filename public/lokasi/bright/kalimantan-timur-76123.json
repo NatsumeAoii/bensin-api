@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "KALIMANTAN TIMUR 76123",
+  "city_slug": "kalimantan-timur-76123",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 8,
+      "kind": "cafe",
+      "name": "REG 6 - BRIGHT CAFE BALIKPAPAN MOR VI",
+      "city": "KALIMANTAN TIMUR 76123",
+      "address": "JL. YOS SUDARSO NO.148, MEKARSARI, KEC. BALIKPAPAN TENGAH, KOTA BALIKPAPAN, KALIMANTAN TIMUR 76123"
+    }
+  ]
+}

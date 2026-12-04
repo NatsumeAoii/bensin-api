@@ -187,7 +187,7 @@ describe("API Client", () => {
       vi.spyOn(globalThis, "fetch").mockResolvedValue(
         new Response("not json content", {
           status: 200,
-          headers: { "Content-Type": "text/html" },
+          headers: { "Content-Type": "text/plain" },
         })
       );
 
@@ -195,6 +195,20 @@ describe("API Client", () => {
       await expect(apiClient.getIndex()).rejects.toMatchObject({
         code: "PARSE_ERROR",
         message: "Gagal memuat data",
+      });
+    });
+
+    it("treats an HTML SPA fallback as a missing endpoint", async () => {
+      vi.spyOn(globalThis, "fetch").mockResolvedValue(
+        new Response("<!doctype html><html></html>", {
+          status: 200,
+          headers: { "Content-Type": "text/html; charset=utf-8" },
+        })
+      );
+
+      await expect(apiClient.getIndex()).rejects.toMatchObject({
+        code: "HTTP_ERROR",
+        status: 404,
       });
     });
 

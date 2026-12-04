@@ -1,0 +1,80 @@
+{
+  "family": "lpg",
+  "province": "Gorontalo",
+  "province_slug": "gorontalo",
+  "count": 10,
+  "agent_count": 2,
+  "outlet_count": 8,
+  "locations": [
+    {
+      "id": "8db3979a-01f2-41c3-88be-d3a8be979fb6",
+      "name": "AGEN LPG PT TINELO MITRA GAS",
+      "type": "Agen",
+      "city": "Kota Gorontalo",
+      "address": "Jalan Raja Eyato Kelurahan Molosifat W Kecamatan Kota Barat Kota Gorontalo"
+    },
+    {
+      "id": "60525c42-7307-474f-8f79-67d304710ab6",
+      "name": "AGEN LPG TGJ",
+      "type": "Agen",
+      "city": "Kota Gorontalo",
+      "address": "Jalan Rajaeyato"
+    },
+    {
+      "id": "69e8ccf5-9384-4635-90bf-d45a3b5bf5be",
+      "name": "OUTLET LPG NPSO - PANGKALAN 3 PUTRA",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Jalan Limboto Raya Desa Pentadio Timur Kec Telaga Biru"
+    },
+    {
+      "id": "c9b1baec-6a7e-47ef-8c69-14034a17843f",
+      "name": "OUTLET LPG NPSO - PANGKALAN A2 PUTRI",
+      "type": "Outlet",
+      "city": "Kab. Bone Bolango",
+      "address": "Desa Butu Kec Tilongkabila Kab Bone Bolango"
+    },
+    {
+      "id": "f4e5f438-df6a-475c-ba3e-9b637df5beae",
+      "name": "OUTLET LPG NPSO - PANGKALAN FRIO",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Luwoo Kec Telaga Jaya"
+    },
+    {
+      "id": "4a6c764f-935e-4867-b9c4-c2e46d129e64",
+      "name": "OUTLET LPG NPSO - PANGKALAN HJ IKO",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Tinelo Kec Telaga Biru"
+    },
+    {
+      "id": "1b8399af-a0c4-4a0c-b471-de7879b812b7",
+      "name": "OUTLET LPG NPSO - PANGKALAN INDRI",
+      "type": "Outlet",
+      "city": "Kota Gorontalo",
+      "address": "Jalan Poowo"
+    },
+    {
+      "id": "b4500586-e2a2-407e-adc1-03fc4960b80a",
+      "name": "OUTLET LPG NPSO - PANGKALAN KIOS ABANG",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Jalan Trans Sulawesi"
+    },
+    {
+      "id": "5c10aa39-4f5d-41ea-912e-968cc075f146",
+      "name": "OUTLET LPG NPSO - PANGKALAN SARMAN",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Kel Hepuhulawa Kec Limboto"
+    },
+    {
+      "id": "1dddf74c-ef8c-47d2-bc69-a02f321d39c8",
+      "name": "OUTLET LPG NPSO - PANGKALAN VITA",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Leboto Kec Biluhu"
+    }
+  ]
+}

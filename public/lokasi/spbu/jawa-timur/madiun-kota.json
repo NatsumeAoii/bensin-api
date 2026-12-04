@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Madiun (Kota)",
+  "city_slug": "madiun-kota",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "5463102",
+      "address": "Jl. Uripsomoharjo"
+    },
+    {
+      "id": "5463103",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "5463104",
+      "address": "Jl. Yossudarso 80A"
+    },
+    {
+      "id": "5463105",
+      "address": "Jl. Di Panjaitan Madiun"
+    },
+    {
+      "id": "5463107",
+      "address": "Jl. Ring Road"
+    },
+    {
+      "id": "5463111",
+      "address": "Jl. Diponegoro Timur Kota Madiubn"
+    },
+    {
+      "id": "5463116",
+      "address": "Kel. Rejomulyo, Kartoharjo"
+    },
+    {
+      "id": "5463117",
+      "address": "Jl. Basuki Rahmad"
+    },
+    {
+      "id": "5463124",
+      "address": "Jl. Mayjend Sungkono, Nambangan Lor, Madiun"
+    }
+  ]
+}

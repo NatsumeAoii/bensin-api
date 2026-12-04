@@ -1,0 +1,24 @@
+{
+  "family": "lpg",
+  "province": "Papua Barat Daya",
+  "province_slug": "papua-barat-daya",
+  "count": 2,
+  "agent_count": 0,
+  "outlet_count": 2,
+  "locations": [
+    {
+      "id": "c6c27c6c-9cc2-45f1-b0f9-d680a622b210",
+      "name": "OUTLET LPG NPSO - KAISAR MANDIRI",
+      "type": "Outlet",
+      "city": "Kota Sorong",
+      "address": "Malangkedi Sorong Utara"
+    },
+    {
+      "id": "83755984-c982-438d-8869-b55bc13858be",
+      "name": "OUTLET LPG NPSO - MAHARDHIKA BTN",
+      "type": "Outlet",
+      "city": "Kota Sorong",
+      "address": "Jalan Kpr Btn Blok D4 RT 03 RW 03 Klasabi Sorong Manoi"
+    }
+  ]
+}

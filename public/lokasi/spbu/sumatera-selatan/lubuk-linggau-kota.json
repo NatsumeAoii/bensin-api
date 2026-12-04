@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Lubuk Linggau (Kota)",
+  "city_slug": "lubuk-linggau-kota",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "24316168",
+      "address": "Jl. Raya Soekarno Hatta Durian Ramp"
+    },
+    {
+      "id": "2431652",
+      "address": "Jl. Garuda 52"
+    },
+    {
+      "id": "2431655",
+      "address": "Jl. Lintas Sumatera Km.12"
+    }
+  ]
+}

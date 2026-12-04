@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "city": "Bangka Tengah (Kabupaten)",
+  "city_slug": "bangka-tengah-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "24331135",
+      "address": "Jl. Sungai Selan Km 4"
+    }
+  ]
+}

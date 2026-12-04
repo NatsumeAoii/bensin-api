@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tenggara",
+  "province_slug": "sulawesi-tenggara",
+  "city": "Konawe Selatan (Kabupaten)",
+  "city_slug": "konawe-selatan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7493302",
+      "address": "Jl. Poros Bandara Halu Oleo"
+    }
+  ]
+}

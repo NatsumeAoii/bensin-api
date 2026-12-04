@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Lebong (Kabupaten)",
+  "city_slug": "lebong-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2439130",
+      "address": "Jl. Pangeran Zainul Abidin"
+    }
+  ]
+}

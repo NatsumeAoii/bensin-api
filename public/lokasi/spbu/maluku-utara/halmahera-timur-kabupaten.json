@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Halmahera Timur (Kabupaten)",
+  "city_slug": "halmahera-timur-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497802",
+      "address": "Jl. Trans Halmahera"
+    }
+  ]
+}

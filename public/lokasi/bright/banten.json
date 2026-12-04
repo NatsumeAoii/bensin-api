@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "BANTEN",
+  "city_slug": "banten",
+  "count": 1,
+  "stores": 1,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 36,
+      "kind": "store",
+      "name": "BRIGHT NEW CILEGON SERANG",
+      "city": "BANTEN",
+      "address": "JL. RAYA CILEGON, BANTEN"
+    }
+  ]
+}

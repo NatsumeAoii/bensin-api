@@ -84,7 +84,7 @@ describe("PriceHistoryChart", () => {
       expect(screen.getByText("Riwayat Harga")).toBeInTheDocument();
     });
     expect(
-      screen.getByRole("img", { name: /Grafik riwayat harga/ })
+      screen.getByRole("group", { name: /Grafik riwayat harga/ })
     ).toBeInTheDocument();
   });
 

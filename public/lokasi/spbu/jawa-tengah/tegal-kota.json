@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Tegal (Kota)",
+  "city_slug": "tegal-kota",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "4452101",
+      "address": "Jl. Ciptomangunkusumo 508"
+    },
+    {
+      "id": "4452104",
+      "address": "Jl. Mayjend Sutoyo No 31"
+    },
+    {
+      "id": "4452113",
+      "address": "Jl. Dr Cipto Cabawan"
+    },
+    {
+      "id": "4452115",
+      "address": "Jl. Ks Tubun No 14 Kota Tegal"
+    },
+    {
+      "id": "4452117",
+      "address": "Jl. Brigjen Katamso, Tegalsari"
+    },
+    {
+      "id": "4452121",
+      "address": "Jl. Mataram"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Sekadau (Kabupaten)",
+  "city_slug": "sekadau-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6479503",
+      "address": "Jl. Raya Sekadau -Sintang"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Rembang (Kabupaten)",
+  "city_slug": "rembang-kabupaten",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "4359201",
+      "address": "Jl. Gajah Mada No 9A"
+    },
+    {
+      "id": "4459201",
+      "address": "Jl. Raya Kragan -Tuban"
+    },
+    {
+      "id": "4459202",
+      "address": "Jl. Raya Kaliori-Juwana, Ds. Tambakagung, Kec. Kaliori, Kab. Rembang"
+    },
+    {
+      "id": "4459203",
+      "address": "Jl. Untung Suropati"
+    },
+    {
+      "id": "4459204",
+      "address": "Jl. Raya Rembang-Lasem Km 8,5"
+    },
+    {
+      "id": "4459205",
+      "address": "Jl. Raya Desa Leran Sluke"
+    },
+    {
+      "id": "4459208",
+      "address": "Jl. Raya Blora Km 4 Rembang"
+    },
+    {
+      "id": "4459209",
+      "address": "Jl. Ds. Sumbersar-Kragan-Rembang"
+    },
+    {
+      "id": "4459210",
+      "address": "Jl. Raya Rembang - Lasem Km 5 Rembang"
+    },
+    {
+      "id": "4459211",
+      "address": "Jl. Raya Rembang - Juana Km 2"
+    },
+    {
+      "id": "4459212",
+      "address": "Jl. Sunan Bonang Km 2 Lasem"
+    },
+    {
+      "id": "4459213",
+      "address": "Jl. Raya Tanjungan Ds. Tanjungan Kec. Kragan Kab. Rembang"
+    },
+    {
+      "id": "4459214",
+      "address": "Jl. Raya Pamotan - Lasem Km1"
+    },
+    {
+      "id": "4459215",
+      "address": "Jl. Rembang - Lasem Km.01"
+    },
+    {
+      "id": "4459217",
+      "address": "Jl. Ds. Karas Kec. Sedan Kab. Rembang"
+    },
+    {
+      "id": "4459218",
+      "address": "Jl. Ds. Gesongmulyo Kec.Lasem Kab.Rembang"
+    },
+    {
+      "id": "4459219",
+      "address": "Jl. Raya Rembang-Blora"
+    },
+    {
+      "id": "4459220",
+      "address": "Jl. Pemuda Km 2 Rembang"
+    },
+    {
+      "id": "4459307",
+      "address": "Jl. Desa Kalipang"
+    }
+  ]
+}

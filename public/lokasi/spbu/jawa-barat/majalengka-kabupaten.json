@@ -1,0 +1,78 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Majalengka (Kabupaten)",
+  "city_slug": "majalengka-kabupaten",
+  "count": 17,
+  "outlets": [
+    {
+      "id": "3345423",
+      "address": "Jl. Jatiwangi"
+    },
+    {
+      "id": "3345424",
+      "address": "Rest Area Km166,Majalengka-Jawa Barat"
+    },
+    {
+      "id": "3445401",
+      "address": "Jl. Raya Cikijing - Ciamis"
+    },
+    {
+      "id": "3445402",
+      "address": "Jl. Raya Jatipamor"
+    },
+    {
+      "id": "3445403",
+      "address": "Jl. Raya Cirebon Bandung Desa Palasah Kec Palasah Kab Majalengka"
+    },
+    {
+      "id": "3445405",
+      "address": "Jl. Raya Barat Kadipaten Majalengka"
+    },
+    {
+      "id": "3445406",
+      "address": "Jl. Pasukan Sindang Kasih No. 58"
+    },
+    {
+      "id": "3445407",
+      "address": "Jl. Raya Timur Kadipaten No. 97"
+    },
+    {
+      "id": "3445408",
+      "address": "Jl. Raya Barat Km2 Rajagaluh"
+    },
+    {
+      "id": "3445411",
+      "address": "Jl. Raya Siliwangi Km. 7"
+    },
+    {
+      "id": "3445414",
+      "address": "Jl. Raya Kasokandel Jatiwangi"
+    },
+    {
+      "id": "3445415",
+      "address": "Jl. Raya Burujul Wetan"
+    },
+    {
+      "id": "3445417",
+      "address": "Jl. Raya Cirebon - Bandung Desa Garawangi"
+    },
+    {
+      "id": "3445419",
+      "address": "Jl. Raya Bantarjati"
+    },
+    {
+      "id": "3445420",
+      "address": "Jl. Raya Rajagaluh - Keramat"
+    },
+    {
+      "id": "3445422",
+      "address": "Jl. Raya Tegalsari No. 05"
+    },
+    {
+      "id": "3445424",
+      "address": "Jl. Raya Talaga - Maja Banjaran Majalengka"
+    }
+  ]
+}

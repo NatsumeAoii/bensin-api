@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Lampung Timur (Kabupaten)",
+  "city_slug": "lampung-timur-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "2434110",
+      "address": "Jl. Desa Labuhan Maringgai"
+    },
+    {
+      "id": "24341105",
+      "address": "Jl. Raya Metro Kibang Kec. Metro Kibang Lampung Timur"
+    },
+    {
+      "id": "2434186",
+      "address": "Jl. Desa Labuhan Ratu Pasir Sakti Lam Tim"
+    },
+    {
+      "id": "2434199",
+      "address": "Jl. Lintas Batanghari"
+    }
+  ]
+}

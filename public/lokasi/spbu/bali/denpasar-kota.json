@@ -1,0 +1,198 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Denpasar (Kota)",
+  "city_slug": "denpasar-kota",
+  "count": 47,
+  "outlets": [
+    {
+      "id": "5180130",
+      "address": "Jl. Hayamwuruk 142"
+    },
+    {
+      "id": "5480101",
+      "address": "Jl. Gatot Subroto Tengah"
+    },
+    {
+      "id": "5480102",
+      "address": "Jl. Gunung Sanghyang"
+    },
+    {
+      "id": "5480103",
+      "address": "Jl. Kesiman Tohpati"
+    },
+    {
+      "id": "5480106",
+      "address": "Jl. By Pass Ngurah Rai Sanur No. 90"
+    },
+    {
+      "id": "5480108",
+      "address": "Jl. By pass ngurahrai"
+    },
+    {
+      "id": "5480109",
+      "address": "Jl. Raya Puputan Renon"
+    },
+    {
+      "id": "5480110",
+      "address": "Jl. Maruti No. 41 Denpasar"
+    },
+    {
+      "id": "5480111",
+      "address": "Jl. Gatotsubroto Timur 394X"
+    },
+    {
+      "id": "5480112",
+      "address": "Jl. Ahmad Yani 196"
+    },
+    {
+      "id": "5480113",
+      "address": "Jl. Gatsu Barat- Kebo Iwa Denpasar"
+    },
+    {
+      "id": "5480114",
+      "address": "Jl. Pulau Bungin, Pedungan"
+    },
+    {
+      "id": "5480115",
+      "address": "Jl. Raya Puputan No 90A Renon Denpasar"
+    },
+    {
+      "id": "5480116",
+      "address": "Jl. Bay Pass Ngurah Rai No 624"
+    },
+    {
+      "id": "5480117",
+      "address": "Jl. By Pas Ngurah Rai No.786"
+    },
+    {
+      "id": "5480118",
+      "address": "Jl. Tukad Pakerisan No.88"
+    },
+    {
+      "id": "5480120",
+      "address": "Jl. Cok Agung Tresna"
+    },
+    {
+      "id": "5480121",
+      "address": "Jl. Imam Bonjol 511"
+    },
+    {
+      "id": "5480122",
+      "address": "Jl. Raya Sesetan No 323"
+    },
+    {
+      "id": "5480123",
+      "address": "Jl. Trenggana"
+    },
+    {
+      "id": "5480124",
+      "address": "Jl. By Pass Ngurah Rai No 88 A"
+    },
+    {
+      "id": "5480125",
+      "address": "Jl. Cargo Permai Denpasar"
+    },
+    {
+      "id": "5480126",
+      "address": "Jl. Buana Raya 101"
+    },
+    {
+      "id": "5480127",
+      "address": "Jl. Gatot Subroto Barat 45X"
+    },
+    {
+      "id": "5480128",
+      "address": "Jl. Suwung Batankendal No 22"
+    },
+    {
+      "id": "5480129",
+      "address": "Jl. Mahendradtta"
+    },
+    {
+      "id": "5480131",
+      "address": "Jl. Buluh Indah No. 82"
+    },
+    {
+      "id": "5480132",
+      "address": "Jl. Gunung Soputan 54 Dps"
+    },
+    {
+      "id": "5480133",
+      "address": "Jl. Imam Bonjol 202"
+    },
+    {
+      "id": "5480135",
+      "address": "Jl. Gatot Subroto Tengah Denpasar"
+    },
+    {
+      "id": "5480136",
+      "address": "Jl. Gatot Subroto Barat"
+    },
+    {
+      "id": "5480137",
+      "address": "Jl. Gatot Subroto Timur"
+    },
+    {
+      "id": "5480138",
+      "address": "Jl. Teuku Umar Barat"
+    },
+    {
+      "id": "5480139",
+      "address": "Jl. Kamboja No 1"
+    },
+    {
+      "id": "5480140",
+      "address": "Jl. Pulau Kawe 45 X"
+    },
+    {
+      "id": "5480142",
+      "address": "Jl. Tukad Yeh Aya"
+    },
+    {
+      "id": "5480143",
+      "address": "Jl. Hangtuah No. 1A Denpasar"
+    },
+    {
+      "id": "5480145",
+      "address": "Jl. By Pass Ngurah Rai No 88 A Sanur - Denpasar"
+    },
+    {
+      "id": "5480146",
+      "address": "Jl. Raya Sesetan 315"
+    },
+    {
+      "id": "5480147",
+      "address": "Jl. Teuku Umar Barat No.148 Pemecutan Kelod Denpasar Barat"
+    },
+    {
+      "id": "5480148",
+      "address": "Jl. Diponogoro No 9 Pesanggaran"
+    },
+    {
+      "id": "5480149",
+      "address": "Jl. Gunung Batukaru"
+    },
+    {
+      "id": "5480150",
+      "address": "Jl. By Pass Ngurah Rai Suwung"
+    },
+    {
+      "id": "5480151",
+      "address": "Jl. Raya Pelabuhan Benoa"
+    },
+    {
+      "id": "5480152",
+      "address": "Jl. Padma No 121 Penatih"
+    },
+    {
+      "id": "5480153",
+      "address": "Jl. Pulau Komodo Ds. Dauh Puri Klod Kodya Denpasar"
+    },
+    {
+      "id": "5480154",
+      "address": "Jl. Baypass Ngurah Rai Pesanggaran"
+    }
+  ]
+}

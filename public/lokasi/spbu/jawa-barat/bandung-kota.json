@@ -1,0 +1,278 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bandung (Kota)",
+  "city_slug": "bandung-kota",
+  "count": 67,
+  "outlets": [
+    {
+      "id": "3140201",
+      "address": "Jl. Ibrahim Adjie 390"
+    },
+    {
+      "id": "3140202",
+      "address": "Jl. Jendral Sudirman 579"
+    },
+    {
+      "id": "3140601",
+      "address": "Jl. Soekarno Hatta No. 728"
+    },
+    {
+      "id": "3340101",
+      "address": "Jl. Ah Nasution No 105"
+    },
+    {
+      "id": "3440102",
+      "address": "Jl. Wastukencana No. 36"
+    },
+    {
+      "id": "3440106",
+      "address": "Jl. Raya Cibeureum No 60 Bandung"
+    },
+    {
+      "id": "3440110",
+      "address": "Jl. Jend. A. Yani No 277"
+    },
+    {
+      "id": "3440111",
+      "address": "Jl. Cipaganti No 141"
+    },
+    {
+      "id": "3440114",
+      "address": "Jl. Pahlawan No. 16"
+    },
+    {
+      "id": "3440116",
+      "address": "Jl. Dr.Djunjunan No.139"
+    },
+    {
+      "id": "3440118",
+      "address": "Jl. Gunung Batu No 80"
+    },
+    {
+      "id": "3440120",
+      "address": "Jl. Surya Sumantri No 95"
+    },
+    {
+      "id": "3440121",
+      "address": "Jl. Cihampelas No 175 Bandung"
+    },
+    {
+      "id": "3440122",
+      "address": "Jl. Ir. H. Djuanda 442"
+    },
+    {
+      "id": "3440123",
+      "address": "Jl. Djujunan No 118"
+    },
+    {
+      "id": "3440124",
+      "address": "Jl. Setiabudi No. 47"
+    },
+    {
+      "id": "3440125",
+      "address": "Jl. Dipatiukur No. 55"
+    },
+    {
+      "id": "3440126",
+      "address": "Jl. Rajawali Barat No 54"
+    },
+    {
+      "id": "3440127",
+      "address": "Jl. Tamblong No. 3"
+    },
+    {
+      "id": "3440128",
+      "address": "Jl. Surapati No 119"
+    },
+    {
+      "id": "3440130",
+      "address": "Jl. Sunda No. 76 B"
+    },
+    {
+      "id": "3440131",
+      "address": "Jl. Garuda"
+    },
+    {
+      "id": "3440132",
+      "address": "Jl. Setia Budhi No.128"
+    },
+    {
+      "id": "3440133",
+      "address": "Jl. Re Martadinata No 79"
+    },
+    {
+      "id": "3440135",
+      "address": "Jl. Surya Sumantri No 36"
+    },
+    {
+      "id": "3440201",
+      "address": "Jl. Soelarno-Hatta No. 610 Bandung"
+    },
+    {
+      "id": "3440202",
+      "address": "Jl. Soekarno Hatta No. 576"
+    },
+    {
+      "id": "3440203",
+      "address": "Jl. Terusan Pasir Koja No.340 Bandung"
+    },
+    {
+      "id": "3440204",
+      "address": "Jl. Peta No 175 Bandung"
+    },
+    {
+      "id": "3440206",
+      "address": "Jl. Bkr No. 362"
+    },
+    {
+      "id": "3440209",
+      "address": "Jl. Soekarno Hatta No.801"
+    },
+    {
+      "id": "3440210",
+      "address": "Jl. Soekarno Hatta 122 Babakan Ciparay"
+    },
+    {
+      "id": "3440211",
+      "address": "Jl. Ciwastra No 06"
+    },
+    {
+      "id": "3440212",
+      "address": "Jl. Ters Buah Batu No.240C"
+    },
+    {
+      "id": "3440217",
+      "address": "Jl. Bkr No. 78A"
+    },
+    {
+      "id": "3440218",
+      "address": "Jl. Martanegara No 11"
+    },
+    {
+      "id": "3440220",
+      "address": "Jl. Purwakarta No.1 Antapani Bandung"
+    },
+    {
+      "id": "3440221",
+      "address": "Jl. Cibaduyut Raya No. 252"
+    },
+    {
+      "id": "3440225",
+      "address": "Jl. Soekarno Hatta No. 556"
+    },
+    {
+      "id": "3440226",
+      "address": "Jl. Cipamokolan No 9"
+    },
+    {
+      "id": "3440227",
+      "address": "Jl. Terusan Pasir Koja No. 349-351"
+    },
+    {
+      "id": "3440230",
+      "address": "Jl. Laswi No. 61"
+    },
+    {
+      "id": "3440231",
+      "address": "Jl. Sadang Serang No. 18"
+    },
+    {
+      "id": "3440232",
+      "address": "Rest Area Km.147 Jalan Tol Purbaleunyi Bandung"
+    },
+    {
+      "id": "3440233",
+      "address": "Jl. Bojong Raya No 82-85"
+    },
+    {
+      "id": "3440234",
+      "address": "Jl. Terusan Jalan Jakarta"
+    },
+    {
+      "id": "3440235",
+      "address": "Jl. Ciwastra No.253"
+    },
+    {
+      "id": "3440236",
+      "address": "Jl. Laswi 136, 138, 140"
+    },
+    {
+      "id": "3440237",
+      "address": "Jl. Soekarno Hatta No 15"
+    },
+    {
+      "id": "3440238",
+      "address": "Jl. Terusan Buah Batu No 55-57"
+    },
+    {
+      "id": "3440239",
+      "address": "Jl. Mohamad Toha No. 357"
+    },
+    {
+      "id": "3440241",
+      "address": "Jl. Raya Derwati"
+    },
+    {
+      "id": "3440242",
+      "address": "Jl. K. H. Wahid Hasyim No. 288"
+    },
+    {
+      "id": "3440244",
+      "address": "Jl. Ah. Nasutio No. 940"
+    },
+    {
+      "id": "3440247",
+      "address": "Jl. Ibrahim Adjie No. 135"
+    },
+    {
+      "id": "3440248",
+      "address": "Jl. Holis No. 95-97 Bandung"
+    },
+    {
+      "id": "3440249",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "3440250",
+      "address": "Jl. Gede Bage Selatan No 170"
+    },
+    {
+      "id": "3440253",
+      "address": "Jl. Soekarno Hatta 491"
+    },
+    {
+      "id": "3440254",
+      "address": "Jl. Moch.Ramdan No 92"
+    },
+    {
+      "id": "3440255",
+      "address": "Jl. Terusan Pasirkoja No.88"
+    },
+    {
+      "id": "3440256",
+      "address": "Jl. Peta 144"
+    },
+    {
+      "id": "3440257",
+      "address": "Jl. Ibrahim Adjie No.149"
+    },
+    {
+      "id": "3440258",
+      "address": "Jl. Cibolerang"
+    },
+    {
+      "id": "3440259",
+      "address": "Jl. Jenderal Sudirman No. 793"
+    },
+    {
+      "id": "3440260",
+      "address": "Jl. Otto Iskandardinata No 469"
+    },
+    {
+      "id": "3440602",
+      "address": "Jl. Soekarno Hatta"
+    }
+  ]
+}

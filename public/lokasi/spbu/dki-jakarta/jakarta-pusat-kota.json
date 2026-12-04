@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "city": "Jakarta Pusat (Kota)",
+  "city_slug": "jakarta-pusat-kota",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "3110202",
+      "address": "Jl. Abdul Muis Nomor 68"
+    },
+    {
+      "id": "3110303",
+      "address": "Jl. Cikini Raya No 113-115"
+    },
+    {
+      "id": "3110304",
+      "address": "Jl. Gereja Theresia"
+    },
+    {
+      "id": "3110701",
+      "address": "Jl. Industri Raya No.1"
+    },
+    {
+      "id": "3110702",
+      "address": "Jl. Samanhudi No 20"
+    },
+    {
+      "id": "3110703",
+      "address": "Jl. Mangga Besar Raya No 140"
+    },
+    {
+      "id": "3410201",
+      "address": "Jl. Bendungan Hilir"
+    },
+    {
+      "id": "3410205",
+      "address": "Jl. Cideng Timur No.50"
+    },
+    {
+      "id": "3410206",
+      "address": "Jl. Hanglekir 1 No.4"
+    },
+    {
+      "id": "3410401",
+      "address": "Jl. Kramat Raya No.116"
+    },
+    {
+      "id": "3410402",
+      "address": "Jl. Pramuka Raya No.56-57"
+    },
+    {
+      "id": "3410501",
+      "address": "Jl. Pramuka Raya No.68"
+    },
+    {
+      "id": "3410502",
+      "address": "Jl. Letjen Suprapto"
+    },
+    {
+      "id": "3410507",
+      "address": "Jl. Cempaka Putih Raya Kav1-2"
+    },
+    {
+      "id": "3410603",
+      "address": "Jl. Gunung Sahari Raya 12 No.2"
+    },
+    {
+      "id": "3410604",
+      "address": "Jl. Bungur Besar No 103"
+    },
+    {
+      "id": "3410605",
+      "address": "Jl. Letjend Suprpato Kav 26"
+    },
+    {
+      "id": "3410701",
+      "address": "Jl. Batu Ceper No.91"
+    },
+    {
+      "id": "3410702",
+      "address": "Jl. Pangeran Jayakarta No. 111"
+    }
+  ]
+}

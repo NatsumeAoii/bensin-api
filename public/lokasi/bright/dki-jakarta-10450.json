@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "DKI JAKARTA 10450",
+  "city_slug": "dki-jakarta-10450",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 3,
+      "kind": "cafe",
+      "name": "REG 3 - BRIGHT CAFE JAKARTA UPMS 3",
+      "city": "DKI JAKARTA 10450",
+      "address": "KANTOR PERTAMINA MOR III, JL. KRAMAT RAYA NO.59 RT 08/RW 08, KRAMAT, SENEN, JAKARTA PUSAT, DKI JAKARTA 10450"
+    }
+  ]
+}

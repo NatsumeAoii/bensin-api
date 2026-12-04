@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Ogan Komering Ulu (Kabupaten)",
+  "city_slug": "ogan-komering-ulu-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "24321112",
+      "address": "Jl. Garuda No. 1"
+    },
+    {
+      "id": "24321141",
+      "address": "Jl. Lintas Sumatera Muara Enim"
+    },
+    {
+      "id": "24321165",
+      "address": "Jl. Lintas Baturaja - Prabumulih Desa Lubuk Batang Baru"
+    },
+    {
+      "id": "24321166",
+      "address": "Jl. Lintas Baturaja-Martapura Km 15 Sepancar Lawang Kulon"
+    }
+  ]
+}

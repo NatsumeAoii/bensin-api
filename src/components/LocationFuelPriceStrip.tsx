@@ -1,0 +1,77 @@
+import { Link } from "react-router";
+import { ArrowRight } from "lucide-react";
+import type { Product } from "@/types/api";
+import { formatPrice } from "@/utils/format";
+import { useTranslation } from "@/i18n";
+
+interface LocationFuelPriceStripProps {
+  provinceSlug: string;
+  provinceName: string;
+  products: Product[];
+}
+
+/**
+ * Compact price chips shared by the SPBU province and city pages. The strip
+ * is a link handoff to the existing fuel-price page; it never computes a new
+ * price or a distance.
+ */
+export function LocationFuelPriceStrip({
+  provinceSlug,
+  provinceName,
+  products,
+}: LocationFuelPriceStripProps) {
+  const { t } = useTranslation();
+
+  return (
+    <section>
+      <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
+          {t("location.priceTitle", { province: provinceName })}
+        </h2>
+        <Link
+          to={`/provinsi/${provinceSlug}`}
+          className="inline-flex items-center gap-1 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
+        >
+          {t("location.viewFuelPrices")}
+          <ArrowRight size={13} aria-hidden="true" />
+        </Link>
+      </div>
+      <div
+        className="flex gap-2 overflow-x-auto rounded-[10px] pb-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        tabIndex={0}
+        role="group"
+        aria-label={t("location.priceTitle", { province: provinceName })}
+      >
+        {products.map((product) => {
+          const available =
+            product.availability === "available" &&
+            product.price_rupiah !== null;
+          return (
+            <div
+              key={product.product}
+              className="min-w-[128px] shrink-0 rounded-[10px] border border-stone-200 bg-stone-50 px-3 py-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+            >
+              <p className="truncate text-[10.5px] font-bold uppercase tracking-[0.045em] text-stone-500 dark:text-stone-400">
+                {product.product}
+              </p>
+              <p
+                className={`mt-1 text-[15px] font-extrabold tabular-nums ${
+                  available
+                    ? "text-stone-900 dark:text-white"
+                    : "text-stone-500 dark:text-stone-400"
+                }`}
+              >
+                {available
+                  ? formatPrice(
+                      product.price_rupiah,
+                      t("price.unavailableLabel")
+                    )
+                  : t("price.unavailableLabel")}
+              </p>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+}

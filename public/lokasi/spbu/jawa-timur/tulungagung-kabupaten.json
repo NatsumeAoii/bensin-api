@@ -1,0 +1,126 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Tulungagung (Kabupaten)",
+  "city_slug": "tulungagung-kabupaten",
+  "count": 29,
+  "outlets": [
+    {
+      "id": "5466201",
+      "address": "Jl. Pahlawan 161"
+    },
+    {
+      "id": "5466202",
+      "address": "Jl. Raya Sumbergempol No. 125 Desa Sumberdadi Kecamatan Sumbergempol Kabupaten Tulungagung"
+    },
+    {
+      "id": "5466203",
+      "address": "Jl. Raya Pulosari"
+    },
+    {
+      "id": "5466204",
+      "address": "Jl. I Gusti Ngurah Rai"
+    },
+    {
+      "id": "5466205",
+      "address": "Jl. K.H.R. Abdul Fatah Botoran"
+    },
+    {
+      "id": "5466206",
+      "address": "Jl. Raya Ngantru Km7 Telungagung"
+    },
+    {
+      "id": "5466207",
+      "address": "Jl. Dr. Soetomo No. 98 Tulungagung"
+    },
+    {
+      "id": "5466209",
+      "address": "Jl. Ds.Suwaru,Kec.Bandung,Kab.Tulungagung"
+    },
+    {
+      "id": "5466210",
+      "address": "Jl. Raya Boyolangu"
+    },
+    {
+      "id": "5466211",
+      "address": "Jl. Ds. Sembon Kec.Karangrejo Ta"
+    },
+    {
+      "id": "5466212",
+      "address": "Jl. Desa Rejotangan"
+    },
+    {
+      "id": "5466213",
+      "address": "Jl. Ds. Jarakan Kec Gondang Kab Tulungagung"
+    },
+    {
+      "id": "5466214",
+      "address": "Jl. Demuk"
+    },
+    {
+      "id": "5466216",
+      "address": "Jl. Kimangun Sarkoro"
+    },
+    {
+      "id": "5466217",
+      "address": "Jl. Ry Campurdarat Ta"
+    },
+    {
+      "id": "5466218",
+      "address": "Jl. Raya Ds. Sambidoplang Kec. Sumbergempol Kab. Tulungagung"
+    },
+    {
+      "id": "5466219",
+      "address": "Jl. Ds. Suruhan Lor"
+    },
+    {
+      "id": "5466220",
+      "address": "Jl. Pinggirsari Ngantru Tulungagung"
+    },
+    {
+      "id": "5466221",
+      "address": "Jl. Mayor Sujadi, Ds. Plosokandang, Kec. Kedungwaru, Kab. Tulungagung"
+    },
+    {
+      "id": "5466222",
+      "address": "Jl. Mojosari"
+    },
+    {
+      "id": "5466223",
+      "address": "Jl. Argopuro Ds.Bolorejo"
+    },
+    {
+      "id": "5466224",
+      "address": "Jl. Ds. Bendungan Kec.Gondang Kab.Tulungagung"
+    },
+    {
+      "id": "5466225",
+      "address": "Jl. Mayor Sujadi 146 Jepun Tulungagung"
+    },
+    {
+      "id": "5466226",
+      "address": "Jl. Soekarno - Hatta"
+    },
+    {
+      "id": "5466227",
+      "address": "Jl. Ds. Karangtalun, Kec.Kalidawir, Kab.Tulungagung"
+    },
+    {
+      "id": "5466228",
+      "address": "Jl. Ds Podorejo"
+    },
+    {
+      "id": "5466229",
+      "address": "Jl. Raya Kacangan, Ds. Selorejo,Ngunut Tulungagung"
+    },
+    {
+      "id": "5466230",
+      "address": "Jl. Yos Sudarso Karangwaru Tulungagung"
+    },
+    {
+      "id": "5466231",
+      "address": "Jl. Raya Popoh Tulungagung"
+    }
+  ]
+}

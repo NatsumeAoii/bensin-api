@@ -81,10 +81,16 @@ def merge_history(
     Rules:
       - A product's point is appended only if its price differs from the last
         recorded point for that product.
+      - A point is dated by the product's upstream ``pertamina_updated_at``
+        when present, falling back to the sync date. This keeps a resumed sync
+        from inventing a change on the day the job happened to run.
       - Products with ``price_rupiah`` of ``None`` (unavailable) are skipped.
-      - If a point already exists for ``date`` it is not duplicated; an
+      - If a point already exists for the point date it is not duplicated; an
         existing same-day point is updated to the latest non-null price so the
         most recent sync of the day wins.
+      - A stale upstream timestamp older than the last recorded point cannot
+        reorder history; the changed value is left out until a later dated
+        observation arrives.
       - Unknown/legacy products already in history are preserved untouched.
     """
     result_products: Dict[str, List[Dict[str, Any]]] = {}
@@ -101,11 +107,21 @@ def merge_history(
         if not name or price is None:
             continue
 
+        point_date = date
+        upstream_date = product.get('pertamina_updated_at')
+        if upstream_date:
+            try:
+                point_date = derive_date(upstream_date)
+            except ValueError:
+                point_date = date
+
         series = result_products.setdefault(name, [])
 
-        if date in {point.get('date') for point in series}:
+        if point_date in {point.get('date') for point in series}:
             # Same calendar day already recorded — keep one point, latest price.
-            next(point for point in series if point.get('date') == date)['price_rupiah'] = price
+            next(
+                point for point in series if point.get('date') == point_date
+            )['price_rupiah'] = price
             series.sort(key=lambda point: point['date'])
             continue
 
@@ -113,8 +129,12 @@ def merge_history(
         if last_price == price:
             # No change since last recorded value — nothing to append.
             continue
+        if series and point_date < series[-1]['date']:
+            # The upstream timestamp predates what is already published. Do not
+            # insert out of order or invent a newer date; wait for a fresh event.
+            continue
 
-        series.append({'date': date, 'price_rupiah': price})
+        series.append({'date': point_date, 'price_rupiah': price})
 
     return {
         'province': province,

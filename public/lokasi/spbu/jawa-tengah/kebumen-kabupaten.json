@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Kebumen (Kabupaten)",
+  "city_slug": "kebumen-kabupaten",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "4354312",
+      "address": "Jl. Hm Sarbini - Kebumen"
+    },
+    {
+      "id": "4354313",
+      "address": "Jl. Kutoarjo Km 07 Kalibagor Kebumen"
+    },
+    {
+      "id": "4354315",
+      "address": "Jl. Raya Sruweng No 168"
+    },
+    {
+      "id": "4354316",
+      "address": "Jl. Guyangan Km. 1 Petanahan"
+    },
+    {
+      "id": "4454301",
+      "address": "Jl. Raya Timur Km. 02 Desa Candi Kec. Karanganyar Kab. Kebumen"
+    },
+    {
+      "id": "4454303",
+      "address": "Jl. Tersoboprembun"
+    },
+    {
+      "id": "4454304",
+      "address": "Jl. Yos Sudarso No 122 Wero Gombong"
+    },
+    {
+      "id": "4454305",
+      "address": "Jl. Kutoarjo No 2 Kebumen"
+    },
+    {
+      "id": "4454307",
+      "address": "Jl. Tentara Pelajar No.87 Kebumen"
+    },
+    {
+      "id": "4454308",
+      "address": "Jl. Ds. Ungaran Kutowinangun"
+    },
+    {
+      "id": "4454309",
+      "address": "Jl. Lingkar Selatan Kebumen"
+    },
+    {
+      "id": "4454310",
+      "address": "Jl. Lingkar Selatan Kuwayuhan"
+    },
+    {
+      "id": "4454311",
+      "address": "Jl. Puring Km 3"
+    },
+    {
+      "id": "4454314",
+      "address": "Jl. Jatijajar Km 0.5 Rowokele"
+    },
+    {
+      "id": "4454401",
+      "address": "Jl. Raya Gombong Barat Km 05"
+    },
+    {
+      "id": "4454402",
+      "address": "Jl. Yos Sudarso Timur Desa Kedungpuji - Gombong"
+    }
+  ]
+}

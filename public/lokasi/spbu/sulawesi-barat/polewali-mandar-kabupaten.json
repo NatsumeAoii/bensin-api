@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Barat",
+  "province_slug": "sulawesi-barat",
+  "city": "Polewali Mandar (Kabupaten)",
+  "city_slug": "polewali-mandar-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7491349",
+      "address": "Jl. Jendral Sudirman"
+    }
+  ]
+}

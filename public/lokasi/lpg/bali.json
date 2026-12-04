@@ -1,0 +1,199 @@
+{
+  "family": "lpg",
+  "province": "Bali",
+  "province_slug": "bali",
+  "count": 27,
+  "agent_count": 12,
+  "outlet_count": 15,
+  "locations": [
+    {
+      "id": "e49698c5-4fd6-4e1c-b792-d7cec6be48bd",
+      "name": "AGEN LPG PT  PANCORAN MAS SANJIWANI",
+      "type": "Agen",
+      "city": "Kab. Tabanan",
+      "address": "Jalan Gatot Subroto Nomor 2a Desa Banjar Anyar Kec Kediri Kab Tabanan Bali"
+    },
+    {
+      "id": "819741a8-95d5-4308-8e5f-c64b8ff7ac1d",
+      "name": "AGEN LPG PT AMBARA MADYA SEJATI",
+      "type": "Agen",
+      "city": "Kab. Buleleng",
+      "address": "Jalan Surapati No 108 Singaraja"
+    },
+    {
+      "id": "478ebf7a-0dde-4cec-97ed-beea00a16670",
+      "name": "AGEN LPG PT GEDONG PRIMANTHARA",
+      "type": "Agen",
+      "city": "Kota Denpasar",
+      "address": "Jalan Cargo Permai No 81 Denpasar"
+    },
+    {
+      "id": "e9a1b6cb-39f0-4211-921c-328b57aa8a1d",
+      "name": "AGEN LPG PT HARI AGUNG",
+      "type": "Agen",
+      "city": "Kab. Klungkung",
+      "address": "Jalan Rama No 88A Semarapura Klod Kangin Klungkung"
+    },
+    {
+      "id": "1f4b123b-d9ba-4bf2-9a76-a57f63ba42f0",
+      "name": "AGEN LPG PT LIQTRO SANURBALI",
+      "type": "Agen",
+      "city": "Kota Denpasar",
+      "address": "Jalan Raya Pelabuhan Benoa Gg Sinar Mutiara Indah Br Pesanggaran Pedungan Denpasar Selatan"
+    },
+    {
+      "id": "071c5338-8670-448e-a73b-0a497fcac08a",
+      "name": "AGEN LPG PT MAMA JAYA",
+      "type": "Agen",
+      "city": "Kab. Buleleng",
+      "address": "Jalan Br Dinas Bingin Banjah Temukus Banjar"
+    },
+    {
+      "id": "b56d693c-53b2-42bc-b247-853590162597",
+      "name": "AGEN LPG PT OMANG NURATNI",
+      "type": "Agen",
+      "city": "Kab. Jembrana",
+      "address": "Jalan Raya Denpasar Gilimanuk"
+    },
+    {
+      "id": "81b0e5f1-d43a-4621-b0b5-820ef5ebdbe0",
+      "name": "AGEN LPG PT PANDE AGUNG SEGARA DEWATA",
+      "type": "Agen",
+      "city": "Kota Denpasar",
+      "address": "Jalan By Pass Ngurah Rai Sidakarya"
+    },
+    {
+      "id": "465cfc3b-e5c4-4fdb-ae04-56f99d86c652",
+      "name": "AGEN LPG PT PURI KENCANA GAS UTAMA",
+      "type": "Agen",
+      "city": "Kota Denpasar",
+      "address": "Jalan Trenggana"
+    },
+    {
+      "id": "25d0e2e7-26c9-46b7-947c-8da2489856cf",
+      "name": "AGEN LPG PT SUMAN GASINDO DEWATA",
+      "type": "Agen",
+      "city": "Kota Denpasar",
+      "address": "Jalan Danau Tamblingan No 22 Sanur Denpasar Bali"
+    },
+    {
+      "id": "36f0ca31-121a-4654-968b-1c02687c549b",
+      "name": "AGEN LPG PT WAHYU LESTARI",
+      "type": "Agen",
+      "city": "Kab. Tabanan",
+      "address": "Jalan Wisnu Marga  Banjar Basa  Kec Marga Kabupaten Tabanan  Bali 82181"
+    },
+    {
+      "id": "b938eec2-2857-4f94-8d6a-71383683efec",
+      "name": "AGEN LPG PT WAN GOBEL ENERGI",
+      "type": "Agen",
+      "city": "Kab. Karangasem",
+      "address": "Jalann Diponegoro No 45 Karangasem"
+    },
+    {
+      "id": "bca874c6-98fb-43c0-860c-48353f98970b",
+      "name": "OUTLET LPG NPSO - BUPDA DALUNG",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Jalan Made Bulet Br Tengah Ds Dalung Kuta Utara Badung"
+    },
+    {
+      "id": "99d58cd6-8856-46ad-9b33-bdc9e2570461",
+      "name": "OUTLET LPG NPSO - HASIMAH",
+      "type": "Outlet",
+      "city": "Kab. Bangkalan",
+      "address": "Trunojoyo 7a/55  Pejagan Bangkalan"
+    },
+    {
+      "id": "90f9d2bc-5bbf-49a7-98ff-4857c03ef4ad",
+      "name": "OUTLET LPG NPSO - HJ PATIMA",
+      "type": "Outlet",
+      "city": "Kab. Polewali Mandar",
+      "address": "Jalan Poros Polewali Majene"
+    },
+    {
+      "id": "27c4d599-9e4d-4ad9-8c28-11e556d95884",
+      "name": "OUTLET LPG NPSO - MUNIR SANTOSO",
+      "type": "Outlet",
+      "city": "Kab. Bulungan",
+      "address": "Jalan Masjid Km 2"
+    },
+    {
+      "id": "b369df9b-de4c-49fa-86f2-2555630a6fdf",
+      "name": "OUTLET LPG NPSO - PT GIRI NUSA GAS",
+      "type": "Outlet",
+      "city": "Kab. Klungkung",
+      "address": "Banjar Dinas Telaga Dusun Kutampi Kaler Nusa Penida Klungkung"
+    },
+    {
+      "id": "cb6e3813-b0fa-4819-9dfd-a2d42fabc765",
+      "name": "OUTLET LPG NPSO - PT KARYA UTAMA GIRI NUSA",
+      "type": "Outlet",
+      "city": "Kota Denpasar",
+      "address": "Jalan Cargo Permai No 81 Denpasar"
+    },
+    {
+      "id": "7233a36b-63eb-4abf-b01b-0871a03eafde",
+      "name": "OUTLET LPG NPSO - PT SENTANA GIRI NUSA",
+      "type": "Outlet",
+      "city": "Kab. Klungkung",
+      "address": "Jalan Anyelir No 7 Semarapura Kelod Klungkung"
+    },
+    {
+      "id": "37b6496b-72ee-4816-add0-9cecbec32d63",
+      "name": "OUTLET LPG NPSO - PT SURYA GAS ALAM",
+      "type": "Outlet",
+      "city": "Kab. Karangasem",
+      "address": "Jalan Raya Pelabuhan Padangbai Kec Manggis Karangasem"
+    },
+    {
+      "id": "4d93f78f-7b17-46e8-8520-7af6d61cef62",
+      "name": "OUTLET LPG NPSO - PT TEJHE AMERTA PERTIWI",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Jalan Gunung Agung Desa Werdi Bhuwana Badung Bali"
+    },
+    {
+      "id": "219e6308-ba40-41c2-9206-fb182d1f5c01",
+      "name": "OUTLET LPG NPSO - TIKA LPG",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Lingkungan Banjar Muding Kelod Kelurahan Kerobokan Kaja Kuta Utara"
+    },
+    {
+      "id": "5526e147-e606-4595-8cf5-f805e17143f5",
+      "name": "OUTLET LPG NPSO - TOKO KENZO",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Jalan Kediri No65x Kuta Lingkungan Anyar"
+    },
+    {
+      "id": "eb6a866c-3b90-4d78-87d5-6482f6a1e84b",
+      "name": "OUTLET LPG NPSO - UD LANCAR JAYA",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Br Alangkajeng Mengwi"
+    },
+    {
+      "id": "eb6a866c-3b90-4d78-87d5-6482f6a1e84b",
+      "name": "OUTLET LPG NPSO - UD LANCAR JAYA",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Br Alangkajeng Mengwi"
+    },
+    {
+      "id": "3b726269-4441-455c-bb14-d76fc67d4a2f",
+      "name": "OUTLET LPG NPSO - UD SIDHAKARYA",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Jalan Pemelisan Agung Br No 5 Pesalakan Kec Kuta Sel Kabupaten Badung"
+    },
+    {
+      "id": "0d7a0601-4618-4618-b1c2-e69413f74c95",
+      "name": "OUTLET LPG NPSO - WR SWASTIKA",
+      "type": "Outlet",
+      "city": "Kab. Badung",
+      "address": "Jalan Ciung Wanara Desa Blahkiuh Kec Abiansemal"
+    }
+  ]
+}

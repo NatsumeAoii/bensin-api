@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Cirebon (Kota)",
+  "city_slug": "cirebon-kota",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "3145101",
+      "address": "Jl. Brigjen Darsono No. 2B By Pass Cirebon"
+    },
+    {
+      "id": "3445101",
+      "address": "Jl. Jend. Ahmad Yani"
+    },
+    {
+      "id": "3445107",
+      "address": "Jl. Kalijaga No.92 Cirebon"
+    },
+    {
+      "id": "3445113",
+      "address": "Jl. Raya Kesambi No.146 Rt.002 Rw.004"
+    },
+    {
+      "id": "3445120",
+      "address": "Jl. Kalijaga"
+    },
+    {
+      "id": "3445121",
+      "address": "Jl. Raya Cemara No.02"
+    },
+    {
+      "id": "3445124",
+      "address": "Jl. Yos Sudarso No 58"
+    },
+    {
+      "id": "3445145",
+      "address": "Jl. Rajawali Raya"
+    },
+    {
+      "id": "3445149",
+      "address": "Jl. P. Diponegoro No.35"
+    },
+    {
+      "id": "3445157",
+      "address": "Jl. Dr. Cipto Mangunkusumo No 120"
+    },
+    {
+      "id": "3445159",
+      "address": "Jl. Raya Kalijaga Permai"
+    }
+  ]
+}

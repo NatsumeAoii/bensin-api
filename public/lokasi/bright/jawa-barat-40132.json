@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "JAWA BARAT 40132",
+  "city_slug": "jawa-barat-40132",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 6,
+      "kind": "cafe",
+      "name": "REG 3 - BRIGHT CAFE BANDUNG DAGO",
+      "city": "JAWA BARAT 40132",
+      "address": "SPBU COCO 31.401.01, JL. IR. H. DJUANDA NO.139, LB. SILIWANGI, COBLONG, KOTA BANDUNG, JAWA BARAT 40132"
+    }
+  ]
+}

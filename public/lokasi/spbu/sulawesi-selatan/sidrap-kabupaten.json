@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Sidrap (Kabupaten)",
+  "city_slug": "sidrap-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7491643",
+      "address": "Jl. Poros Pangkajenne - Rappang"
+    },
+    {
+      "id": "7491657",
+      "address": "Jl. Jend. Sudirman Km.10. Poros Pare-Sidrap"
+    },
+    {
+      "id": "7491662",
+      "address": "Jl. Jend Sudirman"
+    },
+    {
+      "id": "7491669",
+      "address": "Jl. Sultan Hasanuddin"
+    },
+    {
+      "id": "7491673",
+      "address": "Jl. Poros Rappang Pinrang"
+    }
+  ]
+}

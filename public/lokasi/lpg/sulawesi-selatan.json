@@ -1,0 +1,192 @@
+{
+  "family": "lpg",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "count": 26,
+  "agent_count": 12,
+  "outlet_count": 14,
+  "locations": [
+    {
+      "id": "6839ed65-f290-403a-b801-8b4848c726b0",
+      "name": "AGEN LPG ABU YAHYA",
+      "type": "Agen",
+      "city": "Kab. Bone",
+      "address": "Desa Barakkae Kecamatan Lamuru Kabupten Bone Dusun Malongka"
+    },
+    {
+      "id": "e3327ee2-6301-4b63-b96a-c11aa9fa19d5",
+      "name": "AGEN LPG PT ALDY UTAMA",
+      "type": "Agen",
+      "city": "Kota Palopo",
+      "address": "Jalan Pongsimpin No 38"
+    },
+    {
+      "id": "a6c630f0-4a06-4f27-b9d7-0bc575608f14",
+      "name": "AGEN LPG PT AMU",
+      "type": "Agen",
+      "city": "Kab. Bulukumba",
+      "address": "Jalan Kusuma Bangsa"
+    },
+    {
+      "id": "bd10a78b-ccf4-4f9c-99c8-07148c07ef01",
+      "name": "AGEN LPG PT GENUS ENERGI",
+      "type": "Agen",
+      "city": "Kab. Toraja Utara",
+      "address": "Jalan Poros Rantepao Makale Nomor 21"
+    },
+    {
+      "id": "cdc3ad14-b258-4030-8f7c-af8c7a57feac",
+      "name": "AGEN LPG PT KEMILAU GAS SULAWESI PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Gowa",
+      "address": "Jalan  Ruko Graha Satelit C3"
+    },
+    {
+      "id": "379570f9-7d16-42d3-81b9-b302c5b1aa13",
+      "name": "AGEN LPG PT MIRZATI GAS UTAMA",
+      "type": "Agen",
+      "city": "Kab. Luwu Timur",
+      "address": "Jalan Ahmad Yani Desa Matompi Kec Towuti"
+    },
+    {
+      "id": "3ccbd02e-52cb-4990-89c9-a8c1339e7ee8",
+      "name": "AGEN LPG PT PETRO RAMA JASA",
+      "type": "Agen",
+      "city": "Kota Makassar",
+      "address": "Jalan Kelurahan No 1"
+    },
+    {
+      "id": "d2b3024c-df51-4cdf-9015-31a4675cc114",
+      "name": "AGEN LPG PT PRATAMA GAS MAKASSAR",
+      "type": "Agen",
+      "city": "Kota Makassar",
+      "address": "Jalan Botolempangan No 50"
+    },
+    {
+      "id": "305f97bf-2394-461d-a3c4-373563421358",
+      "name": "AGEN LPG PT SUMBER WAJO GAS",
+      "type": "Agen",
+      "city": "Kab. Wajo",
+      "address": "Jalan Bhayangkara No 8 Kel Lapongkoda Kec Tempe"
+    },
+    {
+      "id": "541c808b-852c-4b57-a99c-127b2e833c5c",
+      "name": "AGEN LPG PT TARUNA BUMI",
+      "type": "Agen",
+      "city": "Kota Bau Bau",
+      "address": "Jalan  Yos Sudarso"
+    },
+    {
+      "id": "d3106a5f-05d4-49d5-a720-acbd95710042",
+      "name": "AGEN LPG PT TUNAS BARU",
+      "type": "Agen",
+      "city": "Kab. Toraja Utara",
+      "address": "Jalan Poros Rantepao  Makale Km 5"
+    },
+    {
+      "id": "e9956f88-2730-47fa-9287-6633f822f536",
+      "name": "AGEN LPG PT WARNA WARNI GAS",
+      "type": "Agen",
+      "city": "Kab. Luwu Utara",
+      "address": "Jalan Poros Trans Sulawesi"
+    },
+    {
+      "id": "428e025d-e7a3-4477-a0dc-5d03ab736c21",
+      "name": "OUTLET LPG NPSO -  PGM RAFA TANI",
+      "type": "Outlet",
+      "city": "Kab. Jeneponto",
+      "address": "Jalan Baturapa Kampung Parangsialla"
+    },
+    {
+      "id": "394abbe5-10b3-495e-aca2-a8cd11c36435",
+      "name": "OUTLET LPG NPSO - ARMAN",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan Inpeksi Kanal Alla Alla"
+    },
+    {
+      "id": "87b86005-d1e8-4d26-a4e2-eb4a1f2dab48",
+      "name": "OUTLET LPG NPSO - JAMAL",
+      "type": "Outlet",
+      "city": "Kab. Maros",
+      "address": "Jalan Perumahan Rajana Pettuadae Turikale Kab Maros"
+    },
+    {
+      "id": "590c52e2-9cc9-4621-9687-2ffdf7bd3051",
+      "name": "OUTLET LPG NPSO - MUH ANWAR",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan Cakalang 3 No 16"
+    },
+    {
+      "id": "94758bd8-4f4b-4aac-8e69-1a247275e7a0",
+      "name": "OUTLET LPG NPSO - MUH ARDI",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan S Saddang Lr 27"
+    },
+    {
+      "id": "e3940135-71aa-48d0-90cc-260de6acee05",
+      "name": "OUTLET LPG NPSO - MUHAMMAD ISMAIL",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan  Kampung Lette No 50"
+    },
+    {
+      "id": "e3940135-71aa-48d0-90cc-260de6acee05",
+      "name": "OUTLET LPG NPSO - MUHAMMAD ISMAIL",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan  Kampung Lette No 50"
+    },
+    {
+      "id": "597872a6-ac77-49de-998e-43bd9ae803f4",
+      "name": "OUTLET LPG NPSO - PUANG WERO CENDONG",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Btn Sarana Indah"
+    },
+    {
+      "id": "05a3c852-0421-4cb1-8716-5b1a503909c7",
+      "name": "OUTLET LPG NPSO - RAHAYU SANIE",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan Tentara Pelajar Br 157 143"
+    },
+    {
+      "id": "4deda3ae-b1b9-4dc5-bc4f-9df950b4d5d3",
+      "name": "OUTLET LPG NPSO - RAHMANSYAH",
+      "type": "Outlet",
+      "city": "Kab. Maros",
+      "address": "Jalan Perumahan Rajana Pettuadae Turikale Kab Maros"
+    },
+    {
+      "id": "603b6bda-fdaf-4da1-b106-d7ae0ca4bced",
+      "name": "OUTLET LPG NPSO - RAHMAWATI",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan Barukang 5 No 25"
+    },
+    {
+      "id": "adb31bbc-56f4-416b-abe8-10f1a2c06f13",
+      "name": "OUTLET LPG NPSO - RUSFAH SATRIADI",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Jalan Andi Tonro 4 Dalam Lr 6 No 2"
+    },
+    {
+      "id": "5521e8a6-b05f-4bd3-9456-7cb7194ad1a2",
+      "name": "OUTLET LPG NPSO - SUBAEDAH",
+      "type": "Outlet",
+      "city": "Kota Makassar",
+      "address": "Perum Buakamata Indah Blok Pinang 4 No 1"
+    },
+    {
+      "id": "af4bf1f8-0044-40f1-9118-68a488305a6f",
+      "name": "OUTLET LPG NPSO - USMANNN",
+      "type": "Outlet",
+      "city": "Kab. Maros",
+      "address": "Jalan Perumahan Rajana Pettuadae Turikale Kab Maros"
+    }
+  ]
+}

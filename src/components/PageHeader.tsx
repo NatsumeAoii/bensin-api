@@ -1,0 +1,128 @@
+import type { ReactNode } from "react";
+import { Link } from "react-router";
+
+export interface PageCrumb {
+  label: string;
+  to?: string;
+}
+
+export interface PageBadge {
+  label: string;
+  tone?: "brand" | "neutral" | "success" | "warn";
+  to?: string;
+}
+
+interface PageHeaderProps {
+  crumbs?: PageCrumb[];
+  breadcrumbLabel?: string;
+  eyebrow?: string;
+  title: string;
+  lede?: string;
+  badges?: PageBadge[];
+  action?: ReactNode;
+}
+
+const badgeToneClass: Record<NonNullable<PageBadge["tone"]>, string> = {
+  brand:
+    "border-orange-200 bg-orange-50 text-orange-700 dark:border-orange-900/60 dark:bg-orange-950/30 dark:text-orange-300",
+  neutral:
+    "border-stone-200 bg-stone-100 text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300",
+  success:
+    "border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-900/60 dark:bg-emerald-950/30 dark:text-emerald-300",
+  warn: "border-amber-200 bg-amber-50 text-amber-700 dark:border-amber-900/60 dark:bg-amber-950/30 dark:text-amber-300",
+};
+
+const badgeBaseClass =
+  "inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-semibold";
+
+/**
+ * Shared editorial header used across the fuel and location screens. It is
+ * deliberately flat and unboxed, mirroring the prototype: breadcrumb, title,
+ * lede, and pills sit directly on the page instead of inside a gradient hero.
+ */
+export function PageHeader({
+  crumbs,
+  breadcrumbLabel = "Breadcrumb",
+  eyebrow,
+  title,
+  lede,
+  badges,
+  action,
+}: PageHeaderProps) {
+  return (
+    <div className="pb-7">
+      {crumbs && crumbs.length > 0 && (
+        <nav
+          aria-label={breadcrumbLabel}
+          className="mb-5 flex flex-wrap items-center gap-1.5 text-[13px] text-stone-500 dark:text-stone-400"
+        >
+          {crumbs.map((crumb, index) => (
+            <span key={`${crumb.label}-${index}`} className="contents">
+              {index > 0 && (
+                <span
+                  aria-hidden="true"
+                  className="text-stone-300 dark:text-stone-600"
+                >
+                  /
+                </span>
+              )}
+              {crumb.to ? (
+                <Link
+                  to={crumb.to}
+                  className="font-medium text-stone-600 transition-colors hover:text-orange-700 dark:text-stone-400 dark:hover:text-orange-400"
+                >
+                  {crumb.label}
+                </Link>
+              ) : (
+                <span className="font-semibold text-stone-700 dark:text-stone-200">
+                  {crumb.label}
+                </span>
+              )}
+            </span>
+          ))}
+        </nav>
+      )}
+
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+        <div className="min-w-0">
+          {eyebrow && (
+            <p className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-orange-700 dark:text-orange-400">
+              {eyebrow}
+            </p>
+          )}
+          <h1 className="text-3xl font-extrabold tracking-tight text-stone-900 dark:text-white sm:text-4xl">
+            {title}
+          </h1>
+          {lede && (
+            <p className="mt-2.5 max-w-[66ch] text-[15px] leading-7 text-stone-600 dark:text-stone-400">
+              {lede}
+            </p>
+          )}
+          {badges && badges.length > 0 && (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {badges.map((badge) =>
+                badge.to ? (
+                  <Link
+                    key={badge.label}
+                    to={badge.to}
+                    className={`${badgeBaseClass} transition-colors hover:border-orange-300 hover:text-orange-800 dark:hover:border-orange-700 dark:hover:text-orange-200 ${badgeToneClass[badge.tone ?? "neutral"]}`}
+                  >
+                    {badge.label}
+                  </Link>
+                ) : (
+                  <span
+                    key={badge.label}
+                    className={`${badgeBaseClass} ${badgeToneClass[badge.tone ?? "neutral"]}`}
+                  >
+                    {badge.label}
+                  </span>
+                )
+              )}
+            </div>
+          )}
+        </div>
+        {action && <div className="shrink-0">{action}</div>}
+      </div>
+    </div>
+  );
+}

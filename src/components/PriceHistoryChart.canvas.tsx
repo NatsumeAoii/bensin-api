@@ -149,7 +149,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
         ref={svgRef}
         viewBox={`0 0 ${CHART_WIDTH} ${CHART_HEIGHT}`}
         className="h-auto w-full"
-        role="img"
+        role="group"
         aria-label={
           labels?.ariaLabel ??
           `Grafik riwayat harga ${productName}. ${allDates.length} titik perubahan, dari ${formatRupiah(minPrice)} hingga ${formatRupiah(maxPrice)}.`
@@ -172,7 +172,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
                 x={PADDING.left - 8}
                 y={y + 3}
                 textAnchor="end"
-                className="fill-stone-400 text-[9px] dark:fill-stone-500"
+                className="fill-stone-500 text-[9px] dark:fill-stone-400"
               >
                 {Math.round(val).toLocaleString("id-ID")}
               </text>
@@ -234,7 +234,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
                   })
                   .filter(Boolean)
                   .join(", ")}
-                style={{ cursor: "pointer", outline: "none" }}
+                style={{ cursor: "pointer" }}
               />
             </g>
           );
@@ -244,7 +244,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
           x={dateCoords[0].x}
           y={CHART_HEIGHT - 8}
           textAnchor="start"
-          className="fill-stone-400 text-[9px] dark:fill-stone-500"
+          className="fill-stone-500 text-[9px] dark:fill-stone-400"
         >
           {dateFmt.format(new Date(allDates[0]))}
         </text>
@@ -253,7 +253,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
             x={dateCoords[dateCoords.length - 1].x}
             y={CHART_HEIGHT - 8}
             textAnchor="end"
-            className="fill-stone-400 text-[9px] dark:fill-stone-500"
+            className="fill-stone-500 text-[9px] dark:fill-stone-400"
           >
             {dateFmt.format(new Date(allDates[allDates.length - 1]))}
           </text>

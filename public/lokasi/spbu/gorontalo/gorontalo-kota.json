@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Gorontalo",
+  "province_slug": "gorontalo",
+  "city": "Gorontalo (Kota)",
+  "city_slug": "gorontalo-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7496104",
+      "address": "Jl. Raja Eyato"
+    },
+    {
+      "id": "7496105",
+      "address": "Jl. Tinaloga"
+    },
+    {
+      "id": "7496130",
+      "address": "Jl. John Aryo Katili"
+    },
+    {
+      "id": "7496223",
+      "address": "Jl. H.B Jassin No 357A"
+    },
+    {
+      "id": "7496227",
+      "address": "Jl. Nani Wartabone No. 1"
+    }
+  ]
+}

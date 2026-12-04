@@ -45,6 +45,14 @@ function applyTheme(theme: Theme): void {
   } else {
     document.documentElement.classList.remove("dark");
   }
+  document.documentElement.style.colorScheme = theme;
+
+  const themeColor = document.querySelector<HTMLMetaElement>(
+    'meta[name="theme-color"]'
+  );
+  if (themeColor) {
+    themeColor.content = theme === "dark" ? "#0c0a09" : "#f97316";
+  }
 }
 
 function persistTheme(theme: Theme): void {

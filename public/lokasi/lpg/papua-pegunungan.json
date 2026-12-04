@@ -1,0 +1,17 @@
+{
+  "family": "lpg",
+  "province": "Papua Pegunungan",
+  "province_slug": "papua-pegunungan",
+  "count": 1,
+  "agent_count": 1,
+  "outlet_count": 0,
+  "locations": [
+    {
+      "id": "efe93c68-883d-42ad-a5a5-65938fb819a1",
+      "name": "AGEN LPG PT GAS HARAPAN JAYA",
+      "type": "Agen",
+      "city": "Kab. Jayawijaya",
+      "address": "Jalan Homhom Wamena Kab Jayawijaya"
+    }
+  ]
+}

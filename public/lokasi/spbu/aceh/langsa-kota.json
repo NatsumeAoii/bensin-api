@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Langsa (Kota)",
+  "city_slug": "langsa-kota",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14244432",
+      "address": null
+    }
+  ]
+}

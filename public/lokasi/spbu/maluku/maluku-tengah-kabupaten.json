@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Maluku Tengah (Kabupaten)",
+  "city_slug": "maluku-tengah-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "8397501",
+      "address": "Jl. Hotel Maulana"
+    },
+    {
+      "id": "8497501",
+      "address": "Jl. Raya Tulehu No 36."
+    },
+    {
+      "id": "8497504",
+      "address": "Jl. Martha Christina Tiahahu, Kel. Namasina, Kec. Kota Masohi, Masohi, Maluku Tengah 97512"
+    }
+  ]
+}

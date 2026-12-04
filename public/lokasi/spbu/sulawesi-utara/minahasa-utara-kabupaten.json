@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Minahasa Utara (Kabupaten)",
+  "city_slug": "minahasa-utara-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "7495303",
+      "address": "Jl. Soekarno"
+    },
+    {
+      "id": "7495308",
+      "address": "Jl. Desa Kawiley"
+    },
+    {
+      "id": "7495309",
+      "address": "Jl. Teterusan"
+    },
+    {
+      "id": "7495311",
+      "address": "Jl. Worang Bypass No.498"
+    },
+    {
+      "id": "7495312",
+      "address": "Jl. Ringroad 1"
+    },
+    {
+      "id": "7495319",
+      "address": "Jl. Ds. Sukur"
+    }
+  ]
+}

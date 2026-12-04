@@ -1,0 +1,174 @@
+{
+  "family": "spbu",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "city": "Sleman (Kabupaten)",
+  "city_slug": "sleman-kabupaten",
+  "count": 41,
+  "outlets": [
+    {
+      "id": "4155201",
+      "address": "Jl. Laksda Adisucipto Km. 6"
+    },
+    {
+      "id": "4355218",
+      "address": "Jl. Dusun Nganti Sendangadi"
+    },
+    {
+      "id": "4455201",
+      "address": "Jl. Mulungan Wetan"
+    },
+    {
+      "id": "4455204",
+      "address": "Jl. Laksda Adi Sucipto Km. 09 Yogyakarta"
+    },
+    {
+      "id": "4455207",
+      "address": "Jl. Wates Km. 6 Ambarketawang Gamping"
+    },
+    {
+      "id": "4455208",
+      "address": "Jl. Monumen Yogya Kembali 78C"
+    },
+    {
+      "id": "4455209",
+      "address": "Jl. Kaliurang Km 6"
+    },
+    {
+      "id": "4455210",
+      "address": "Jl. Laksda Adisucipto Km 6,5 No 32"
+    },
+    {
+      "id": "4455213",
+      "address": "Jl. Babarsari Ct Depok Sleman"
+    },
+    {
+      "id": "4455217",
+      "address": "Jl. Raya Tajem No.21"
+    },
+    {
+      "id": "4455501",
+      "address": "Jl. Bugisan"
+    },
+    {
+      "id": "4455502",
+      "address": "Jl. Magelang Km. 11 Dukuh Tridadi"
+    },
+    {
+      "id": "4455503",
+      "address": "Jl. Affandi Dp Iii/06"
+    },
+    {
+      "id": "4455504",
+      "address": "Jl. Jogja-Magelang Km 15"
+    },
+    {
+      "id": "4455505",
+      "address": "Jl. Prujakan"
+    },
+    {
+      "id": "4455506",
+      "address": "Jl. Raya Godean Km 7,8"
+    },
+    {
+      "id": "4455507",
+      "address": "Jl. Pakem Turi Km1 Mangunan Harjobinangun Pakem Sleman Diy"
+    },
+    {
+      "id": "4455508",
+      "address": "Jl. Kaliurang Km10 Sardonoharjo Ngaglik Sleman Yogyakarta"
+    },
+    {
+      "id": "4455509",
+      "address": "Jl. Palagan Tentara Pelajar Km 8 Mudal"
+    },
+    {
+      "id": "4455510",
+      "address": "Jl. Godean Km 13 Bletuk"
+    },
+    {
+      "id": "4455511",
+      "address": "Jl. Magelang Km 4,5"
+    },
+    {
+      "id": "4455512",
+      "address": "Jl. Turi Tempel Km. 1"
+    },
+    {
+      "id": "4455513",
+      "address": "Jl. Gadingan Banyuraden Gamping Sleman"
+    },
+    {
+      "id": "4455514",
+      "address": "Jl. Mangunan, Kalitirto, Berbah, Sleman"
+    },
+    {
+      "id": "4455515",
+      "address": "Jl. Jogja - Solo Km.13 Kalasan, Sleman"
+    },
+    {
+      "id": "4455516",
+      "address": "Jl. Ngaran"
+    },
+    {
+      "id": "4455517",
+      "address": "Jl. Besi Jangkang Km 1.7 Mindi Sukoharjo Ngaglik Sleman Yogyakarta"
+    },
+    {
+      "id": "4455518",
+      "address": "Jl. Pedak"
+    },
+    {
+      "id": "4455519",
+      "address": "Jl. Magelang Km 7,5"
+    },
+    {
+      "id": "4455520",
+      "address": "Jl. Raya Tajem Panjen Wedomartani Ngemplak Sleman"
+    },
+    {
+      "id": "4455521",
+      "address": "Jl. Prambanan Piyungan Km 5 Madurejo Prambanan Sleman"
+    },
+    {
+      "id": "4455522",
+      "address": "Jl. Cebongan Km 1.5"
+    },
+    {
+      "id": "4455523",
+      "address": "Jl. Semampir Kulon"
+    },
+    {
+      "id": "4455524",
+      "address": "Jl. Pokoh Umbulmatani Ngemplak Sleman"
+    },
+    {
+      "id": "4455525",
+      "address": "Jl. Cangkringan Km 6 Dusun Bulu"
+    },
+    {
+      "id": "4455526",
+      "address": "Jl. Godean Tempel Km. 05"
+    },
+    {
+      "id": "4455527",
+      "address": "Jl. P.Purboyo Paten Tridadi Sleman"
+    },
+    {
+      "id": "4455528",
+      "address": "Jl. Raya Kebon Agung, Getas, Gandekan"
+    },
+    {
+      "id": "4455529",
+      "address": "Jl. Gito Gati"
+    },
+    {
+      "id": "4455530",
+      "address": "Jl. Raya Kebon Agung"
+    },
+    {
+      "id": "4455531",
+      "address": "Jl. Palagan Tentara Pelajar Km.14"
+    }
+  ]
+}

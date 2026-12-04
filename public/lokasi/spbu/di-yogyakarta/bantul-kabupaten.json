@@ -1,0 +1,106 @@
+{
+  "family": "spbu",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "city": "Bantul (Kabupaten)",
+  "city_slug": "bantul-kabupaten",
+  "count": 24,
+  "outlets": [
+    {
+      "id": "4455102",
+      "address": "Jl. Wonosari Km 5,4 Yk"
+    },
+    {
+      "id": "4455103",
+      "address": "Jl. Diro, Pendowoharjo, Sewon, Bantul"
+    },
+    {
+      "id": "4455106",
+      "address": "Jl. Wates Km 2,5 Ngestiharjo Kasihan Bantul Yogyakarta"
+    },
+    {
+      "id": "4455110",
+      "address": "Jl. Mantup"
+    },
+    {
+      "id": "4455112",
+      "address": "Jl. Lingkar Selatan, Banguntapan, Bantul"
+    },
+    {
+      "id": "4455114",
+      "address": "Jl. Lingkar Luar Selatan"
+    },
+    {
+      "id": "4455116",
+      "address": "Jl. Pleret Km 2,2"
+    },
+    {
+      "id": "4455118",
+      "address": "Jl. Parangtritis Km 5.5"
+    },
+    {
+      "id": "4455203",
+      "address": "Jl. Raya Janti 303"
+    },
+    {
+      "id": "4455701",
+      "address": "Jl. Imogiri Timur Km 10, Jati"
+    },
+    {
+      "id": "4455702",
+      "address": "Jl. Mutihan Srimartani Piyungan Bantul"
+    },
+    {
+      "id": "4455703",
+      "address": "Jl. Srandakan Cengkiran Triharjo Pandak Bantul"
+    },
+    {
+      "id": "4455704",
+      "address": "Jl. Wonosari Km 10"
+    },
+    {
+      "id": "4455705",
+      "address": "Jl. Imogiri Timur Km 13, Garjoyo, Imogiri, Imogiri, Bantul"
+    },
+    {
+      "id": "4455706",
+      "address": "Jl. Urip Sumoharjo 9, Bantul, Yogyakarta"
+    },
+    {
+      "id": "4455707",
+      "address": "Jl. Imogiri Barat Km 7"
+    },
+    {
+      "id": "4455708",
+      "address": "Jl. Payak Cilik 04/17 Srimulyo Piyungan Bantul"
+    },
+    {
+      "id": "4455709",
+      "address": "Jl. Gerselo"
+    },
+    {
+      "id": "4455710",
+      "address": "Jl. Wates Km 11"
+    },
+    {
+      "id": "4455711",
+      "address": "Jl. Bantul Km.7"
+    },
+    {
+      "id": "4455712",
+      "address": "Jl. Pandak Wijirejo Pandak Bantul"
+    },
+    {
+      "id": "4455713",
+      "address": "Jl. Parangtritis Km 24.5"
+    },
+    {
+      "id": "4455714",
+      "address": "Jl. Wates Km 13 Tonalan,Argosari Sedayu Bantul"
+    },
+    {
+      "id": "4455803",
+      "address": "Jl. Parangtriris Km 11 Rendeng Gabusan Sewon Bantul"
+    }
+  ]
+}

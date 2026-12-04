@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Kediri (Kabupaten)",
+  "city_slug": "kediri-kabupaten",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "5464101",
+      "address": "Jl. Ds. Wonojoyo, Kec. Gurah, Kab. Kediri"
+    },
+    {
+      "id": "5464102",
+      "address": "Jl. Raya Malang No. 45"
+    },
+    {
+      "id": "5464103",
+      "address": "Jl. Raya Papar Kediri"
+    },
+    {
+      "id": "5464112",
+      "address": "Jl. Cokroaminoto"
+    },
+    {
+      "id": "5464113",
+      "address": "Jl. Ds. Bondo Kec.Wates Kab.Kediri"
+    },
+    {
+      "id": "5464114",
+      "address": "Jl. Desa Ringinsari Kec. Kandat"
+    },
+    {
+      "id": "5464115",
+      "address": "Jl. Dusun Kwagean Desa Krenceng"
+    },
+    {
+      "id": "5464117",
+      "address": "Jl. Dusun Budimulyo"
+    },
+    {
+      "id": "5464118",
+      "address": "Jl. Raya Nyawangan Kec Kras Kab Kediri"
+    },
+    {
+      "id": "5464119",
+      "address": "Jl. Raya Purwoasri Ds. Mranggen Kec. Purwoasri Kab. Kediri"
+    },
+    {
+      "id": "5464123",
+      "address": "Jl. Raya Ds. Tambibendo, Kec. Mojo, Kab. Kediri"
+    },
+    {
+      "id": "5464124",
+      "address": "Jl. Raya Pare Kepung"
+    },
+    {
+      "id": "5464125",
+      "address": "Jl. Jombang, Kebondalem"
+    },
+    {
+      "id": "5464126",
+      "address": "Jl. Sukarno Hatta 18A"
+    },
+    {
+      "id": "5464127",
+      "address": "Jl. Dsn. Slangkingrejo"
+    },
+    {
+      "id": "5464129",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "5464130",
+      "address": "Jl. Raya Kediri Nganjuk"
+    },
+    {
+      "id": "5464131",
+      "address": "Jl. Raya Adan - Adan, Gurah - Kediri"
+    },
+    {
+      "id": "5464133",
+      "address": "Jl. Raya Kediri Kertosono Km 10"
+    },
+    {
+      "id": "5464134",
+      "address": "Jl. Erlangga"
+    },
+    {
+      "id": "5464136",
+      "address": "Jl. Raya Rembang Ngadiluwih"
+    },
+    {
+      "id": "5464139",
+      "address": "Jl. Turus Gampengrejo"
+    },
+    {
+      "id": "5464143",
+      "address": "Jl. Desa Jabon Kec. Banyakan Kab. Kediri"
+    },
+    {
+      "id": "5464144",
+      "address": "Jl. Raya Tawang Wates"
+    },
+    {
+      "id": "5464145",
+      "address": "Jl. Raya Kediri Kertosono"
+    },
+    {
+      "id": "5464146",
+      "address": "Jl. Raya Papar Pare"
+    }
+  ]
+}

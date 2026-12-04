@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Sintang (Kabupaten)",
+  "city_slug": "sintang-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6478604",
+      "address": "Jl. Raya Sintang Putusibau"
+    },
+    {
+      "id": "6478615",
+      "address": "Jl. Sintang Pontianak Km 10"
+    },
+    {
+      "id": "6478616",
+      "address": "Jl. Lintas Melawi"
+    }
+  ]
+}

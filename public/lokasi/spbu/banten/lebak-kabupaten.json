@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Lebak (Kabupaten)",
+  "city_slug": "lebak-kabupaten",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "3442301",
+      "address": "Jl. Jend. Sudirman Km 03 Rangkasbitung"
+    },
+    {
+      "id": "3442302",
+      "address": "Jl. Raya Bayah Km. 04"
+    },
+    {
+      "id": "3442303",
+      "address": "Jl. Ahmad Yani Km.3 Rangkasbitung"
+    },
+    {
+      "id": "3442306",
+      "address": "Jl. Raya Malingping Bayah Desa Bayah"
+    },
+    {
+      "id": "3442310",
+      "address": "Jl. Raya Pandeglang-Rangkasbitung Km.6 Kp.Rumbut"
+    },
+    {
+      "id": "3442312",
+      "address": "Jl. Raya Saketi-Malingping Kp Pasar Baru"
+    },
+    {
+      "id": "3442313",
+      "address": "Jl. Prof. Dr. Ir. Soetami Kam 3"
+    },
+    {
+      "id": "3442314",
+      "address": "Jl. Raya Cipanas-Rangkasbitung"
+    },
+    {
+      "id": "3442315",
+      "address": "Jl. Raya Rangkas Lewi Damar Km 5 Kalang Anyar Rangkasbitung."
+    },
+    {
+      "id": "3442317",
+      "address": "Jl. Simpang Garung Cihujan"
+    }
+  ]
+}

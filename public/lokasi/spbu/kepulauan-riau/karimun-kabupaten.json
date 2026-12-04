@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kepulauan Riau",
+  "province_slug": "kepulauan-riau",
+  "city": "Karimun (Kabupaten)",
+  "city_slug": "karimun-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14294724",
+      "address": "Jl. Soekarno-Hatta"
+    }
+  ]
+}

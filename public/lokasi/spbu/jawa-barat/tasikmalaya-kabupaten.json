@@ -1,0 +1,70 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Tasikmalaya (Kabupaten)",
+  "city_slug": "tasikmalaya-kabupaten",
+  "count": 15,
+  "outlets": [
+    {
+      "id": "3346401",
+      "address": "Jl. Raya Sentral Ds Cikunten Kec Singaparna Kab Tasikmalaya"
+    },
+    {
+      "id": "3446105",
+      "address": "Jl. Raya Rajapolah"
+    },
+    {
+      "id": "3446108",
+      "address": "Jl. Raya Ciawi Desa Kurniabakti, Ciawi - Tasikmalaya"
+    },
+    {
+      "id": "3446111",
+      "address": "Jl. Rta Prawira Adiningrat"
+    },
+    {
+      "id": "3446112",
+      "address": "Jl. Raya Karangnunggal"
+    },
+    {
+      "id": "3446116",
+      "address": "Desa Buni Asih Kecamtan Kadipaten Kabupaten Tasikmalaya"
+    },
+    {
+      "id": "3446120",
+      "address": "Jl. Yogaswara, Km 01 Cineam Kab Tasikmalaya"
+    },
+    {
+      "id": "3446121",
+      "address": "Jl. Raya Desakolot-Cikalong-Tasikmalaya"
+    },
+    {
+      "id": "3446122",
+      "address": "Kp. Pamegatan"
+    },
+    {
+      "id": "3446125",
+      "address": "Jl. Raya Karangnunggal Ds.Janggala Kec.Sukaraja Kab.Tasikmalaya"
+    },
+    {
+      "id": "3446133",
+      "address": "Jl. Cipatujah-Pangandaran"
+    },
+    {
+      "id": "3446134",
+      "address": "Jl. Raya Bandung-Tasikmalayakm.81"
+    },
+    {
+      "id": "3446401",
+      "address": "Jl. Raya Timur Badakpaeh No. 451 Ds. Cipakat Kec. Singaparna Kab. Tasikmalaya"
+    },
+    {
+      "id": "3446402",
+      "address": "Jl. Raya Singaparna - Garut Kp. Sukarasa"
+    },
+    {
+      "id": "3446404",
+      "address": "Jl. Raya Salawu - Garut Kp. Sindangruang"
+    }
+  ]
+}

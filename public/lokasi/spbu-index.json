@@ -1,0 +1,1641 @@
+{
+  "family": "spbu",
+  "total": 3750,
+  "province_count": 34,
+  "provinces": {
+    "aceh": {
+      "name": "Aceh",
+      "province_slug": "aceh",
+      "count": 67,
+      "cities": {
+        "aceh-barat-daya-kabupaten": {
+          "name": "Aceh Barat Daya (Kabupaten)",
+          "count": 2
+        },
+        "aceh-barat-kabupaten": {
+          "name": "Aceh Barat (Kabupaten)",
+          "count": 3
+        },
+        "aceh-besar-kabupaten": {
+          "name": "Aceh Besar (Kabupaten)",
+          "count": 7
+        },
+        "aceh-jaya-kabupaten": {
+          "name": "Aceh Jaya (Kabupaten)",
+          "count": 4
+        },
+        "aceh-selatan-kabupaten": {
+          "name": "Aceh Selatan (Kabupaten)",
+          "count": 3
+        },
+        "aceh-tamiang-kabupaten": {
+          "name": "Aceh Tamiang (Kabupaten)",
+          "count": 5
+        },
+        "aceh-tengah-kabupaten": {
+          "name": "Aceh Tengah (Kabupaten)",
+          "count": 2
+        },
+        "aceh-tenggara-kabupaten": {
+          "name": "Aceh Tenggara (Kabupaten)",
+          "count": 2
+        },
+        "aceh-timur-kabupaten": {
+          "name": "Aceh Timur (Kabupaten)",
+          "count": 4
+        },
+        "aceh-utara-kabupaten": {
+          "name": "Aceh Utara (Kabupaten)",
+          "count": 6
+        },
+        "banda-aceh-kota": {
+          "name": "Banda Aceh (Kota)",
+          "count": 10
+        },
+        "bener-meriah-kabupaten": {
+          "name": "Bener Meriah (Kabupaten)",
+          "count": 2
+        },
+        "bireuen-kabupaten": {
+          "name": "Bireuen (Kabupaten)",
+          "count": 3
+        },
+        "langsa-kota": {
+          "name": "Langsa (Kota)",
+          "count": 1
+        },
+        "lhokseumawe-kota": {
+          "name": "Lhokseumawe (Kota)",
+          "count": 4
+        },
+        "nagan-raya-kabupaten": {
+          "name": "Nagan Raya (Kabupaten)",
+          "count": 2
+        },
+        "pidie-jaya-kabupaten": {
+          "name": "Pidie Jaya (Kabupaten)",
+          "count": 2
+        },
+        "pidie-kabupaten": {
+          "name": "Pidie (Kabupaten)",
+          "count": 3
+        },
+        "sabang-kota": {
+          "name": "Sabang (Kota)",
+          "count": 2
+        }
+      }
+    },
+    "bali": {
+      "name": "Bali",
+      "province_slug": "bali",
+      "count": 163,
+      "cities": {
+        "badung-kabupaten": {
+          "name": "Badung (Kabupaten)",
+          "count": 31
+        },
+        "bangli-kabupaten": {
+          "name": "Bangli (Kabupaten)",
+          "count": 6
+        },
+        "buleleng-kabupaten": {
+          "name": "Buleleng (Kabupaten)",
+          "count": 15
+        },
+        "denpasar-kota": {
+          "name": "Denpasar (Kota)",
+          "count": 47
+        },
+        "gianyar-kabupaten": {
+          "name": "Gianyar (Kabupaten)",
+          "count": 21
+        },
+        "jembrana-kabupaten": {
+          "name": "Jembrana (Kabupaten)",
+          "count": 12
+        },
+        "karangasem-kabupaten": {
+          "name": "Karangasem (Kabupaten)",
+          "count": 11
+        },
+        "klungkung-kabupaten": {
+          "name": "Klungkung (Kabupaten)",
+          "count": 4
+        },
+        "tabanan-kabupaten": {
+          "name": "Tabanan (Kabupaten)",
+          "count": 16
+        }
+      }
+    },
+    "bangka-belitung": {
+      "name": "Bangka Belitung",
+      "province_slug": "bangka-belitung",
+      "count": 14,
+      "cities": {
+        "bangka-barat-kabupaten": {
+          "name": "Bangka Barat (Kabupaten)",
+          "count": 1
+        },
+        "bangka-kabupaten": {
+          "name": "Bangka (Kabupaten)",
+          "count": 1
+        },
+        "bangka-tengah-kabupaten": {
+          "name": "Bangka Tengah (Kabupaten)",
+          "count": 1
+        },
+        "belitung-kabupaten": {
+          "name": "Belitung (Kabupaten)",
+          "count": 2
+        },
+        "pangkal-pinang-kota": {
+          "name": "Pangkal Pinang (Kota)",
+          "count": 9
+        }
+      }
+    },
+    "banten": {
+      "name": "Banten",
+      "province_slug": "banten",
+      "count": 210,
+      "cities": {
+        "cilegon-kota": {
+          "name": "Cilegon (Kota)",
+          "count": 12
+        },
+        "lebak-kabupaten": {
+          "name": "Lebak (Kabupaten)",
+          "count": 10
+        },
+        "pandeglang-kabupaten": {
+          "name": "Pandeglang (Kabupaten)",
+          "count": 12
+        },
+        "serang-kabupaten": {
+          "name": "Serang (Kabupaten)",
+          "count": 19
+        },
+        "serang-kota": {
+          "name": "Serang (Kota)",
+          "count": 16
+        },
+        "tangerang-kabupaten": {
+          "name": "Tangerang (Kabupaten)",
+          "count": 55
+        },
+        "tangerang-kota": {
+          "name": "Tangerang (Kota)",
+          "count": 44
+        },
+        "tangerang-selatan-kota": {
+          "name": "Tangerang Selatan (Kota)",
+          "count": 42
+        }
+      }
+    },
+    "bengkulu": {
+      "name": "Bengkulu",
+      "province_slug": "bengkulu",
+      "count": 19,
+      "cities": {
+        "bengkulu-kota": {
+          "name": "Bengkulu (Kota)",
+          "count": 7
+        },
+        "bengkulu-tengah-kabupaten": {
+          "name": "Bengkulu Tengah (Kabupaten)",
+          "count": 1
+        },
+        "bengkulu-utara-kabupaten": {
+          "name": "Bengkulu Utara (Kabupaten)",
+          "count": 2
+        },
+        "kepahiang-kabupaten": {
+          "name": "Kepahiang (Kabupaten)",
+          "count": 2
+        },
+        "lebong-kabupaten": {
+          "name": "Lebong (Kabupaten)",
+          "count": 1
+        },
+        "muko-muko-kabupaten": {
+          "name": "Muko Muko (Kabupaten)",
+          "count": 2
+        },
+        "rejang-lebong-kabupaten": {
+          "name": "Rejang Lebong (Kabupaten)",
+          "count": 3
+        },
+        "seluma-kabupaten": {
+          "name": "Seluma (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "di-yogyakarta": {
+      "name": "DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "count": 105,
+      "cities": {
+        "bantul-kabupaten": {
+          "name": "Bantul (Kabupaten)",
+          "count": 24
+        },
+        "gunung-kidul-kabupaten": {
+          "name": "Gunung Kidul (Kabupaten)",
+          "count": 12
+        },
+        "kulon-progo-kabupaten": {
+          "name": "Kulon Progo (Kabupaten)",
+          "count": 12
+        },
+        "sleman-kabupaten": {
+          "name": "Sleman (Kabupaten)",
+          "count": 41
+        },
+        "yogyakarta-kota": {
+          "name": "Yogyakarta (Kota)",
+          "count": 16
+        }
+      }
+    },
+    "dki-jakarta": {
+      "name": "DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "count": 223,
+      "cities": {
+        "jakarta-barat-kota": {
+          "name": "Jakarta Barat (Kota)",
+          "count": 44
+        },
+        "jakarta-pusat-kota": {
+          "name": "Jakarta Pusat (Kota)",
+          "count": 19
+        },
+        "jakarta-selatan-kota": {
+          "name": "Jakarta Selatan (Kota)",
+          "count": 52
+        },
+        "jakarta-timur-kota": {
+          "name": "Jakarta Timur (Kota)",
+          "count": 71
+        },
+        "jakarta-utara-kota": {
+          "name": "Jakarta Utara (Kota)",
+          "count": 37
+        }
+      }
+    },
+    "gorontalo": {
+      "name": "Gorontalo",
+      "province_slug": "gorontalo",
+      "count": 13,
+      "cities": {
+        "boalemo-kabupaten": {
+          "name": "Boalemo (Kabupaten)",
+          "count": 2
+        },
+        "gorontalo-kabupaten": {
+          "name": "Gorontalo (Kabupaten)",
+          "count": 5
+        },
+        "gorontalo-kota": {
+          "name": "Gorontalo (Kota)",
+          "count": 5
+        },
+        "pohuwato-kabupaten": {
+          "name": "Pohuwato (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "jambi": {
+      "name": "Jambi",
+      "province_slug": "jambi",
+      "count": 25,
+      "cities": {
+        "batanghari-kabupaten": {
+          "name": "Batanghari (Kabupaten)",
+          "count": 2
+        },
+        "bungo-kabupaten": {
+          "name": "Bungo (Kabupaten)",
+          "count": 6
+        },
+        "jambi-kota": {
+          "name": "Jambi (Kota)",
+          "count": 8
+        },
+        "sarolangun-kabupaten": {
+          "name": "Sarolangun (Kabupaten)",
+          "count": 6
+        },
+        "tanjung-jabung-barat-kabupaten": {
+          "name": "Tanjung Jabung Barat (Kabupaten)",
+          "count": 1
+        },
+        "tanjung-jabung-timur-kabupaten": {
+          "name": "Tanjung Jabung Timur (Kabupaten)",
+          "count": 1
+        },
+        "tebo-kabupaten": {
+          "name": "Tebo (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "jawa-barat": {
+      "name": "Jawa Barat",
+      "province_slug": "jawa-barat",
+      "count": 783,
+      "cities": {
+        "bandung-barat-kabupaten": {
+          "name": "Bandung Barat (Kabupaten)",
+          "count": 18
+        },
+        "bandung-kabupaten": {
+          "name": "Bandung (Kabupaten)",
+          "count": 44
+        },
+        "bandung-kota": {
+          "name": "Bandung (Kota)",
+          "count": 67
+        },
+        "banjar-kota": {
+          "name": "Banjar (Kota)",
+          "count": 5
+        },
+        "bekasi-kabupaten": {
+          "name": "Bekasi (kabupaten)",
+          "count": 61
+        },
+        "bekasi-kota": {
+          "name": "Bekasi (Kota)",
+          "count": 54
+        },
+        "bogor-kabupaten": {
+          "name": "Bogor (Kabupaten)",
+          "count": 100
+        },
+        "bogor-kota": {
+          "name": "Bogor (Kota)",
+          "count": 22
+        },
+        "ciamis-kabupaten": {
+          "name": "Ciamis (Kabupaten)",
+          "count": 14
+        },
+        "cianjur-kabupaten": {
+          "name": "Cianjur (Kabupaten)",
+          "count": 25
+        },
+        "cimahi-kota": {
+          "name": "Cimahi (Kota)",
+          "count": 10
+        },
+        "cirebon-kabupaten": {
+          "name": "Cirebon (Kabupaten)",
+          "count": 40
+        },
+        "cirebon-kota": {
+          "name": "Cirebon (Kota)",
+          "count": 11
+        },
+        "depok-kota": {
+          "name": "Depok (Kota)",
+          "count": 39
+        },
+        "garut-kabupaten": {
+          "name": "Garut (Kabupaten)",
+          "count": 18
+        },
+        "indramayu-kabupaten": {
+          "name": "Indramayu (Kabupaten)",
+          "count": 26
+        },
+        "karawang-kabupaten": {
+          "name": "Karawang (Kabupaten)",
+          "count": 43
+        },
+        "kuningan-kabupaten": {
+          "name": "Kuningan (Kabupaten)",
+          "count": 12
+        },
+        "majalengka-kabupaten": {
+          "name": "Majalengka (Kabupaten)",
+          "count": 17
+        },
+        "pangandaran-kabupaten": {
+          "name": "Pangandaran (Kabupaten)",
+          "count": 4
+        },
+        "purwakarta-kabupaten": {
+          "name": "Purwakarta (Kabupaten)",
+          "count": 30
+        },
+        "subang-kabupaten": {
+          "name": "Subang (Kabupaten)",
+          "count": 29
+        },
+        "sukabumi-kabupaten": {
+          "name": "Sukabumi (Kabupaten)",
+          "count": 22
+        },
+        "sukabumi-kota": {
+          "name": "Sukabumi (Kota)",
+          "count": 8
+        },
+        "sumedang-kabupaten": {
+          "name": "Sumedang (Kabupaten)",
+          "count": 25
+        },
+        "tasikmalaya-kabupaten": {
+          "name": "Tasikmalaya (Kabupaten)",
+          "count": 15
+        },
+        "tasikmalaya-kota": {
+          "name": "Tasikmalaya (Kota)",
+          "count": 24
+        }
+      }
+    },
+    "jawa-tengah": {
+      "name": "Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "count": 650,
+      "cities": {
+        "banjarnegara-kabupaten": {
+          "name": "Banjarnegara (Kabupaten)",
+          "count": 9
+        },
+        "banyumas-kabupaten": {
+          "name": "Banyumas (Kabupaten)",
+          "count": 27
+        },
+        "batang-kabupaten": {
+          "name": "Batang (Kabupaten)",
+          "count": 16
+        },
+        "blora-kabupaten": {
+          "name": "Blora (Kabupaten)",
+          "count": 12
+        },
+        "boyolali-kabupaten": {
+          "name": "Boyolali (Kabupaten)",
+          "count": 14
+        },
+        "brebes-kabupaten": {
+          "name": "Brebes (Kabupaten)",
+          "count": 29
+        },
+        "cilacap-kabupaten": {
+          "name": "Cilacap (Kabupaten)",
+          "count": 23
+        },
+        "demak-kabupaten": {
+          "name": "Demak (Kabupaten)",
+          "count": 21
+        },
+        "grobogan-kabupaten": {
+          "name": "Grobogan (Kabupaten)",
+          "count": 19
+        },
+        "jepara-kabupaten": {
+          "name": "Jepara (Kabupaten)",
+          "count": 22
+        },
+        "karanganyar-kabupaten": {
+          "name": "Karanganyar (Kabupaten)",
+          "count": 22
+        },
+        "kebumen-kabupaten": {
+          "name": "Kebumen (Kabupaten)",
+          "count": 16
+        },
+        "kendal-kabupaten": {
+          "name": "Kendal (Kabupaten)",
+          "count": 24
+        },
+        "klaten-kabupaten": {
+          "name": "Klaten (Kabupaten)",
+          "count": 21
+        },
+        "kudus-kabupaten": {
+          "name": "Kudus (Kabupaten)",
+          "count": 17
+        },
+        "magelang-kabupaten": {
+          "name": "Magelang (Kabupaten)",
+          "count": 23
+        },
+        "magelang-kota": {
+          "name": "Magelang (Kota)",
+          "count": 2
+        },
+        "pati-kabupaten": {
+          "name": "Pati (Kabupaten)",
+          "count": 31
+        },
+        "pekalongan-kabupaten": {
+          "name": "Pekalongan (Kabupaten)",
+          "count": 12
+        },
+        "pekalongan-kota": {
+          "name": "Pekalongan (Kota)",
+          "count": 9
+        },
+        "pemalang-kabupaten": {
+          "name": "Pemalang (Kabupaten)",
+          "count": 17
+        },
+        "purbalingga-kabupaten": {
+          "name": "Purbalingga (Kabupaten)",
+          "count": 11
+        },
+        "purworejo-kabupaten": {
+          "name": "Purworejo (Kabupaten)",
+          "count": 14
+        },
+        "rembang-kabupaten": {
+          "name": "Rembang (Kabupaten)",
+          "count": 19
+        },
+        "salatiga-kota": {
+          "name": "Salatiga (Kota)",
+          "count": 8
+        },
+        "semarang-kabupaten": {
+          "name": "Semarang (Kabupaten)",
+          "count": 26
+        },
+        "semarang-kota": {
+          "name": "Semarang (Kota)",
+          "count": 59
+        },
+        "sragen-kabupaten": {
+          "name": "Sragen (Kabupaten)",
+          "count": 26
+        },
+        "sukoharjo-kabupaten": {
+          "name": "Sukoharjo (Kabupaten)",
+          "count": 23
+        },
+        "surakarta-kota": {
+          "name": "Surakarta (Kota)",
+          "count": 16
+        },
+        "tegal-kabupaten": {
+          "name": "Tegal (Kabupaten)",
+          "count": 31
+        },
+        "tegal-kota": {
+          "name": "Tegal (Kota)",
+          "count": 6
+        },
+        "temanggung-kabupaten": {
+          "name": "Temanggung (Kabupaten)",
+          "count": 11
+        },
+        "wonogiri-kabupaten": {
+          "name": "Wonogiri (Kabupaten)",
+          "count": 9
+        },
+        "wonosobo-kabupaten": {
+          "name": "Wonosobo (Kabupaten)",
+          "count": 5
+        }
+      }
+    },
+    "jawa-timur": {
+      "name": "Jawa Timur",
+      "province_slug": "jawa-timur",
+      "count": 682,
+      "cities": {
+        "bangkalan-kabupaten": {
+          "name": "Bangkalan (Kabupaten)",
+          "count": 9
+        },
+        "banyuwangi-kabupaten": {
+          "name": "Banyuwangi (Kabupaten)",
+          "count": 26
+        },
+        "batu-kota": {
+          "name": "Batu (Kota)",
+          "count": 6
+        },
+        "blitar-kabupaten": {
+          "name": "Blitar (Kabupaten)",
+          "count": 23
+        },
+        "blitar-kota": {
+          "name": "Blitar (Kota)",
+          "count": 5
+        },
+        "bojonegoro-kabupaten": {
+          "name": "Bojonegoro (Kabupaten)",
+          "count": 15
+        },
+        "bondowoso-kabupaten": {
+          "name": "Bondowoso (Kabupaten)",
+          "count": 7
+        },
+        "gresik-kabupaten": {
+          "name": "Gresik (Kabupaten)",
+          "count": 30
+        },
+        "jember-kabupaten": {
+          "name": "Jember (Kabupaten)",
+          "count": 25
+        },
+        "jombang-kabupaten": {
+          "name": "Jombang (Kabupaten)",
+          "count": 23
+        },
+        "kediri-kabupaten": {
+          "name": "Kediri (Kabupaten)",
+          "count": 26
+        },
+        "kediri-kota": {
+          "name": "Kediri (Kota)",
+          "count": 11
+        },
+        "lamongan-kabupaten": {
+          "name": "Lamongan (Kabupaten)",
+          "count": 14
+        },
+        "lumajang-kabupaten": {
+          "name": "Lumajang (Kabupaten)",
+          "count": 13
+        },
+        "madiun-kabupaten": {
+          "name": "Madiun (Kabupaten)",
+          "count": 11
+        },
+        "madiun-kota": {
+          "name": "Madiun (Kota)",
+          "count": 9
+        },
+        "magetan-kabupaten": {
+          "name": "Magetan (Kabupaten)",
+          "count": 15
+        },
+        "malang-kabupaten": {
+          "name": "Malang (Kabupaten)",
+          "count": 38
+        },
+        "malang-kota": {
+          "name": "Malang (Kota)",
+          "count": 19
+        },
+        "mojokerto-kabupaten": {
+          "name": "Mojokerto (Kabupaten)",
+          "count": 28
+        },
+        "mojokerto-kota": {
+          "name": "Mojokerto (Kota)",
+          "count": 4
+        },
+        "nganjuk-kabupaten": {
+          "name": "Nganjuk (Kabupaten)",
+          "count": 9
+        },
+        "ngawi-kabupaten": {
+          "name": "Ngawi (Kabupaten)",
+          "count": 19
+        },
+        "pacitan-kabupaten": {
+          "name": "Pacitan (Kabupaten)",
+          "count": 1
+        },
+        "pamekasan-kabupaten": {
+          "name": "Pamekasan (Kabupaten)",
+          "count": 11
+        },
+        "pasuruan-kabupaten": {
+          "name": "Pasuruan (Kabupaten)",
+          "count": 38
+        },
+        "pasuruan-kota": {
+          "name": "Pasuruan (Kota)",
+          "count": 4
+        },
+        "ponorogo-kabupaten": {
+          "name": "Ponorogo (Kabupaten)",
+          "count": 16
+        },
+        "probolinggo-kabupaten": {
+          "name": "Probolinggo (Kabupaten)",
+          "count": 14
+        },
+        "probolinggo-kota": {
+          "name": "Probolinggo (Kota)",
+          "count": 6
+        },
+        "sampang-kabupaten": {
+          "name": "Sampang (Kabupaten)",
+          "count": 6
+        },
+        "sidoarjo-kabupaten": {
+          "name": "Sidoarjo (Kabupaten)",
+          "count": 45
+        },
+        "situbondo-kabupaten": {
+          "name": "Situbondo (Kabupaten)",
+          "count": 10
+        },
+        "sumenep-kabupaten": {
+          "name": "Sumenep (Kabupaten)",
+          "count": 11
+        },
+        "surabaya-kota": {
+          "name": "Surabaya (Kota)",
+          "count": 93
+        },
+        "trenggalek-kabupaten": {
+          "name": "Trenggalek (Kabupaten)",
+          "count": 5
+        },
+        "tuban-kabupaten": {
+          "name": "Tuban (Kabupaten)",
+          "count": 8
+        },
+        "tulungagung-kabupaten": {
+          "name": "Tulungagung (Kabupaten)",
+          "count": 29
+        }
+      }
+    },
+    "kalimantan-barat": {
+      "name": "Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "count": 52,
+      "cities": {
+        "bengkayang-kabupaten": {
+          "name": "Bengkayang (Kabupaten)",
+          "count": 3
+        },
+        "kapuas-hulu-kabupaten": {
+          "name": "Kapuas Hulu (Kabupaten)",
+          "count": 1
+        },
+        "ketapang-kabupaten": {
+          "name": "Ketapang (Kabupaten)",
+          "count": 4
+        },
+        "kubu-raya-kabupaten": {
+          "name": "Kubu Raya (Kabupaten)",
+          "count": 7
+        },
+        "landak-kabupaten": {
+          "name": "Landak (Kabupaten)",
+          "count": 3
+        },
+        "mempawah-kabupaten": {
+          "name": "Mempawah (Kabupaten)",
+          "count": 5
+        },
+        "pontianak-kota": {
+          "name": "Pontianak (Kota)",
+          "count": 14
+        },
+        "sambas-kabupaten": {
+          "name": "Sambas (Kabupaten)",
+          "count": 3
+        },
+        "sanggau-kabupaten": {
+          "name": "Sanggau (Kabupaten)",
+          "count": 5
+        },
+        "sekadau-kabupaten": {
+          "name": "Sekadau (Kabupaten)",
+          "count": 1
+        },
+        "singkawang-kota": {
+          "name": "Singkawang (Kota)",
+          "count": 3
+        },
+        "sintang-kabupaten": {
+          "name": "Sintang (Kabupaten)",
+          "count": 3
+        }
+      }
+    },
+    "kalimantan-selatan": {
+      "name": "Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "count": 85,
+      "cities": {
+        "balangan-kabupaten": {
+          "name": "Balangan (Kabupaten)",
+          "count": 2
+        },
+        "banjar-kabupaten": {
+          "name": "Banjar (Kabupaten)",
+          "count": 10
+        },
+        "banjarbaru-kota": {
+          "name": "Banjarbaru (Kota)",
+          "count": 11
+        },
+        "banjarmasin-kota": {
+          "name": "Banjarmasin (Kota)",
+          "count": 13
+        },
+        "barito-kuala-kabupaten": {
+          "name": "Barito Kuala (Kabupaten)",
+          "count": 6
+        },
+        "hulu-sungai-selatan-kabupaten": {
+          "name": "Hulu Sungai Selatan (Kabupaten)",
+          "count": 3
+        },
+        "hulu-sungai-tengah-kabupaten": {
+          "name": "Hulu Sungai Tengah (Kabupaten)",
+          "count": 3
+        },
+        "hulu-sungai-utara-kabupaten": {
+          "name": "Hulu Sungai Utara (Kabupaten)",
+          "count": 1
+        },
+        "kotabaru-kabupaten": {
+          "name": "Kotabaru (Kabupaten)",
+          "count": 4
+        },
+        "tabalong-kabupaten": {
+          "name": "Tabalong (Kabupaten)",
+          "count": 5
+        },
+        "tanah-bumbu-kabupaten": {
+          "name": "Tanah Bumbu (Kabupaten)",
+          "count": 11
+        },
+        "tanah-laut-kabupaten": {
+          "name": "Tanah Laut (Kabupaten)",
+          "count": 12
+        },
+        "tapin-kabupaten": {
+          "name": "Tapin (Kabupaten)",
+          "count": 4
+        }
+      }
+    },
+    "kalimantan-tengah": {
+      "name": "Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "count": 36,
+      "cities": {
+        "barito-selatan-kabupaten": {
+          "name": "Barito Selatan (Kabupaten)",
+          "count": 2
+        },
+        "gunung-mas-kabupaten": {
+          "name": "Gunung Mas (Kabupaten)",
+          "count": 1
+        },
+        "kapuas-kabupaten": {
+          "name": "Kapuas (Kabupaten)",
+          "count": 2
+        },
+        "katingan-kabupaten": {
+          "name": "Katingan (Kabupaten)",
+          "count": 1
+        },
+        "kotawaringin-barat-kabupaten": {
+          "name": "Kotawaringin Barat (Kabupaten)",
+          "count": 3
+        },
+        "kotawaringin-timur-kabupaten": {
+          "name": "Kotawaringin Timur (Kabupaten)",
+          "count": 12
+        },
+        "lamandau-kabupaten": {
+          "name": "Lamandau (Kabupaten)",
+          "count": 1
+        },
+        "palangkaraya-kota": {
+          "name": "Palangkaraya (Kota)",
+          "count": 10
+        },
+        "pulang-pisau-kabupaten": {
+          "name": "Pulang Pisau (Kabupaten)",
+          "count": 3
+        },
+        "sukamara-kabupaten": {
+          "name": "Sukamara (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "kalimantan-timur": {
+      "name": "Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "count": 38,
+      "cities": {
+        "balikpapan-kota": {
+          "name": "Balikpapan (Kota)",
+          "count": 8
+        },
+        "berau-kabupaten": {
+          "name": "Berau (Kabupaten)",
+          "count": 3
+        },
+        "kutai-barat-kabupaten": {
+          "name": "Kutai Barat (Kabupaten)",
+          "count": 1
+        },
+        "kutai-kartanegara-kabupaten": {
+          "name": "Kutai Kartanegara (Kabupaten)",
+          "count": 6
+        },
+        "paser-kabupaten": {
+          "name": "Paser (Kabupaten)",
+          "count": 2
+        },
+        "samarinda-kota": {
+          "name": "Samarinda (Kota)",
+          "count": 18
+        }
+      }
+    },
+    "kalimantan-utara": {
+      "name": "Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "count": 2,
+      "cities": {
+        "tarakan-kota": {
+          "name": "Tarakan (Kota)",
+          "count": 2
+        }
+      }
+    },
+    "kepulauan-riau": {
+      "name": "Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "count": 44,
+      "cities": {
+        "batam-kota": {
+          "name": "Batam (Kota)",
+          "count": 32
+        },
+        "bintan-kabupaten": {
+          "name": "Bintan (Kabupaten)",
+          "count": 4
+        },
+        "karimun-kabupaten": {
+          "name": "Karimun (Kabupaten)",
+          "count": 1
+        },
+        "tanjung-pinang-kota": {
+          "name": "Tanjung Pinang (Kota)",
+          "count": 7
+        }
+      }
+    },
+    "lampung": {
+      "name": "Lampung",
+      "province_slug": "lampung",
+      "count": 35,
+      "cities": {
+        "bandar-lampung-kota": {
+          "name": "Bandar Lampung (Kota)",
+          "count": 13
+        },
+        "lampung-selatan-kabupaten": {
+          "name": "Lampung Selatan (Kabupaten)",
+          "count": 6
+        },
+        "lampung-tengah-kabupaten": {
+          "name": "Lampung Tengah (Kabupaten)",
+          "count": 4
+        },
+        "lampung-timur-kabupaten": {
+          "name": "Lampung Timur (Kabupaten)",
+          "count": 4
+        },
+        "lampung-utara-kabupaten": {
+          "name": "Lampung Utara (Kabupaten)",
+          "count": 4
+        },
+        "metro-kota": {
+          "name": "Metro (Kota)",
+          "count": 1
+        },
+        "pesawaran-kabupaten": {
+          "name": "Pesawaran (Kabupaten)",
+          "count": 2
+        },
+        "way-kanan-kabupaten": {
+          "name": "Way Kanan (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "maluku": {
+      "name": "Maluku",
+      "province_slug": "maluku",
+      "count": 18,
+      "cities": {
+        "ambon-kota": {
+          "name": "Ambon (Kota)",
+          "count": 5
+        },
+        "buru-kabupaten": {
+          "name": "Buru (Kabupaten)",
+          "count": 2
+        },
+        "kepulauan-aru-kabupaten": {
+          "name": "Kepulauan Aru (Kabupaten)",
+          "count": 1
+        },
+        "maluku-tengah-kabupaten": {
+          "name": "Maluku Tengah (Kabupaten)",
+          "count": 3
+        },
+        "maluku-tenggara-kabupaten": {
+          "name": "Maluku Tenggara (Kabupaten)",
+          "count": 4
+        },
+        "seram-bagian-barat-kabupaten": {
+          "name": "Seram Bagian Barat (Kabupaten)",
+          "count": 1
+        },
+        "seram-bagian-timur-kabupaten": {
+          "name": "Seram Bagian Timur (Kabupaten)",
+          "count": 1
+        },
+        "tual-kota": {
+          "name": "Tual (Kota)",
+          "count": 1
+        }
+      }
+    },
+    "maluku-utara": {
+      "name": "Maluku Utara",
+      "province_slug": "maluku-utara",
+      "count": 11,
+      "cities": {
+        "halmahera-selatan-kabupaten": {
+          "name": "Halmahera Selatan (Kabupaten)",
+          "count": 1
+        },
+        "halmahera-timur-kabupaten": {
+          "name": "Halmahera Timur (Kabupaten)",
+          "count": 1
+        },
+        "halmahera-utara-kabupaten": {
+          "name": "Halmahera Utara (Kabupaten)",
+          "count": 3
+        },
+        "kep-sula-kabupaten": {
+          "name": "Kep Sula (Kabupaten)",
+          "count": 1
+        },
+        "ternate-kota": {
+          "name": "Ternate (Kota)",
+          "count": 4
+        },
+        "tidore-kepulauan-kota": {
+          "name": "Tidore Kepulauan (Kota)",
+          "count": 1
+        }
+      }
+    },
+    "nusa-tenggara-barat": {
+      "name": "Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "count": 44,
+      "cities": {
+        "bima-kabupaten": {
+          "name": "Bima (Kabupaten)",
+          "count": 2
+        },
+        "bima-kota": {
+          "name": "Bima (Kota)",
+          "count": 2
+        },
+        "dompu-kabupaten": {
+          "name": "Dompu (Kabupaten)",
+          "count": 1
+        },
+        "lombok-barat-kabupaten": {
+          "name": "Lombok Barat (Kabupaten)",
+          "count": 4
+        },
+        "lombok-tengah-kabupaten": {
+          "name": "Lombok Tengah (Kabupaten)",
+          "count": 4
+        },
+        "lombok-timur-kabupaten": {
+          "name": "Lombok Timur (Kabupaten)",
+          "count": 12
+        },
+        "lombok-utara-kabupaten": {
+          "name": "Lombok Utara (Kabupaten)",
+          "count": 1
+        },
+        "mataram-kota": {
+          "name": "Mataram (Kota)",
+          "count": 7
+        },
+        "sumbawa-barat-kabupaten": {
+          "name": "Sumbawa Barat (Kabupaten)",
+          "count": 3
+        },
+        "sumbawa-kabupaten": {
+          "name": "Sumbawa (Kabupaten)",
+          "count": 8
+        }
+      }
+    },
+    "nusa-tenggara-timur": {
+      "name": "Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "count": 16,
+      "cities": {
+        "kupang-kabupaten": {
+          "name": "Kupang (Kabupaten)",
+          "count": 1
+        },
+        "kupang-kota": {
+          "name": "Kupang (Kota)",
+          "count": 9
+        },
+        "sikka-kabupaten": {
+          "name": "Sikka (Kabupaten)",
+          "count": 2
+        },
+        "sumba-barat-daya-kabupaten": {
+          "name": "Sumba Barat Daya (Kabupaten)",
+          "count": 2
+        },
+        "sumba-barat-kabupaten": {
+          "name": "Sumba Barat (Kabupaten)",
+          "count": 1
+        },
+        "sumba-timur-kabupaten": {
+          "name": "Sumba Timur (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "papua": {
+      "name": "Papua",
+      "province_slug": "papua",
+      "count": 6,
+      "cities": {
+        "jayapura-kota": {
+          "name": "Jayapura (Kota)",
+          "count": 4
+        },
+        "keerom-kabupaten": {
+          "name": "Keerom (Kabupaten)",
+          "count": 1
+        },
+        "kep-yapen-kabupaten": {
+          "name": "Kep Yapen (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "papua-barat": {
+      "name": "Papua Barat",
+      "province_slug": "papua-barat",
+      "count": 9,
+      "cities": {
+        "manokwari-kabupaten": {
+          "name": "Manokwari (Kabupaten)",
+          "count": 3
+        },
+        "sorong-kabupaten": {
+          "name": "Sorong (Kabupaten)",
+          "count": 1
+        },
+        "sorong-kota": {
+          "name": "Sorong (Kota)",
+          "count": 5
+        }
+      }
+    },
+    "riau": {
+      "name": "Riau",
+      "province_slug": "riau",
+      "count": 47,
+      "cities": {
+        "bengkalis-kabupaten": {
+          "name": "Bengkalis (Kabupaten)",
+          "count": 2
+        },
+        "dumai-kota": {
+          "name": "Dumai (Kota)",
+          "count": 3
+        },
+        "indragiri-hilir-kabupaten": {
+          "name": "Indragiri Hilir (Kabupaten)",
+          "count": 1
+        },
+        "indragiri-hulu-kabupaten": {
+          "name": "Indragiri Hulu (Kabupaten)",
+          "count": 2
+        },
+        "kampar-kabupaten": {
+          "name": "Kampar (Kabupaten)",
+          "count": 7
+        },
+        "kuantan-singingi-kabupaten": {
+          "name": "Kuantan Singingi (Kabupaten)",
+          "count": 1
+        },
+        "pekanbaru-kota": {
+          "name": "Pekanbaru (Kota)",
+          "count": 25
+        },
+        "pelalawan-kabupaten": {
+          "name": "Pelalawan (Kabupaten)",
+          "count": 1
+        },
+        "rokan-hilir-kabupaten": {
+          "name": "Rokan Hilir (Kabupaten)",
+          "count": 1
+        },
+        "rokan-hulu-kabupaten": {
+          "name": "Rokan Hulu (Kabupaten)",
+          "count": 2
+        },
+        "siak-kabupaten": {
+          "name": "Siak (Kabupaten)",
+          "count": 2
+        }
+      }
+    },
+    "sulawesi-barat": {
+      "name": "Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "count": 4,
+      "cities": {
+        "mamuju-kabupaten": {
+          "name": "Mamuju (Kabupaten)",
+          "count": 1
+        },
+        "mamuju-tengah-kabupaten": {
+          "name": "Mamuju Tengah (Kabupaten)",
+          "count": 2
+        },
+        "polewali-mandar-kabupaten": {
+          "name": "Polewali Mandar (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "sulawesi-selatan": {
+      "name": "Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "count": 86,
+      "cities": {
+        "barru-kabupaten": {
+          "name": "Barru (Kabupaten)",
+          "count": 5
+        },
+        "bone-kabupaten": {
+          "name": "Bone (Kabupaten)",
+          "count": 1
+        },
+        "bulukumba-kabupaten": {
+          "name": "Bulukumba (Kabupaten)",
+          "count": 1
+        },
+        "enrekang-kabupaten": {
+          "name": "Enrekang (Kabupaten)",
+          "count": 1
+        },
+        "gowa-kabupaten": {
+          "name": "Gowa (Kabupaten)",
+          "count": 7
+        },
+        "jeneponto-kabupaten": {
+          "name": "Jeneponto (Kabupaten)",
+          "count": 1
+        },
+        "luwu-kabupaten": {
+          "name": "Luwu (Kabupaten)",
+          "count": 3
+        },
+        "luwu-timur-kabupaten": {
+          "name": "Luwu Timur (Kabupaten)",
+          "count": 2
+        },
+        "luwu-utara-kabupaten": {
+          "name": "Luwu Utara (Kabupaten)",
+          "count": 2
+        },
+        "makassar-kota": {
+          "name": "Makassar (Kota)",
+          "count": 32
+        },
+        "maros-kabupaten": {
+          "name": "Maros (Kabupaten)",
+          "count": 5
+        },
+        "palopo-kota": {
+          "name": "Palopo (Kota)",
+          "count": 3
+        },
+        "pare-pare-kota": {
+          "name": "Pare Pare (Kota)",
+          "count": 4
+        },
+        "pinrang-kabupaten": {
+          "name": "Pinrang (Kabupaten)",
+          "count": 3
+        },
+        "sidrap-kabupaten": {
+          "name": "Sidrap (Kabupaten)",
+          "count": 5
+        },
+        "takalar-kabupaten": {
+          "name": "Takalar (Kabupaten)",
+          "count": 2
+        },
+        "tana-toraja-kabupaten": {
+          "name": "Tana Toraja (Kabupaten)",
+          "count": 1
+        },
+        "wajo-kabupaten": {
+          "name": "Wajo (Kabupaten)",
+          "count": 8
+        }
+      }
+    },
+    "sulawesi-tengah": {
+      "name": "Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "count": 30,
+      "cities": {
+        "banggai-kabupaten": {
+          "name": "Banggai (Kabupaten)",
+          "count": 7
+        },
+        "buol-kabupaten": {
+          "name": "Buol (Kabupaten)",
+          "count": 1
+        },
+        "donggala-kabupaten": {
+          "name": "Donggala (Kabupaten)",
+          "count": 1
+        },
+        "morowali-kabupaten": {
+          "name": "Morowali (Kabupaten)",
+          "count": 2
+        },
+        "morowali-utara-kabupaten": {
+          "name": "Morowali Utara (Kabupaten)",
+          "count": 3
+        },
+        "palu-kota": {
+          "name": "Palu (Kota)",
+          "count": 9
+        },
+        "parigi-moutong-kabupaten": {
+          "name": "Parigi Moutong (Kabupaten)",
+          "count": 2
+        },
+        "poso-kabupaten": {
+          "name": "Poso (Kabupaten)",
+          "count": 4
+        },
+        "tojo-una-una-kabupaten": {
+          "name": "Tojo Una Una (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "sulawesi-tenggara": {
+      "name": "Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "count": 12,
+      "cities": {
+        "kendari-kota": {
+          "name": "Kendari (Kota)",
+          "count": 11
+        },
+        "konawe-selatan-kabupaten": {
+          "name": "Konawe Selatan (Kabupaten)",
+          "count": 1
+        }
+      }
+    },
+    "sulawesi-utara": {
+      "name": "Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "count": 35,
+      "cities": {
+        "bitung-kota": {
+          "name": "Bitung (Kota)",
+          "count": 5
+        },
+        "bolaang-mongondow-utara-kabupaten": {
+          "name": "Bolaang Mongondow Utara (Kabupaten)",
+          "count": 1
+        },
+        "manado-kota": {
+          "name": "Manado (Kota)",
+          "count": 15
+        },
+        "minahasa-kabupaten": {
+          "name": "Minahasa (Kabupaten)",
+          "count": 3
+        },
+        "minahasa-selatan-kabupaten": {
+          "name": "Minahasa Selatan (Kabupaten)",
+          "count": 2
+        },
+        "minahasa-tenggara-kabupaten": {
+          "name": "Minahasa Tenggara (Kabupaten)",
+          "count": 1
+        },
+        "minahasa-utara-kabupaten": {
+          "name": "Minahasa Utara (Kabupaten)",
+          "count": 6
+        },
+        "tomohon-kota": {
+          "name": "Tomohon (Kota)",
+          "count": 2
+        }
+      }
+    },
+    "sumatera-barat": {
+      "name": "Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "count": 26,
+      "cities": {
+        "agam-kabupaten": {
+          "name": "Agam (Kabupaten)",
+          "count": 1
+        },
+        "bukit-tinggi-kota": {
+          "name": "Bukit Tinggi (Kota)",
+          "count": 1
+        },
+        "dharmas-raya-kabupaten": {
+          "name": "Dharmas Raya (Kabupaten)",
+          "count": 2
+        },
+        "lima-puluh-kota-kabupaten": {
+          "name": "Lima Puluh Kota (Kabupaten)",
+          "count": 2
+        },
+        "padang-kota": {
+          "name": "Padang (Kota)",
+          "count": 11
+        },
+        "pasaman-barat-kabupaten": {
+          "name": "Pasaman Barat (Kabupaten)",
+          "count": 1
+        },
+        "pasaman-kabupaten": {
+          "name": "Pasaman (Kabupaten)",
+          "count": 2
+        },
+        "pesisir-selatan-kabupaten": {
+          "name": "Pesisir Selatan (Kabupaten)",
+          "count": 2
+        },
+        "sijunjung-kabupaten": {
+          "name": "Sijunjung (Kabupaten)",
+          "count": 1
+        },
+        "solok-kabupaten": {
+          "name": "Solok (Kabupaten)",
+          "count": 1
+        },
+        "solok-kota": {
+          "name": "Solok (Kota)",
+          "count": 2
+        }
+      }
+    },
+    "sumatera-selatan": {
+      "name": "Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "count": 76,
+      "cities": {
+        "banyuasin-kabupaten": {
+          "name": "Banyuasin (Kabupaten)",
+          "count": 5
+        },
+        "empat-lawang-kabupaten": {
+          "name": "Empat Lawang (Kabupaten)",
+          "count": 1
+        },
+        "lahat-kabupaten": {
+          "name": "Lahat (Kabupaten)",
+          "count": 1
+        },
+        "lubuk-linggau-kota": {
+          "name": "Lubuk Linggau (Kota)",
+          "count": 3
+        },
+        "muara-enim-kabupaten": {
+          "name": "Muara Enim (Kabupaten)",
+          "count": 4
+        },
+        "musi-banyuasin-kabupaten": {
+          "name": "Musi Banyuasin (Kabupaten)",
+          "count": 6
+        },
+        "musi-rawas-utara-kabupaten": {
+          "name": "Musi Rawas Utara (Kabupaten)",
+          "count": 1
+        },
+        "ogan-ilir-kabupaten": {
+          "name": "Ogan Ilir (Kabupaten)",
+          "count": 4
+        },
+        "ogan-komering-ilir-kabupaten": {
+          "name": "Ogan Komering Ilir (Kabupaten)",
+          "count": 8
+        },
+        "ogan-komering-ulu-kabupaten": {
+          "name": "Ogan Komering Ulu (Kabupaten)",
+          "count": 4
+        },
+        "ogan-komering-ulu-selatan-kabupaten": {
+          "name": "Ogan Komering Ulu Selatan (Kabupaten)",
+          "count": 2
+        },
+        "ogan-komering-ulu-timur-kabupaten": {
+          "name": "Ogan Komering Ulu Timur (Kabupaten)",
+          "count": 4
+        },
+        "pagar-alam-kota": {
+          "name": "Pagar Alam (Kota)",
+          "count": 3
+        },
+        "palembang-kota": {
+          "name": "Palembang (Kota)",
+          "count": 26
+        },
+        "prabumulih-kota": {
+          "name": "Prabumulih (Kota)",
+          "count": 4
+        }
+      }
+    },
+    "sumatera-utara": {
+      "name": "Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "count": 84,
+      "cities": {
+        "asahan-kabupaten": {
+          "name": "Asahan (Kabupaten)",
+          "count": 1
+        },
+        "binjai-kota": {
+          "name": "Binjai (Kota)",
+          "count": 3
+        },
+        "deli-serdang-kabupaten": {
+          "name": "Deli Serdang (Kabupaten)",
+          "count": 20
+        },
+        "karo-kabupaten": {
+          "name": "Karo (Kabupaten)",
+          "count": 2
+        },
+        "labuhanbatu-utara-kabupaten": {
+          "name": "Labuhanbatu Utara (Kabupaten)",
+          "count": 1
+        },
+        "medan-kota": {
+          "name": "Medan (Kota)",
+          "count": 46
+        },
+        "padang-lawas-kabupaten": {
+          "name": "Padang Lawas (Kabupaten)",
+          "count": 2
+        },
+        "padang-lawas-utara-kabupaten": {
+          "name": "Padang Lawas Utara (Kabupaten)",
+          "count": 1
+        },
+        "pematangsiantar-kota": {
+          "name": "Pematangsiantar (Kota)",
+          "count": 4
+        },
+        "serdang-bedagai-kabupaten": {
+          "name": "Serdang Bedagai (Kabupaten)",
+          "count": 2
+        },
+        "simalungun-kabupaten": {
+          "name": "Simalungun (Kabupaten)",
+          "count": 1
+        },
+        "tapanuli-selatan-kabupaten": {
+          "name": "Tapanuli Selatan (Kabupaten)",
+          "count": 1
+        }
+      }
+    }
+  }
+}

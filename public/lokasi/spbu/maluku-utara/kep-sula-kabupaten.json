@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Kep Sula (Kabupaten)",
+  "city_slug": "kep-sula-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8397701",
+      "address": "Jl. Mangon Raya, Kec. Sanana"
+    }
+  ]
+}

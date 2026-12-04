@@ -1,0 +1,174 @@
+import { describe, expect, it } from "vitest";
+import type {
+  EvProvinceResponse,
+  LocationRecord,
+  SpbuCityResponse,
+} from "@/types/location";
+import {
+  buildLocationIndexItems,
+  buildLocationShareUrl,
+  buildMapsQuery,
+  buildMapsRouteUrl,
+  buildMapsSearchUrl,
+  filterLocationRecords,
+  findRecordByShareKey,
+  isUsableAddress,
+  normalizeEvRecords,
+  normalizeSpbuRecords,
+  sortLocationRecords,
+} from "@/utils/location";
+
+const spbuPayload: SpbuCityResponse = {
+  family: "spbu",
+  province: "Aceh",
+  province_slug: "aceh",
+  city: "Banda Aceh (Kota)",
+  city_slug: "banda-aceh-kota",
+  count: 2,
+  outlets: [
+    { id: "14231450", address: "Jl. T. Nyak Arief" },
+    { id: "14231484", address: null },
+  ],
+};
+
+const evPayload: EvProvinceResponse = {
+  family: "ev",
+  province: "DKI Jakarta",
+  province_slug: "dki-jakarta",
+  count: 1,
+  spklu_count: 1,
+  spbklu_count: 1,
+  outlets: [
+    {
+      id: "3110202",
+      city: "Kota Jakarta Pusat",
+      address: "Jl. Abdul Muis Nomor 68",
+      spklu: true,
+      spbklu: true,
+      spklu_brand: "Ultra Fast Charging",
+      spbklu_brand: "SGB & Electrum",
+    },
+  ],
+};
+
+describe("location address helpers", () => {
+  it("rejects empty, dash, and null-like addresses", () => {
+    expect(isUsableAddress(null)).toBe(false);
+    expect(isUsableAddress("")).toBe(false);
+    expect(isUsableAddress("  ")).toBe(false);
+    expect(isUsableAddress("-")).toBe(false);
+    expect(isUsableAddress("null")).toBe(false);
+    expect(isUsableAddress("Jl. Sudirman")).toBe(true);
+  });
+
+  it("builds a text Maps query with the record context", () => {
+    const [record] = normalizeSpbuRecords(spbuPayload);
+    expect(buildMapsQuery(record)).toBe(
+      "SPBU 14231450, Banda Aceh (Kota), Aceh, Jl. T. Nyak Arief"
+    );
+    expect(buildMapsSearchUrl(record)).toContain(
+      "https://www.google.com/maps/search/?api=1&query="
+    );
+    expect(decodeURIComponent(buildMapsSearchUrl(record))).toContain(
+      "Jl. T. Nyak Arief"
+    );
+    expect(buildMapsRouteUrl(record)).toContain(
+      "https://www.google.com/maps/dir/?api=1&destination="
+    );
+  });
+
+  it("does not build a Maps URL for a record without an address", () => {
+    const [, record] = normalizeSpbuRecords(spbuPayload);
+    expect(buildMapsQuery(record)).toBe("");
+    expect(buildMapsSearchUrl(record)).toBe("");
+    expect(buildMapsRouteUrl(record)).toBe("");
+  });
+});
+
+describe("location normalization and share keys", () => {
+  it("normalizes SPBU rows and round-trips the share key", () => {
+    const records = normalizeSpbuRecords(spbuPayload);
+    expect(records).toHaveLength(2);
+    expect(records[0]).toMatchObject({
+      family: "spbu",
+      title: "SPBU 14231450",
+      kind: "SPBU",
+      city: "Banda Aceh (Kota)",
+      province: "Aceh",
+    });
+    expect(JSON.parse(records[0].shareKey)).toEqual(["spbu", "14231450"]);
+    expect(findRecordByShareKey(records, records[0].shareKey)).toBe(records[0]);
+    expect(findRecordByShareKey(records, "not-json")).toBeNull();
+  });
+
+  it("keeps both EV facility flags as badges", () => {
+    const [record] = normalizeEvRecords(evPayload);
+    expect(record.badges).toEqual([
+      { label: "SPKLU · Ultra Fast Charging", tone: "good" },
+      { label: "SPBKLU · SGB & Electrum", tone: "warn" },
+    ]);
+    expect(record.status).toBe("SPKLU / SPBKLU");
+  });
+
+  it("builds share URLs with the record key", () => {
+    const [record] = normalizeSpbuRecords(spbuPayload);
+    const url = buildLocationShareUrl(record);
+    expect(url).toContain("record=");
+    expect(new URL(url).searchParams.get("record")).toBe(record.shareKey);
+  });
+});
+
+describe("location filtering and sorting", () => {
+  const records: LocationRecord[] = [
+    {
+      ...normalizeSpbuRecords(spbuPayload)[0],
+      title: "SPBU B",
+      address: null,
+      city: "Banda Aceh",
+    },
+    {
+      ...normalizeSpbuRecords(spbuPayload)[0],
+      title: "SPBU A",
+      address: "Jl. Sudirman",
+      city: "Jakarta",
+    },
+  ];
+
+  it("filters by usable address", () => {
+    expect(filterLocationRecords(records, "", "with")).toHaveLength(1);
+    expect(filterLocationRecords(records, "", "without")).toHaveLength(1);
+    expect(filterLocationRecords(records, "sudirman", "all")).toHaveLength(1);
+  });
+
+  it("sorts empty addresses last", () => {
+    expect(sortLocationRecords(records, "address")[0].title).toBe("SPBU A");
+    expect(sortLocationRecords(records, "name")[0].title).toBe("SPBU A");
+  });
+
+  it("builds family index rows with their city counts", () => {
+    const items = buildLocationIndexItems({
+      family: "spbu",
+      total: 2,
+      province_count: 1,
+      provinces: {
+        aceh: {
+          name: "Aceh",
+          province_slug: "aceh",
+          count: 2,
+          cities: {
+            "banda-aceh-kota": { name: "Banda Aceh (Kota)", count: 2 },
+          },
+        },
+      },
+    });
+    expect(items).toEqual([
+      {
+        family: "spbu",
+        slug: "aceh",
+        name: "Aceh",
+        count: 2,
+        cityCount: 1,
+      },
+    ]);
+  });
+});

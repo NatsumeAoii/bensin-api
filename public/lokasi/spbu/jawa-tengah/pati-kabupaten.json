@@ -1,0 +1,134 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Pati (Kabupaten)",
+  "city_slug": "pati-kabupaten",
+  "count": 31,
+  "outlets": [
+    {
+      "id": "4459101",
+      "address": "Jl. Ds. Wangunrejo Rt.05 Rw.01"
+    },
+    {
+      "id": "4459102",
+      "address": "Jl. Raya Juana-Rembang Km 3"
+    },
+    {
+      "id": "4459103",
+      "address": "Jl. Raya Pati-Tayu Km 8"
+    },
+    {
+      "id": "4459105",
+      "address": "Jl. Raya Pati Juwana Km 02"
+    },
+    {
+      "id": "4459106",
+      "address": "Jl. Pati-Tayu Km 18"
+    },
+    {
+      "id": "4459109",
+      "address": "Jl. Pati-Kudus Km. 5"
+    },
+    {
+      "id": "4459110",
+      "address": "Jl. Pati - Purwodadi Km 16"
+    },
+    {
+      "id": "4459111",
+      "address": "Jl. Raya Pati-Kayen Km 03"
+    },
+    {
+      "id": "4459112",
+      "address": "Jl. Juwana - Rembang Km.9"
+    },
+    {
+      "id": "4459113",
+      "address": "Jl. Ds. Growong Kidul"
+    },
+    {
+      "id": "4459114",
+      "address": "Jl. Kol. Sunandar No.112, Ngagul"
+    },
+    {
+      "id": "4459115",
+      "address": "Jl. Juana-Pati Km 1"
+    },
+    {
+      "id": "4459116",
+      "address": "Jl. Kyai Pupus No.34, RT.7 Rt2, Krajan Gajah Mati, Gajahmati"
+    },
+    {
+      "id": "4459117",
+      "address": "Jl. Pundenrejo"
+    },
+    {
+      "id": "4459118",
+      "address": "Jl. Juwana Rembang Km 5"
+    },
+    {
+      "id": "4459119",
+      "address": "Jl. Juwana Rembang Km 1"
+    },
+    {
+      "id": "4459120",
+      "address": "Jl. Raya Gabus Pati Km 1"
+    },
+    {
+      "id": "4459121",
+      "address": "Jl. Raya Pati Gabus Km.2"
+    },
+    {
+      "id": "4459122",
+      "address": "Jl. Mangkudipuro Km 01"
+    },
+    {
+      "id": "4459123",
+      "address": "Jl. Raya Pati - Tayu Km. 12"
+    },
+    {
+      "id": "4459124",
+      "address": "Jl. Desa Sukolilo Kec.Sukolilo"
+    },
+    {
+      "id": "4459125",
+      "address": "Jl. Pati Tayu Km 3 Sendangrejo"
+    },
+    {
+      "id": "4459126",
+      "address": "Jl. Juwana-Jakenan Km07"
+    },
+    {
+      "id": "4459127",
+      "address": "Jl. Juwana Tayu Km 7"
+    },
+    {
+      "id": "4459128",
+      "address": "Jl. Raya Pati Kudus Km 6,3"
+    },
+    {
+      "id": "4459129",
+      "address": "Jl. Tayu-Puncel Km.07 Bakalan"
+    },
+    {
+      "id": "4459130",
+      "address": "Jl. Lingkar Pati Ds.Langenharjo"
+    },
+    {
+      "id": "4459131",
+      "address": "Jl. Raya Pati Gembong Km 05, Tamansari, Kec. Tlogowungu, Kab. Pati"
+    },
+    {
+      "id": "4459132",
+      "address": "Jl. Pelemgede"
+    },
+    {
+      "id": "4459207",
+      "address": "Jl. Raya Pati Km 3"
+    },
+    {
+      "id": "4459401",
+      "address": "Jl. Diponegoro 58"
+    }
+  ]
+}

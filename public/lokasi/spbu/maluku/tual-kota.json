@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Tual (Kota)",
+  "city_slug": "tual-kota",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497602",
+      "address": "Jl. Raya Ohoitel"
+    }
+  ]
+}

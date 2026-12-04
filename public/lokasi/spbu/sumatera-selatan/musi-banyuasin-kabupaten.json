@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Musi Banyuasin (Kabupaten)",
+  "city_slug": "musi-banyuasin-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "24307121",
+      "address": "Jl. Jambi - Palembang"
+    },
+    {
+      "id": "24307134",
+      "address": "Jl. Lintas Timur Sumatera, Desa Sukajaya Rt 008 Rw 002 Kec. Bayung Lencir, Kab. Musi Banyuasin, Sumatera Selatan"
+    },
+    {
+      "id": "24307157",
+      "address": "Jl. Palembang-Jambi Km 147"
+    },
+    {
+      "id": "24307167",
+      "address": "Jl. Dusun VII Babat Banyuasin"
+    },
+    {
+      "id": "2430735",
+      "address": "Jl. Merdeka"
+    },
+    {
+      "id": "2430738",
+      "address": "Jl. Palembang Jambi Kel. Bayung Lencir Indah"
+    }
+  ]
+}

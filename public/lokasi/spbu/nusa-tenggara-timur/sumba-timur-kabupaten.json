@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Sumba Timur (Kabupaten)",
+  "city_slug": "sumba-timur-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5487103",
+      "address": "Jl. Gatot Subroto"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Banggai (Kabupaten)",
+  "city_slug": "banggai-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "7494702",
+      "address": "Jl. Poros Batui Toili"
+    },
+    {
+      "id": "7494720",
+      "address": "Jl. Jend. Sudirman"
+    },
+    {
+      "id": "7494721",
+      "address": "Jl. Desa Biak Kec. Luwuk"
+    },
+    {
+      "id": "7494724",
+      "address": "Jl. Mt Haryono"
+    },
+    {
+      "id": "7494725",
+      "address": "Jl. Sidomakmur Kec Moilong"
+    },
+    {
+      "id": "7494726",
+      "address": "Jl. Rusa Kencana"
+    },
+    {
+      "id": "7494727",
+      "address": "Jl. Ahmad Yani"
+    }
+  ]
+}

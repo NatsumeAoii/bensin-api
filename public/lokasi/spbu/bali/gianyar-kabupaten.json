@@ -1,0 +1,94 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Gianyar (Kabupaten)",
+  "city_slug": "gianyar-kabupaten",
+  "count": 21,
+  "outlets": [
+    {
+      "id": "5480501",
+      "address": "Jl. Raya Batuan Gianyar"
+    },
+    {
+      "id": "5480503",
+      "address": "Jl. Raya Tebongkang Singakerta Ubud"
+    },
+    {
+      "id": "5480505",
+      "address": "Jl. Raya Kemenuh-Sukawati"
+    },
+    {
+      "id": "5480506",
+      "address": "Jl. Raya Celuk"
+    },
+    {
+      "id": "5480507",
+      "address": "Jl. Bypass Dharma Giri"
+    },
+    {
+      "id": "5480508",
+      "address": "Jl. Raya Batubulan"
+    },
+    {
+      "id": "5480509",
+      "address": "Jl. Banjar Yangloni Peliatan Ubud"
+    },
+    {
+      "id": "5480510",
+      "address": "Jl. Br. Semaon, Desa Puhu, Kec.Payangan"
+    },
+    {
+      "id": "5480511",
+      "address": "Jl. Prof. Dr. Ida Bagus Mantra"
+    },
+    {
+      "id": "5480512",
+      "address": "Jl. Raya Teges Kanginan"
+    },
+    {
+      "id": "5480513",
+      "address": "Jl. Raya Lodtunduh"
+    },
+    {
+      "id": "5480514",
+      "address": "Jl. Br Bunutan, Desa Kedewatan"
+    },
+    {
+      "id": "5480515",
+      "address": "Jl. Bay Pass Prof Dr Ida Bagus Mantra"
+    },
+    {
+      "id": "5480516",
+      "address": "Jl. Sanding Seronggo, Sanding Tampaksiring, Gianyar"
+    },
+    {
+      "id": "5480517",
+      "address": "Jl. Baypas Ib Mantra"
+    },
+    {
+      "id": "5480518",
+      "address": "Jl. Raya Kebo Iwa"
+    },
+    {
+      "id": "5480519",
+      "address": "Jl. Raya Bedulu"
+    },
+    {
+      "id": "5480520",
+      "address": "Jl. Raya Andong"
+    },
+    {
+      "id": "5480522",
+      "address": "Jl. Br Blahtanah"
+    },
+    {
+      "id": "5480524",
+      "address": "Jl. Raya Bukit Jati Samplangan Gianyar"
+    },
+    {
+      "id": "5480526",
+      "address": "Jl. Prof. Dr. Ida Bagus Mantra"
+    }
+  ]
+}

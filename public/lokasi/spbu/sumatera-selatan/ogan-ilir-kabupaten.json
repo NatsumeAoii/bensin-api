@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Ogan Ilir (Kabupaten)",
+  "city_slug": "ogan-ilir-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "2330623",
+      "address": "Jl. Lingkar Selatan No. 08"
+    },
+    {
+      "id": "24306137",
+      "address": "Jl. Palembang - Prabumulih Km 34"
+    },
+    {
+      "id": "2430626",
+      "address": "Jl. Lintas Timur Indralaya Km 35 Oi"
+    },
+    {
+      "id": "2430633",
+      "address": "Jl. Desa Tanjung Seteko Indralaya Km. 2"
+    }
+  ]
+}

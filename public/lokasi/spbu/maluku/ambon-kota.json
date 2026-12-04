@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Ambon (Kota)",
+  "city_slug": "ambon-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "8497101",
+      "address": "Jl. Slamet Riady - Belakang Kota"
+    },
+    {
+      "id": "8497102",
+      "address": "Jl. Piere Tandean"
+    },
+    {
+      "id": "8497103",
+      "address": "Jl. Wolter Monginsidi 108"
+    },
+    {
+      "id": "8497104",
+      "address": "Jl. Komodor Leo Watimena"
+    },
+    {
+      "id": "8497106",
+      "address": "Jl. Jendral Sudirman"
+    }
+  ]
+}

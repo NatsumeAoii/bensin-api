@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Padang Lawas Utara (Kabupaten)",
+  "city_slug": "padang-lawas-utara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14227339",
+      "address": "Jl. Hutaimbaru"
+    }
+  ]
+}

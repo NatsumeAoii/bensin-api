@@ -1,0 +1,294 @@
+{
+  "family": "spbu",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "city": "Jakarta Timur (Kota)",
+  "city_slug": "jakarta-timur-kota",
+  "count": 71,
+  "outlets": [
+    {
+      "id": "3113101",
+      "address": "Jl. Ptamuka Raya No. 18A"
+    },
+    {
+      "id": "3113301",
+      "address": "Jl. Otista Raya No 69-71"
+    },
+    {
+      "id": "3113401",
+      "address": "Jl. Raya Bekasi Timur Klender"
+    },
+    {
+      "id": "3113402",
+      "address": "Jl. Raya Kalimalang"
+    },
+    {
+      "id": "3113602",
+      "address": "Jl. Mayjen Sutoyo"
+    },
+    {
+      "id": "3113701",
+      "address": "Jl. Raya Bogor Km 28"
+    },
+    {
+      "id": "3113902",
+      "address": "Jl. Raya Bekasi, Km.21 Rawaterte"
+    },
+    {
+      "id": "3313401",
+      "address": "Jl. Ispeksi Kalimalang No 42"
+    },
+    {
+      "id": "3313402",
+      "address": "Jl. Kolonel Soegiono"
+    },
+    {
+      "id": "3413101",
+      "address": "Jl. Ahmad Yani No 114A"
+    },
+    {
+      "id": "3413102",
+      "address": "Jl. Matraman Raya No 44"
+    },
+    {
+      "id": "3413103",
+      "address": "Jl. Matraman Raya No 84"
+    },
+    {
+      "id": "3413201",
+      "address": "Jl. I Gusti Ngurah Rai"
+    },
+    {
+      "id": "3413202",
+      "address": "Jl. Perintis Kemerdekaan 194"
+    },
+    {
+      "id": "3413203",
+      "address": "Jl. Kayuputih Raya"
+    },
+    {
+      "id": "3413205",
+      "address": "Jl. Perintis Kemerdekaan No.50"
+    },
+    {
+      "id": "3413206",
+      "address": "Jl. Pemuda Kav 3-4"
+    },
+    {
+      "id": "3413208",
+      "address": "Jl. Rawamangun Muka Raya No.1"
+    },
+    {
+      "id": "3413209",
+      "address": "Jl. Pemuda No. 40-41"
+    },
+    {
+      "id": "3413302",
+      "address": "Jl. D.I Panjaitan Kav 25"
+    },
+    {
+      "id": "3413305",
+      "address": "Jl. Raya Otista No.64B"
+    },
+    {
+      "id": "3413306",
+      "address": "Jl. Jatinegara Timur No.54"
+    },
+    {
+      "id": "3413307",
+      "address": "Jl. Jatinegara Barat No 83"
+    },
+    {
+      "id": "3413401",
+      "address": "Jl. Inspeksi Saluran Kalimalang No.01 Kav. Agraria Duren Sawit Jakarta Timur"
+    },
+    {
+      "id": "3413402",
+      "address": "Jl. Pahlawan Revolusi"
+    },
+    {
+      "id": "3413403",
+      "address": "Jl. Pahlawan Revolusi Pondok Nambu"
+    },
+    {
+      "id": "3413406",
+      "address": "Jl. Rawa Jaya"
+    },
+    {
+      "id": "3413407",
+      "address": "Jl. Radin Intan II. No 49 Buaran"
+    },
+    {
+      "id": "3413409",
+      "address": "Jl. Radin Inten N0 17"
+    },
+    {
+      "id": "3413410",
+      "address": "Jl. Radin Intan II, Duren Sawit"
+    },
+    {
+      "id": "3413412",
+      "address": "Jl. Basuki Rahmat No.9"
+    },
+    {
+      "id": "3413413",
+      "address": "Jl. Cipinang Jaya Blok J 142 146"
+    },
+    {
+      "id": "3413414",
+      "address": "Jl. Basuki Rahmat No. 64"
+    },
+    {
+      "id": "3413416",
+      "address": "Jl. Sukamto"
+    },
+    {
+      "id": "3413418",
+      "address": "Jl. H. Naman No. 29"
+    },
+    {
+      "id": "3413419",
+      "address": "Jl. Raden Inten 2 No 60"
+    },
+    {
+      "id": "3413420",
+      "address": "Jl. Raya Kalimalang"
+    },
+    {
+      "id": "3413421",
+      "address": "Jl. I Gusti Ngurah Rai Pondok Kopi Jakarta Timur"
+    },
+    {
+      "id": "3413501",
+      "address": "Jl. Condet Raya No 321"
+    },
+    {
+      "id": "3413502",
+      "address": "Jl. Raya Condet"
+    },
+    {
+      "id": "3413503",
+      "address": "Jl. Pinang Ranti"
+    },
+    {
+      "id": "3413504",
+      "address": "Jl. Raya Pondok Gede No.39"
+    },
+    {
+      "id": "3413505",
+      "address": "Jl. Raya Bogor Km 19 No. 109-110"
+    },
+    {
+      "id": "3413506",
+      "address": "Jl. Pusdiklat Depnaker"
+    },
+    {
+      "id": "3413602",
+      "address": "Jl. Dewi Sartika"
+    },
+    {
+      "id": "3413603",
+      "address": "Jl. Raya Jatiwaringin No. 4"
+    },
+    {
+      "id": "3413604",
+      "address": "Jl. Dewi Sartika 232"
+    },
+    {
+      "id": "3413605",
+      "address": "Jl. Raya Halim Perdanakusuma No 11"
+    },
+    {
+      "id": "3413703",
+      "address": "Jl. Raya Ciracas No 107 Jakarta Timur"
+    },
+    {
+      "id": "3413704",
+      "address": "Jl. Raya Bogor Km 24.7 Ciracas"
+    },
+    {
+      "id": "3413706",
+      "address": "Jl. Jambore Raya No. 8 Cibubur"
+    },
+    {
+      "id": "3413708",
+      "address": "Jl. Kelapa Dua Wetan"
+    },
+    {
+      "id": "3413709",
+      "address": "Jl. Pkp Raya No.1"
+    },
+    {
+      "id": "3413711",
+      "address": "Jl. Raya Bogor Km.21"
+    },
+    {
+      "id": "3413801",
+      "address": "Jl. Pintu II Tmii"
+    },
+    {
+      "id": "3413802",
+      "address": "Jl. Raya Pondok Gede"
+    },
+    {
+      "id": "3413803",
+      "address": "Jl. Raya Bina Marga"
+    },
+    {
+      "id": "3413804",
+      "address": "Jl. Supriyadi No 100"
+    },
+    {
+      "id": "3413805",
+      "address": "Jl. Pagelarang No. 47"
+    },
+    {
+      "id": "3413806",
+      "address": "Jl. Supriyadi Outer Ringroad No.27"
+    },
+    {
+      "id": "3413808",
+      "address": "Jl. Raya Cipayung"
+    },
+    {
+      "id": "3413809",
+      "address": "Jl. Tol Jagorawi Km 10 Munjul Cipayung Jakarta Timur"
+    },
+    {
+      "id": "3413901",
+      "address": "Jl. Bekasi Timur Raya No 29"
+    },
+    {
+      "id": "3413903",
+      "address": "Jl. Raya Penggilingan"
+    },
+    {
+      "id": "3413905",
+      "address": "Jl. Ry Pulo Gebang"
+    },
+    {
+      "id": "3413906",
+      "address": "Jl. Raya Cakung Cilincing Km 1.5"
+    },
+    {
+      "id": "3413907",
+      "address": "Jl. Sentra Primer"
+    },
+    {
+      "id": "3413908",
+      "address": "Jl. Sri Sultan Hamengkubuwono Ix Km.26"
+    },
+    {
+      "id": "3413909",
+      "address": "Jl. Krt Radjiman"
+    },
+    {
+      "id": "3413910",
+      "address": "Jl. Sultan Hamengkubuwono IX Km. 24"
+    },
+    {
+      "id": "3413911",
+      "address": "Jl. Alternatif Sisi Tol Pulo Gebang"
+    }
+  ]
+}

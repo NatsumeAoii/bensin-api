@@ -1,0 +1,52 @@
+{
+  "family": "bright",
+  "city": "YOGYAKARTA",
+  "city_slug": "yogyakarta",
+  "count": 6,
+  "stores": 6,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 85,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA ADISUCIPTO",
+      "city": "YOGYAKARTA",
+      "address": "JL. RAYA ADISUCIPTO KM. 7, YOGYAKARTA"
+    },
+    {
+      "id": 86,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA KALIURANG",
+      "city": "YOGYAKARTA",
+      "address": "JL. KALIURANG KM. 5, YOGYAKARTA"
+    },
+    {
+      "id": 87,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA KOTA BARU",
+      "city": "YOGYAKARTA",
+      "address": "JL. JEND. SUDIRMAN NO. 25, YOGYAKARTA"
+    },
+    {
+      "id": 88,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA MALIOBORO",
+      "city": "YOGYAKARTA",
+      "address": "JL. MALIOBORO NO. 42, YOGYAKARTA"
+    },
+    {
+      "id": 89,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA UGM",
+      "city": "YOGYAKARTA",
+      "address": "JL. P. GEJAYAN NO. 2, YOGYAKARTA"
+    },
+    {
+      "id": 90,
+      "kind": "store",
+      "name": "BRIGHT YOGYAKARTA WIROBRAJAN",
+      "city": "YOGYAKARTA",
+      "address": "JL. WIROBRAJAN NO. 80, YOGYAKARTA"
+    }
+  ]
+}

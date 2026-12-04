@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Probolinggo (Kota)",
+  "city_slug": "probolinggo-kota",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "5467203",
+      "address": "Jl. Hasan Genggong No 121"
+    },
+    {
+      "id": "5467204",
+      "address": "Jl. Soekarno Hatta 99"
+    },
+    {
+      "id": "5467206",
+      "address": "Jl. Raya Bromo No. 53"
+    },
+    {
+      "id": "5467211",
+      "address": "Jl. Ikan Belanak No.9"
+    },
+    {
+      "id": "5467218",
+      "address": "Jl. Raya Bromo 20 - 21"
+    },
+    {
+      "id": "5467219",
+      "address": "Jl. Mastrip Kav 50-51"
+    }
+  ]
+}

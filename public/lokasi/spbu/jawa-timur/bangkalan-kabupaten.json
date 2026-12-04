@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Bangkalan (Kabupaten)",
+  "city_slug": "bangkalan-kabupaten",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "5369110",
+      "address": "Jl. Ds Morkepek Kec Labang"
+    },
+    {
+      "id": "5369112",
+      "address": "Jl. Raya Galis-Blega Ds. Paterongan"
+    },
+    {
+      "id": "5469101",
+      "address": "Jl. Raya Blega Km. 3"
+    },
+    {
+      "id": "5469102",
+      "address": "Jl. Raya Kamal"
+    },
+    {
+      "id": "5469104",
+      "address": "Jl. Sukarno Hatta No. 03"
+    },
+    {
+      "id": "5469105",
+      "address": "Jl. Raya Al-Bahar Ia, Tengket Kab. Bangkalan"
+    },
+    {
+      "id": "5469107",
+      "address": "Jl. Raya Patemon Tanah Merah"
+    },
+    {
+      "id": "5469108",
+      "address": "Jl. Raya Keleyan Km.12"
+    },
+    {
+      "id": "5469111",
+      "address": "Jl. Raya Burneh"
+    }
+  ]
+}

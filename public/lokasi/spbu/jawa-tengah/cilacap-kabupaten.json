@@ -1,0 +1,102 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Cilacap (Kabupaten)",
+  "city_slug": "cilacap-kabupaten",
+  "count": 23,
+  "outlets": [
+    {
+      "id": "4453201",
+      "address": "Jl. Raya Karangkandri No.1"
+    },
+    {
+      "id": "4453203",
+      "address": "Jl. Bhayangkara No 92 Majenang Cilacap"
+    },
+    {
+      "id": "4453204",
+      "address": "Jl. Raya Tugu Timur Sampang"
+    },
+    {
+      "id": "4453205",
+      "address": "Jl. Gatot Subroto No.7"
+    },
+    {
+      "id": "4453206",
+      "address": "Jl. Raya Karangpucung Cilacap"
+    },
+    {
+      "id": "4453207",
+      "address": "Jl. Perintis Kemerdekaan No 92"
+    },
+    {
+      "id": "4453208",
+      "address": "Jl. Raya Sidareja - Gandrungmangu"
+    },
+    {
+      "id": "4453209",
+      "address": "Jl. Lingkar Selatan"
+    },
+    {
+      "id": "4453210",
+      "address": "Jl. Raya Wanareja"
+    },
+    {
+      "id": "4453211",
+      "address": "Jl. A. Yani Kedawung Kroya"
+    },
+    {
+      "id": "4453212",
+      "address": "Jl. Raya Tritih Lor"
+    },
+    {
+      "id": "4453213",
+      "address": "Jl. Raya Sampang Buntu Km 4 Karangjati"
+    },
+    {
+      "id": "4453214",
+      "address": "Jl. Raya Cimanggu Km 8 Majenang"
+    },
+    {
+      "id": "4453215",
+      "address": "Jl. Raya Padangjaya - Majenang"
+    },
+    {
+      "id": "4453216",
+      "address": "Jl. Raya Diponegoro"
+    },
+    {
+      "id": "4453217",
+      "address": "Jl. Tentara Pelajar"
+    },
+    {
+      "id": "4453218",
+      "address": "Jl. Raya Kubangkakangkung Kawunganten Cilacap"
+    },
+    {
+      "id": "4453219",
+      "address": "Jl. Raya Slarang Km,17 Kesugihan Cilacap"
+    },
+    {
+      "id": "4453220",
+      "address": "Jl. Yos.Sudarso N0 3"
+    },
+    {
+      "id": "4453221",
+      "address": "Jl. A. Yani"
+    },
+    {
+      "id": "4453222",
+      "address": "Jl. Raya Banjar-Majenang Km 1"
+    },
+    {
+      "id": "4453223",
+      "address": "Jl. Raya Kedungreja Ds.Bangunreja"
+    },
+    {
+      "id": "4453224",
+      "address": "Jl. Gatot Subroto"
+    }
+  ]
+}

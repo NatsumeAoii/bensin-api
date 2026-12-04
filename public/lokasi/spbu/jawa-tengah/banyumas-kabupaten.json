@@ -1,0 +1,118 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Banyumas (Kabupaten)",
+  "city_slug": "banyumas-kabupaten",
+  "count": 27,
+  "outlets": [
+    {
+      "id": "4453101",
+      "address": "Jl. Raya Barat Km.1 Ajibarang Kulon"
+    },
+    {
+      "id": "4453102",
+      "address": "Jl. Desa Kradenan"
+    },
+    {
+      "id": "4453103",
+      "address": "Jl. Jendral Sudirman Timur 147"
+    },
+    {
+      "id": "4453105",
+      "address": "Jl. Raya Barat Wangon Banyumas"
+    },
+    {
+      "id": "4453106",
+      "address": "Jl. Gerilya Timur No.46"
+    },
+    {
+      "id": "4453107",
+      "address": "Jl. Gerilya Barat 31 Tanjung Purwokerto"
+    },
+    {
+      "id": "4453108",
+      "address": "Jl. Yos Sudarso No 32 Kali Bogor Purwokerto"
+    },
+    {
+      "id": "4453109",
+      "address": "Jl. Raya Cilongok-Ajibarang"
+    },
+    {
+      "id": "4453110",
+      "address": "Jl. Suparjo Rustam"
+    },
+    {
+      "id": "4453111",
+      "address": "Jl. Raya Jatilawang - Rawalo - Banyumas"
+    },
+    {
+      "id": "4453112",
+      "address": "Jl. Raya Sokaraja - Purbalingga Km.3 Desa Klahang"
+    },
+    {
+      "id": "4453113",
+      "address": "Jl. Raya Banyumas-Buntu Km.1"
+    },
+    {
+      "id": "4453114",
+      "address": "Jl. Raya Kedungrandu - Patikraja"
+    },
+    {
+      "id": "4453115",
+      "address": "Jl. H R Boenyamin Pabuaran Purwokerto Utara"
+    },
+    {
+      "id": "4453116",
+      "address": "Jl. Soeparjo Rustam No.170"
+    },
+    {
+      "id": "4453117",
+      "address": "Jl. Sultan Agung - Karang Nanas"
+    },
+    {
+      "id": "4453118",
+      "address": "Jl. Ajibarang- Bumiayu"
+    },
+    {
+      "id": "4453119",
+      "address": "Jl. Senopati Purwokerto Timur"
+    },
+    {
+      "id": "4453120",
+      "address": "Jl. Raya Wangon - Ajibarang Km 2 Jambu"
+    },
+    {
+      "id": "4453122",
+      "address": "Jl. Jend. Gatot Subroto"
+    },
+    {
+      "id": "4453123",
+      "address": "Jl. Yos Sudarso No 141"
+    },
+    {
+      "id": "4453124",
+      "address": "Jl. Raya Jatilawang Wangon"
+    },
+    {
+      "id": "4453125",
+      "address": "Jl. Raya Tambak-Sumpiuh Km 28"
+    },
+    {
+      "id": "4453126",
+      "address": "Jl. Overste Isdiman No.11"
+    },
+    {
+      "id": "4453127",
+      "address": "Jl. Pahlawan"
+    },
+    {
+      "id": "4453128",
+      "address": "Jl. Raya Buntu Sumpiuh Km.5 Kedungpring Kemranjen Banyumas"
+    },
+    {
+      "id": "4453130",
+      "address": "Jl. Raya Purwokerto - Ajibarang"
+    }
+  ]
+}

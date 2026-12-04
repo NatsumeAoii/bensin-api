@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Banyuwangi (Kabupaten)",
+  "city_slug": "banyuwangi-kabupaten",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "5168439",
+      "address": "Jl. Gatot Subroto No 72 Ketapang Banyuwangi"
+    },
+    {
+      "id": "5468402",
+      "address": "Jl. Raya Cluring Ds. Cluring Kec. Cluring Kab. Banyuwangi"
+    },
+    {
+      "id": "5468403",
+      "address": "Jl. Raya Jember"
+    },
+    {
+      "id": "5468404",
+      "address": "Jl. Raya Jember"
+    },
+    {
+      "id": "5468405",
+      "address": "Jl. Raya Situbondo Km 27"
+    },
+    {
+      "id": "5468409",
+      "address": "Jl. Raya Watu Dodol Km 10"
+    },
+    {
+      "id": "5468410",
+      "address": "Jl. Raya Rogojampi Ds. Sukonatar Kec. Srono Kab. Banyuwangi"
+    },
+    {
+      "id": "5468411",
+      "address": "Jl. Raya No. 36 Rogojampi"
+    },
+    {
+      "id": "5468412",
+      "address": "Jl. Curahketangi"
+    },
+    {
+      "id": "5468413",
+      "address": "Jl. Raya Grajagan"
+    },
+    {
+      "id": "5468414",
+      "address": "Jl. Dsn. Sidorejo Yosomulyo Gambiran"
+    },
+    {
+      "id": "5468416",
+      "address": "Jl. Raya Situbondo Bangsring Wongsorejo"
+    },
+    {
+      "id": "5468418",
+      "address": "Jl. Dusun Krajan Desa Mangir"
+    },
+    {
+      "id": "5468419",
+      "address": "Jl. Karangsari Sempu"
+    },
+    {
+      "id": "5468420",
+      "address": "Jl. Bhayangkara, Dusun Yudomulyo, Desa Ringintelu, Kecamatan Bangorejo, Banyuwangi"
+    },
+    {
+      "id": "5468421",
+      "address": "Jl. Banyuwangi"
+    },
+    {
+      "id": "5468422",
+      "address": "Jl. Sultan Agung Petahunan"
+    },
+    {
+      "id": "5468423",
+      "address": "Jl. Gatot Subroto Km 7"
+    },
+    {
+      "id": "5468427",
+      "address": "Jl. Glagahagung"
+    },
+    {
+      "id": "5468428",
+      "address": "Jl. Gajah Mada No 28 Penataban Giri Banyuwangi"
+    },
+    {
+      "id": "5468431",
+      "address": "Jl. Sukomade Sumbermulya"
+    },
+    {
+      "id": "5468432",
+      "address": "Jl. Lijen"
+    },
+    {
+      "id": "5468433",
+      "address": "Jl. Sumberayu"
+    },
+    {
+      "id": "5468435",
+      "address": "Jl. Sempu Tegalarum"
+    },
+    {
+      "id": "5468436",
+      "address": "Jl. Raya Genteng-Rogojampi Sumbersari"
+    },
+    {
+      "id": "5568440",
+      "address": "Jl. Bhayangkara Dusun Seloagung Desa Siliragung Kec. Siliragung Kab. Banyuwangi"
+    }
+  ]
+}

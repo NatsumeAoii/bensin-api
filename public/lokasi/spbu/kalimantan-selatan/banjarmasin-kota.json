@@ -1,0 +1,62 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Banjarmasin (Kota)",
+  "city_slug": "banjarmasin-kota",
+  "count": 13,
+  "outlets": [
+    {
+      "id": "63701001",
+      "address": "Jl. Lingkar Utara Dalam"
+    },
+    {
+      "id": "63701002",
+      "address": "Jl. Lingkar Dalam Selatan"
+    },
+    {
+      "id": "63701003",
+      "address": "Jl. Veteran"
+    },
+    {
+      "id": "6470101",
+      "address": "Jl. Sutoyo S No 3"
+    },
+    {
+      "id": "6470102",
+      "address": "Jl. Adhyaksa Raya No.2 Banjarmasin"
+    },
+    {
+      "id": "6470103",
+      "address": "Jl. S Parman No 1"
+    },
+    {
+      "id": "6470104",
+      "address": "Jl. Jendral Sudirman No.1 Banjarmasin"
+    },
+    {
+      "id": "6470105",
+      "address": "Jl. Sultan Adam"
+    },
+    {
+      "id": "6470106",
+      "address": "Jl. Gubernur Soebardjo"
+    },
+    {
+      "id": "6470107",
+      "address": "Jl. Gubernur Subarjo Km 3.5"
+    },
+    {
+      "id": "6470108",
+      "address": "Jl. Belitung Darat Kelurahan Kuin Selatan"
+    },
+    {
+      "id": "6470109",
+      "address": "Jl. Brigjen H. Hasan Basri"
+    },
+    {
+      "id": "6470201",
+      "address": "Jl. A Yani Km 5,7 Banjarmasin"
+    }
+  ]
+}

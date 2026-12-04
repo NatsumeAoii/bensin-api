@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Pidie (Kabupaten)",
+  "city_slug": "pidie-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "14241103",
+      "address": null
+    },
+    {
+      "id": "14241403",
+      "address": null
+    },
+    {
+      "id": "14241470",
+      "address": "Jl. Desa Blang Lilei Sp.Keumangan Beureunun Pidie"
+    }
+  ]
+}

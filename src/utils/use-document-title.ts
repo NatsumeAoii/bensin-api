@@ -21,6 +21,20 @@ export function useDocumentTitle(title: string | null): void {
 }
 
 /**
+ * Builds an absolute canonical URL for a route, preserving the deployment
+ * base path (for example `/bensin-api/` on GitHub Pages).
+ */
+export function buildCanonicalUrl(
+  path: string,
+  baseUrl: string,
+  origin: string
+): string {
+  const base = new URL(baseUrl, origin);
+  const relativePath = path === "/" ? "" : `${path.replace(/^\/+|\/+$/g, "")}/`;
+  return new URL(relativePath, base).href;
+}
+
+/**
  * Maintains a single `<link rel="canonical">` in the document head pointing at
  * the current route's absolute URL. Without per-route canonicals, all 40+
  * province routes would share the index canonical, hurting SEO indexability.
@@ -32,7 +46,11 @@ export function useCanonicalUrl(path: string | null): void {
   useEffect(() => {
     if (path === null || typeof document === "undefined") return;
 
-    const href = `${window.location.origin}${path}`;
+    const href = buildCanonicalUrl(
+      path,
+      import.meta.env.BASE_URL,
+      window.location.origin
+    );
     let link = document.head.querySelector<HTMLLinkElement>(
       'link[rel="canonical"]'
     );

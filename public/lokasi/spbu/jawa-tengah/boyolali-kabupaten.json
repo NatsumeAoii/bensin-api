@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Boyolali (Kabupaten)",
+  "city_slug": "boyolali-kabupaten",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "4157301",
+      "address": "Jl. Raya Solo - Semarang Km 20"
+    },
+    {
+      "id": "4457301",
+      "address": "Jl. Raya Gemolong-Karanggede Km. 15 Andong"
+    },
+    {
+      "id": "4457302",
+      "address": "Jl. Solo-Jogja Km.14, Karangduren,Sawit,Boyolali"
+    },
+    {
+      "id": "4457303",
+      "address": "Jl. Kaligentong, Ampel, Boyolali"
+    },
+    {
+      "id": "4457304",
+      "address": "Jl. Tegal Mulyo"
+    },
+    {
+      "id": "4457305",
+      "address": "Jl. Ds. Penggung"
+    },
+    {
+      "id": "4457306",
+      "address": "Jl. Karanggede-Gemolong Km 1"
+    },
+    {
+      "id": "4457307",
+      "address": "Jl. Simo-Bangak Km 1 Pelem Simo Boyolali"
+    },
+    {
+      "id": "4457308",
+      "address": "Jl. Alternatif Boyolali-Klaten"
+    },
+    {
+      "id": "4457309",
+      "address": "Jl. Raya Boyolali-Semarang Km. 5 Boyolali"
+    },
+    {
+      "id": "4457310",
+      "address": "Jl. Boyolali-Magelang Km 4,5 Jelok Cepogo Boyolali"
+    },
+    {
+      "id": "4457311",
+      "address": "Jl. Alt Boyolali - Klaten"
+    },
+    {
+      "id": "4457312",
+      "address": "Jl. Raya Boyolali Semarang Km 10"
+    },
+    {
+      "id": "4457316",
+      "address": "Jl. Pemuda Kridanggo, Gudang, Siswodipuran, Boyolali"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "family": "lpg",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "count": 16,
+  "agent_count": 9,
+  "outlet_count": 7,
+  "locations": [
+    {
+      "id": "195f9978-ae28-4766-a1c9-376c63ec5b85",
+      "name": "AGEN LPG PT AFB",
+      "type": "Agen",
+      "city": "Kab. Tojo Una Una",
+      "address": "Desa Pusungi"
+    },
+    {
+      "id": "eb8694a3-1b41-434a-9504-1148277adab1",
+      "name": "AGEN LPG PT AKAR TUNAS MANUNGGAL",
+      "type": "Agen",
+      "city": "Kab. Donggala",
+      "address": "Jalan Trans Sulawesi Palu Donggala Loli Oge"
+    },
+    {
+      "id": "018a443d-d34e-4d90-9b45-b3c4d4ebd433",
+      "name": "AGEN LPG PT INDO GAS PRATAMA",
+      "type": "Agen",
+      "city": "Kota Palu",
+      "address": "Jalan Sungai Surumana No 16a  Kecamatan Palu Barat Kelurahan Siranindi"
+    },
+    {
+      "id": "a3571696-0811-400c-b932-1d2d5d7ba518",
+      "name": "AGEN LPG PT INTAN PARIGI GAS",
+      "type": "Agen",
+      "city": "Kab. Parigi Moutong",
+      "address": "Jalan Trans Sulawesi Kelurahan Pangi"
+    },
+    {
+      "id": "ad6249ad-78ff-4bb9-8dae-eff2dd04c714",
+      "name": "AGEN LPG PT INTI UTAMA ENERGI SULTENG",
+      "type": "Agen",
+      "city": "Kab. Poso",
+      "address": "Jalan Karawasa Kel Madale Poso Kota Utara"
+    },
+    {
+      "id": "59dc7386-e477-464a-9fc7-5e61f427c971",
+      "name": "AGEN LPG PT KALCO PATRA ENERGI",
+      "type": "Agen",
+      "city": "Kota Palu",
+      "address": "Jalann Puenjula Kota Palu"
+    },
+    {
+      "id": "104cd8b1-1c49-437c-9576-49fe94279300",
+      "name": "AGEN LPG PT MAHDICO SEJAHTERA",
+      "type": "Agen",
+      "city": "Kab. Banggai",
+      "address": "Jalan Trans Sulawesi Desa Bunga Kec Luwuk Utara Kab Banggai"
+    },
+    {
+      "id": "5a500713-9717-4282-9a2d-69fe5ccf357b",
+      "name": "AGEN LPG PT POETRA TUNGGAL MANDIRI JAYA GAS",
+      "type": "Agen",
+      "city": "Kota Palu",
+      "address": "Jalan Sungai Tanamea No 1"
+    },
+    {
+      "id": "924fc155-9a29-4aef-9658-6f38680c6f2c",
+      "name": "AGEN LPG PT SERBA TEHNIK PRIMA",
+      "type": "Agen",
+      "city": "Kab. Morowali",
+      "address": "Jalan Trans Sulawesi Desa Parilangke"
+    },
+    {
+      "id": "5bb682de-ce05-424b-a69a-89a5a07b0088",
+      "name": "OUTLET LPG NPSO - OUTLET ABD ILLA HUSEN",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan Gunung Loli Lrg 5"
+    },
+    {
+      "id": "2f4e6e69-6971-409e-9e35-d3a5e9200196",
+      "name": "OUTLET LPG NPSO - OUTLET AL GAZALI",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan Sukarno Hatta"
+    },
+    {
+      "id": "d0184a63-7544-4e4e-abb4-baf2323d93fc",
+      "name": "OUTLET LPG NPSO - OUTLET ANDI GUSRIATI",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan Jamur"
+    },
+    {
+      "id": "8bae3e84-75f5-4174-9dff-0605987a8826",
+      "name": "OUTLET LPG NPSO - OUTLET IDRUS YAHYA",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan Wr Supratman No 84"
+    },
+    {
+      "id": "039e3bf8-d260-4fe2-9898-7af7b8e24c74",
+      "name": "OUTLET LPG NPSO - OUTLET RIDWAN",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan S Ogomojolo"
+    },
+    {
+      "id": "ac257084-b2d8-4f65-a83e-168c439c9b61",
+      "name": "OUTLET LPG NPSO - OUTLET ZAHRA",
+      "type": "Outlet",
+      "city": "Kota Palu",
+      "address": "Jalan Danau Talaga"
+    },
+    {
+      "id": "5f50fffd-b208-4c49-a730-f9ab6e74487a",
+      "name": "OUTLET LPG NPSO - TOLIS MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Toli Toli",
+      "address": "Jalan Vetran V"
+    }
+  ]
+}

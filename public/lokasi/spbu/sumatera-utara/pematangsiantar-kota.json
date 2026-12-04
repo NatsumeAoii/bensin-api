@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Pematangsiantar (Kota)",
+  "city_slug": "pematangsiantar-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "14211201",
+      "address": "Jl. Melantonsiregar"
+    },
+    {
+      "id": "14211206",
+      "address": "Jl. Medan Km. 4 No. 44"
+    },
+    {
+      "id": "14211211",
+      "address": "Jl. Medan Km 5.5"
+    },
+    {
+      "id": "14211277",
+      "address": "Jl. Sisingamangaraja"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Tangerang Selatan (Kota)",
+  "city_slug": "tangerang-selatan-kota",
+  "count": 42,
+  "outlets": [
+    {
+      "id": "3115301",
+      "address": "Jl. Letnan Sutopo Kav 2A Bsd"
+    },
+    {
+      "id": "3115302",
+      "address": "Jl. Pahlawan Seribu Kav Comercial"
+    },
+    {
+      "id": "3115303",
+      "address": "Jl. Kampung Baru"
+    },
+    {
+      "id": "3115401",
+      "address": "Jl. Sudirman Sektor 9 Bintaro, Tangerang Selatan"
+    },
+    {
+      "id": "3115402",
+      "address": "Jl. Ir.H.Juanda Ciputat Timut"
+    },
+    {
+      "id": "3415201",
+      "address": "Jl. Raya Ceger No 2"
+    },
+    {
+      "id": "3415204",
+      "address": "Jl. Raya Jombang Pondok Aren Tangerang Selatan"
+    },
+    {
+      "id": "3415206",
+      "address": "Jl. Tembusan Graha Bintaro"
+    },
+    {
+      "id": "3415207",
+      "address": "Jl. Pondok Kacang Timur Pondok Aren No.69"
+    },
+    {
+      "id": "3415209",
+      "address": "Jl. Bintaro Raya Sektor 3"
+    },
+    {
+      "id": "3415301",
+      "address": "Jl. Raya Serpong No 100"
+    },
+    {
+      "id": "3415302",
+      "address": "Jl. Raya Serpong"
+    },
+    {
+      "id": "3415305",
+      "address": "Jl. Pahlawan Seribu Sektor 8 Kav 5 No 405 Bsd"
+    },
+    {
+      "id": "3415307",
+      "address": "Jl. Raya Puspitek"
+    },
+    {
+      "id": "3415308",
+      "address": "Jl. Ciater Raya No 59, Kel Ciater, Kec Serpong, Kota Tangerang Selatan - Banten"
+    },
+    {
+      "id": "3415309",
+      "address": "Jl. Raya Rawa Buntu,No 1"
+    },
+    {
+      "id": "3415312",
+      "address": "Jl. Taman Makam Pahlawan 1000"
+    },
+    {
+      "id": "3415314",
+      "address": "Jl. Raya Ciater Barat No. 98"
+    },
+    {
+      "id": "3415315",
+      "address": "Jl. Raya Bhayangkara"
+    },
+    {
+      "id": "3415316",
+      "address": "Jl. Subiyanto Bsd Kav. 2A"
+    },
+    {
+      "id": "3415317",
+      "address": "Jl. Raya Ciater Serpong Tangsel"
+    },
+    {
+      "id": "3415319",
+      "address": "Jl. Bolevard Alam Sutera Kav B"
+    },
+    {
+      "id": "3415320",
+      "address": "Jl. Graha Raya Utama, Ds. Paku, Kota Tangerang Selatan - Banten"
+    },
+    {
+      "id": "3415322",
+      "address": "Jl. Raya Rawa Buntu Buaran Viktor Tangerang Selatan"
+    },
+    {
+      "id": "3415401",
+      "address": "Jl. Otista Raya No 51, Kelurahan Ciputat Kecamatan Ciputat"
+    },
+    {
+      "id": "3415403",
+      "address": "Jl. Raya Pajajaran"
+    },
+    {
+      "id": "3415405",
+      "address": "Jl. Ir.H.Juanda No 70"
+    },
+    {
+      "id": "3415406",
+      "address": "Jl. Aria Putra Pamulang"
+    },
+    {
+      "id": "3415407",
+      "address": "Jl. Dr Setia Budi No.120"
+    },
+    {
+      "id": "3415409",
+      "address": "Jl.M.Toha No.7"
+    },
+    {
+      "id": "3415410",
+      "address": "Jl. Wr Supratman Pondok Ranji"
+    },
+    {
+      "id": "3415412",
+      "address": "Jl. Arya Putra No.11 Ciputat Tangsel"
+    },
+    {
+      "id": "3415413",
+      "address": "Jl. Siliwangi Pamulang"
+    },
+    {
+      "id": "3415414",
+      "address": "Jl. Raya Pondok Cabe"
+    },
+    {
+      "id": "3415415",
+      "address": "Jl. Re Martadinata No.8, Kel. Cipayung, Kec. Ciputat, Kota Tangerang Selatan"
+    },
+    {
+      "id": "3415416",
+      "address": "Jl. Wr Supratman No. 17"
+    },
+    {
+      "id": "3415417",
+      "address": "Jl. Raya Siliwangi"
+    },
+    {
+      "id": "3415420",
+      "address": "Jl. Benda Raya Kp.Maruga"
+    },
+    {
+      "id": "3415421",
+      "address": "Jl. Tangerang Selatan"
+    },
+    {
+      "id": "3415424",
+      "address": "Jl. Tegal Rotan Raya"
+    },
+    {
+      "id": "3415425",
+      "address": "Rest Area Ulujami Serpong Bsd Kam 7+200"
+    },
+    {
+      "id": "3415426",
+      "address": "Jl. Re Martadinata No 35"
+    }
+  ]
+}

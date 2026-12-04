@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Pulang Pisau (Kabupaten)",
+  "city_slug": "pulang-pisau-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6374801",
+      "address": "Jl. Lintas Kalimantan Km. 59.2"
+    },
+    {
+      "id": "6473106",
+      "address": "Jl. Trans Kalimantan Km-10"
+    },
+    {
+      "id": "6474801",
+      "address": "Jl. Palangka Raya Kuala Kurun"
+    }
+  ]
+}

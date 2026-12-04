@@ -1,0 +1,102 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Sukoharjo (Kabupaten)",
+  "city_slug": "sukoharjo-kabupaten",
+  "count": 23,
+  "outlets": [
+    {
+      "id": "4157501",
+      "address": "Jl. Ir Soekarno"
+    },
+    {
+      "id": "4457101",
+      "address": "Jl. Ahmad Yani Pabelan"
+    },
+    {
+      "id": "4457106",
+      "address": "Jl. A Yani No 138. Kartasura Sukoharjo"
+    },
+    {
+      "id": "4457118",
+      "address": "Jl. Klinggen"
+    },
+    {
+      "id": "4457122",
+      "address": "Jl. Raya Solo -Semarang Km 10"
+    },
+    {
+      "id": "4457502",
+      "address": "Jl. Raya Palur No.237A Palur,Mojolaban, Sukoharjo"
+    },
+    {
+      "id": "4457503",
+      "address": "Jl. Jendral Sudirman Dompilan Jombor Bendosari Sukoharjo"
+    },
+    {
+      "id": "4457504",
+      "address": "Jl. Solo - Wonogiri Km.7"
+    },
+    {
+      "id": "4457505",
+      "address": "Jl. Rm.Hartono Kebak,Wirun,Mojolaban"
+    },
+    {
+      "id": "4457506",
+      "address": "Jl. Baki Daleman"
+    },
+    {
+      "id": "4457507",
+      "address": "Jl. Raya Solo-Wonogiri,Ds.Kepuh,Kec.Nguter,Kab.Sukoharjo"
+    },
+    {
+      "id": "4457508",
+      "address": "Jl. Kedungjambal, Tawangsari"
+    },
+    {
+      "id": "4457509",
+      "address": "Jl. Sidomulyo"
+    },
+    {
+      "id": "4457510",
+      "address": "Jl. Kh Saman Hudi Jetis"
+    },
+    {
+      "id": "4457511",
+      "address": "Jl. Slamet Riyadi No.174,Ngadirejo,Kartasura"
+    },
+    {
+      "id": "4457512",
+      "address": "Jl. Raya Solo - Tawangmangu Km. 9"
+    },
+    {
+      "id": "4457514",
+      "address": "Jl. Raya Solo-Baki . Kadilangu Baki"
+    },
+    {
+      "id": "4457515",
+      "address": "Jl. Raya Solo Sukoharjo Km 1 Kaliwingko Grogol Sukoharjo"
+    },
+    {
+      "id": "4457516",
+      "address": "Jl. Adi Sumarmo Ngabeyan Kartosuro"
+    },
+    {
+      "id": "4457517",
+      "address": "Jl. Ngirirejo Bulakrejo Sukoharjo"
+    },
+    {
+      "id": "4457518",
+      "address": "Jl. Kapten Abdul Latief ,Gayam ,Sukoharjo"
+    },
+    {
+      "id": "4457519",
+      "address": "Jl. Jetis Wonorejo Polokarto-Skh"
+    },
+    {
+      "id": "4457520",
+      "address": "Jl. Purbayan Baki"
+    }
+  ]
+}

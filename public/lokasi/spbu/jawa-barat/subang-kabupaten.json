@@ -1,0 +1,126 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Subang (Kabupaten)",
+  "city_slug": "subang-kabupaten",
+  "count": 29,
+  "outlets": [
+    {
+      "id": "3141201",
+      "address": "Jl. Raya Pantura Ciasem Hilir"
+    },
+    {
+      "id": "3341201",
+      "address": "Rest Area Cipali Km 102"
+    },
+    {
+      "id": "3341202",
+      "address": "Rest Area Tol Cipali Km 101 B"
+    },
+    {
+      "id": "3441201",
+      "address": "Jl. Raya Pusakajaya"
+    },
+    {
+      "id": "3441202",
+      "address": "Jl. Raya Cagak Km. 11"
+    },
+    {
+      "id": "3441204",
+      "address": "Jl. Raya Kalijati - Subang"
+    },
+    {
+      "id": "3441205",
+      "address": "Jl. Pasirkareumbi Kp. Poncol"
+    },
+    {
+      "id": "3441207",
+      "address": "Jl. Otista No. 241 Blok Lio"
+    },
+    {
+      "id": "3441210",
+      "address": "Jl. Raya Desa Rancaudik"
+    },
+    {
+      "id": "3441211",
+      "address": "Jl. Raya Baru Kalijati"
+    },
+    {
+      "id": "3441212",
+      "address": "Jl. Kapten Hanafiah Rawa Badak"
+    },
+    {
+      "id": "3441213",
+      "address": "Jl. Pantura Sukamandi Ciasem"
+    },
+    {
+      "id": "3441214",
+      "address": "Jl. Kp.Kalisumber,Ciberes,Patokbeusi-Sbg"
+    },
+    {
+      "id": "3441215",
+      "address": "Jl. Raya. Pagaden - Subang"
+    },
+    {
+      "id": "3441216",
+      "address": "Jl. Ds. Rancabogo Desa Tambak Mekar"
+    },
+    {
+      "id": "3441217",
+      "address": "Jl. Raya Mundusari Km 5"
+    },
+    {
+      "id": "3441219",
+      "address": "Jl. Raya Pakuhaji"
+    },
+    {
+      "id": "3441220",
+      "address": "Jl. Raya Padaasih Cibogo Subang"
+    },
+    {
+      "id": "3441221",
+      "address": "Jl. Raya Pantura Gempol Sari Patok Beusi Subang"
+    },
+    {
+      "id": "3441222",
+      "address": "Jl. Raya Sukasari Ciasem Km.4 Pamanukan Subang"
+    },
+    {
+      "id": "3441223",
+      "address": "Jl. Kapten Piere Tendean No 1"
+    },
+    {
+      "id": "3441224",
+      "address": "Jl. Mt. Haryono"
+    },
+    {
+      "id": "3441225",
+      "address": "Jl. Raya Kasomalang Kulon"
+    },
+    {
+      "id": "3441226",
+      "address": "Jl. Raya Pakuhaji"
+    },
+    {
+      "id": "3441227",
+      "address": "Jl. Raya Purwadadi Km 3"
+    },
+    {
+      "id": "3441228",
+      "address": "Jl. Raya Ahmad Yani"
+    },
+    {
+      "id": "3441229",
+      "address": "Jl. Kp. Sukaresmi"
+    },
+    {
+      "id": "3441230",
+      "address": "Jl. Raya Kotasari Km 2Pusakanagara Subang"
+    },
+    {
+      "id": "3441231",
+      "address": "Jl. Raya Palasari Dua - Babakan"
+    }
+  ]
+}

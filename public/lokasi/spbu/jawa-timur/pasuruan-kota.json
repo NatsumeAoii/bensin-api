@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Pasuruan (Kota)",
+  "city_slug": "pasuruan-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "5467101",
+      "address": "Jl. Veteran Bugul Kidul"
+    },
+    {
+      "id": "5467108",
+      "address": "Jl. Soekarno Hatta 300"
+    },
+    {
+      "id": "5467118",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "5467132",
+      "address": "Jl. Hos Cokro Aminoto"
+    }
+  ]
+}

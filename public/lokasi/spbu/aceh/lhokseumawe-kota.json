@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Lhokseumawe (Kota)",
+  "city_slug": "lhokseumawe-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "14243435",
+      "address": "Jl. Cunda"
+    },
+    {
+      "id": "14243439",
+      "address": "Jl. Medan-Banda Aceh"
+    },
+    {
+      "id": "14243440",
+      "address": null
+    },
+    {
+      "id": "14243490",
+      "address": "Jl. Merdeka Simpang Empat Bandasakti Kota Lhoseumawe"
+    }
+  ]
+}

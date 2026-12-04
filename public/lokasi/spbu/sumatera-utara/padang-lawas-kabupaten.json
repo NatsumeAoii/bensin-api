@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Padang Lawas (Kabupaten)",
+  "city_slug": "padang-lawas-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14227340",
+      "address": "Jl. Binanga"
+    },
+    {
+      "id": "14227345",
+      "address": "Desa Pasir Julu, Sosa"
+    }
+  ]
+}

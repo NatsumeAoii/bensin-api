@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Dompu (Kabupaten)",
+  "city_slug": "dompu-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5484204",
+      "address": "Jl. Lintas Sumbawa Desa Soriutu"
+    }
+  ]
+}

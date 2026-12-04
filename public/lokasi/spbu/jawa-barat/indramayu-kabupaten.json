@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Indramayu (Kabupaten)",
+  "city_slug": "indramayu-kabupaten",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "3345201",
+      "address": "Jl. Raya Ujungaris Km.1 Widasari Indramayu"
+    },
+    {
+      "id": "3445201",
+      "address": "Jl. Raya Karang Ampel Indramayu"
+    },
+    {
+      "id": "3445202",
+      "address": "Jl. Raya Pilangsari"
+    },
+    {
+      "id": "3445203",
+      "address": "Jl. Cadangpinggan"
+    },
+    {
+      "id": "3445205",
+      "address": "Jl. Raya Patrol"
+    },
+    {
+      "id": "3445209",
+      "address": "Jl. Mayor Dasuki No.64"
+    },
+    {
+      "id": "3445210",
+      "address": "Jl. Raya By Pass Lohbener Indramayu"
+    },
+    {
+      "id": "3445211",
+      "address": "Jl. Jendral Sudirman No 326"
+    },
+    {
+      "id": "3445212",
+      "address": "Jl. Raya Sukra Wetan"
+    },
+    {
+      "id": "3445213",
+      "address": "Jl. Raya Kertasemaya"
+    },
+    {
+      "id": "3445214",
+      "address": "Jl. Raya Kandanghaur"
+    },
+    {
+      "id": "3445216",
+      "address": "Jl. Raya Haurgeulis Indramayu"
+    },
+    {
+      "id": "3445217",
+      "address": "Jl. Raya Tambi Sliyeg Indramayu"
+    },
+    {
+      "id": "3445219",
+      "address": "Jl. Raya Pantura Desa Kiajaran Wetan"
+    },
+    {
+      "id": "3445220",
+      "address": "Jl. Raya Pantura Ds. Lanjan"
+    },
+    {
+      "id": "3445223",
+      "address": "Jl. Raya Bypass Indramayu Cirebon No 55"
+    },
+    {
+      "id": "3445224",
+      "address": "Jl. Raya Bangkaloa Ilir"
+    },
+    {
+      "id": "3445225",
+      "address": "Jl. Raya Kerticala Indramayu"
+    },
+    {
+      "id": "3445226",
+      "address": "Jl. Raya Rambatan Kulon-Arahan (Blok Kangkung)"
+    },
+    {
+      "id": "3445228",
+      "address": "Jl. Blok Desa Jatisawit Lor"
+    },
+    {
+      "id": "3445229",
+      "address": "Jl. Raya Rajasinga Trisi Indramayu"
+    },
+    {
+      "id": "3445230",
+      "address": "Jl. Dusun Babakan"
+    },
+    {
+      "id": "3445231",
+      "address": "Jl. Raya Situraja Gantar Indramayu"
+    },
+    {
+      "id": "3445233",
+      "address": "Jl. Bangkaloa Ilir"
+    },
+    {
+      "id": "3445234",
+      "address": "Jl. Raya Gabuswetan Indramayu"
+    },
+    {
+      "id": "3445236",
+      "address": "Jl. Raya Karangampel Jatibarang Juntinyuat"
+    }
+  ]
+}

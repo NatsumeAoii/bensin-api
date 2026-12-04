@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Papua",
+  "province_slug": "papua",
+  "city": "Kep Yapen (Kabupaten)",
+  "city_slug": "kep-yapen-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8498201",
+      "address": "Jl. Stevanus Rumbewas"
+    }
+  ]
+}

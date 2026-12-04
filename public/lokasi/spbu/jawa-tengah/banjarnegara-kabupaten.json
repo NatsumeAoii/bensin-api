@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Banjarnegara (Kabupaten)",
+  "city_slug": "banjarnegara-kabupaten",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "4353409",
+      "address": "Jl. Raya Banjarnegara - Banyumas Km 21"
+    },
+    {
+      "id": "4353410",
+      "address": "Jl. Raya Banjarnegara Karangkobar Km.6"
+    },
+    {
+      "id": "4453401",
+      "address": "Jl. Pemuda No 76 Krandegan"
+    },
+    {
+      "id": "4453402",
+      "address": "Jl. Raya Banjarnegara - Banyumas Km.25"
+    },
+    {
+      "id": "4453403",
+      "address": "Jl. Raya Bawang Km 05 Banjarnegara"
+    },
+    {
+      "id": "4453404",
+      "address": "Jl. Dieng, Dieng Kulon"
+    },
+    {
+      "id": "4453405",
+      "address": "Jl. Raya Banyumas Km 17 Banjarnegara"
+    },
+    {
+      "id": "4453406",
+      "address": "Jl. Raya Dieng Km.25 Karangkobar Banjarnegara"
+    },
+    {
+      "id": "4453407",
+      "address": "Jl. Raya Banjarnegara-Wonosobo Km 6"
+    }
+  ]
+}

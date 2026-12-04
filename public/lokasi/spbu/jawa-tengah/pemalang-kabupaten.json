@@ -1,0 +1,78 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Pemalang (Kabupaten)",
+  "city_slug": "pemalang-kabupaten",
+  "count": 17,
+  "outlets": [
+    {
+      "id": "4352313",
+      "address": "Jl. Samanhudi"
+    },
+    {
+      "id": "4452301",
+      "address": "Jl. Raya Ulujami-Pemalang"
+    },
+    {
+      "id": "4452302",
+      "address": "Jl. Dukuh Krajan 1 Karangmoncol Randudongkal Pemalang"
+    },
+    {
+      "id": "4452303",
+      "address": "Jl. Raya Petarukan"
+    },
+    {
+      "id": "4452304",
+      "address": "Jl. Raya Jatirejo Ampelgading"
+    },
+    {
+      "id": "4452305",
+      "address": "Jl. Brigjend Katamso No. 2"
+    },
+    {
+      "id": "4452306",
+      "address": "Jl. Gatot Subroto Dsn Sibanteng"
+    },
+    {
+      "id": "4452307",
+      "address": "Jl. Moh Yamin -Lingkar Utara"
+    },
+    {
+      "id": "4452308",
+      "address": "Jl. Jenderal Sudirman 45 Comal"
+    },
+    {
+      "id": "4452309",
+      "address": "Jl. Jend. Sudirman Timur 168 Taman Pemalang"
+    },
+    {
+      "id": "4452310",
+      "address": "Jl. Desa Sirangkang,Petarukan"
+    },
+    {
+      "id": "4452311",
+      "address": "Jl. Jend Sudirman Randudongkal"
+    },
+    {
+      "id": "4452312",
+      "address": "Jl. R.A Kartini Keboijo Petarukan Pemalang"
+    },
+    {
+      "id": "4452314",
+      "address": "Jl. Moh. Yamin No.53 Jalur Lingkarutara"
+    },
+    {
+      "id": "4452315",
+      "address": "Jl. Raya Bantarbolang"
+    },
+    {
+      "id": "4452316",
+      "address": "Jl. Raya Moga, Desa Kebanggan, Kec. Moga, Kab. Pemalang, Jawa Tengah"
+    },
+    {
+      "id": "4452317",
+      "address": "Jl. Raya Pemalang-Purbalingga, Desa Belik, Kecamatan Belik, Kab. Pemalang, Jawa Tengah"
+    }
+  ]
+}

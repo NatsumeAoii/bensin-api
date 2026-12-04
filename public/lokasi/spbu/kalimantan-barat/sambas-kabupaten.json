@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Sambas (Kabupaten)",
+  "city_slug": "sambas-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6479105",
+      "address": "Jl. Pembangunan"
+    },
+    {
+      "id": "6479109",
+      "address": "Jl. Raya Sambas"
+    },
+    {
+      "id": "6479406",
+      "address": "Jl. Raya Semparuk"
+    }
+  ]
+}

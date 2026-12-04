@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Kediri (Kota)",
+  "city_slug": "kediri-kota",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "5164116",
+      "address": "Jl. Dr. Saharjo 137 Kota Kediri"
+    },
+    {
+      "id": "5464104",
+      "address": "Jl. Semeru No. 261"
+    },
+    {
+      "id": "5464107",
+      "address": "Jl. Mayor Bismo 28 Kediri"
+    },
+    {
+      "id": "5464111",
+      "address": "Jl. Urip Sumoharjo No 417"
+    },
+    {
+      "id": "5464128",
+      "address": "Jl. Mauni Bangsal Pesantren"
+    },
+    {
+      "id": "5464135",
+      "address": "Jl. Kediri Wates Tempurejo Kediri"
+    },
+    {
+      "id": "5464137",
+      "address": "Jl. Gatot Subroto Ngampel"
+    },
+    {
+      "id": "5464138",
+      "address": "Jl. Lenjen Haryono No. 18"
+    },
+    {
+      "id": "5464140",
+      "address": "Jl. Raung Bandar Kediri"
+    },
+    {
+      "id": "5464147",
+      "address": "Jl. Joyoboyo 16"
+    },
+    {
+      "id": "5464148",
+      "address": "Jl. Urip Sumoharjo"
+    }
+  ]
+}

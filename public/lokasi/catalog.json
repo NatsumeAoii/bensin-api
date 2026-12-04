@@ -1,0 +1,54 @@
+{
+  "version": "v1",
+  "sections": [
+    {
+      "id": "harga",
+      "label": "Harga BBM",
+      "kind": "prices",
+      "total": 40,
+      "unit": "provinsi"
+    },
+    {
+      "id": "riwayat",
+      "label": "Riwayat Harga",
+      "kind": "history",
+      "total": 40,
+      "unit": "provinsi"
+    }
+  ],
+  "families": [
+    {
+      "id": "spbu",
+      "label": "SPBU",
+      "total": 3750,
+      "unit": "station",
+      "partition": "city",
+      "provinces": 34
+    },
+    {
+      "id": "lpg",
+      "label": "LPG",
+      "total": 2408,
+      "unit": "outlet",
+      "partition": "province",
+      "provinces": 38
+    },
+    {
+      "id": "ev",
+      "label": "EV Charging",
+      "total": 54,
+      "unit": "station",
+      "partition": "province",
+      "provinces": 4
+    },
+    {
+      "id": "bright",
+      "label": "Bright Store & Cafe",
+      "total": 144,
+      "unit": "outlet",
+      "partition": "city",
+      "cities": true,
+      "provinces": 40
+    }
+  ]
+}

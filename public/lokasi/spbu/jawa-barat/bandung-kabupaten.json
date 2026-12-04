@@ -1,0 +1,186 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Bandung (Kabupaten)",
+  "city_slug": "bandung-kabupaten",
+  "count": 44,
+  "outlets": [
+    {
+      "id": "3440222",
+      "address": "Jl. Raya Moch Toha Km 8 No 168"
+    },
+    {
+      "id": "3440223",
+      "address": "Jl. Terusan Kopo 277A"
+    },
+    {
+      "id": "3440224",
+      "address": "Jl. Nanjung Km 99 Lagadar Margaasih"
+    },
+    {
+      "id": "3440240",
+      "address": "Jl. Raya Dayeuhkolot No 18-20"
+    },
+    {
+      "id": "3440243",
+      "address": "Jl. Terusan Cibaduyut"
+    },
+    {
+      "id": "3440245",
+      "address": "Jl. Taman Kopo Indah II"
+    },
+    {
+      "id": "3440246",
+      "address": "Jl. Sayuran No. 19"
+    },
+    {
+      "id": "3440252",
+      "address": "Jl. Kopo Bihbul 88"
+    },
+    {
+      "id": "3440261",
+      "address": "Jl. Bojongsoang No. 261"
+    },
+    {
+      "id": "3440301",
+      "address": "Jl. Nagreg"
+    },
+    {
+      "id": "3440302",
+      "address": "Jl. Raya Cinunuk No 180"
+    },
+    {
+      "id": "3440303",
+      "address": "Jl. Raya Bandung Tasik"
+    },
+    {
+      "id": "3440304",
+      "address": "Jl. Raya Laswi 757 Ciparay"
+    },
+    {
+      "id": "3440305",
+      "address": "Jl. Laswi Manggahang 219"
+    },
+    {
+      "id": "3440309",
+      "address": "Jl. Raya Laswi No 16 Majalaya"
+    },
+    {
+      "id": "3440312",
+      "address": "Jl. Cicalengka-Majalaya"
+    },
+    {
+      "id": "3440313",
+      "address": "Jl. Ray Terusan Bojong Soang No;42"
+    },
+    {
+      "id": "3440314",
+      "address": "Jl. Raya Cicalengka Timur"
+    },
+    {
+      "id": "3440315",
+      "address": "Jl. Cikalang Percobaan"
+    },
+    {
+      "id": "3440316",
+      "address": "Jl. Raya Kulalet-Banjaran"
+    },
+    {
+      "id": "3440319",
+      "address": "Jl. Raya By Pass Cicalengka Km. 32"
+    },
+    {
+      "id": "3440320",
+      "address": "Jl. Raya Banjaran No 470"
+    },
+    {
+      "id": "3440322",
+      "address": "Jl. Majalaya - Rancaekek No 182"
+    },
+    {
+      "id": "3440323",
+      "address": "Jl. Raya Rancaekek Km 2"
+    },
+    {
+      "id": "3440324",
+      "address": "Jl. Raya Soreang - Ciwidey Km 7,8"
+    },
+    {
+      "id": "3440325",
+      "address": "Jl. Raya Laswi"
+    },
+    {
+      "id": "3440326",
+      "address": "Jl. Terusan Bojongsoang No.29 Baleendah"
+    },
+    {
+      "id": "3440327",
+      "address": "Jl. Raya Pangalengan Km 27"
+    },
+    {
+      "id": "3440328",
+      "address": "Jl. Raya Ciparay Lemburawi Pacet"
+    },
+    {
+      "id": "3440331",
+      "address": "Jl. Raya Cicalengka Km.35"
+    },
+    {
+      "id": "3440333",
+      "address": "Jl. Raya Rancaekek - Majalaya Desa Solokanjeruk"
+    },
+    {
+      "id": "3440335",
+      "address": "Jl. Rancaekek Linggar"
+    },
+    {
+      "id": "3440336",
+      "address": "Jl. Bojongkukun"
+    },
+    {
+      "id": "3440337",
+      "address": "Jl. Raya Banjaran Pangalengan"
+    },
+    {
+      "id": "3440338",
+      "address": "Jl. Raya Kamasan No. 280"
+    },
+    {
+      "id": "3440341",
+      "address": "Jl. Oma Anggawisastra"
+    },
+    {
+      "id": "3440607",
+      "address": "Jl. Raya Percobaan Cileunyi"
+    },
+    {
+      "id": "3440902",
+      "address": "Jl. Raya Soreang Ciwidey"
+    },
+    {
+      "id": "3440903",
+      "address": "Jl. Raya Kopo Katapang Km 13.5"
+    },
+    {
+      "id": "3440904",
+      "address": "Jl. Raya Soreang Km 16"
+    },
+    {
+      "id": "3440906",
+      "address": "Jl. Cipatik Soreang Km. 6,5"
+    },
+    {
+      "id": "3440907",
+      "address": "Jl. Raya Soreang Cimahi No.25"
+    },
+    {
+      "id": "3440908",
+      "address": "Jl. Kampung Haurkoneng"
+    },
+    {
+      "id": "34440334",
+      "address": "Jl. Raya Bandung - Garut km. 27"
+    }
+  ]
+}

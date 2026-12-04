@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Banda Aceh (Kota)",
+  "city_slug": "banda-aceh-kota",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "14231450",
+      "address": "Jl. T. Nyak Arief"
+    },
+    {
+      "id": "14231457",
+      "address": "Jl. T. Iskandar PT. Sinar Kana SPBU 14.231.457 Lambhuk"
+    },
+    {
+      "id": "14231462",
+      "address": "Jl. Soekarno - Hatta"
+    },
+    {
+      "id": "14231484",
+      "address": null
+    },
+    {
+      "id": "14232404",
+      "address": "Jl. Teuku Imuem Lueng Bata"
+    },
+    {
+      "id": "14232448",
+      "address": null
+    },
+    {
+      "id": "14232485",
+      "address": null
+    },
+    {
+      "id": "14239405",
+      "address": "Jl. T. Nyak Arief"
+    },
+    {
+      "id": "14239411",
+      "address": "Jl. Cut Nya Dhien"
+    },
+    {
+      "id": "14239412",
+      "address": null
+    }
+  ]
+}

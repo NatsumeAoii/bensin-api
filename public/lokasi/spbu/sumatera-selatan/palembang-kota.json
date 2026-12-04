@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Palembang (Kota)",
+  "city_slug": "palembang-kota",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "2130101",
+      "address": "Jl. Akbp Cek Agus No. 38"
+    },
+    {
+      "id": "2130204",
+      "address": "Jl. Jend. Ahmad Yani"
+    },
+    {
+      "id": "2430103",
+      "address": "Jl. Demang Lebar Daun 0812"
+    },
+    {
+      "id": "2430107",
+      "address": "Jl. Demang Lebar Daun No. 89 Palembang"
+    },
+    {
+      "id": "2430108",
+      "address": "Jl. Re. Martadinata"
+    },
+    {
+      "id": "2430109",
+      "address": "Jl. Kol. H. Barlian No.40"
+    },
+    {
+      "id": "24301108",
+      "address": "Jl. Sultan Mahmud Badaruddin Ii Km.12 Palembang"
+    },
+    {
+      "id": "2430111",
+      "address": "Jl. Yos Sudarso No.64"
+    },
+    {
+      "id": "2430112",
+      "address": "Jl. Walter Mongisidi Patal Pusri, Kec. Ilir Timur 2, Kel. 2 Ilir. Palembang"
+    },
+    {
+      "id": "24301120",
+      "address": "Jl. Brigjend Hasan Kasim Celentang, Palembang"
+    },
+    {
+      "id": "2430113",
+      "address": "Jl. Veteran No283 Palemabang"
+    },
+    {
+      "id": "2430114",
+      "address": "Jl. Jend Sudirman Km 4.5 No.598"
+    },
+    {
+      "id": "24301149",
+      "address": "Jl. Demang Lebar Daun"
+    },
+    {
+      "id": "24301163",
+      "address": "Jl. Mp. Mangkunegara No. 1"
+    },
+    {
+      "id": "2430117",
+      "address": "Jl. Merdeka No. 23 B"
+    },
+    {
+      "id": "2430118",
+      "address": "Jl. By Pas Musi 2"
+    },
+    {
+      "id": "2430196",
+      "address": "Jl. Soekarno Hatta No. 1181"
+    },
+    {
+      "id": "2430198",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "24302123",
+      "address": "Jl. Letjend Yusuf Singadekane Palembang"
+    },
+    {
+      "id": "24302126",
+      "address": "Jl. A.Yani"
+    },
+    {
+      "id": "24302164",
+      "address": "Jl. Mayjen Yusufsingadekane No. 168 Kel. Keramasan Kec. Kertapati Kota Palembang Sumatra Selatan"
+    },
+    {
+      "id": "2430219",
+      "address": "Jl. Ki Merogan"
+    },
+    {
+      "id": "2430220",
+      "address": "Jl. K.H Wahid Hasyim"
+    },
+    {
+      "id": "2430221",
+      "address": "Jl. Jendral A. Yani 16 Ulu Tg.Takat"
+    },
+    {
+      "id": "2430223",
+      "address": "Jl. Raya Palembang-Indralaya"
+    },
+    {
+      "id": "2430295",
+      "address": "Jl. Kapten Abdullah No 23"
+    }
+  ]
+}

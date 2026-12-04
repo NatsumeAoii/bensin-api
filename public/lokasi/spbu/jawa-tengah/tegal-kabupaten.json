@@ -1,0 +1,134 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Tegal (Kabupaten)",
+  "city_slug": "tegal-kabupaten",
+  "count": 31,
+  "outlets": [
+    {
+      "id": "4352120",
+      "address": "Jl. Pala Raya Mejasem Barat Kramat Kabupaten Tegal"
+    },
+    {
+      "id": "4352411",
+      "address": "Jl. Pesarean Kel.Grogol Kec.Dukuhturi Kab.Tegalkuhturi Ka"
+    },
+    {
+      "id": "4452103",
+      "address": "Jl. Raya Tegal-Pemalang"
+    },
+    {
+      "id": "4452105",
+      "address": "Jl. Raya Demangharjo Km 21 Tegal"
+    },
+    {
+      "id": "4452106",
+      "address": "Jl. Raya Adiwerna Kab Tegal"
+    },
+    {
+      "id": "4452107",
+      "address": "Jl. Raya Kramat, Kab. Tegal"
+    },
+    {
+      "id": "4452108",
+      "address": "Jl. Raya Dampyak Km 3,5 Kab.Tegal"
+    },
+    {
+      "id": "4452109",
+      "address": "Jl. Raya Purwahamba Km 16, Surodadi - Tegal"
+    },
+    {
+      "id": "4452110",
+      "address": "Jl. Mindaka"
+    },
+    {
+      "id": "4452111",
+      "address": "Jl. Raya Karanganyar -Tegal"
+    },
+    {
+      "id": "4452112",
+      "address": "Jl. Mt Haryono"
+    },
+    {
+      "id": "4452114",
+      "address": "Jl. Alternatif 2 Adiwerna"
+    },
+    {
+      "id": "4452116",
+      "address": "Jl. Kedungkelor Warureja"
+    },
+    {
+      "id": "4452118",
+      "address": "Jl. Garuda"
+    },
+    {
+      "id": "4452119",
+      "address": "Jl. Raya Tarub Kemantran"
+    },
+    {
+      "id": "4452401",
+      "address": "Jl. Raya Prupuk Margasari Kab. Tegal"
+    },
+    {
+      "id": "4452402",
+      "address": "Jl. Raya Pendawa"
+    },
+    {
+      "id": "4452403",
+      "address": "Jl. A.Yani.Slawi"
+    },
+    {
+      "id": "4452404",
+      "address": "Jl. Proklamasi"
+    },
+    {
+      "id": "4452405",
+      "address": "Jl. Kajen, Lebaksiu"
+    },
+    {
+      "id": "4452406",
+      "address": "Jl. Raya Curug Pangkah Slawi"
+    },
+    {
+      "id": "4452407",
+      "address": "Jl. Kudaile"
+    },
+    {
+      "id": "4452408",
+      "address": "Jl. Raya Jatinegara - Slawi"
+    },
+    {
+      "id": "4452409",
+      "address": "Jl. Raya Ii Desa Pesarean - Adiwerna"
+    },
+    {
+      "id": "4452410",
+      "address": "Jl. Raya Yomani Guci Km 01"
+    },
+    {
+      "id": "4452412",
+      "address": "Jl. Dr. Soetomo"
+    },
+    {
+      "id": "4452420",
+      "address": "Jl. Mayjen Sutoyo, Kel. Slawi Wetan, Kec. Slawi, Kab. Tegal, Jawa Tengah"
+    },
+    {
+      "id": "4452421",
+      "address": "Jl. Tegal-Purwokerto, Desa Margasari, Kec. Margasari, Kab. Tegal, Jawa Tengah"
+    },
+    {
+      "id": "4452422",
+      "address": "Jl. Raya Slawi-Jatibarang, Desa Gumayun, Kec. Dukuhwaru, Kab. Tegal, Jawa Tengah"
+    },
+    {
+      "id": "4452423",
+      "address": "Jl. Raya Bojong - Tuwel"
+    },
+    {
+      "id": "4452424",
+      "address": "Jl. Raya Balamoa Banjaran"
+    }
+  ]
+}

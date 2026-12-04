@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Pasaman Barat (Kabupaten)",
+  "city_slug": "pasaman-barat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14263542",
+      "address": "Jl. Simpang Empat Pasaman Barat"
+    }
+  ]
+}

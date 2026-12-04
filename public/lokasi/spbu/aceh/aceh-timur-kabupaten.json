@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Timur (Kabupaten)",
+  "city_slug": "aceh-timur-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "14244479",
+      "address": null
+    },
+    {
+      "id": "14244492",
+      "address": "Jl. Medan Banda Aceh"
+    },
+    {
+      "id": "14244494",
+      "address": null
+    },
+    {
+      "id": "14245426",
+      "address": "Desa Tanoh Anoe, Idi Rayeuk"
+    }
+  ]
+}

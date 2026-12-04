@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Hulu Sungai Selatan (Kabupaten)",
+  "city_slug": "hulu-sungai-selatan-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "63712001",
+      "address": "Jl. Brigjend. H. Hasan Basri"
+    },
+    {
+      "id": "6471202",
+      "address": "Jl. Jendral Sudirman Km 9,5 Hariti Kec. Sungai Raya . Kalimantan Selatan"
+    },
+    {
+      "id": "6471203",
+      "address": "Jl. A Yani No. 29 Km, 3.2 Kandangan"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "family": "lpg",
+  "province": "Kalimantan Timur",
+  "province_slug": "kalimantan-timur",
+  "count": 14,
+  "agent_count": 3,
+  "outlet_count": 11,
+  "locations": [
+    {
+      "id": "79e616e7-8c16-4c6f-a807-0183c33cd1de",
+      "name": "AGEN LPG PT ANUGRAH RACHMAT ABADI",
+      "type": "Agen",
+      "city": "Kab. Berau",
+      "address": "Jalan Harm Ayoeb RT 008"
+    },
+    {
+      "id": "517357b2-6b6b-4dd1-af22-cf4e4e5b9664",
+      "name": "AGEN LPG PT BUSTANI BERSAUDARA",
+      "type": "Agen",
+      "city": "Kab. Kutai Timur",
+      "address": "Jalan AW Syahrani No 89 Kelurahan Teluk Lingga Kecamatan Sangatta Utara Kalimantan Timur"
+    },
+    {
+      "id": "72f0328c-2cac-4527-ad88-47408c34e653",
+      "name": "AGEN LPG PT HABIBI JAYA ENERGI",
+      "type": "Agen",
+      "city": "Kota Samarinda",
+      "address": "Jalan Dr Sutomo No 26"
+    },
+    {
+      "id": "98e5bd90-b0b4-49c3-bf57-d238447e1795",
+      "name": "OUTLET LPG NPSO - AKBAR GAS",
+      "type": "Outlet",
+      "city": "Kab. Kutai Kartanegara",
+      "address": "Jalan Raya Bunga Jadi"
+    },
+    {
+      "id": "642a69c3-ad33-4188-91e8-b13a34671410",
+      "name": "OUTLET LPG NPSO - OUTLET AL QARNI",
+      "type": "Outlet",
+      "city": "Kab. Penajam Paser Utara",
+      "address": "Jalan Provinsi Km 48 Kel Babulu Darat Kec Babulu Kab Penajam Paser Utara 75 Jalan Penajam Kuaro No 3 Babulu Darat Kec Babulu Kabupaten Penajam Paser Utara Kalimantan Timur 76285"
+    },
+    {
+      "id": "82843275-c5cc-46ee-a11b-8ed4e10cfbbe",
+      "name": "OUTLET LPG NPSO - OUTLET ANDI BASO",
+      "type": "Outlet",
+      "city": "Kab. Kutai Barat",
+      "address": "Keay Kec Damai Kabupaten Kutai Barat Kalimantan Timur"
+    },
+    {
+      "id": "9b6a15c0-493f-4141-b98e-7ce8f82277ff",
+      "name": "OUTLET LPG NPSO - OUTLET ANDRIYANI",
+      "type": "Outlet",
+      "city": "Kab. Paser",
+      "address": "Simpang Pait  Kec Long Ikis Kabupaten Paser Kalimantan Timur 76282"
+    },
+    {
+      "id": "d51a82ad-cde8-4639-94d0-00cde7413c25",
+      "name": "OUTLET LPG NPSO - OUTLET LISA LAUNDRY",
+      "type": "Outlet",
+      "city": "Kota Balikpapan",
+      "address": "Jalan Indrakilla III RT 30 No 5 Gunung Samarinda"
+    },
+    {
+      "id": "af4b962c-8f7e-4a23-a68e-ace6dc490282",
+      "name": "OUTLET LPG NPSO - OUTLET SUPARJO",
+      "type": "Outlet",
+      "city": "Kab. Kutai Barat",
+      "address": "Muara Tae Kec Jempang Kabupaten Kutai Barat Kalimantan Timur 75774"
+    },
+    {
+      "id": "40021a2a-0216-4867-b986-10c3d1452073",
+      "name": "OUTLET LPG NPSO - OUTLET TOKO HERNAWATI",
+      "type": "Outlet",
+      "city": "Kab. Penajam Paser Utara",
+      "address": "Penajam Kabupaten Penajam Paser Utara Kalimantan Timur Indonesia 76142"
+    },
+    {
+      "id": "c7fb4775-2c6e-4e1b-8cba-ce6e746401d0",
+      "name": "OUTLET LPG NPSO - OUTLET TOKO SUPRI",
+      "type": "Outlet",
+      "city": "Kab. Paser",
+      "address": "Jalan Negara Blok Am RT 17 Suatang Baru Paser 76271"
+    },
+    {
+      "id": "1f59710a-76ec-409a-a44b-49a158a3ab6d",
+      "name": "OUTLET LPG NPSO - SPBU COCO 6176101 KARANGANYAR",
+      "type": "Outlet",
+      "city": "Kota Balikpapan",
+      "address": "Jalan Letjend Suprapto"
+    },
+    {
+      "id": "77b0d0bc-d5b9-437e-93c4-078efae5d7d5",
+      "name": "OUTLET LPG NPSO - SPBU COCO 6176102 SEPINGGAN",
+      "type": "Outlet",
+      "city": "Kota Balikpapan",
+      "address": "Jalan Marsma R Iswahyudi RT 08"
+    },
+    {
+      "id": "bd3cd8bf-e5f9-4186-8fab-f35de71c5930",
+      "name": "OUTLET LPG NPSO - SPBU RANGAN",
+      "type": "Outlet",
+      "city": "Kab. Paser",
+      "address": "Jalan Provinsi Km 107 Rangan"
+    }
+  ]
+}

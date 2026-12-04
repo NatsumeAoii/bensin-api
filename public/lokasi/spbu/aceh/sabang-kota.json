@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Sabang (Kota)",
+  "city_slug": "sabang-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14235409",
+      "address": "Jl. Bay Pass"
+    },
+    {
+      "id": "14235465",
+      "address": null
+    }
+  ]
+}

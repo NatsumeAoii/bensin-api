@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Kuningan (Kabupaten)",
+  "city_slug": "kuningan-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "3445501",
+      "address": "Jl. Raya Kadugede Kuningan"
+    },
+    {
+      "id": "3445503",
+      "address": "Jl. Siliwangi No 115 Kuningan"
+    },
+    {
+      "id": "3445504",
+      "address": "Jl. Raya Bandorasa Wetan Cilimus Kuningan"
+    },
+    {
+      "id": "3445506",
+      "address": "Jl. Raya Siliwangi No. 168 Desa Ciawi Gebang Kecamatan Ciawi Gebang Kabupaten Kuningan"
+    },
+    {
+      "id": "3445508",
+      "address": "Jl. Raya Cilowa"
+    },
+    {
+      "id": "3445509",
+      "address": "Jl. Oleced"
+    },
+    {
+      "id": "3445511",
+      "address": "Jl. Raya Waduk Darma - Kuningan"
+    },
+    {
+      "id": "3445512",
+      "address": "Jl. Lingkungan Ciweri Jalan Jendral Sudirman"
+    },
+    {
+      "id": "3445515",
+      "address": "Jl. Siliwangi"
+    },
+    {
+      "id": "3445516",
+      "address": "Jl. Kuningan Cirebon Km 1 Manislor Kec Jalak Sana Kab Kuningan"
+    },
+    {
+      "id": "3445517",
+      "address": "Jl. Raya Jalaksana No. 1"
+    },
+    {
+      "id": "3445518",
+      "address": "Jl. Raya Cidahu No 59"
+    }
+  ]
+}

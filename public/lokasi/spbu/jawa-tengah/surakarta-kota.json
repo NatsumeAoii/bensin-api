@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Surakarta (Kota)",
+  "city_slug": "surakarta-kota",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "4357101",
+      "address": "Jl. Achmad Yani No 372"
+    },
+    {
+      "id": "4457102",
+      "address": "Jl. Pucang Sawit"
+    },
+    {
+      "id": "4457103",
+      "address": "Jl. Adi Soemarmo No. 203 Banyuanyar"
+    },
+    {
+      "id": "4457104",
+      "address": "Jl. Dr. Rajiman No.618"
+    },
+    {
+      "id": "4457108",
+      "address": "Jl. Veteran 126"
+    },
+    {
+      "id": "4457109",
+      "address": "Jl. Ir Sutami No.18"
+    },
+    {
+      "id": "4457111",
+      "address": "Jl. Ki Mangun Sarkoro No.42"
+    },
+    {
+      "id": "4457115",
+      "address": "Jl. Kol Sugiono 218"
+    },
+    {
+      "id": "4457116",
+      "address": "Jl. Sumpah Pemuda No 198"
+    },
+    {
+      "id": "4457117",
+      "address": "Jl. Kapten Mulyadi 176"
+    },
+    {
+      "id": "4457120",
+      "address": "Jl. Ki Mangun Sarkoro 119B Sumber"
+    },
+    {
+      "id": "4457121",
+      "address": "Jl. Mt Haryono 31 Manahan"
+    },
+    {
+      "id": "4457123",
+      "address": "Jl. Bhayangkara 18 Panularan Laweyan"
+    },
+    {
+      "id": "4457124",
+      "address": "Jl. Woltermonginsidi No 88"
+    },
+    {
+      "id": "4457126",
+      "address": "Jl. Letjen Sutoyo"
+    },
+    {
+      "id": "4457127",
+      "address": "Jl. Dr. Rajiman 469 B"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Tanjung Jabung Timur (Kabupaten)",
+  "city_slug": "tanjung-jabung-timur-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2436536",
+      "address": "Jl. Jambi - Kuala Tungkal"
+    }
+  ]
+}

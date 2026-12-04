@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Lampung Selatan (Kabupaten)",
+  "city_slug": "lampung-selatan-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "2135310",
+      "address": "Jl. Let Jend Pur. Alamsyah Ratuperwira Negarart .13/04 Dusun 2 Desa Hajimena Kec Natar Kabupaten Lampung Selatan"
+    },
+    {
+      "id": "2135312",
+      "address": "Jl. Toll Bakauheni Terbangibesar"
+    },
+    {
+      "id": "2135313",
+      "address": "Jl. Sta 87 B, Kel. Branti Raya Kec. Natar Kab. Lampung Selatan, Provinsi Lampung"
+    },
+    {
+      "id": "2435350",
+      "address": "Jl. Raya Natar"
+    },
+    {
+      "id": "2435562",
+      "address": "Jl. Raya Bakauheni Rw4/Rt3"
+    },
+    {
+      "id": "2435595",
+      "address": "Jl. Lintas Pantai Timur, Rejosari"
+    }
+  ]
+}

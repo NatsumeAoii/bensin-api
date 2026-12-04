@@ -1,0 +1,2173 @@
+{
+  "family": "lpg",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "count": 309,
+  "agent_count": 60,
+  "outlet_count": 249,
+  "locations": [
+    {
+      "id": "2c947d7c-e146-49e0-9161-a895fa47920b",
+      "name": "AGEN LPG  PT CAHAYA ENERGI GAS SUKABUMI",
+      "type": "Agen",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Selabintana No 10 A"
+    },
+    {
+      "id": "066e51b7-e6c6-44bf-a616-70a82a565364",
+      "name": "AGEN LPG  PT CAKRA INFOTIKA CITRANUSA",
+      "type": "Agen",
+      "city": "Kab. Bekasi",
+      "address": "Jalan  Gatot Subroto No 49 RT 03 RW 05  Karangasih  Cikarangutara"
+    },
+    {
+      "id": "6ff412e8-6d57-4e75-9748-bcccba2beb0d",
+      "name": "AGEN LPG  PT DUTA PUTRA DASA",
+      "type": "Agen",
+      "city": "Kab. Bogor",
+      "address": "Jalan Kh Abdullah Bin Nuh 001/001 Bubulak  Bogor"
+    },
+    {
+      "id": "080d8df1-6990-4bd0-a288-e811e3d624b9",
+      "name": "AGEN LPG DARE HEALTHY",
+      "type": "Agen",
+      "city": "Kab. Banjar",
+      "address": "Jalan Handil Bakumpai Komplek Grand Shirin Al Farisi Blok A Jalur 1 No 26a"
+    },
+    {
+      "id": "c902e3f6-9bc3-4551-9106-b66c19e3a77e",
+      "name": "AGEN LPG KOPERASI DESA MERAH PUTIH CITEKO KECAMATAN CISARUA",
+      "type": "Agen",
+      "city": "Kab. Bogor",
+      "address": "Jalan Lapangan Olahraga Puncak Larang I Nomor 351"
+    },
+    {
+      "id": "4393c5cf-16ba-4f7e-9f64-28ca74b24fdd",
+      "name": "AGEN LPG KURNIASARI RAHAYU",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Babakan Ciparay"
+    },
+    {
+      "id": "bcb4a21b-2c68-4e08-b25d-066e455b52bd",
+      "name": "AGEN LPG MITRA 4 PUTRI",
+      "type": "Agen",
+      "city": "Kab. Cianjur",
+      "address": "Kp Ciburial RT 04 RW 05"
+    },
+    {
+      "id": "5e9fb10b-6423-4e34-a09f-1fbf481c80ad",
+      "name": "AGEN LPG MUSI SENTRA SINERGI",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Kp Lebak Muncang No 11"
+    },
+    {
+      "id": "98b0af95-acc3-4e26-b3e3-90ddd5dfd33b",
+      "name": "AGEN LPG PRIMKOPAL LANAL BANDUNG",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Kp  Sayuran RT002 RW008 Desa Cangkuang Kulon Kecamatan Dayeuhkolot Kabupaten Bandung"
+    },
+    {
+      "id": "621077a9-bcfe-487f-afbf-630021e76f9e",
+      "name": "AGEN LPG PT ACR",
+      "type": "Agen",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Cikajang Cisurupan"
+    },
+    {
+      "id": "e6545952-b41e-4a7a-a581-a29a9021270b",
+      "name": "AGEN LPG PT AL YAMIN",
+      "type": "Agen",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Tasik Bandung Km 45 0106 Desa Cijolang Blubur Limbangan"
+    },
+    {
+      "id": "599a1215-673d-400c-ac62-e479643b144f",
+      "name": "AGEN LPG PT ALDY PRADIPTA",
+      "type": "Agen",
+      "city": "Kota Bogor",
+      "address": "Jalan Raya Sukabumi No 5"
+    },
+    {
+      "id": "ff71b40d-c659-4c48-a246-042bc1a798b9",
+      "name": "AGEN LPG PT AMANAH LESTARI",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Cisaranten Kulon No 7"
+    },
+    {
+      "id": "63a08378-2947-481d-8f9d-027057b32878",
+      "name": "AGEN LPG PT ANUGRAH AGUNG MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya By Pass Jomin Kp Rawasari Desa Jomin Timur Kec Kotabaru"
+    },
+    {
+      "id": "d0de73a7-0268-4bec-8f08-158080f33abe",
+      "name": "AGEN LPG PT BARA GAS UTAMA",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Jalan Raya Banjaran Soreang Km 2"
+    },
+    {
+      "id": "cedf7127-c6d7-4324-be5b-67ca377c35db",
+      "name": "AGEN LPG PT BAWAGAS ENERGI",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Arcamanik Endah No 40"
+    },
+    {
+      "id": "c5259743-2645-44eb-b2a0-b5bbc254a7f2",
+      "name": "AGEN LPG PT BAWANG PUTIH SEJAHTERA",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalan Bintara No 02 RT 005 RW 002"
+    },
+    {
+      "id": "7e5b1e8a-8ab8-4645-9a39-72a7976e5127",
+      "name": "AGEN LPG PT CAHAYA SEJATI MAKMUR",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalan Kaliabang Tengah No 55 RT 011 RW 006 Kel Kaliabang Tengah Kec Bekasi Utara Kota Bekasi"
+    },
+    {
+      "id": "cd7391aa-39dc-40d2-bf1d-e1b0b6a69d92",
+      "name": "AGEN LPG PT CINTA GAS LEMBANG",
+      "type": "Agen",
+      "city": "Kab. Bandung Barat",
+      "address": "Jalan Cijeruk No 60 Lembang"
+    },
+    {
+      "id": "dd85edc1-452b-4e4f-804b-9f0711770bf8",
+      "name": "AGEN LPG PT CIPTA ANEKA ENERGI",
+      "type": "Agen",
+      "city": "Kab. Cirebon",
+      "address": "Jalan Raya Dewi Sartika Desa Waled Kota Kecamatan Waled Kabupaten Cirebon"
+    },
+    {
+      "id": "01ce432d-6782-465f-b880-004a345f0cb3",
+      "name": "AGEN LPG PT DAIRI PUTRA UTAMA",
+      "type": "Agen",
+      "city": "Kab. Kuningan",
+      "address": "Jalan Raya Cipari Cigugur Lingk Kondang Kel Cipari Kec Cigugur Kab Kuningan"
+    },
+    {
+      "id": "3df3b8f9-8c5d-4273-8eff-676f3d5b10b8",
+      "name": "AGEN LPG PT DANAPATI LIMA UTAMA",
+      "type": "Agen",
+      "city": "Kota Bogor",
+      "address": "Jalan Haur Jaya I No 10 Desa Kelurahan Kebon Pedes Kecamatan Tanah Sareal Kota Bogor Provinsi Jawa Barat Kode Pos 16162"
+    },
+    {
+      "id": "2b20b099-ab54-48d9-bec9-4123ccee4bd5",
+      "name": "AGEN LPG PT DEPOK ELPINDO JAYA",
+      "type": "Agen",
+      "city": "Kota Depok",
+      "address": "Jalann Banjaran Pucung RT 002 RW 005"
+    },
+    {
+      "id": "8f67b05d-26af-4978-a8c8-e73caeaa3bca",
+      "name": "AGEN LPG PT DINI CIPTA A",
+      "type": "Agen",
+      "city": "Kab. Kuningan",
+      "address": "Gandasoli Pajambon"
+    },
+    {
+      "id": "32ff26cd-cc31-4799-9d2d-282d2f19f6e5",
+      "name": "AGEN LPG PT DUTA MULTI ENERGI",
+      "type": "Agen",
+      "city": "Kota Depok",
+      "address": "Jalan Kp Sugutamu No 51b"
+    },
+    {
+      "id": "1c11f685-b80e-4ef3-8563-faf1e31e694c",
+      "name": "AGEN LPG PT ESBE GAS PUTRA",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Soekarno Hatta 574"
+    },
+    {
+      "id": "47c28044-8b0c-42b7-b5e5-31835d828f50",
+      "name": "AGEN LPG PT GASINDO CIREBON PRIMA",
+      "type": "Agen",
+      "city": "Kab. Cirebon",
+      "address": "Jalan Tuparev No 40 RT 01 RW 04 Ds Kedungjaya Kec Kedawung Kel Kec Kab Cirebon Prov Jawa Barat"
+    },
+    {
+      "id": "33963a8c-36b4-4a97-9067-e9d9e4b2e3b8",
+      "name": "AGEN LPG PT GASINDO LENTERA BIRU",
+      "type": "Agen",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Masjid Al Mujahidin  No 78"
+    },
+    {
+      "id": "0c66adc1-dc9c-449f-a88a-c4ebcf860641",
+      "name": "AGEN LPG PT GEMILANG PUTRA SEJATI",
+      "type": "Agen",
+      "city": "Kab. Bekasi",
+      "address": "Kp Rawa Banteng RT 001 RW 001"
+    },
+    {
+      "id": "a9bad850-6a47-4f43-beec-bd52074f6496",
+      "name": "AGEN LPG PT GLOBAL ELPIJI SUKSES BERSAMA",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalan Benda Kp Pabuaran No 148 Kelurahan Cimuning Kecamatan Mustikajaya Kota Bekasi Provinsi Jawa Barat Kode Pos : 17155"
+    },
+    {
+      "id": "c4915cd3-27d7-423e-ba86-50401b5baf4d",
+      "name": "AGEN LPG PT GRIYA PUTRA ANUGRAH",
+      "type": "Agen",
+      "city": "Kota Cimahi",
+      "address": "Jalan Raya Cilember No 299 Kota Cimahi"
+    },
+    {
+      "id": "604d20e7-0326-4cf5-999c-0abb5fda78b1",
+      "name": "AGEN LPG PT GUNA BUMI UTAMA",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Jenderal Ahmad Yani No 602 Kota Bandung Jawa Barat"
+    },
+    {
+      "id": "9748623f-d405-401e-aa38-53db38bb55da",
+      "name": "AGEN LPG PT HAVANA CIPTAENERGI",
+      "type": "Agen",
+      "city": "Kab. Kuningan",
+      "address": "Desa Panauwan"
+    },
+    {
+      "id": "d91a0883-afa8-44a6-9c1e-6bf756a72e1d",
+      "name": "AGEN LPG PT HILMAN MUSTAFA",
+      "type": "Agen",
+      "city": "Kab. Kuningan",
+      "address": "Desa Bojong"
+    },
+    {
+      "id": "88757705-cb17-428b-bebd-2063faf8b39f",
+      "name": "AGEN LPG PT HMG",
+      "type": "Agen",
+      "city": "Kab. Kuningan",
+      "address": "Jalan Siliwangi Dusun Puhun RT/RW 04/04 Ciawigebang"
+    },
+    {
+      "id": "b4b19196-c476-4731-b27f-3c8c863176dc",
+      "name": "AGEN LPG PT INDRA PRIMA A",
+      "type": "Agen",
+      "city": "Kab. Indramayu",
+      "address": "Jalan Murah Nara No 10 Desa Sindang Kecamatan Sindang"
+    },
+    {
+      "id": "ff4d43d3-cdc0-46ca-b61f-f3d67678dd3f",
+      "name": "AGEN LPG PT JAYA ANUGRAH RUBBER",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Cibiru Indah VIII No 82"
+    },
+    {
+      "id": "3e5ee844-6a24-4711-9326-ea888e4ee5f6",
+      "name": "AGEN LPG PT KAHYANG MAKMUR BERSAUDARA",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Kawasan Industri De Prima Terra Blok A No 12"
+    },
+    {
+      "id": "1e3fa4cd-34c3-4a95-8a6b-02d236f05d73",
+      "name": "AGEN LPG PT KUDA MERAH LAKSANA",
+      "type": "Agen",
+      "city": "Kab. Karawang",
+      "address": "Jalan Stm Trijayasl Sakti Kp Pasir Jengkol"
+    },
+    {
+      "id": "3bdddc59-4d77-4f45-8062-3d9d212c0e0c",
+      "name": "AGEN LPG PT LEMBANG ABADI INDAH",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Jalan Raya Rancaekek Majalaya"
+    },
+    {
+      "id": "186a6dd5-dc97-4f1b-a939-b4242db0331c",
+      "name": "AGEN LPG PT LRI",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Emong 21 Bandung 20262"
+    },
+    {
+      "id": "9b18fe6c-8bb5-4c48-b326-09e7a11acc97",
+      "name": "AGEN LPG PT MAHIRA JAYA",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalann Randu No 119 RT 005 RW 009 Jatiraden Jatisampurna Bekasi"
+    },
+    {
+      "id": "26e6f014-3237-4181-aee1-a758fc079314",
+      "name": "AGEN LPG PT MEKARLEO",
+      "type": "Agen",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Siliwangi No 68a Cianjur"
+    },
+    {
+      "id": "21641688-9fae-49a4-b189-14d31dbadd82",
+      "name": "AGEN LPG PT MITRA GAS PERKASA",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalan Seroja"
+    },
+    {
+      "id": "38ddd136-9d89-4d66-b29d-47b74669397f",
+      "name": "AGEN LPG PT MULTI GASINDO TUNGGAL CIPTA PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Garut",
+      "address": "Jalan Nusa Indah No 02"
+    },
+    {
+      "id": "8cc0387c-b52a-49d2-8fb4-4c7fd672621b",
+      "name": "AGEN LPG PT NIAGA TRIKARSA UTAMA",
+      "type": "Agen",
+      "city": "Kota Bogor",
+      "address": "Jalan H Encep Nawawi Kel Bubulak Kec Bogor Barat Kota Bogor Provinsi Jawa Barat Kode Pos 16615"
+    },
+    {
+      "id": "fee64683-b074-47a7-9d05-a0efb639ab16",
+      "name": "AGEN LPG PT PARTIGA ENERGI",
+      "type": "Agen",
+      "city": "Kota Bogor",
+      "address": "Jalan Kedung Jaya Tanah Sereal Bogor RT 06 RW 09 Jawa Barat 16164"
+    },
+    {
+      "id": "91b3b922-aa44-49d3-8adc-e39af7bf7360",
+      "name": "AGEN LPG PT PUTRA WIJAYA GAS",
+      "type": "Agen",
+      "city": "Kab. Karawang",
+      "address": "Jalann Suhud Hidayat RT013 RW003 Dusun Sukamaju Warung Bambu Karawang Timur"
+    },
+    {
+      "id": "c151caf3-4f3e-4d9c-9bea-557f9338a0b4",
+      "name": "AGEN LPG PT RISKY AGIE",
+      "type": "Agen",
+      "city": "Kota Bekasi",
+      "address": "Jalan Raya Kapin Kp  Baru RT009 RW 004 Kelurahan Jatibening Kecamatan Pondok Gede Kota Bekasi"
+    },
+    {
+      "id": "159c1ffe-6846-4eb0-b671-deb8c29f4870",
+      "name": "AGEN LPG PT SAKTA GASINDO INTAN",
+      "type": "Agen",
+      "city": "Kab. Garut",
+      "address": "Jalan Guntur Sari No 2 Haurpanggung"
+    },
+    {
+      "id": "9ca9fb2c-cd6e-465c-bde3-0d5c96c73fb7",
+      "name": "AGEN LPG PT SAWITTO INDAH BERKAH",
+      "type": "Agen",
+      "city": "Kab. Sumedang",
+      "address": "Dusun Sukaluyu Desa Girimukti"
+    },
+    {
+      "id": "33ddf6aa-1906-476b-b985-d9d8da78ff02",
+      "name": "AGEN LPG PT SEKAR PANUTAN SELARAS",
+      "type": "Agen",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Hos Cokroaminoto"
+    },
+    {
+      "id": "24a041ae-7d86-4c8d-8c6e-ae59ce8d149b",
+      "name": "AGEN LPG PT SINAR BAKTI ABADI GAS",
+      "type": "Agen",
+      "city": "Kab. Sumedang",
+      "address": "Jalan Prabu Gajah Agung No 04 RT 003 RW 0101"
+    },
+    {
+      "id": "84e28a78-029b-4954-9fc9-5aa9f7da84bb",
+      "name": "AGEN LPG PT SUMBER KERANG INDAH",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Kopo Cirangrang No 471"
+    },
+    {
+      "id": "1a3326b9-f4ef-48ab-88ea-ae55362798df",
+      "name": "AGEN LPG PT SURYA BUANA RAHAYU",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Cimuncang No 23"
+    },
+    {
+      "id": "53df636d-b4bc-4f65-abad-57a2b00a1233",
+      "name": "AGEN LPG PT TENAGA DIAN",
+      "type": "Agen",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Sukabumi No 103c Desa Sukamaju Kecamatan Cianjur Kabupaten Cianjur Provinsi Jawa Barat"
+    },
+    {
+      "id": "54572ff9-0dde-4bd6-a9a3-6e1d3b781b20",
+      "name": "AGEN LPG PT TIGA PUTRA ENERGI",
+      "type": "Agen",
+      "city": "Kab. Bandung",
+      "address": "Jalan Sekekukumbung No 79a"
+    },
+    {
+      "id": "3d994213-34a8-4d0b-85d1-129219a10feb",
+      "name": "AGEN LPG PT USAHA GAS MAKMUR",
+      "type": "Agen",
+      "city": "Kab. Bogor",
+      "address": "Jalan Raya Narogong Km 25"
+    },
+    {
+      "id": "bd8d7b47-5c86-454c-99aa-cab11314e026",
+      "name": "AGEN LPG PT UTAMA BUMI JAYA",
+      "type": "Agen",
+      "city": "Kota Bandung",
+      "address": "Jalan Sukaati No 03"
+    },
+    {
+      "id": "e91815e8-c407-4acf-8f0d-cd1b147e7276",
+      "name": "AGEN LPG TUNAS MEKAR MANDIRI JAYA",
+      "type": "Agen",
+      "city": "Kab. Subang",
+      "address": "Dusun Cibeureum Desa Wantilan Kec Cipendeuy"
+    },
+    {
+      "id": "43a69f3a-7623-450d-81e6-3c18d4cc2115",
+      "name": "OUTLET LPG NPSO -  OUTLET MIGA",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Swatantra 3 No 45 Jatirasa Jatiasih Bekasi"
+    },
+    {
+      "id": "f67b6461-1714-4a60-977b-0fd8fdb81361",
+      "name": "OUTLET LPG NPSO -  SPBU 3440261",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalan Raya Bojongsoang No 261  RT 02 RW 06 Kelurahan Lengkong Kecamatan Bojongsoang"
+    },
+    {
+      "id": "dd00e7f5-6fd6-4c04-9ee5-d8c7e8881d18",
+      "name": "OUTLET LPG NPSO -  TOKO SENB CINERE",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Cinere Raya No 2"
+    },
+    {
+      "id": "907e1e55-9468-4510-b6e3-379cb43b6226",
+      "name": "OUTLET LPG NPSO - ADAMGAS",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalan Gotong Royong 1 Desa Cogreg Parung Bogor"
+    },
+    {
+      "id": "df724577-0ab7-4ea7-ae46-99d6b493d06c",
+      "name": "OUTLET LPG NPSO - AGUS MUSLIM",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya Pangulah Utara"
+    },
+    {
+      "id": "0d070973-28a5-48fc-8cb7-2bd6b952bd4e",
+      "name": "OUTLET LPG NPSO - AHS BAHARI",
+      "type": "Outlet",
+      "city": "Kota Cirebon",
+      "address": "Jalan Ahmad Yani Villa Kecapi Mas RT07 RW01"
+    },
+    {
+      "id": "dea6c4c6-c4b0-4d08-b818-dc82c71027be",
+      "name": "OUTLET LPG NPSO - AL PAING",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Kampung Pondok Manggis RT 002/RW001 Desa Bojong Baru Kecamatan Bojonggede Kabupaten Bogor Jawa Barat"
+    },
+    {
+      "id": "13ba8439-05c5-4a6d-8201-ee99baee7d59",
+      "name": "OUTLET LPG NPSO - ALADDIN GAS",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Jalan Jenderal Sudirman No 77 Ciamis"
+    },
+    {
+      "id": "051f19dc-f12c-4f3d-97dd-c4cabe9ef895",
+      "name": "OUTLET LPG NPSO - AM SIREGAR",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalan Sabilillah No 99"
+    },
+    {
+      "id": "50a383c4-0662-41fb-ac5b-26ee614f1cfc",
+      "name": "OUTLET LPG NPSO - AMELIADWIAGUSTINA",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Kp Bendungan RT 02 RW 01 Cilodong Depok"
+    },
+    {
+      "id": "52a252b1-377a-48e7-9acc-e41ca282772e",
+      "name": "OUTLET LPG NPSO - ANDRI MUHAMMAD IQBAL",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Bypass Jomin Kota Baru Karawang"
+    },
+    {
+      "id": "a79ba009-e3cb-4324-83fd-095eaae79bfd",
+      "name": "OUTLET LPG NPSO - ANDRI RAHMAT",
+      "type": "Outlet",
+      "city": "Kota Banjar",
+      "address": "Jalan Citangkolo"
+    },
+    {
+      "id": "e6a26490-edd2-4aa8-8e74-ea2283438249",
+      "name": "OUTLET LPG NPSO - ANFA",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Pagaden Pamanukan"
+    },
+    {
+      "id": "21239418-7d39-4a17-bfd9-45e0013602a1",
+      "name": "OUTLET LPG NPSO - ANNESY CAHAYA MUSTIKA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Kp Pawarengan"
+    },
+    {
+      "id": "ec2fc772-ea5b-477e-bbca-35d58ff58abe",
+      "name": "OUTLET LPG NPSO - ANUGRAH PUTERA KARYA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalan Lingkungan Harum Manis RT 04 RW 02 Cirimekar Cibinong Bogor"
+    },
+    {
+      "id": "ec2fc772-ea5b-477e-bbca-35d58ff58abe",
+      "name": "OUTLET LPG NPSO - ANUGRAH PUTERA KARYA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalan Lingkungan Harum Manis RT 04 RW 02 Cirimekar Cibinong Bogor"
+    },
+    {
+      "id": "d06dd63f-ee1e-435d-8a58-ea65dbaa39e0",
+      "name": "OUTLET LPG NPSO - ARMAZA PT ARMAZA CITRA GRAHA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Perumahan Mutiara Blok C Nomor 14"
+    },
+    {
+      "id": "ca5c148e-08bc-42ac-8bbf-00f040d50c8a",
+      "name": "OUTLET LPG NPSO - ASEP ANANG",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Pelabuhan 2 No 188"
+    },
+    {
+      "id": "d1017951-c547-4d8a-b007-ed04c64f4568",
+      "name": "OUTLET LPG NPSO - ASEP GAS",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Ruko Simpang Tugu Kalijati Barat Kec Kalijati Kab Subang"
+    },
+    {
+      "id": "b50bb830-5423-4b1e-ac86-08dfa2f51dc5",
+      "name": "OUTLET LPG NPSO - ASEP MUKTI",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Rh Didi Sukardi"
+    },
+    {
+      "id": "8e529a66-2a65-44ff-a91e-1aa939dd0339",
+      "name": "OUTLET LPG NPSO - ASIAH",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Jalann Achmad Adnawijaya RT 3/6 No 14"
+    },
+    {
+      "id": "b62698c7-941c-4089-b140-0798e62f3df1",
+      "name": "OUTLET LPG NPSO - ASRY LESTARY",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Perum Kenari Indah"
+    },
+    {
+      "id": "a668f90e-d97d-4dab-bb39-5c0f68864d01",
+      "name": "OUTLET LPG NPSO - ATIKAH",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalann Desa Cijijung Kec Sukaraja Kab Bogor Jawa Barat"
+    },
+    {
+      "id": "3549e19d-87c1-46a3-8c9a-f1f4f0785551",
+      "name": "OUTLET LPG NPSO - BEDJO",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Antapani Lama No 44a RT 002 RW 009 Antapani Tengah Antapani Bandung"
+    },
+    {
+      "id": "c718f53a-69dd-4e03-92c3-1f121a25a4e5",
+      "name": "OUTLET LPG NPSO - BERKAH MAKMUR BERSAMA",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Bogor Raya Permai Blok Fk1 No 36 Kel Curug Kec Bogor Barat"
+    },
+    {
+      "id": "f0f9fd42-5c76-412a-828d-43e74d843125",
+      "name": "OUTLET LPG NPSO - BERKAH SAHABAT UTAMA",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Raya Pantura Wessel RT 39 RW 18 Desa Sukamandijaya Kecamatan Ciasem"
+    },
+    {
+      "id": "4d94daac-da50-4d18-80ba-5763d1c9cea5",
+      "name": "OUTLET LPG NPSO - BIMALUKAR ELPINDO JAYA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Dsn Pasirangin RT 002 RW 003"
+    },
+    {
+      "id": "2cb15d54-0741-4a12-85b7-790a1a298b3c",
+      "name": "OUTLET LPG NPSO - BINAR BERKAH",
+      "type": "Outlet",
+      "city": "Kota Cilegon",
+      "address": "Grand Cilegon Residence Cluster Laurel 6/11"
+    },
+    {
+      "id": "8f70d444-292c-458a-bf05-0ac51128380f",
+      "name": "OUTLET LPG NPSO - BURHANUDDIN KARAWANG",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya Jomin Timur"
+    },
+    {
+      "id": "e6fd2928-dd81-427f-b3f6-1d056dd7ff7b",
+      "name": "OUTLET LPG NPSO - CIHARENDONG",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Jalan Cipari Cisantana Kec Cigugur Kuningan"
+    },
+    {
+      "id": "e6fd2928-dd81-427f-b3f6-1d056dd7ff7b",
+      "name": "OUTLET LPG NPSO - CIHARENDONG",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Jalan Cipari Cisantana Kec Cigugur Kuningan"
+    },
+    {
+      "id": "ba50bfc9-2b3a-49a7-a34a-82f2c5b7bd8f",
+      "name": "OUTLET LPG NPSO - CUCU",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Kp Babakan Cengkong RT 02 RW 03 Desa Sukasari Kecamatan PuRWasari Kabupaten Karawang"
+    },
+    {
+      "id": "c6d464d3-24a6-4d02-96e7-9d98d7f632bc",
+      "name": "OUTLET LPG NPSO - DADAN DARSANA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Kp Pakacangan RT 02 RW 06 Desa Sindang Sari Kecamatan Paseh"
+    },
+    {
+      "id": "e0f4f3d4-bef0-419c-b345-93028488dbab",
+      "name": "OUTLET LPG NPSO - DADAN GAS",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan H Jarih RW 01 RW 09 Sukmajaya Kota Depok"
+    },
+    {
+      "id": "e0f4f3d4-bef0-419c-b345-93028488dbab",
+      "name": "OUTLET LPG NPSO - DADAN GAS",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan H Jarih RW 01 RW 09 Sukmajaya Kota Depok"
+    },
+    {
+      "id": "c2759b8a-b184-4c4e-a9ba-f42b22bfbc77",
+      "name": "OUTLET LPG NPSO - DADAN SUPANDI",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Gabeo Desa Cipanas Kec Cipanas Kab Cianjur"
+    },
+    {
+      "id": "58bd72b0-6380-4512-8ac6-01d457795143",
+      "name": "OUTLET LPG NPSO - DEDEN GUNAWAN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Pasucen Desa Sukagalih Kecamatan Cikalongkulon Kabupaten Cianjur"
+    },
+    {
+      "id": "315b19be-3e92-45ef-97fe-a641f077cc9a",
+      "name": "OUTLET LPG NPSO - DEDI RUSMANA",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Flamboyan No 1 Pcp 2"
+    },
+    {
+      "id": "d353d736-96f5-48cc-a587-faf6044051d7",
+      "name": "OUTLET LPG NPSO - DEVI OKTAVIA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Perumahan Buana Asri Blok B14 No 24 RT 08 RW 17 Kelurahan Palumbonsari Kecamatan Karawang Timur"
+    },
+    {
+      "id": "70fbb97a-676c-4080-812c-ae20ab442ecb",
+      "name": "OUTLET LPG NPSO - DEWI",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalann Raya Panaglengan"
+    },
+    {
+      "id": "a59a49f7-baa9-4f2b-9135-f089a6690cc1",
+      "name": "OUTLET LPG NPSO - DEWI KASMILA",
+      "type": "Outlet",
+      "city": "Kota Cimahi",
+      "address": "Jalan Sangkuriang Barat III No 1 RT 01 RW  07 Kel Cipageran Kec Cimahi Utara"
+    },
+    {
+      "id": "e75ede43-7b8d-4df2-863e-13a674bcc5cf",
+      "name": "OUTLET LPG NPSO - DRA FAROHAH",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Villa Asia Blok C7 No 17"
+    },
+    {
+      "id": "e75ede43-7b8d-4df2-863e-13a674bcc5cf",
+      "name": "OUTLET LPG NPSO - DRA FAROHAH",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Villa Asia Blok C7 No 17"
+    },
+    {
+      "id": "a7eb0586-6f95-49c4-876e-a9f851ef7d64",
+      "name": "OUTLET LPG NPSO - DUA SAUDARA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan PeRTamina Kp Wates Kedungjaya Babelan Bekasi"
+    },
+    {
+      "id": "c1b3b5ac-b56f-4699-8c6b-49240a3b1bdd",
+      "name": "OUTLET LPG NPSO - DUDU SUHERMAN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Cisalak RT 004 RW 010"
+    },
+    {
+      "id": "53df2bae-e07e-4059-991c-3a176ae554f3",
+      "name": "OUTLET LPG NPSO - ELI ALAWIYAH",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Leticia Kampung Tambun"
+    },
+    {
+      "id": "d8509251-b4f5-42cb-9e77-99502bf0a344",
+      "name": "OUTLET LPG NPSO - EMAN AZIS",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "SPBU Pertamina 3417534 Jalan Bosih Raya Kelurahan Wanasari Kecamatan Cibitung"
+    },
+    {
+      "id": "d993b9a9-500b-4490-907a-31781e5acd70",
+      "name": "OUTLET LPG NPSO - ERI PAHRI",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Kp Sundulan RT 003 RW 007"
+    },
+    {
+      "id": "baaffe48-fd9b-470b-b754-720fc632e323",
+      "name": "OUTLET LPG NPSO - ERNA YULIANA",
+      "type": "Outlet",
+      "city": "Kab. Tasikmalaya",
+      "address": "Jalan Raya Timur Badakpaeh 451"
+    },
+    {
+      "id": "cc897fe7-be29-40e8-a49c-b07f2bc62f7e",
+      "name": "OUTLET LPG NPSO - ERSA PUTRI MULYADI",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Dusun Cijengkol RT 025 RW 012 Desa Sukamandijaya Kecamatan Ciasem"
+    },
+    {
+      "id": "bfd3a347-2827-4a1c-9873-12d5584836fb",
+      "name": "OUTLET LPG NPSO - EVI FITRIANTI",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "RT 003 RW 002 Caringin Banjarsari Ciawi"
+    },
+    {
+      "id": "4bf09d68-91e5-4b71-bc9c-53fec397eab2",
+      "name": "OUTLET LPG NPSO - FAKHRI FAISHAL",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Jalann Raya Siliwangi Kp Cipanggulaan RT 008 RW 002 Desa Kompa Kabupaten Sukabumi"
+    },
+    {
+      "id": "4305e3a3-b9e3-4552-b81f-ff6e50c15d37",
+      "name": "OUTLET LPG NPSO - FIKRI AZ",
+      "type": "Outlet",
+      "city": "Kota Cimahi",
+      "address": "Jalan Kanon Ujung No 2 RT 001 RW 020 Kel Cipageran Kec Cimahi Utara"
+    },
+    {
+      "id": "86f6b6f1-040b-486d-9498-d18ee9e95d5e",
+      "name": "OUTLET LPG NPSO - FIRMAN",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Padi Raya RT001/RW029"
+    },
+    {
+      "id": "af4fa439-38b5-441c-954d-021bd370764c",
+      "name": "OUTLET LPG NPSO - FITRIA SEKAR MIRAH",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Kp Bobojong Desa PuRWadana"
+    },
+    {
+      "id": "5bce611e-fc71-4d2f-99c6-9a64a27c0c9d",
+      "name": "OUTLET LPG NPSO - FITRIANI",
+      "type": "Outlet",
+      "city": "Kab. Indramayu",
+      "address": "Jalan Raya Desa Sudikampiran"
+    },
+    {
+      "id": "626a3028-16e2-49da-a90a-715665ebdf1c",
+      "name": "OUTLET LPG NPSO - FUDJI NURMANSYANAH",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Ciherang Kp Panyaweuyan"
+    },
+    {
+      "id": "e9c1389d-e162-40e3-b499-e2148db6c252",
+      "name": "OUTLET LPG NPSO - GAS ALAM INDONESIA",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Kp Ciwiru RT11 RW04 Desa Cikumpay Kecamatan Campaka"
+    },
+    {
+      "id": "e9c1389d-e162-40e3-b499-e2148db6c252",
+      "name": "OUTLET LPG NPSO - GAS ALAM INDONESIA",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Kp Ciwiru RT11 RW04 Desa Cikumpay Kecamatan Campaka"
+    },
+    {
+      "id": "94645aab-842a-43b7-9393-c607c26e3063",
+      "name": "OUTLET LPG NPSO - GERAI CILENGKRANG",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Ah Nasution No 240 Cilengkrang Ujung Berung"
+    },
+    {
+      "id": "8a98a0f2-eff0-4bcd-a424-6a0e8c42f3aa",
+      "name": "OUTLET LPG NPSO - GERAI MIGAS",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalan Panyawungan No3 Cileunyi Wetan Kec Cileunyi Kab Bandung Jawa Barat"
+    },
+    {
+      "id": "f6897119-d793-41e3-89fe-ff2e389f3143",
+      "name": "OUTLET LPG NPSO - GIA NUGRAHA",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Mustofa Kamil  35"
+    },
+    {
+      "id": "d2e3e894-4b0e-4c67-bcc9-f62b36ed80be",
+      "name": "OUTLET LPG NPSO - H ETEN RUSTANDI",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Lio Balandongan Nomer 110"
+    },
+    {
+      "id": "295a8311-fae4-4515-b622-51f9d849d33e",
+      "name": "OUTLET LPG NPSO - H ODING SUHENDI",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Kp Pangleseran RT 004 RW 004"
+    },
+    {
+      "id": "d1ea8674-6742-4bf2-ac13-b6e93887baa6",
+      "name": "OUTLET LPG NPSO - HAJI HAMZAH MEGA HARAPAN",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Jalan Kk Singawinata No 100 RT 028 RW 004 Nagrikidul Purwakarta"
+    },
+    {
+      "id": "90e57071-cafa-41a8-bc36-6f1e28a08fbc",
+      "name": "OUTLET LPG NPSO - HANAN BRIGHT GAS STORE",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Jalan Limus Pratama Regency B1 No 15 RT 003 RW 010"
+    },
+    {
+      "id": "8a3e9061-db90-4413-baaf-1c6a0e891ec1",
+      "name": "OUTLET LPG NPSO - HANBUN GASINDO PRATAMA",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Kramat Jawa No 188 RT 004 RW 001"
+    },
+    {
+      "id": "7505d212-425d-4d44-8bc3-ab403f02cd37",
+      "name": "OUTLET LPG NPSO - HARIYANTO",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Kopo Gg  Sukaleueur No 27 Kel Babakan Asih Kec Bojongloa Kaler Bandung"
+    },
+    {
+      "id": "5fb77583-a51d-4fa3-a8d5-9405fb3c81fa",
+      "name": "OUTLET LPG NPSO - HARMEN SAINI",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Babussalam Pasar Bambu Bojong Sari Jatisari"
+    },
+    {
+      "id": "b067fc0d-aa24-4f7d-a457-b1c701974b8e",
+      "name": "OUTLET LPG NPSO - HENDRI SUJANA",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Ds Kp Tanggulun RT 02 RW 01"
+    },
+    {
+      "id": "c53d65d8-6e26-44ab-8149-4b808c61148d",
+      "name": "OUTLET LPG NPSO - HERLINA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Margaasih Jalan Anggrek Blok U5 No 16"
+    },
+    {
+      "id": "763d8c64-e9d6-4d94-886b-c7a6b46f19e8",
+      "name": "OUTLET LPG NPSO - HJ NURHAYATI",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya Jatisari Kampung Babakan Ngantai RT 01 RW 05 Mekarsari Jatisari Karawang"
+    },
+    {
+      "id": "8f3efa1c-ca8d-4e2f-9b09-b96c128a05d8",
+      "name": "OUTLET LPG NPSO - HJ TATI MARYATI",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Pasar Baru Kadungora No 146 Desa Karangmulya Kecamatan Kadungora Kabupaten Garut"
+    },
+    {
+      "id": "c00fb459-a822-4d80-a76d-b79bcad444cb",
+      "name": "OUTLET LPG NPSO - IBNU ZACKY ALFARIDZI",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalann Gedebage Selatan RT 06/01  Kelurahan Rancabolang Kecamatan Gedebage"
+    },
+    {
+      "id": "1d896580-a3c0-4e83-8205-7f03c10efed0",
+      "name": "OUTLET LPG NPSO - IDAROSIDA",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Siliwangi No 68a Cianjur"
+    },
+    {
+      "id": "85e7596c-c3c8-412c-8bdc-31f823b414fa",
+      "name": "OUTLET LPG NPSO - IKA KARTIKA",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Dusun Manis RT 005 RT 001 Desa Luragungtonggoh"
+    },
+    {
+      "id": "099ef69b-80f0-4bb3-ac42-79faf5d4a1bb",
+      "name": "OUTLET LPG NPSO - INDRA SURYA ABADI",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalann Mariwati No 124a RT/RW 01/05 Ds Sindanglaya Kec Cipanas Kab Cianjur"
+    },
+    {
+      "id": "16254999-55c6-49aa-84a8-3ac7d9ff83d1",
+      "name": "OUTLET LPG NPSO - IRFAN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Gunung Padang"
+    },
+    {
+      "id": "12fb6cb0-27e3-4079-9b59-f0565b89c5c2",
+      "name": "OUTLET LPG NPSO - ITA JUITA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Kp Sukaati Timur RT 015 RW 003 Desa Jomin Timur Kecamatan Kotabaru"
+    },
+    {
+      "id": "8ea459fc-3aaa-4459-86e4-021b2deb960e",
+      "name": "OUTLET LPG NPSO - IWAN SULAEMAN PERINTIS",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Perintis Kemerdekaan"
+    },
+    {
+      "id": "e6faa413-b975-4aab-bb6f-8119875bc229",
+      "name": "OUTLET LPG NPSO - IYEP SAEPUDIN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Sukabumi Desa Sukamaju Kecamatan Cianjur Kabupaten Cianjur"
+    },
+    {
+      "id": "e6faa413-b975-4aab-bb6f-8119875bc229",
+      "name": "OUTLET LPG NPSO - IYEP SAEPUDIN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Sukabumi Desa Sukamaju Kecamatan Cianjur Kabupaten Cianjur"
+    },
+    {
+      "id": "7239a01d-d103-4300-8e01-e0582c0f744b",
+      "name": "OUTLET LPG NPSO - JAKA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Pondok Melati 2"
+    },
+    {
+      "id": "6875dbce-64e4-4ea7-85fb-d8d4bd62cda9",
+      "name": "OUTLET LPG NPSO - JAMES MAULANA",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Garuda Raya No6 RT002 RW11 Villa Pamulang Kel Pondok Petir"
+    },
+    {
+      "id": "38ad9b70-38aa-4f2c-b24c-37a6bf9d3f02",
+      "name": "OUTLET LPG NPSO - KANCANA BINANGKIT LESTARI",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Dusun Sukawaris RT 008 RW 004 Desa Ciberes Kec Patokbeusi"
+    },
+    {
+      "id": "1503c97f-d18a-40bf-aedb-10dd0cbc20a0",
+      "name": "OUTLET LPG NPSO - KARYA BHAKTI",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Pramuka RT 02/09"
+    },
+    {
+      "id": "284bdca4-75c5-4269-8b8e-2bcbbc023c53",
+      "name": "OUTLET LPG NPSO - KEUKEU SRI KANIA",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan  Raya Sukabumi 103 Desa Sukamaju Kecamatan Cianjur Kabupaten Cianjur"
+    },
+    {
+      "id": "8070ea81-a014-4edd-8480-f55235fe7ba9",
+      "name": "OUTLET LPG NPSO - KHALID YUSUF",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Komplek TiRTa Regency Blok U 25 Desa Langonsari Kec Pameungpeuk Kab Bandung"
+    },
+    {
+      "id": "4fc3de10-2820-4660-ae73-7e0245bb1a9b",
+      "name": "OUTLET LPG NPSO - KIRANA",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Ciheuleut Pakuan RT 004 RW 006 Kelurahan Tegallega Kecamatan Bogor Tengah Kota Bogor"
+    },
+    {
+      "id": "e7789cf3-ff24-4803-9356-e105424fa060",
+      "name": "OUTLET LPG NPSO - KOKOM KOMARIAH",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya Pagadungan Indah No 10"
+    },
+    {
+      "id": "9b4619ad-4fa8-49be-9e83-dc489e648a4a",
+      "name": "OUTLET LPG NPSO - KOSMA AL AQSHA PERMATA BINTARO",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Trulek Hg 13 Parigi Pondok Aren Tanggerang Selatan"
+    },
+    {
+      "id": "478b4bdf-54d4-408b-a4b8-6f2ae99538ed",
+      "name": "OUTLET LPG NPSO - KUMARUDIN",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Jalan Pandu Raya No 41 Tegal Gundil Bogor Utara"
+    },
+    {
+      "id": "a831190e-892d-4f0d-b5e8-f733dfa79fff",
+      "name": "OUTLET LPG NPSO - LESTARI PUTRA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalann Somawiganda No 76 Kp Cilebak RT 05 RW 14 Desa Cangkuang Kulon Kec Dayeuhkolot"
+    },
+    {
+      "id": "c568b901-abdb-45e1-bc2c-f1b68698c5ec",
+      "name": "OUTLET LPG NPSO - LIA HERMAWATI",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Babakan Cikukulu Desa Nagrak Kec Cianjur Kab Cianjur"
+    },
+    {
+      "id": "a41fd108-8232-4075-be89-a9988541a70e",
+      "name": "OUTLET LPG NPSO - LILI SUMARNA",
+      "type": "Outlet",
+      "city": "Kab. Pandeglang",
+      "address": "Jalan Lintas Timur Kp Cipacing"
+    },
+    {
+      "id": "2e4280d2-5525-4303-912e-3ed58cd6c3cd",
+      "name": "OUTLET LPG NPSO - LINA PUTRI DARA MALIKHA",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Kolebereskp Salaeurih RT 04/07"
+    },
+    {
+      "id": "2f58f15a-7b37-4ddf-98c0-42391c4afd31",
+      "name": "OUTLET LPG NPSO - LUCKY HERMAWAN",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan E Andjali 2 No 3"
+    },
+    {
+      "id": "20640b9d-eed8-4e8a-97fa-2862e289c3fe",
+      "name": "OUTLET LPG NPSO - MARIA FRANSISKA",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Cihampelas No 182"
+    },
+    {
+      "id": "229d4dd1-90d8-4b6e-93c3-71f1247eb293",
+      "name": "OUTLET LPG NPSO - MARYOTO",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Babakan Lio RT 02 RW 07 No 25 Balumbang Jaya Bogor Barat"
+    },
+    {
+      "id": "7a24fb6b-d649-491b-8834-5165ac0f837b",
+      "name": "OUTLET LPG NPSO - MASAT M YORDAN",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Kp Citelu RT 01 RW 02"
+    },
+    {
+      "id": "5f5888c9-2cc8-4ab0-8c96-dab3ca17a3c5",
+      "name": "OUTLET LPG NPSO - MELI ANDARI SARIFAH",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Dan Cikembang RT 01 RW 13 Ds Selamanik Kec Cipaku"
+    },
+    {
+      "id": "393bb873-cf46-4a61-8b80-6c43b4f794d6",
+      "name": "OUTLET LPG NPSO - METROJA MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Desa Patrasarana"
+    },
+    {
+      "id": "215bda1a-0113-4ea3-8c30-205c519cc6e5",
+      "name": "OUTLET LPG NPSO - MIMIN",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Ahmad Yani Timur No 10"
+    },
+    {
+      "id": "976a0866-e018-4733-afcd-4b6201698446",
+      "name": "OUTLET LPG NPSO - MITA KAHURIPAN",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Raya Pantura Gg KaRTika No 08 Jurutilu Sukamandijaya Ciasem"
+    },
+    {
+      "id": "6c717319-fbaf-46cb-8d86-59c8e1b3bcc6",
+      "name": "OUTLET LPG NPSO - MOCHAMMAD MALLE SEPT",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Jalan Siliwangi No 94 Ds Tenjo Ayu Kec Cicurug Kab Sukabumi"
+    },
+    {
+      "id": "b30b9b92-540c-4ed8-8bb9-28b94b4dd347",
+      "name": "OUTLET LPG NPSO - MOHAMAD NASIR",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Jalan Let Jidun No 01"
+    },
+    {
+      "id": "45f27b48-6b72-432c-af0c-3bb2d3090df4",
+      "name": "OUTLET LPG NPSO - MONALISA SEMBIRING",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Ciwaru RT 08 RW 01"
+    },
+    {
+      "id": "0c617c65-ad5d-462e-bec6-8dd097e7da91",
+      "name": "OUTLET LPG NPSO - MUHAMMAD JONI",
+      "type": "Outlet",
+      "city": "Kota Cimahi",
+      "address": "Kp Cidahu RT 04 RW 15 Cipageran Cimahi Jawa Barat"
+    },
+    {
+      "id": "d3c43497-4415-4eeb-bddb-b028064b964d",
+      "name": "OUTLET LPG NPSO - MUTIA GAS",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Caringin Gg Lumbung 2 Kav 2 RT 05 RW 03"
+    },
+    {
+      "id": "da726ce0-3074-49cd-a64f-4225b3f670e5",
+      "name": "OUTLET LPG NPSO - NOVI HERMAWATI",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Kp Bojongkoneng RT 005 RW 002"
+    },
+    {
+      "id": "baee72be-9c70-4698-bb1c-48bfafafe663",
+      "name": "OUTLET LPG NPSO - NURHADI",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalann Pagadungan Indah No 10 RT 003 RW 005"
+    },
+    {
+      "id": "c6ecee9e-7ac8-4260-b289-b867e4ecd366",
+      "name": "OUTLET LPG NPSO - OK GAZ",
+      "type": "Outlet",
+      "city": "Kab. Sumedang",
+      "address": "Dsn Langensari No 08 RT 03 RW 04 Desa Gudang"
+    },
+    {
+      "id": "0b084853-f2a5-4932-b6fd-5ea6a681f2fa",
+      "name": "OUTLET LPG NPSO - OON ABDUL GANI",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Jangari Kp Bungbulang RT 001 RW 007"
+    },
+    {
+      "id": "4165741d-a95c-4290-ad51-eb2406ba2fd6",
+      "name": "OUTLET LPG NPSO - OUTLET 3446305",
+      "type": "Outlet",
+      "city": "Kota Banjar",
+      "address": "Jalan Letjen SuwaRTo No 8 Kel Banjar Kecamatan Banjar Kota Banjar"
+    },
+    {
+      "id": "d5a0baf8-b673-4ec4-b7b4-af1d3a801ccc",
+      "name": "OUTLET LPG NPSO - OUTLET ANI",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Nagrak Utara 02/03 Nagrak Utara Sukabumi"
+    },
+    {
+      "id": "883000d8-9ce7-4ee7-a2ee-3a72a7bed9f9",
+      "name": "OUTLET LPG NPSO - OUTLET ISHAQ MUSADDAD",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Sukamanah"
+    },
+    {
+      "id": "8a641ed1-9e43-4ea2-89fd-3c047b4a8f65",
+      "name": "OUTLET LPG NPSO - OUTLET NETI RIA",
+      "type": "Outlet",
+      "city": "Kota Banjar",
+      "address": "Lingkar Banjar RT 001 RW 001"
+    },
+    {
+      "id": "e2a61f02-7874-417f-9f5a-43b5093b667f",
+      "name": "OUTLET LPG NPSO - OUTLET OSCAR",
+      "type": "Outlet",
+      "city": "Kab. Indramayu",
+      "address": "Perumahan Grenn Sindang"
+    },
+    {
+      "id": "e2a61f02-7874-417f-9f5a-43b5093b667f",
+      "name": "OUTLET LPG NPSO - OUTLET OSCAR",
+      "type": "Outlet",
+      "city": "Kab. Indramayu",
+      "address": "Perumahan Grenn Sindang"
+    },
+    {
+      "id": "1444ef42-4f7b-4d66-9516-5a818d84e9c8",
+      "name": "OUTLET LPG NPSO - PANGKALAN ANEKA BAN",
+      "type": "Outlet",
+      "city": "Kota Tasikmalaya",
+      "address": "Jalan Ahmad Yani No 7 Tawangsari Tawang Tasikmalaya"
+    },
+    {
+      "id": "d9c005a7-52d3-4147-84b9-f0e5d3b70247",
+      "name": "OUTLET LPG NPSO - PANGKALAN NANI ROHAENI",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Baleendah RT 02 RW 06"
+    },
+    {
+      "id": "f63f62d0-b257-4527-87d6-11c744313f13",
+      "name": "OUTLET LPG NPSO - PANGKALAN YERRY",
+      "type": "Outlet",
+      "city": "Kota Cimahi",
+      "address": "Jalan Melong Raya No 23"
+    },
+    {
+      "id": "8478860c-dc6c-41d8-ae27-061e5397fafa",
+      "name": "OUTLET LPG NPSO - PERMATA BABAKAN INDAH",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Mustikasari No 29 RT/RW 003/001 Kel Mustikasari Kel Mustikajaya"
+    },
+    {
+      "id": "425c6e66-b27d-42a9-89ea-94453cfaca75",
+      "name": "OUTLET LPG NPSO - PERTASHOP 3P45313 CITALI",
+      "type": "Outlet",
+      "city": "Kab. Sumedang",
+      "address": "Jalan Cikubang RT 02 RW 05 Desa Citali Kecamatan Pamulihan"
+    },
+    {
+      "id": "f6f70dfb-97d7-48bb-84d5-99a0d4ce1137",
+      "name": "OUTLET LPG NPSO - PERTASHOP 3P45314 MARGALUYU",
+      "type": "Outlet",
+      "city": "Kab. Sumedang",
+      "address": "Jalan Karang Anyar No 21 Desa Margaluyu Kecamatan Tanjungsari"
+    },
+    {
+      "id": "56678672-51a2-4adb-80a2-94ccc3bd5de4",
+      "name": "OUTLET LPG NPSO - PERTASHOP CITALI",
+      "type": "Outlet",
+      "city": "Kab. Sumedang",
+      "address": "Jalan Cikubang RT 02 RW 05 Desa Citali Kecamatan Pamulihan"
+    },
+    {
+      "id": "6120cdcd-95c0-40e8-a089-bf9d3874e5c1",
+      "name": "OUTLET LPG NPSO - PERTASHOP MARGALUYU",
+      "type": "Outlet",
+      "city": "Kab. Sumedang",
+      "address": "Jalan Karanganyar Dusun Mariuk No 21 RT 03 RW 003"
+    },
+    {
+      "id": "50092dff-e5bd-4c68-be15-3a2f2588746f",
+      "name": "OUTLET LPG NPSO - PKG TOKO BSR",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Karacak No 12"
+    },
+    {
+      "id": "f061900c-78ab-4bc0-85e7-d9204ce2a488",
+      "name": "OUTLET LPG NPSO - PLERED GAS",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Plered 8 No 19"
+    },
+    {
+      "id": "bd856a29-9d8a-44c0-b0ec-5581efe13198",
+      "name": "OUTLET LPG NPSO - POLA BUMI KENCANA",
+      "type": "Outlet",
+      "city": "Kab. Tangerang",
+      "address": "Jalan Parigi RT 02 RW 011 Sukabakti Curug"
+    },
+    {
+      "id": "73c1f72e-0f9b-42af-9d22-f1e470c91a12",
+      "name": "OUTLET LPG NPSO - PRIMKOPAL LANAL BANDUNG",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Kp  Sayuran RT002 RW008 Desa Cangkuang Kulon Kec Dayeuhkolot  Kab Bandung"
+    },
+    {
+      "id": "1f1be92e-6294-4a4a-9382-fee6dc27ba5b",
+      "name": "OUTLET LPG NPSO - PRIMKOPKALAHITAM",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Brigjen Katamso No 4 Wera Desa Dangdeur Kecamatan Subang"
+    },
+    {
+      "id": "6dd101f6-7093-44c1-9390-3a3e5ae72d8f",
+      "name": "OUTLET LPG NPSO - PT  ENERGI SURYA RAHARJA",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Blok Iyasa"
+    },
+    {
+      "id": "b3d2ac77-5608-41d7-9c58-532ca7cd576b",
+      "name": "OUTLET LPG NPSO - PT AGUN",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Cipedes Tengah No 12 RT 05 RW 06"
+    },
+    {
+      "id": "62106928-b73d-44fe-9f66-f6952463dc85",
+      "name": "OUTLET LPG NPSO - PT ALI HUBBALILLAH",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Kp Balandongan RT 01/03 Desa Ciherang Pondok Kec Caringin Kab Bogor"
+    },
+    {
+      "id": "17e350c5-9881-469d-bf2c-48da25c1870f",
+      "name": "OUTLET LPG NPSO - PT ARACELI GASINDO JAYA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kp Jati RT 002 RW 003"
+    },
+    {
+      "id": "ab0d892b-b4df-471a-ab36-308f3431fd2a",
+      "name": "OUTLET LPG NPSO - PT ARUNA PUTRA ARYA",
+      "type": "Outlet",
+      "city": "Kab. Majalengka",
+      "address": "Blok Jumat No 100 Desa Bantarjati Kecamatan KeRTajati Kabupaten Majalengka"
+    },
+    {
+      "id": "35087427-4fb9-49f1-b562-4a5525d4f976",
+      "name": "OUTLET LPG NPSO - PT BENNY",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Karamat No 71 Bhayangkara"
+    },
+    {
+      "id": "a4118e4d-0990-4de8-bf76-f80e86dd5506",
+      "name": "OUTLET LPG NPSO - PT BERKAH ENERGI LIKONIP",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Leticia 1 Kp Tambun RT 021/012"
+    },
+    {
+      "id": "e7705c0d-615b-4610-8c09-1a3834f0461e",
+      "name": "OUTLET LPG NPSO - PT BESTARI PRIMA SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Kp Mekarsari RT 001 RW 005 Kelurahan Gempol Kecamatan Banyusari Kabupaten Karawang Desa Gempol Kec Banyusari Kab Karawang"
+    },
+    {
+      "id": "81fbd779-28bd-42d0-a672-d071792bac79",
+      "name": "OUTLET LPG NPSO - PT CAHAYA BERKAH ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Kp Ceger Sukajaya Cibitung Kab Bekasi"
+    },
+    {
+      "id": "4fcca73c-d33b-4086-b51d-021ee793b2b4",
+      "name": "OUTLET LPG NPSO - PT CAHAYA BISNIS MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kaum Kali Jeruk Desa Kali Jaya Kecamatancikarang Barat"
+    },
+    {
+      "id": "44496d20-4c78-4b31-a3d4-68b9e438aae3",
+      "name": "OUTLET LPG NPSO - PT EFNOMA JAYA GAS",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kp Selang Cau"
+    },
+    {
+      "id": "2e019a77-927e-4ddb-9920-e236bd41a835",
+      "name": "OUTLET LPG NPSO - PT ELBUGAS ENERGI SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kota Tasikmalaya",
+      "address": "Jalan Sutisna Senjaya No 73"
+    },
+    {
+      "id": "2de748ca-72dc-4fcb-9ea3-4a7c32175a04",
+      "name": "OUTLET LPG NPSO - PT ENERGI HARAPAN MADANI",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kavling Taman Wisata Elok Blok E20 No 8 Kabupaten Bekasi"
+    },
+    {
+      "id": "1a6404c7-f061-4f01-a5c3-ffc367d3fd13",
+      "name": "OUTLET LPG NPSO - PT GALUH TARUNA NIAGA",
+      "type": "Outlet",
+      "city": "Kab. Majalengka",
+      "address": "Blok Senin"
+    },
+    {
+      "id": "bde014f5-ca85-485f-9fea-2ace2c414077",
+      "name": "OUTLET LPG NPSO - PT GAP",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Babakan Limusnunggal No 8 RT 001 RW 006 Kel Limusnunggal Kec Cibeureum Kota Sukabumi"
+    },
+    {
+      "id": "514e64ef-766e-4662-936f-ce0b2997403e",
+      "name": "OUTLET LPG NPSO - PT GAS RAYA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Kp Lembang RT 01 RW 01"
+    },
+    {
+      "id": "f514d692-9291-496e-9a95-877e81838e43",
+      "name": "OUTLET LPG NPSO - PT GENERASI PUTRA MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Jalan Kh Bakri 56b RT 001 RW 002 Desa Cilimus Kecamatan Cilimus Kabupaten Kuningan"
+    },
+    {
+      "id": "583450ba-adaa-4cc1-a635-bdf10e2a2d63",
+      "name": "OUTLET LPG NPSO - PT GERAI  AL MASOEM CIARO",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalann Raya Bandung Garut Andir Ciaro Nagreg"
+    },
+    {
+      "id": "e7530504-10f0-42f6-9a2f-3ce9c63dcaf2",
+      "name": "OUTLET LPG NPSO - PT HANIFAH JAYA SENTOSA",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Dusun Kilayugung"
+    },
+    {
+      "id": "e7530504-10f0-42f6-9a2f-3ce9c63dcaf2",
+      "name": "OUTLET LPG NPSO - PT HANIFAH JAYA SENTOSA",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Dusun Kilayugung"
+    },
+    {
+      "id": "4fd1c65c-484a-48ca-9e12-315201e69386",
+      "name": "OUTLET LPG NPSO - PT HANIFAH PUTRA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Pangandaran",
+      "address": "Dusun Sindangsari RT 025 RW 010"
+    },
+    {
+      "id": "effeb389-fed6-4e27-9c32-78343443b752",
+      "name": "OUTLET LPG NPSO - PT HAYATI",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Ruko Arana Blok 2 48 Setiaasih Tarumajaya Kabupaten Bekasi"
+    },
+    {
+      "id": "586f5e22-ba61-45fa-a030-19b79e21f0ff",
+      "name": "OUTLET LPG NPSO - PT KURNIA ARIF SEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalan Terusan Cibaduyut No 67"
+    },
+    {
+      "id": "6d8f3e1e-9442-48ac-aa27-88c58e616985",
+      "name": "OUTLET LPG NPSO - PT NENGGALA SURYA WISESA",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Bintara Jaya No 02"
+    },
+    {
+      "id": "d87b2713-4e52-4cf3-92c7-75d97282da72",
+      "name": "OUTLET LPG NPSO - PT PANCA PUTRA BHAKTI",
+      "type": "Outlet",
+      "city": "Kab. Majalengka",
+      "address": "Jalan Raya Simpeureum RT 01 RW 01 Desa Simpeureum Kecamatan Cigasong Kabupaten Majalengka"
+    },
+    {
+      "id": "23b35d30-670f-4d21-8136-6f66b2de8b62",
+      "name": "OUTLET LPG NPSO - PT PUTRA ANUGERAH ILLAHI",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Dusun Cibeureum RT 033 RW 008 Desa Cibadak Kecamatan Banjarsari Kabupaten Ciamis"
+    },
+    {
+      "id": "0b7e4719-3455-47ce-b303-a33fe417ba72",
+      "name": "OUTLET LPG NPSO - PT PUTRA SENTOSA PERSADA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kp Bogor No 67 RT 003 RW 009 Desa Setia Asih Kec Tarumajaya Kab Bekasi"
+    },
+    {
+      "id": "bb360b36-32a6-4fcd-9184-12c52d92027b",
+      "name": "OUTLET LPG NPSO - PT RAHAYU GAS",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Jalan Cimari No 69 Cikoneng Ciamis"
+    },
+    {
+      "id": "e5d9e2f2-1b85-49f7-9e21-d6a0640cbf8f",
+      "name": "OUTLET LPG NPSO - PT RUSGIANI JAYA MAKMUR",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Dusun Kawalimukti RT06 RW 03"
+    },
+    {
+      "id": "1980fe70-8452-4c50-8cc9-9aff4efe7f2c",
+      "name": "OUTLET LPG NPSO - PT RUSGIANI JAYA PUTRA",
+      "type": "Outlet",
+      "city": "Kota Banjar",
+      "address": "Link Lembur Balong"
+    },
+    {
+      "id": "2d074483-74ec-4fb7-a439-9cb844a2e95d",
+      "name": "OUTLET LPG NPSO - PT SATRIA LANANG PERKASA",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan  Padasuka No 62"
+    },
+    {
+      "id": "67ef12de-b628-4622-a9f0-f1a73c4c25c9",
+      "name": "OUTLET LPG NPSO - PT SITU HURIP",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Raya Jatisari Km 100 Dusun Kiara RT 003 RW 001 Pangulah Utara Kotabaru Karawang"
+    },
+    {
+      "id": "b1b5fefc-9708-43c1-90e4-2f074a0915fb",
+      "name": "OUTLET LPG NPSO - PT SRI RAHMINI",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Tegalurung"
+    },
+    {
+      "id": "888b94aa-d534-498b-a549-34d42a0055df",
+      "name": "OUTLET LPG NPSO - PT SRI REJEKI",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Raya Kapin Kp Baru No 6c"
+    },
+    {
+      "id": "041eedd2-ea8d-4f8c-8e4b-05af0c136b90",
+      "name": "OUTLET LPG NPSO - PT SUMBER REJEKI AGUNG MIGAS",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Bypass Soekarno Hatta"
+    },
+    {
+      "id": "3580824e-c899-43fc-8600-4af8abd9a168",
+      "name": "OUTLET LPG NPSO - PT SURYA WANA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Raya Pandeglang Km 3"
+    },
+    {
+      "id": "736b201f-d7fb-4fdd-a726-876d52a5cd72",
+      "name": "OUTLET LPG NPSO - PT UCU HOTIMAH",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Jalan Raya Anjun Desa Anjun"
+    },
+    {
+      "id": "1ba68243-02af-43d3-8587-cdfff2adf272",
+      "name": "OUTLET LPG NPSO - PT UCU MASITOH",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Permata Mansion Blok Ea2 No 35 Kelurahan Serua Kecamatan Bojongsari Kota Depok"
+    },
+    {
+      "id": "8e3f150c-e773-40f4-9db0-2b1f032cf9e4",
+      "name": "OUTLET LPG NPSO - PT USAHA BARU NAFIRNA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Perumahan Mutiara Puri Harmoni 2 Blok J1 No 5RT 04/08 Karanganyar Karang Bahagian Kab Bekasi Jawabarat"
+    },
+    {
+      "id": "03a2fcca-7b36-4f94-a388-e2bbfea55627",
+      "name": "OUTLET LPG NPSO - PT USAHA SATRIA MUDA",
+      "type": "Outlet",
+      "city": "Kab. Majalengka",
+      "address": "Blok Rabu RT 003 RW 004 Desa Maja Selatan Kecamatan Maja Kabupaten Majalengka"
+    },
+    {
+      "id": "8ee8180b-0e0a-4e45-a198-087b64e60f86",
+      "name": "OUTLET LPG NPSO - PT VIOLA",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Bhayangkara No 130 G"
+    },
+    {
+      "id": "b7f5d6b1-69f2-4114-a06e-b73cebe838b5",
+      "name": "OUTLET LPG NPSO - PT YASRI CITRA MANUNGGAL",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Benda Kp Pabuaran No 150 Kel Cimuning Kec Mustika Jaya Kota Bekasi"
+    },
+    {
+      "id": "99c6ef83-3d53-47d6-a3dd-a99a4cb78dff",
+      "name": "OUTLET LPG NPSO - PTM GEMA PRATAMA WIJAYA",
+      "type": "Outlet",
+      "city": "Kota Tangerang Selatan",
+      "address": "Jalan Graha Permai Raya No 47"
+    },
+    {
+      "id": "d1cd597e-c90f-4693-9fc8-a96a22a16b3d",
+      "name": "OUTLET LPG NPSO - PUPU PUSTINAH",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Jalan Parung Banteng RT 01 RW 02  Katulampa"
+    },
+    {
+      "id": "3f8f33f1-5993-4247-acba-26ad4a3bf92e",
+      "name": "OUTLET LPG NPSO - PUTRA HADI JAYA",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Dsn Kalipandan RT 003 RW 001 Sukaluyu Telukjambe Timur Karawang"
+    },
+    {
+      "id": "c5fcf2fa-e659-47e0-8c78-292a52a8894f",
+      "name": "OUTLET LPG NPSO - PUTRAKA USAHA BERSAMA",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Bintara No 02 RT 005 RW0 02 Bintara Kec Bekasi Bar Kota Bekasi Jawa Barat"
+    },
+    {
+      "id": "08dcf874-da48-4f45-ad61-fc050c798a43",
+      "name": "OUTLET LPG NPSO - PUTRI",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Raya Pondok Duta"
+    },
+    {
+      "id": "54676d62-622d-4d44-a032-e6991e75288c",
+      "name": "OUTLET LPG NPSO - RAMLY BRIGHT GAS STORE",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Tugu Raya No 62 RT 07 RW 05 Kel Tugu Kec Cimanggis Depok"
+    },
+    {
+      "id": "e8acc0a4-5312-4513-a9cb-3fcd2f8ac02e",
+      "name": "OUTLET LPG NPSO - RATNA ASMAWATI DEWI",
+      "type": "Outlet",
+      "city": "Kab. Cirebon",
+      "address": "Perumahan Bumi Sampiran Indah Ciperna Estate B6 No 14"
+    },
+    {
+      "id": "e8acc0a4-5312-4513-a9cb-3fcd2f8ac02e",
+      "name": "OUTLET LPG NPSO - RATNA ASMAWATI DEWI",
+      "type": "Outlet",
+      "city": "Kab. Cirebon",
+      "address": "Perumahan Bumi Sampiran Indah Ciperna Estate B6 No 14"
+    },
+    {
+      "id": "5006f71c-63d2-47bd-b604-07df0edaed91",
+      "name": "OUTLET LPG NPSO - RATU BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Merak No 47 RT 4 RW 14 Mekarsari Kec Cimanggis Kota Depok"
+    },
+    {
+      "id": "4c959a52-a704-43b2-aad0-ea865a444ebe",
+      "name": "OUTLET LPG NPSO - RINI",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Kampung Utan"
+    },
+    {
+      "id": "606ed218-fcca-46c8-a535-5e283da95cad",
+      "name": "OUTLET LPG NPSO - RITA BRIGHTGAS STORE",
+      "type": "Outlet",
+      "city": "Kota Depok",
+      "address": "Jalan Raya Margonda No 475 RT 03 RW 05 Kel Pondok Cina Kec Pancoran Mas Depok"
+    },
+    {
+      "id": "c37d8745-4ffe-4cc3-aae1-1c661463b2a9",
+      "name": "OUTLET LPG NPSO - RIZKI QUA",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Perumahan Tamansari Permai"
+    },
+    {
+      "id": "778343d5-f7ee-452b-b46b-e5a12d214e7f",
+      "name": "OUTLET LPG NPSO - RIZKY",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Jalan Raya Tajur Gg Pd Hasan"
+    },
+    {
+      "id": "c8303ab3-211d-49c4-97ee-297c12e647c0",
+      "name": "OUTLET LPG NPSO - ROBERT GAS",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Cipedes Tengah 52 RT 03 RW06"
+    },
+    {
+      "id": "dd73678a-5ade-4545-8061-091d60e9fe70",
+      "name": "OUTLET LPG NPSO - ROSANDA GEMILANG",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Bojong Loa RT 37 RW 12 Desa Pabuaran Kecamatan Pabuaran"
+    },
+    {
+      "id": "645ebed5-01ae-45d2-9614-5efdc0d3095d",
+      "name": "OUTLET LPG NPSO - RUBIYANA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Kp Pinggir Wangi RT 001 RW 008"
+    },
+    {
+      "id": "d251ecd9-138a-4b3b-9f2a-86d5f9122bfe",
+      "name": "OUTLET LPG NPSO - RUKUN",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Babakan Ciparay No 100"
+    },
+    {
+      "id": "c08afb41-7813-448e-8626-710d13de966c",
+      "name": "OUTLET LPG NPSO - SABHANI SINAR BERKAH",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Cendana V Blok C5 No 25 Perumahan Protanmas Samolo Indah"
+    },
+    {
+      "id": "a3d16b1a-5edb-4af7-a7ca-490b0de01954",
+      "name": "OUTLET LPG NPSO - SAEFUL HUSNA",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Dusun Kebon Jaya RT 002/001"
+    },
+    {
+      "id": "4274fbda-e930-438b-a29c-fedce68c3fd3",
+      "name": "OUTLET LPG NPSO - SAEPULLOH",
+      "type": "Outlet",
+      "city": "Kota Bogor",
+      "address": "Kp Caringin 001/003 Kecamatan Banjarsari Ciawi"
+    },
+    {
+      "id": "d46ec4e3-327f-40ba-91e7-42c1de0fe796",
+      "name": "OUTLET LPG NPSO - SAKINAH KARYA MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Kp Margaluyu RT 014 RW 004 Kelurahan Munjuljaya Kecamatan Purwakarta"
+    },
+    {
+      "id": "9af8f555-b815-4889-9edc-19214853e4fe",
+      "name": "OUTLET LPG NPSO - SALWA NAYLA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalan Pasir Jati Timur No 7"
+    },
+    {
+      "id": "7d567625-9b43-4550-a713-471c57855099",
+      "name": "OUTLET LPG NPSO - SARI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Mesjid III RT 3 RW 2 No 65 Kampung Kemang Pondok Gede Bekasi Jati Cempaka"
+    },
+    {
+      "id": "c64d4c14-7b42-43c3-ac10-ebdd03e39a68",
+      "name": "OUTLET LPG NPSO - SEJAHTERA PERSADA INDAH",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Pandu Perumnas Bumi Teluk Jambe Ruko Blok K No 207 Desa Sukaluyu Kecamatan Teluk Jambe Timur Kabupaten Karawang"
+    },
+    {
+      "id": "7d14bd17-db80-405a-a5ce-350ad76e92be",
+      "name": "OUTLET LPG NPSO - SHOWROOM",
+      "type": "Outlet",
+      "city": "Kab. Karawang",
+      "address": "Jalan Stm Trijaya Sakti Kampung Pasir Jengkol Kelurahan Tanjungpura Kecamatan Karawang Barat Kabupaten Karawang"
+    },
+    {
+      "id": "72884b93-27e4-442b-9850-bec201646508",
+      "name": "OUTLET LPG NPSO - SLAMET JAYA INDAH",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Taman Wisma Asri RT 05 RW 13"
+    },
+    {
+      "id": "92fce6b0-d884-4452-9b8e-2252c6940af3",
+      "name": "OUTLET LPG NPSO - SOLAHUDIN",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Jalan Raya Salakopi"
+    },
+    {
+      "id": "4c9098aa-2278-4beb-b329-705f55c9536d",
+      "name": "OUTLET LPG NPSO - SOLEHUDIN",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Balakang RT 001 RW 005 Ds Sindanglaya Kec Cipanas Kab Cianjur"
+    },
+    {
+      "id": "b89044fa-1834-4d25-ae89-5f468d2bbb42",
+      "name": "OUTLET LPG NPSO - SOPYAN BARDAN",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Ranggalawe"
+    },
+    {
+      "id": "8fb8759d-46a5-4973-8095-36ea8f8fb9a7",
+      "name": "OUTLET LPG NPSO - SPBU 3440132",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Dr Setiabudhi No 128"
+    },
+    {
+      "id": "b57ba829-91fe-4cc9-8fff-84bdb9bca431",
+      "name": "OUTLET LPG NPSO - SPBU 3440323",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Jalan Raya Rancaekek Km2 Desa Nanjungmekar Kecamatan Rancaekek"
+    },
+    {
+      "id": "2bd434c0-2bb4-4d3e-ae45-d946991afcf7",
+      "name": "OUTLET LPG NPSO - SPBU 3440522",
+      "type": "Outlet",
+      "city": "Kota Cimahi",
+      "address": "Jalan Baros No E 47 Cimahi"
+    },
+    {
+      "id": "744aa6a7-e95d-49c9-9347-3539cca2ce4b",
+      "name": "OUTLET LPG NPSO - SPBU 3440601 BANDUNG",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalann Ah Nasution No 05 Km 13 Cipadung Kulon Panyileukan Kota Bandung"
+    },
+    {
+      "id": "e589351b-2f60-44b8-a97a-5d2d8ef87bf0",
+      "name": "OUTLET LPG NPSO - SPBU 3443104",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Cipanengah Jalan Pelabuhan II Km 4 Kel Sindangsari Kec Lembursitu Kota Sukabumi"
+    },
+    {
+      "id": "683c76f0-1f12-4f9f-9782-abb342fe9616",
+      "name": "OUTLET LPG NPSO - SPBU 3443121",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Jalur Lingkar Selatan Blok 02 Kp Sudajaya RT 006 RW 002 Kelurahan Jayaraksa Kec  Baros Kota Sukabumi"
+    },
+    {
+      "id": "b3653dfc-2cc0-4e92-bc4e-eb856fbd01ef",
+      "name": "OUTLET LPG NPSO - SPBU 3443203 CIRANJANG",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalann Raya Ciranjang Cianjur Km2  Cibiuk Kec Ciranjang Kab Cianjur"
+    },
+    {
+      "id": "b3b5621c-62a8-47de-90d3-86ec388203a5",
+      "name": "OUTLET LPG NPSO - SPBU 3443205 BOJONG",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Jalan Raya Bandung Cianjur No 46"
+    },
+    {
+      "id": "ca5f3324-e35f-485a-aad8-c006f675c522",
+      "name": "OUTLET LPG NPSO - SPBU 3443318",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Jalan Pelabuhanratu Km 29 Kp Sugeman Desa Sukaharja Kec Warungkiara Kab Sukabumi"
+    },
+    {
+      "id": "6c2e1635-1f84-4f7f-b6d6-d2e9710d396b",
+      "name": "OUTLET LPG NPSO - SPBU 3444105 GARUT",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Kadungora Garut"
+    },
+    {
+      "id": "a1c77d91-11aa-44a5-9490-8e16fef196b6",
+      "name": "OUTLET LPG NPSO - SPBU 3444109",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Jenderal Sudirman Garit"
+    },
+    {
+      "id": "a13b3387-4d38-4f83-9e16-2ea880b5fab0",
+      "name": "OUTLET LPG NPSO - SPBU 3444117 GARUT",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Cisurupan Garut"
+    },
+    {
+      "id": "7fd30b51-082b-4168-82d3-2dbfc558e40f",
+      "name": "OUTLET LPG NPSO - SPBU 3444123 GARUT",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Bayongbong Kelurahan Muara Sanding Kecamatan Garut Kota Kabupaten Garut"
+    },
+    {
+      "id": "b7488ede-6478-46e4-9dd4-4974636ab880",
+      "name": "OUTLET LPG NPSO - SPBU 3444124 GARUT",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Cikajang Pameungpeuk Desa Mekarjaya Kp Barubandung"
+    },
+    {
+      "id": "4ab703ae-2edc-4050-afd5-e0b31ce1cc51",
+      "name": "OUTLET LPG NPSO - SPBU 3446127",
+      "type": "Outlet",
+      "city": "Kota Tasikmalaya",
+      "address": "Jalan Doktor Mochammad Hatta No 273b"
+    },
+    {
+      "id": "9435aaba-ff69-43d9-99b1-2ad71ca82f84",
+      "name": "OUTLET LPG NPSO - SPBU 3544102 GARUT",
+      "type": "Outlet",
+      "city": "Kab. Garut",
+      "address": "Jalan Raya Veteran Garut"
+    },
+    {
+      "id": "498adb38-0e6a-41d1-976e-725d64651377",
+      "name": "OUTLET LPG NPSO - SPBU SPBU 3443124",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Jalan Kadudampit RT 18 RW 03 Desa Gunungjaya Kecamatan Cisaat Kabupaten Sukabumi"
+    },
+    {
+      "id": "9127003b-9b3e-4e0e-9168-82f1a15f9111",
+      "name": "OUTLET LPG NPSO - SRIKANDI KARYA MAKMUR",
+      "type": "Outlet",
+      "city": "Kab. Purwakarta",
+      "address": "Jalan Raya Bungursari"
+    },
+    {
+      "id": "a936ca56-99c3-45ab-969d-19894725bd9b",
+      "name": "OUTLET LPG NPSO - SUDRAJAT",
+      "type": "Outlet",
+      "city": "Kota Cirebon",
+      "address": "Jalan Kanggraksan Curug RT 05 RW 11"
+    },
+    {
+      "id": "a5877a63-66df-4ace-b0ac-22b919ec63bc",
+      "name": "OUTLET LPG NPSO - SUPRIYANTO",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Komplek Puri Isola Jalan Terusan Padasaluyu Utara 1 Kavling 1  Cirateun"
+    },
+    {
+      "id": "1047d48e-195b-4a47-bd7e-b4901ae48114",
+      "name": "OUTLET LPG NPSO - SURIA",
+      "type": "Outlet",
+      "city": "Kota Cilegon",
+      "address": "Link Cibeber"
+    },
+    {
+      "id": "5f2837b8-a1fc-44d9-88f5-7fd61233cc46",
+      "name": "OUTLET LPG NPSO - SURYA WIJAYA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Cibogo RT 06/05"
+    },
+    {
+      "id": "ec1a9f86-fbb8-4827-bc0b-bdee5da0487d",
+      "name": "OUTLET LPG NPSO - TCI",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Gandaria No 34 RT 003 RW 009"
+    },
+    {
+      "id": "ec1a9f86-fbb8-4827-bc0b-bdee5da0487d",
+      "name": "OUTLET LPG NPSO - TCI",
+      "type": "Outlet",
+      "city": "Kota Bekasi",
+      "address": "Jalan Gandaria No 34 RT 003 RW 009"
+    },
+    {
+      "id": "83b142ef-34c2-4ff0-862c-73f1ae0233c1",
+      "name": "OUTLET LPG NPSO - TIAR YUDISTIRA",
+      "type": "Outlet",
+      "city": "Kab. Sukabumi",
+      "address": "Kp Cisarua RT 004 RW002"
+    },
+    {
+      "id": "0eb43369-279d-4cf8-834c-38df24f5bb51",
+      "name": "OUTLET LPG NPSO - TIRTA",
+      "type": "Outlet",
+      "city": "Kab. Lebak",
+      "address": "Jalan Jend A Yani Kaduagung RT 005 RW 004"
+    },
+    {
+      "id": "c9506ccf-6d00-4c4b-aaa2-651497fc92b3",
+      "name": "OUTLET LPG NPSO - TIRTAFITRI",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Cigagak RT05 RW15 Cipadung Cibiru"
+    },
+    {
+      "id": "76eec0a4-1f9b-49ba-a53a-6b383d1f9faa",
+      "name": "OUTLET LPG NPSO - TOKO BAGJA",
+      "type": "Outlet",
+      "city": "Kab. Subang",
+      "address": "Jalan Raya Kartini"
+    },
+    {
+      "id": "68b327ec-c06d-4299-9aa2-60bf897906f0",
+      "name": "OUTLET LPG NPSO - TOKO MULYADI",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Kanayakan Baru No 30 Coblong Dago Bandung"
+    },
+    {
+      "id": "4107cc17-9501-497b-a28f-cf05688e2d69",
+      "name": "OUTLET LPG NPSO - TOKO NENG",
+      "type": "Outlet",
+      "city": "Kab. Majalengka",
+      "address": "Perum Bca Blok II Jalann Manggis No 152"
+    },
+    {
+      "id": "94548c38-8e60-404b-8276-728bbf254fb9",
+      "name": "OUTLET LPG NPSO - TOKO NUHA",
+      "type": "Outlet",
+      "city": "Kota Bandung",
+      "address": "Jalan Atlas Barat No 2"
+    },
+    {
+      "id": "3414915b-c3db-4079-902f-87e0063d3a4f",
+      "name": "OUTLET LPG NPSO - TOKO RR",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Cikoneng"
+    },
+    {
+      "id": "160a62d3-3e25-47cd-9929-6bb6d5111b51",
+      "name": "OUTLET LPG NPSO - TOKO ZAHRA",
+      "type": "Outlet",
+      "city": "Kab. Cirebon",
+      "address": "Perumahan Taman Kota Ciperna Blok G6 No 15"
+    },
+    {
+      "id": "173d213c-570c-4d15-8a32-66906048c525",
+      "name": "OUTLET LPG NPSO - UMROH",
+      "type": "Outlet",
+      "city": "Kab. Bogor",
+      "address": "Kp  Plered RT 06 RW 12"
+    },
+    {
+      "id": "28804b83-50ec-476b-a944-c0eb869df0b1",
+      "name": "OUTLET LPG NPSO - UTIN NURHAYATI",
+      "type": "Outlet",
+      "city": "Kab. Kuningan",
+      "address": "Dusun Oleced Desa Manggari"
+    },
+    {
+      "id": "4b0cc9ad-549c-4604-b19a-445512a69e57",
+      "name": "OUTLET LPG NPSO - VIO KOMUNIKA",
+      "type": "Outlet",
+      "city": "Kab. Bandung",
+      "address": "Kp Cibiuk RT 2 RW 13 Desa Langonsari Kecamatan Pameungpeuk Kab Bandung Jawa Barat Indonesia"
+    },
+    {
+      "id": "1f75bd06-d339-4ad0-9293-90075eb0b3ac",
+      "name": "OUTLET LPG NPSO - VONY AMALIA KARTIKA",
+      "type": "Outlet",
+      "city": "Kab. Indramayu",
+      "address": "Desa Sudikampiran Kec Sliyeg Kab Indramayu"
+    },
+    {
+      "id": "396c74ac-9b0d-494b-a93b-eadea8c3d591",
+      "name": "OUTLET LPG NPSO - WAHYU SUKABUMI",
+      "type": "Outlet",
+      "city": "Kota Sukabumi",
+      "address": "Jalan Siliwangi No 12"
+    },
+    {
+      "id": "89a8b044-3ed0-4dd3-8683-ea163b6d7926",
+      "name": "OUTLET LPG NPSO - WARUNG BUDHE RAHMAH",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Kampung Kandang RT 007 RW 04 No 149"
+    },
+    {
+      "id": "bef94132-2b35-4a17-a610-4818246235a9",
+      "name": "OUTLET LPG NPSO - WARUNG KAYLA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Kp Ceger RT 01 RW 03 Muktiwari"
+    },
+    {
+      "id": "c6d4c7e5-b6b0-4fc2-a1d0-bd8092f46fab",
+      "name": "OUTLET LPG NPSO - WARUNG LOEMAY",
+      "type": "Outlet",
+      "city": "Kab. Ciamis",
+      "address": "Jalan Puspalubis No 28 Bolenglang  KeRTasari"
+    },
+    {
+      "id": "672d803e-36df-4931-b595-134c2f69a1dd",
+      "name": "OUTLET LPG NPSO - WARUNG MORGA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Jegang"
+    },
+    {
+      "id": "33e1b3f0-5d1c-4b0e-9f5f-b37fbabd547c",
+      "name": "OUTLET LPG NPSO - WIWINN",
+      "type": "Outlet",
+      "city": "Kab. Indramayu",
+      "address": "Jalan Amis Dua Blok 6 Kecamatan Cikedung Kabupaten Indramayu Jawa Barat"
+    },
+    {
+      "id": "9a67aa94-49e0-4b6c-91c9-210654c25fd3",
+      "name": "OUTLET LPG NPSO - YANTI",
+      "type": "Outlet",
+      "city": "Kab. Cianjur",
+      "address": "Kp Simpang Cipanas"
+    },
+    {
+      "id": "8d950283-cb76-435c-aeb2-3b0ee3c0eecf",
+      "name": "OUTLET LPG NPSO - YANURA",
+      "type": "Outlet",
+      "city": "Kab. Bekasi",
+      "address": "Jalan Dr Setia Budi 1 No 8"
+    },
+    {
+      "id": "501c67be-6780-4fb3-a27b-663a1022d8af",
+      "name": "OUTLET LPG NPSO - ZULKIFLI",
+      "type": "Outlet",
+      "city": "Kota Serang",
+      "address": "Jalan Yumaga No 29"
+    }
+  ]
+}

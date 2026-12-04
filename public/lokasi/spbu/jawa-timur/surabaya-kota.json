@@ -1,0 +1,382 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Surabaya (Kota)",
+  "city_slug": "surabaya-kota",
+  "count": 93,
+  "outlets": [
+    {
+      "id": "51601108",
+      "address": "Jl. Mastrip Kebraon No. 310 - 312 Karang Pilang Surabaya"
+    },
+    {
+      "id": "51601118",
+      "address": "Jl. Komplek Perum Pakuwon City Kav Mu1 No 17A"
+    },
+    {
+      "id": "51601124",
+      "address": "Jl. Ketintag Madya No.46"
+    },
+    {
+      "id": "5160165",
+      "address": "Jl. Jemursari No 113-123"
+    },
+    {
+      "id": "5160166",
+      "address": "Jl. Dupak No 15"
+    },
+    {
+      "id": "5160177",
+      "address": "Jl. Dr.Soetomo No.87 -89"
+    },
+    {
+      "id": "53601125",
+      "address": "Jl. Bubutan No 72-76"
+    },
+    {
+      "id": "5460101",
+      "address": "Jl. Raya Dupak Rukun No 72 A Surabaya"
+    },
+    {
+      "id": "5460102",
+      "address": "Jl. Raya Mulyosari No. 366"
+    },
+    {
+      "id": "5460103",
+      "address": "Jl. Kapas Krampung No 99"
+    },
+    {
+      "id": "5460104",
+      "address": "Jl. Kupang Jaya No.2A"
+    },
+    {
+      "id": "5460105",
+      "address": "Jl. Laksda M. Natsir No. 27"
+    },
+    {
+      "id": "5460106",
+      "address": "Jl. Dharmahusada 114-116 Surabaya"
+    },
+    {
+      "id": "5460108",
+      "address": "Jl. Tambak Langon 2-4"
+    },
+    {
+      "id": "54601100",
+      "address": "Jl. Ngagel 185"
+    },
+    {
+      "id": "54601101",
+      "address": "Jl. Banjarsugihan No 1"
+    },
+    {
+      "id": "54601102",
+      "address": "Jl. Nginden Semolo 80 Surabaya"
+    },
+    {
+      "id": "54601103",
+      "address": "Jl. Dupak Rukun No 108"
+    },
+    {
+      "id": "54601104",
+      "address": "Jl. Ambengan"
+    },
+    {
+      "id": "54601105",
+      "address": "Jl. Raya Menganti Lidah Wetan 139"
+    },
+    {
+      "id": "54601106",
+      "address": "Jl. Tidar 127-141"
+    },
+    {
+      "id": "54601107",
+      "address": "Jl. Raya Kebonsari"
+    },
+    {
+      "id": "54601109",
+      "address": "Jl. Raya Nginden No. 14-16"
+    },
+    {
+      "id": "54601110",
+      "address": "Jl. Pecindilan 50"
+    },
+    {
+      "id": "54601111",
+      "address": "Jl. Margorejo Indah No. 70"
+    },
+    {
+      "id": "54601112",
+      "address": "Jl. Margomulyo No 30"
+    },
+    {
+      "id": "54601113",
+      "address": "Jl. Raya Merr Kalijudan No. 40-46 Surabaya"
+    },
+    {
+      "id": "54601114",
+      "address": "Jl. Raya Balas Klumprik No. 91"
+    },
+    {
+      "id": "54601115",
+      "address": "Jl. Bratang Jaya No 59"
+    },
+    {
+      "id": "54601116",
+      "address": "Jl. Kedung Cowek 204"
+    },
+    {
+      "id": "54601117",
+      "address": "Jl. Ngaglik No.71"
+    },
+    {
+      "id": "54601119",
+      "address": "Jl. Citraraya Boulevard Em-Tx 1 Surabaya"
+    },
+    {
+      "id": "5460112",
+      "address": "Jl. Tambak Osowilangun 41"
+    },
+    {
+      "id": "54601120",
+      "address": "Jl. Kenjeran No. 99 Surabaya"
+    },
+    {
+      "id": "54601121",
+      "address": "Jl. Pahlawan No. 37"
+    },
+    {
+      "id": "54601123",
+      "address": "Jl. Kalianak No. 152 C"
+    },
+    {
+      "id": "54601126",
+      "address": "Jl. Raya Kendung Kelurahan Sememi Kecamatan Benowo Kota Surabaya"
+    },
+    {
+      "id": "5460115",
+      "address": "Jl. Kenjeran 661"
+    },
+    {
+      "id": "5460116",
+      "address": "Jl. Simopomahan 23 -27 P"
+    },
+    {
+      "id": "5460118",
+      "address": "Jl. Alon-Alon Priok No.2"
+    },
+    {
+      "id": "5460119",
+      "address": "Jl. Gresik No.97"
+    },
+    {
+      "id": "5460120",
+      "address": "Jl. Gresik Ppi No 07 Surabaya"
+    },
+    {
+      "id": "5460121",
+      "address": "Jl. Margomulyo No. 2"
+    },
+    {
+      "id": "5460123",
+      "address": "Jl. Anjasmoro No.54"
+    },
+    {
+      "id": "5460132",
+      "address": "Jl. Semarang No.94 Surabaya"
+    },
+    {
+      "id": "5460133",
+      "address": "Jl. Balongsari Tama No.1"
+    },
+    {
+      "id": "5460142",
+      "address": "Jl. Kenjeran 118"
+    },
+    {
+      "id": "5460143",
+      "address": "Jl. Indrakila No.1A"
+    },
+    {
+      "id": "5460144",
+      "address": "Jl. Stasiun Kota 62A Sby"
+    },
+    {
+      "id": "5460146",
+      "address": "Jl. Arif Rachman Hakim 150"
+    },
+    {
+      "id": "5460147",
+      "address": "Jl. Suko Semolo 31"
+    },
+    {
+      "id": "5460167",
+      "address": "Jl. Diponegoro 221"
+    },
+    {
+      "id": "5460173",
+      "address": "Jl. Pakal 104 Surabaya"
+    },
+    {
+      "id": "5460175",
+      "address": "Jl. Tanjungsari No. 2"
+    },
+    {
+      "id": "5460176",
+      "address": "Jl. Iskandarmuda 42"
+    },
+    {
+      "id": "5460179",
+      "address": "Jl. Embong Kemiri"
+    },
+    {
+      "id": "5460180",
+      "address": "Jl. A. Yani 204 Surabaya"
+    },
+    {
+      "id": "5460181",
+      "address": "Jl. Dinoyo No. 125"
+    },
+    {
+      "id": "5460182",
+      "address": "Jl. Manyar No. 5D Surabaya"
+    },
+    {
+      "id": "5460183",
+      "address": "Jl. Demak No 152"
+    },
+    {
+      "id": "5460184",
+      "address": "Jl. Kusuma Bangsa 33"
+    },
+    {
+      "id": "5460185",
+      "address": "Jl. Pandugo 84"
+    },
+    {
+      "id": "5460188",
+      "address": "Jl. Sulawesi No 8 Surabaya"
+    },
+    {
+      "id": "5460189",
+      "address": "Jl. Ikan Kakap No. 21"
+    },
+    {
+      "id": "5460190",
+      "address": "Jl. Sumatra No. 25 - 29 Surabaya"
+    },
+    {
+      "id": "5460191",
+      "address": "Jl. Rajawali 24"
+    },
+    {
+      "id": "5460192",
+      "address": "Jl. Tegal Sari 43-45"
+    },
+    {
+      "id": "5460193",
+      "address": "Jl. Ngagel Jaya Utara No. 91"
+    },
+    {
+      "id": "5460194",
+      "address": "Jl. Raya Margomulyo No 33"
+    },
+    {
+      "id": "5460195",
+      "address": "Jl. Sisingamangaraja Xii/03"
+    },
+    {
+      "id": "5460196",
+      "address": "Jl. Arjuno 80"
+    },
+    {
+      "id": "5460198",
+      "address": "Jl. Ploso Baru No.183 - 185"
+    },
+    {
+      "id": "5460199",
+      "address": "Jl. Raya Rungkut Mapan Fc7-8"
+    },
+    {
+      "id": "5460213",
+      "address": "Jl. Mayjend Sungkono 47"
+    },
+    {
+      "id": "5460230",
+      "address": "Jl. Kertajaya 122 Surabaya"
+    },
+    {
+      "id": "5460239",
+      "address": "Jl. Manyar Kertoarjo"
+    },
+    {
+      "id": "5460245",
+      "address": "Jl. Hr Muhammad No 113 Surabaya"
+    },
+    {
+      "id": "5460248",
+      "address": "Jl. Jagir Wonokromo No.362"
+    },
+    {
+      "id": "5460249",
+      "address": "Jl. Mastrip Kedurus No. 26 Sby"
+    },
+    {
+      "id": "5460250",
+      "address": "Jl. Raya Mastrip 237"
+    },
+    {
+      "id": "5460252",
+      "address": "Jl. Rungkut Industri Raya No 10"
+    },
+    {
+      "id": "5460253",
+      "address": "Jl. Gunung Sari No 53"
+    },
+    {
+      "id": "5460255",
+      "address": "Jl. Raya Menganti 772 Surabaya"
+    },
+    {
+      "id": "5460256",
+      "address": "Jl. Raya Rungkut No 29"
+    },
+    {
+      "id": "5460257",
+      "address": "Jl. Raya Jemursari No. 194"
+    },
+    {
+      "id": "5460259",
+      "address": "Jl. Mayjend Sungkono No. 147"
+    },
+    {
+      "id": "5460260",
+      "address": "Jl. Medokan Ayu No 20"
+    },
+    {
+      "id": "5460262",
+      "address": "Jl. Raya Menganti 250"
+    },
+    {
+      "id": "5460263",
+      "address": "Jl. Hr Muhammad 48 - 50"
+    },
+    {
+      "id": "5460264",
+      "address": "Jl. Panjang Jiwo No 54"
+    },
+    {
+      "id": "5460268",
+      "address": "Jl. Joyoboyo No 53"
+    },
+    {
+      "id": "5460269",
+      "address": "Jl. Klampis Jaya No. 19"
+    },
+    {
+      "id": "5460272",
+      "address": "Jl. Raya Lontar No. 123 Surabaya"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "JAWA TIMUR 60244",
+  "city_slug": "jawa-timur-60244",
+  "count": 1,
+  "stores": 0,
+  "cafes": 1,
+  "outlets": [
+    {
+      "id": 7,
+      "kind": "cafe",
+      "name": "REG 5 - BRIGHT CAFE SURABAYA UPMS V",
+      "city": "JAWA TIMUR 60244",
+      "address": "PERTAMINA OFFICE BUILDING, JL. JAGIR WONOKROMO NO.88, JAGIR, WONOKROMO, SURABAYA, JAWA TIMUR 60244"
+    }
+  ]
+}

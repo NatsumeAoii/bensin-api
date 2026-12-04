@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Lampung Tengah (Kabupaten)",
+  "city_slug": "lampung-tengah-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "2334102",
+      "address": "Jl. Raya Metro Punggur"
+    },
+    {
+      "id": "2434103",
+      "address": "Jl. Raya Gunung Sugih Lampung Tengah"
+    },
+    {
+      "id": "2434189",
+      "address": "Jl. Lintas Timur Km 96 Dusun Iv Terusan Nunyai Lampung Tengah"
+    },
+    {
+      "id": "2434190",
+      "address": "Jl. Teluk Dalem Ilir"
+    }
+  ]
+}

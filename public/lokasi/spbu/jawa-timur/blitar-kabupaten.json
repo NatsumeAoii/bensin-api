@@ -1,0 +1,102 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Blitar (Kabupaten)",
+  "city_slug": "blitar-kabupaten",
+  "count": 23,
+  "outlets": [
+    {
+      "id": "5466101",
+      "address": "Jl. Raya Bagelenan"
+    },
+    {
+      "id": "5466102",
+      "address": "Jl. Panglima Sudirman Ngambak"
+    },
+    {
+      "id": "5466105",
+      "address": "Jl. Raya Kesamben"
+    },
+    {
+      "id": "5466109",
+      "address": "Jl. Raya Kanigoro Blitar Km 07"
+    },
+    {
+      "id": "5466110",
+      "address": "Jl. Raya Jimbe No 9A"
+    },
+    {
+      "id": "5466111",
+      "address": "Jl. Raya Pandean Nomor 30"
+    },
+    {
+      "id": "5466112",
+      "address": "Jl. Raya Bence"
+    },
+    {
+      "id": "5466114",
+      "address": "Jl. Trisula Dawuhan Kademangan Blitar"
+    },
+    {
+      "id": "5466115",
+      "address": "Jl. Raya Siraman"
+    },
+    {
+      "id": "5466116",
+      "address": "Jl. Irian"
+    },
+    {
+      "id": "5466117",
+      "address": "Jl. Desa Soso Dusun Maguan"
+    },
+    {
+      "id": "5466118",
+      "address": "Jl. Sidorejo Ponggok Blitar"
+    },
+    {
+      "id": "5466121",
+      "address": "Jl. Raya Binangun Blitar"
+    },
+    {
+      "id": "5466122",
+      "address": "Jl. Raya Pikatan Wonodadi Kab.Blitar"
+    },
+    {
+      "id": "5466124",
+      "address": "Jl. Raya Nglegok Blitar Km 07"
+    },
+    {
+      "id": "5466126",
+      "address": "Jl. Raya Km.8 Garum"
+    },
+    {
+      "id": "5466127",
+      "address": "Jl. Mastrip"
+    },
+    {
+      "id": "5466129",
+      "address": "Jl. Bacem Ponggok Blitar"
+    },
+    {
+      "id": "5466130",
+      "address": "Jl. Raya Selopuro Blitar Km 20"
+    },
+    {
+      "id": "5466131",
+      "address": "Jl. Raya Talun Kel Talun Kec. Talun"
+    },
+    {
+      "id": "5466133",
+      "address": "Jl. Raya Togogan"
+    },
+    {
+      "id": "5466135",
+      "address": "Jl. Diponegoro Kedungbunder"
+    },
+    {
+      "id": "5466136",
+      "address": "Jl. Raya Bangsri"
+    }
+  ]
+}

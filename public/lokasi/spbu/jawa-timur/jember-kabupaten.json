@@ -1,0 +1,110 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Jember (Kabupaten)",
+  "city_slug": "jember-kabupaten",
+  "count": 25,
+  "outlets": [
+    {
+      "id": "5168123",
+      "address": "Jl. Kenanga 83 Jember"
+    },
+    {
+      "id": "5368135",
+      "address": "Jl. Basuki Rahmat"
+    },
+    {
+      "id": "5368136",
+      "address": "Jl. Ahmad Yani"
+    },
+    {
+      "id": "5468101",
+      "address": "Jl. Manggar 140 Ambulu"
+    },
+    {
+      "id": "5468102",
+      "address": "Jl. Darmawangsa No.1 Jubung Jember"
+    },
+    {
+      "id": "5468104",
+      "address": "Jl. Gajahmada No.331"
+    },
+    {
+      "id": "5468106",
+      "address": "Jl. Supriadi No 40"
+    },
+    {
+      "id": "5468107",
+      "address": "Jl. Jaya Negara"
+    },
+    {
+      "id": "5468108",
+      "address": "Jl. Pb. Soedirman 149"
+    },
+    {
+      "id": "5468113",
+      "address": "Jl. Cendrawasih No 18"
+    },
+    {
+      "id": "5468114",
+      "address": "Jl. Diponegoro No 110 Glagahwero"
+    },
+    {
+      "id": "5468115",
+      "address": "Jl. Raya Puger"
+    },
+    {
+      "id": "5468117",
+      "address": "Jl. Ahmad Yani Bangsalsari"
+    },
+    {
+      "id": "5468118",
+      "address": "Jl. Mastrip"
+    },
+    {
+      "id": "5468119",
+      "address": "Jl. Wolter Monginsidi No. 79 Kranjingan Jember"
+    },
+    {
+      "id": "5468120",
+      "address": "Jl. A Yani 88 Jenggawah"
+    },
+    {
+      "id": "5468122",
+      "address": "Jl. Brigjen Katamso 64 Kertosari-Jember"
+    },
+    {
+      "id": "5468124",
+      "address": "Jl. Ambulu Balung"
+    },
+    {
+      "id": "5468125",
+      "address": "Jl. A. Yani 26"
+    },
+    {
+      "id": "5468126",
+      "address": "Jl. Khairil 26 Sukowono"
+    },
+    {
+      "id": "5468128",
+      "address": "Jl. Sultan Agung 71 Arjasa Jember"
+    },
+    {
+      "id": "5468130",
+      "address": "Jl. Rambipuji"
+    },
+    {
+      "id": "5468132",
+      "address": "Jl. Yosorati Sumber Baru Jember"
+    },
+    {
+      "id": "5468133",
+      "address": "Jl. Raya Klatakan"
+    },
+    {
+      "id": "5468134",
+      "address": "Jl. Raya Balung-Ambulu, Wuluhan"
+    }
+  ]
+}

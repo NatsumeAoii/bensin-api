@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Lampung",
+  "province_slug": "lampung",
+  "city": "Metro (Kota)",
+  "city_slug": "metro-kota",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2434109",
+      "address": "Jl. Jend. Sudirman No. 246"
+    }
+  ]
+}

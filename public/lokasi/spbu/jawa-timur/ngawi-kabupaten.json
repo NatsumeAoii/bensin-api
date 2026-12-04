@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Ngawi (Kabupaten)",
+  "city_slug": "ngawi-kabupaten",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "5163221",
+      "address": "Jl. Blego, Ruas Toll Trans Jawa Rest Area Km 575 B Ngawi"
+    },
+    {
+      "id": "5163222",
+      "address": "Jl. Dsn. Ngale,Ds.Ngale Kec.Paron,Kab.Ngawi"
+    },
+    {
+      "id": "5463201",
+      "address": "Jl. Sukowati No 01"
+    },
+    {
+      "id": "5463202",
+      "address": "Jl. Ds. Tambakromo"
+    },
+    {
+      "id": "5463203",
+      "address": "Jl. Pb Sudirman 37"
+    },
+    {
+      "id": "5463204",
+      "address": "Jl. Ahmad Yani 200 A"
+    },
+    {
+      "id": "5463205",
+      "address": "Jl. Raya Ngawi Caruban No.04"
+    },
+    {
+      "id": "5463206",
+      "address": "Jl. Raya Ngawi-Solo Km 04"
+    },
+    {
+      "id": "5463207",
+      "address": "Jl. Ds. Gendingan Kec.Widodaren Kab.Ngawi"
+    },
+    {
+      "id": "5463208",
+      "address": "Jl. Mantingan"
+    },
+    {
+      "id": "5463209",
+      "address": "Jl. Raya Ngawi Solo Km 13 Jenggrik Kedunggalar Ngawi"
+    },
+    {
+      "id": "5463210",
+      "address": "Jl. Ir Sukarno Ringroad Klitik Geneng Ngawi"
+    },
+    {
+      "id": "5463211",
+      "address": "Jl. Ds. Jogorogo Kec. Jogorogo"
+    },
+    {
+      "id": "5463212",
+      "address": "Jl. Kawu Kedunggalar"
+    },
+    {
+      "id": "5463214",
+      "address": "Jl. Raya Walikukun Ngrambe"
+    },
+    {
+      "id": "5463215",
+      "address": "Jl. Ds. Karangmalang Kec. Padas"
+    },
+    {
+      "id": "5463216",
+      "address": "Jl. Ngawi-Cepu Km 04"
+    },
+    {
+      "id": "5463217",
+      "address": "Jl. Ds. Tempuran Kec. Paron Kab. Ngawi"
+    },
+    {
+      "id": "5463218",
+      "address": "Jl. Ds. Gelung Kec. Paron"
+    }
+  ]
+}

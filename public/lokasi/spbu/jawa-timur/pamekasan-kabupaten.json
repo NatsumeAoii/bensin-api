@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Pamekasan (Kabupaten)",
+  "city_slug": "pamekasan-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "5469301",
+      "address": "Jl. Raya Sumenep"
+    },
+    {
+      "id": "5469302",
+      "address": "Jl. Trunojoyo 220"
+    },
+    {
+      "id": "5469303",
+      "address": "Jl. Raya Blumbungan"
+    },
+    {
+      "id": "5469304",
+      "address": "Jl. Raya Sotaber"
+    },
+    {
+      "id": "5469305",
+      "address": "Jl. Ds. Kaduara Barat"
+    },
+    {
+      "id": "5469306",
+      "address": "Jl. Raya Bandungan Kec.Pakong Kab .Pamekasan"
+    },
+    {
+      "id": "5469307",
+      "address": "Jl. Larangan Tokol"
+    },
+    {
+      "id": "5469308",
+      "address": "Jl. Pintu Gerbang 199 Bugih"
+    },
+    {
+      "id": "5469309",
+      "address": "Jl. Dirgahayu - Raya Proppo"
+    },
+    {
+      "id": "5469310",
+      "address": "Jl. Raya Tlanakan"
+    },
+    {
+      "id": "5469311",
+      "address": "Jl. Raya Larangan Badung Desa Larangan Bedung Pamekasan"
+    }
+  ]
+}

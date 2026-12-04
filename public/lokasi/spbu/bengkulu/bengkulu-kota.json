@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Bengkulu (Kota)",
+  "city_slug": "bengkulu-kota",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "2138109",
+      "address": "Jl. Kalimantan"
+    },
+    {
+      "id": "2338207",
+      "address": "Jl. Re. Martadinata"
+    },
+    {
+      "id": "2438203",
+      "address": "Jl. Radenpatah Simpang 4 Air Sebakul"
+    },
+    {
+      "id": "2438204",
+      "address": "Jl. Adam Malik No.01"
+    },
+    {
+      "id": "2438219",
+      "address": "Jl. Depati Payung Negara No.31"
+    },
+    {
+      "id": "2438220",
+      "address": "Jl. P Natadirja"
+    },
+    {
+      "id": "2438226",
+      "address": "Jl. Re. Martadinata"
+    }
+  ]
+}

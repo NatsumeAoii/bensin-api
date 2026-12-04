@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "MOJOKERTO",
+  "city_slug": "mojokerto",
+  "count": 1,
+  "stores": 1,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 127,
+      "kind": "store",
+      "name": "BRIGHT MOJOKERTO GAJAH MADA",
+      "city": "MOJOKERTO",
+      "address": "JL. GAJAH MADA NO. 77, MOJOKERTO"
+    }
+  ]
+}

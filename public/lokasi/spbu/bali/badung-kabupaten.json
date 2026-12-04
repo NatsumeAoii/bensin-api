@@ -1,0 +1,134 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Badung (Kabupaten)",
+  "city_slug": "badung-kabupaten",
+  "count": 31,
+  "outlets": [
+    {
+      "id": "5480301",
+      "address": "Jl. Raya Sempidi"
+    },
+    {
+      "id": "5480302",
+      "address": "Jl. By Pass Ngurah Rai Jimbaran"
+    },
+    {
+      "id": "5480303",
+      "address": "Jl. Raya Kuta No 103"
+    },
+    {
+      "id": "5480306",
+      "address": "Jl. Raya Kerobokan Banjar Taman"
+    },
+    {
+      "id": "5480307",
+      "address": "Jl. By Pass Ngurah Rai"
+    },
+    {
+      "id": "5480308",
+      "address": "Jl. Raya Kapal, No.11"
+    },
+    {
+      "id": "5480309",
+      "address": "Jl. Raya Kerobokan Dalung"
+    },
+    {
+      "id": "5480310",
+      "address": "Jl. Uluwatu Ll"
+    },
+    {
+      "id": "5480311",
+      "address": "Jl. Raya Dalung - Kuta Utara Badung"
+    },
+    {
+      "id": "5480313",
+      "address": "Jl. Raya Canggu Kerobokan"
+    },
+    {
+      "id": "5480315",
+      "address": "Jl. Raya Sibangkaja"
+    },
+    {
+      "id": "5480316",
+      "address": "Jl. Uluwatu"
+    },
+    {
+      "id": "5480317",
+      "address": "Jl. Teuku Umar Barat No. 268 Kerobokan - Kuta"
+    },
+    {
+      "id": "5480320",
+      "address": "Jl. Dewi Sri"
+    },
+    {
+      "id": "5480321",
+      "address": "Jl. Raya Pererenan-Tanah Lot"
+    },
+    {
+      "id": "5480322",
+      "address": "Jl. Perumahan Dalung Permai"
+    },
+    {
+      "id": "5480323",
+      "address": "Jl. Sunset Road"
+    },
+    {
+      "id": "5480324",
+      "address": "Jl. Raya Sangeh Desa Gerana"
+    },
+    {
+      "id": "5480325",
+      "address": "Jl. By Pass Ngurah Rai Jimbaran"
+    },
+    {
+      "id": "5480326",
+      "address": "Jl. Raya Pura Pucak Mangu"
+    },
+    {
+      "id": "5480327",
+      "address": "Jl. By Pass Ngurah Rai"
+    },
+    {
+      "id": "5480328",
+      "address": "Jl. By Pass Ngurah Rai 45X Jimbaran"
+    },
+    {
+      "id": "5480329",
+      "address": "Jl. By Pas Ngurah Rai Nusa Dua"
+    },
+    {
+      "id": "5480330",
+      "address": "Jl. Raya Darmasaba"
+    },
+    {
+      "id": "5480331",
+      "address": "Jl. Sunset Road No. 88A Abianbase Kuta Badung"
+    },
+    {
+      "id": "5480332",
+      "address": "Jl. Raya Lukluk"
+    },
+    {
+      "id": "5480333",
+      "address": "Jl. Raya Mambal, Desa Latu, Abiansemal"
+    },
+    {
+      "id": "5480334",
+      "address": "Jl. Sunset Road"
+    },
+    {
+      "id": "5480335",
+      "address": "Jl. Raya Uluwatu, No. 75X"
+    },
+    {
+      "id": "5480336",
+      "address": "Jl. Dharmawangsa Benoa Kuta Selatan Badung Bali"
+    },
+    {
+      "id": "5480337",
+      "address": "Jl. Desa Cemagi"
+    }
+  ]
+}

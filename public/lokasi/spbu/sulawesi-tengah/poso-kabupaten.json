@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Poso (Kabupaten)",
+  "city_slug": "poso-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "7494604",
+      "address": "Jl. Desa Tambarana Kec. Poso Pesisir"
+    },
+    {
+      "id": "7494606",
+      "address": "Jl. Trans Sulawesi Desa Pendolo Kec. Pamona Selatan Kab. Poso"
+    },
+    {
+      "id": "7494619",
+      "address": "Jl. Pulau Sabang"
+    },
+    {
+      "id": "7494626",
+      "address": "Jl. Trans Sulawesi Tentena"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Grobogan (Kabupaten)",
+  "city_slug": "grobogan-kabupaten",
+  "count": 19,
+  "outlets": [
+    {
+      "id": "4458101",
+      "address": "Jl. Ahmad Yani No.1"
+    },
+    {
+      "id": "4458102",
+      "address": "Jl. Desa Manggarmas Kec Godong Kab Grobogan"
+    },
+    {
+      "id": "4458105",
+      "address": "Jl. Raya Wirosari - Purwodadi Km 1"
+    },
+    {
+      "id": "4458106",
+      "address": "Jl. Raya Purwodadi Blora Km 1"
+    },
+    {
+      "id": "4458107",
+      "address": "Jl. Gajahmada"
+    },
+    {
+      "id": "4458108",
+      "address": "Jl. Raya Purwodadi - Godong Km 16"
+    },
+    {
+      "id": "4458109",
+      "address": "Jl. Raya Wirosari - Sulursari"
+    },
+    {
+      "id": "4458110",
+      "address": "Jl. Raya Godong - Purwodadi"
+    },
+    {
+      "id": "4458112",
+      "address": "Jl. Desa Truwolu Kec Ngaringan Kab Grobogan"
+    },
+    {
+      "id": "4458113",
+      "address": "Jl. Raya Purwodadi - Blora Km 08"
+    },
+    {
+      "id": "4458114",
+      "address": "Jl. Raya Purwodadi-Solo Km.10"
+    },
+    {
+      "id": "4458115",
+      "address": "Jl. Raya Purwodadi-Pati, Km.5"
+    },
+    {
+      "id": "4458116",
+      "address": "Jl. Wirosari Sulur Kuwu Dk Bladogan Ds Grabagan Kec Kradenan Kab Grobogan Jawa Tengah"
+    },
+    {
+      "id": "4458117",
+      "address": "Jl. Purwodadi - Cepu Km 35"
+    },
+    {
+      "id": "4458118",
+      "address": "Jl. Raya Purwodadi Blora"
+    },
+    {
+      "id": "4458120",
+      "address": "Jl. Purwodadi - Solo Km.15"
+    },
+    {
+      "id": "4458121",
+      "address": "Jl. Raya Desa Mojoagung Ke. Karangrayung"
+    },
+    {
+      "id": "4459206",
+      "address": "Jl. Krangan Harjo"
+    },
+    {
+      "id": "4459306",
+      "address": "Jl. Gubug-Grobogan"
+    }
+  ]
+}

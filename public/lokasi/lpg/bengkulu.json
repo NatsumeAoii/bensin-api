@@ -1,0 +1,115 @@
+{
+  "family": "lpg",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "count": 15,
+  "agent_count": 6,
+  "outlet_count": 9,
+  "locations": [
+    {
+      "id": "4609e787-e735-47b7-8df3-2b1847bf3aa4",
+      "name": "AGEN LPG  PT SINAR LAWANG WETAN",
+      "type": "Agen",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Mayjend Sutoyo"
+    },
+    {
+      "id": "66069943-0ea2-46f1-825c-065b2549dbd5",
+      "name": "AGEN LPG ECI SEPTIAWAN",
+      "type": "Agen",
+      "city": "Kab. Bengkulu Tengah",
+      "address": "Jalan Raya Bengkulu Kepayang"
+    },
+    {
+      "id": "7494eea8-f0b5-426a-9e7e-7a41c07ea6a7",
+      "name": "AGEN LPG MARTHA ABDI UTAMA",
+      "type": "Agen",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Haji Adam Malik"
+    },
+    {
+      "id": "db17fb63-8d9f-457b-9366-531695436bc4",
+      "name": "AGEN LPG PT KARYA PUTRI CEMPAKA",
+      "type": "Agen",
+      "city": "Kab. Rejang Lebong",
+      "address": "Jalan Di Panjaitan No 189"
+    },
+    {
+      "id": "1303a72e-00f8-4f98-8dff-bd1ccbfb18f6",
+      "name": "AGEN LPG PT PAGUN PUTRA",
+      "type": "Agen",
+      "city": "Kota Bengkulu",
+      "address": "Jalan S Parman No 09"
+    },
+    {
+      "id": "05b44f79-e38e-4cce-95d6-8e5c141ecc45",
+      "name": "PT LPG ELISA MERIANI RAFFLESIA JAYA",
+      "type": "Agen",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Putri Ganding Cempaka"
+    },
+    {
+      "id": "2bba16e4-6112-43ef-8bb5-830494ca763c",
+      "name": "OUTLET LPG NPSO -  JOKO WIYONO",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Bhakti Husada No 70 Kelurahan Lingkar Barat  Kecamatan Gading Cempaka Kota Bengkulu"
+    },
+    {
+      "id": "32825a34-13e4-41ef-8e03-88880129078c",
+      "name": "OUTLET LPG NPSO - BASARUDIN",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan  Dp Negara RT  001"
+    },
+    {
+      "id": "555c078c-9229-453b-a0aa-c64fdef274f9",
+      "name": "OUTLET LPG NPSO - H A NURKHOLIS",
+      "type": "Outlet",
+      "city": "Kab. Seluma",
+      "address": "Cahaya Negeri"
+    },
+    {
+      "id": "3db17bf2-f892-4529-b7f8-c40df647ef21",
+      "name": "OUTLET LPG NPSO - HARIYADI EKA RUSNANDAR",
+      "type": "Outlet",
+      "city": "Kab. Bengkulu Tengah",
+      "address": "Desa Batu Raja Pondok Kubang"
+    },
+    {
+      "id": "0826e9de-a08c-4332-ba01-1e5eebee36d9",
+      "name": "OUTLET LPG NPSO - MARYA APRIKA",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Raya Bumi Ayu Ujung"
+    },
+    {
+      "id": "60ad1c23-4efe-4490-9d9d-d0d6339d9dfa",
+      "name": "OUTLET LPG NPSO - MELVIN SUMBER ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Kepahiang",
+      "address": "Jalan  Kgs Hasan Pasar Ujung"
+    },
+    {
+      "id": "981280fc-41c5-41ea-8fbf-8c3c2e9f7b11",
+      "name": "OUTLET LPG NPSO - NUSANTARA JAYA GAS",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalann Sutoyo"
+    },
+    {
+      "id": "027aa7cf-19ba-4d92-9456-2521303ba0c7",
+      "name": "OUTLET LPG NPSO - SIDO LUHUR LPG",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Dekat Air Periukan Kecamatan Air Periukan Kabupaten Seluma 38881"
+    },
+    {
+      "id": "b3946fd4-2ce9-463a-a3d2-4b328f9f92fb",
+      "name": "OUTLET LPG NPSO - ZIKRI NAWASENA ENERGY",
+      "type": "Outlet",
+      "city": "Kota Bengkulu",
+      "address": "Jalan Asahan No 15"
+    }
+  ]
+}

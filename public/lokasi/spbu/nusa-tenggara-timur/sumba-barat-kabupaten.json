@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Sumba Barat (Kabupaten)",
+  "city_slug": "sumba-barat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5487203",
+      "address": "Jl. Adhyaksa Km 3"
+    }
+  ]
+}

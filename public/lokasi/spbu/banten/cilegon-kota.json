@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Cilegon (Kota)",
+  "city_slug": "cilegon-kota",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "3442401",
+      "address": "Jl. Raya Cilegon Serang Sukmajaya Cilegon"
+    },
+    {
+      "id": "3442402",
+      "address": "Jl. Raya Merak Km 3 No 3"
+    },
+    {
+      "id": "3442403",
+      "address": "Jl. Raya Anyer Link Komp. Sinyar"
+    },
+    {
+      "id": "3442405",
+      "address": "Jl. Jendral Ahmad Yani"
+    },
+    {
+      "id": "3442406",
+      "address": "Jl. Raya Merak Km 07 Tegalwangi"
+    },
+    {
+      "id": "3442407",
+      "address": "Jl. Raya Merak Km 3,5 Kel. Kota Sari Kec. Grogol"
+    },
+    {
+      "id": "3442408",
+      "address": "Jl. Raya Access Tol Jakarta Merak Cikuasa Gerem Merak Cilegon Banten"
+    },
+    {
+      "id": "3442409",
+      "address": "Jl. Akses Tol Merak-Jakarta Km02 Cikuasa"
+    },
+    {
+      "id": "3442410",
+      "address": "Jl. Raya Merak Km. 03 No.20"
+    },
+    {
+      "id": "3442411",
+      "address": "Jl. R. Soeprapto (Kawasan Industri Kiec)"
+    },
+    {
+      "id": "3442412",
+      "address": "Jl. Lingkar Selatan Kp Kepuh Kota Cilegon"
+    },
+    {
+      "id": "3442413",
+      "address": "Jl. Lingkar Selatan Km 02"
+    }
+  ]
+}

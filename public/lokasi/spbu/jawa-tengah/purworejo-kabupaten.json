@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Purworejo (Kabupaten)",
+  "city_slug": "purworejo-kabupaten",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "4454101",
+      "address": "Jl. Brigjen Katamso No 196 Purworejo"
+    },
+    {
+      "id": "4454102",
+      "address": "Jl. Kutoarjo-Kebumen Km 4"
+    },
+    {
+      "id": "4454103",
+      "address": "Jl. Tentara Pelajar 111 Purworejo"
+    },
+    {
+      "id": "4454104",
+      "address": "Jl. Magelang Km 04"
+    },
+    {
+      "id": "4454105",
+      "address": "Jl. Wr.Supratman Cangkrep Lor Pyrworejo"
+    },
+    {
+      "id": "4454106",
+      "address": "Jl. Ring Road Utara Gebang Purworejo"
+    },
+    {
+      "id": "4454107",
+      "address": "Jl. Raya Kutoarjo Km. 7 Klepu - Butuh"
+    },
+    {
+      "id": "4454108",
+      "address": "Jl. Yogya Km 12, Bagelen, Purworejo"
+    },
+    {
+      "id": "4454109",
+      "address": "Jl. Urip Sumoharjo No 56"
+    },
+    {
+      "id": "4454110",
+      "address": "Jl. Ketawang Km 9"
+    },
+    {
+      "id": "4454111",
+      "address": "Jl. Purworejo-Magelang Km.10"
+    },
+    {
+      "id": "4454112",
+      "address": "Jl. Pangeran Diponegoro No.164"
+    },
+    {
+      "id": "4454113",
+      "address": "Jl. Daendels Kentengrejo, Kec. Purwodadi, Kab. Purworejo, Jawa Tengah"
+    },
+    {
+      "id": "4454201",
+      "address": "Jl. Purworejo - Kutoarjo Km 7"
+    }
+  ]
+}

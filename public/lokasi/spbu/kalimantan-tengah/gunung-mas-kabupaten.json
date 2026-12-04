@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Gunung Mas (Kabupaten)",
+  "city_slug": "gunung-mas-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6474501",
+      "address": "Jl. Pangeran Diponegoro"
+    }
+  ]
+}

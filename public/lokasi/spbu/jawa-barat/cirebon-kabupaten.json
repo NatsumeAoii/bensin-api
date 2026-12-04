@@ -1,0 +1,170 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Cirebon (Kabupaten)",
+  "city_slug": "cirebon-kabupaten",
+  "count": 40,
+  "outlets": [
+    {
+      "id": "3345101",
+      "address": "Jl. Tol Kanci-Pejagan Km 229B"
+    },
+    {
+      "id": "3345102",
+      "address": "Rest Area 228 A. Desa Jatirenggang Kec. Pabuaran Kab. Cirebon"
+    },
+    {
+      "id": "3445105",
+      "address": "Jl. Raya Cirebon Bandung"
+    },
+    {
+      "id": "3445106",
+      "address": "Jl. Jendral Soedirman Km3 Ciperna Kab.Cirebon"
+    },
+    {
+      "id": "3445109",
+      "address": "Jl. Raya By Pass Arjawinangun Cirebon"
+    },
+    {
+      "id": "3445110",
+      "address": "Jl. Raya Losari Kidul Km 35 No 02"
+    },
+    {
+      "id": "3445112",
+      "address": "Jl. Tuparev No.05 Kedawung-Cirebon"
+    },
+    {
+      "id": "3445114",
+      "address": "Jl. Raya Gebang Losari Km.12"
+    },
+    {
+      "id": "3445115",
+      "address": "Jl. Pantura Ds Winong"
+    },
+    {
+      "id": "3445116",
+      "address": "Jl. Brigjen Dharsono Bypass"
+    },
+    {
+      "id": "3445118",
+      "address": "Jl. By Pass Rawagatel"
+    },
+    {
+      "id": "3445119",
+      "address": "Jl. Pangeran Cakrabuana No.01 Kel Kemantren Kec. Sumber Kab. Cirebon"
+    },
+    {
+      "id": "3445122",
+      "address": "Jl. Raya Kanci Km 9 Cirebon"
+    },
+    {
+      "id": "3445123",
+      "address": "Jl. Raya Plered"
+    },
+    {
+      "id": "3445125",
+      "address": "Jl. Raya Palimanan - Cirebon Km 14"
+    },
+    {
+      "id": "3445126",
+      "address": "Jl. Raya Cirebon Tegal Km.20"
+    },
+    {
+      "id": "3445127",
+      "address": "Jl. Cirebon - Tegal Km 12 Desa Astanamukti"
+    },
+    {
+      "id": "3445128",
+      "address": "Jl. Raya Cirebon-Indramayu Desa Kertasura Kecamatan Kapetakan Kabupaten Cirebon"
+    },
+    {
+      "id": "3445129",
+      "address": "Jl. Tegalkarang Palimanan Cirebon"
+    },
+    {
+      "id": "3445130",
+      "address": "Jl. Nyi Ageng Serang No.1"
+    },
+    {
+      "id": "3445132",
+      "address": "Jl. Raya Karangsuwung-Karangsembung"
+    },
+    {
+      "id": "3445136",
+      "address": "Jl. Raya Cirebon - Kuningan Km. 17 Kabupaten Cirebon"
+    },
+    {
+      "id": "3445137",
+      "address": "Jl. Raya Gempol Palimanan Blok Mijen"
+    },
+    {
+      "id": "3445138",
+      "address": "Jl. Raya Cirebon - Tegal Km 11 Desa Astanamukti"
+    },
+    {
+      "id": "3445139",
+      "address": "Jl. Pangeran Cakrabuana No.201"
+    },
+    {
+      "id": "3445140",
+      "address": "Jl. Ir .H.Juanda No.62"
+    },
+    {
+      "id": "3445141",
+      "address": "Jl. Raya Cirebon Bandung"
+    },
+    {
+      "id": "3445143",
+      "address": "Jl. Raya Ciperna Km.9"
+    },
+    {
+      "id": "3445147",
+      "address": "Jl. Raya Desa Ciwaringin Cirebon"
+    },
+    {
+      "id": "3445148",
+      "address": "Jl. Raya Pantura Losari - Gebang"
+    },
+    {
+      "id": "3445150",
+      "address": "Jl. Tuparev No.56 Cirebon"
+    },
+    {
+      "id": "3445151",
+      "address": "Jl. Raya Sunan Gunung Jati,Desa Kalisapu, Kec.Gunung Jati, Kab.Cirebon"
+    },
+    {
+      "id": "3445152",
+      "address": "Jl. Pangeran Cakrabuana"
+    },
+    {
+      "id": "3445153",
+      "address": "Jl. Pangeran Sutajaya No 315 Kudukeras,Babakan Cirebon"
+    },
+    {
+      "id": "3445155",
+      "address": "Jl. Teuku Umar Bayalangu Kidul Gegesik Cirebon"
+    },
+    {
+      "id": "3445156",
+      "address": "Jl. Tol Palikanci Km 208 B"
+    },
+    {
+      "id": "3445160",
+      "address": "Rest Area 207A Jl.Tol Palikanci"
+    },
+    {
+      "id": "3445161",
+      "address": "Jl. Raya Dewi Sartika"
+    },
+    {
+      "id": "3445601",
+      "address": "Jl. Sumber Kramat Km 07"
+    },
+    {
+      "id": "3445602",
+      "address": "Jl. Fatahillah Blok Sijurang"
+    }
+  ]
+}

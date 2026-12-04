@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Prabumulih (Kota)",
+  "city_slug": "prabumulih-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "24311140",
+      "address": "Jl. Kelekar No.041"
+    },
+    {
+      "id": "24311171",
+      "address": "Jl. Lingkar Timur"
+    },
+    {
+      "id": "2431139",
+      "address": "Jl. Jendral Sudirman No.46"
+    },
+    {
+      "id": "2431141",
+      "address": "Jl. Raya Sudirman No 250"
+    }
+  ]
+}

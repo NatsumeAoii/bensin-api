@@ -1,0 +1,102 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Magelang (Kabupaten)",
+  "city_slug": "magelang-kabupaten",
+  "count": 23,
+  "outlets": [
+    {
+      "id": "4456101",
+      "address": "Jl. Gatot Subroto Km 1 Magelang, Jawa Tengah"
+    },
+    {
+      "id": "4456102",
+      "address": "Jl. Blondo Mungkid Magelang"
+    },
+    {
+      "id": "4456103",
+      "address": "Jl. Raya Magelang - Semarang"
+    },
+    {
+      "id": "4456107",
+      "address": "Jl. Magelang Purworejo Km 17.5"
+    },
+    {
+      "id": "4456109",
+      "address": "Jl. Magelang-Kopeng Km O7"
+    },
+    {
+      "id": "4456110",
+      "address": "Jl. Susukan Grabag Magelang"
+    },
+    {
+      "id": "4456111",
+      "address": "Jl. Magelang - Purworejo Km 9 Punduhsari"
+    },
+    {
+      "id": "4456112",
+      "address": "Jl. Raya Secang Km 1"
+    },
+    {
+      "id": "4456113",
+      "address": "Jl. Magelang - Yogyakarta Km.5,6 Pasar Anyar, Sumberrejo, Mertoyudan, Magelang"
+    },
+    {
+      "id": "4456114",
+      "address": "Jl. Desa Pare Blondo"
+    },
+    {
+      "id": "4456116",
+      "address": "Jl. Raya Secang-Temanggung Km 1 Ngabean"
+    },
+    {
+      "id": "4456117",
+      "address": "Jl. Magelang - Purworejo Km 3.5 Glagah,Banjarnegro,Mertoyudan,Magelang"
+    },
+    {
+      "id": "4456118",
+      "address": "Jl. Krajan 3/2 Bandongan, Kab. Magelang"
+    },
+    {
+      "id": "4456119",
+      "address": "Jl. Muntilan-Talun Gadingan Banyubiru Dukun"
+    },
+    {
+      "id": "4456120",
+      "address": "Jl. Soekarno Hatta Kota Mungkid"
+    },
+    {
+      "id": "4456401",
+      "address": "Jl. Jogja Magelang Sucen Salam"
+    },
+    {
+      "id": "4456402",
+      "address": "Jl. Tentara Pelajar No 1 Muntilan"
+    },
+    {
+      "id": "4456403",
+      "address": "Jl. Pemuda Barat No 10 Kota Muntilan"
+    },
+    {
+      "id": "4456404",
+      "address": "Jl. Jagang Lor"
+    },
+    {
+      "id": "4456405",
+      "address": "Jl. Magelang Km 24"
+    },
+    {
+      "id": "4456501",
+      "address": "Jl. Bojong 1, Mendut"
+    },
+    {
+      "id": "4456502",
+      "address": "Jl. Syailendra Raya"
+    },
+    {
+      "id": "4456504",
+      "address": "Jl. Raya Magelang Sapuran Km 4"
+    }
+  ]
+}

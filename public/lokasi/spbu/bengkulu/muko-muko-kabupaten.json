@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Muko Muko (Kabupaten)",
+  "city_slug": "muko-muko-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "2438322",
+      "address": "Jl. Soekarno Hatta Kel. Bandar Ratu Kota Mukomuko"
+    },
+    {
+      "id": "2438338",
+      "address": "Jl. Lintas Barat Bengkulu Sumbar"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Gorontalo",
+  "province_slug": "gorontalo",
+  "city": "Pohuwato (Kabupaten)",
+  "city_slug": "pohuwato-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7496229",
+      "address": "Jl. Trans Sulawesi"
+    }
+  ]
+}

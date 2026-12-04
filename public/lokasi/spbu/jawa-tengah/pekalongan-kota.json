@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Pekalongan (Kota)",
+  "city_slug": "pekalongan-kota",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "4451101",
+      "address": "Jl. Dr.Sutomo No.33"
+    },
+    {
+      "id": "4451102",
+      "address": "Jl. R aya Tirto"
+    },
+    {
+      "id": "4451104",
+      "address": "Jl. Merdeka"
+    },
+    {
+      "id": "4451105",
+      "address": "Jl. Urip Sumoharjo Medono"
+    },
+    {
+      "id": "4451106",
+      "address": "Jl. Jlamprang Krapyak Lor Stembok"
+    },
+    {
+      "id": "4451112",
+      "address": "Jl. Gajah Mada Barat No.1"
+    },
+    {
+      "id": "4451113",
+      "address": "Jl. Ki Mangun Sarkoro Gamer"
+    },
+    {
+      "id": "4451115",
+      "address": "Jl. Hos Cokroaminoto"
+    },
+    {
+      "id": "4451119",
+      "address": "Jl. Urip Sumoharjo No.238,Kradenan Pekalongan"
+    }
+  ]
+}

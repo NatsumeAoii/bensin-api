@@ -1,0 +1,114 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Sragen (Kabupaten)",
+  "city_slug": "sragen-kabupaten",
+  "count": 26,
+  "outlets": [
+    {
+      "id": "4157201",
+      "address": "Tip Ruas Tol Trans Jawa Km 519 A (Rest Area 519A)"
+    },
+    {
+      "id": "4157202",
+      "address": "Dusun II, Karang Malang"
+    },
+    {
+      "id": "4457201",
+      "address": "Jl. Solo Purwodadi Km 19 Gemolong Sragen"
+    },
+    {
+      "id": "4457202",
+      "address": "Jl. Raya Sukowati No. 30"
+    },
+    {
+      "id": "4457203",
+      "address": "Jl. Toyogo,Sambungmacan,Sragen"
+    },
+    {
+      "id": "4457205",
+      "address": "Jl. Solo Sragen Km 21 Krikilan Masaran Sragen"
+    },
+    {
+      "id": "4457207",
+      "address": "Jl. Jetak Sidoharjo Sragen"
+    },
+    {
+      "id": "4457208",
+      "address": "Jl. Solo-Purwodadi Km26"
+    },
+    {
+      "id": "4457209",
+      "address": "Jl. Veteran No.36"
+    },
+    {
+      "id": "4457210",
+      "address": "Jl. Raya Ngawi - Sragen Km 07 Lemahbang Sragen"
+    },
+    {
+      "id": "4457211",
+      "address": "Jl. Ra Kartini.Sragen"
+    },
+    {
+      "id": "4457212",
+      "address": "Jl. Raya Timur Km04 Pilangsari Ngrampal Sragen"
+    },
+    {
+      "id": "4457213",
+      "address": "Jl. Gemolong-Sragen M. 9"
+    },
+    {
+      "id": "4457214",
+      "address": "Jl. Solo - Purwodadi Km.35,Kacangan"
+    },
+    {
+      "id": "4457215",
+      "address": "Jl. Solo Sragen Km 17,5 Masaran Sragen"
+    },
+    {
+      "id": "4457216",
+      "address": "Jl. Raya Gemolong- Kr. Gede Km. 1 Ngembat Padas Gemolong Sragen"
+    },
+    {
+      "id": "4457217",
+      "address": "Jl. Soboyo Jirapan Masaran Sragen"
+    },
+    {
+      "id": "4457218",
+      "address": "Jl. Sragen - Ngawi Km 12"
+    },
+    {
+      "id": "4457219",
+      "address": "Jl. Solo-Purwodadi Km.13 , Kec.Kalijambe , Kab. Sragen"
+    },
+    {
+      "id": "4457220",
+      "address": "Jl. Gemolong-Sragen Km6,5"
+    },
+    {
+      "id": "4457221",
+      "address": "Jl. Ring Road Utara Sarirejo, Karang Tengah, Sragen"
+    },
+    {
+      "id": "4457222",
+      "address": "Jl. Benersari"
+    },
+    {
+      "id": "4457223",
+      "address": "Jl. Ganefo No 10, Blawong, Katelan, Tangen"
+    },
+    {
+      "id": "4457224",
+      "address": "Jl. Patihan"
+    },
+    {
+      "id": "4457225",
+      "address": "Jl. Sragen - Balong Km 11 Blimbing Sambirejo Sragen"
+    },
+    {
+      "id": "4457226",
+      "address": "Jl. Solo Purwodadi Km.30 Mojopuro"
+    }
+  ]
+}

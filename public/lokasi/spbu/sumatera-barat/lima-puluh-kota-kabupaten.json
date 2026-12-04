@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Lima Puluh Kota (Kabupaten)",
+  "city_slug": "lima-puluh-kota-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "13262511",
+      "address": "Jl. Lintas Sumbar Riau Km 139"
+    },
+    {
+      "id": "14262544",
+      "address": "Jl. Raya Sumbar Riau Km9"
+    }
+  ]
+}

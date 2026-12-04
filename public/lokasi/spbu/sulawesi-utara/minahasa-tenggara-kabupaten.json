@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Minahasa Tenggara (Kabupaten)",
+  "city_slug": "minahasa-tenggara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7495603",
+      "address": "Jl. Lokasi Desa Tababo Kec. Belang"
+    }
+  ]
+}

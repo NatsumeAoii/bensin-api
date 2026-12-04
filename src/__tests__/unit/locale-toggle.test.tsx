@@ -7,6 +7,7 @@ import { renderWithI18n } from "@/__tests__/test-utils";
 describe("LocaleToggle", () => {
   beforeEach(() => {
     useLocaleStore.setState({ locale: "id" });
+    document.documentElement.lang = "id";
     localStorage.clear();
   });
 
@@ -29,7 +30,10 @@ describe("LocaleToggle", () => {
     renderWithI18n(<LocaleToggle />);
 
     const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("aria-label", "Switch to English");
+    expect(button).toHaveAttribute(
+      "aria-label",
+      "ID — Ganti ke Bahasa Inggris"
+    );
   });
 
   it("has correct aria-label for switching to Indonesian (when in EN mode)", () => {
@@ -37,7 +41,7 @@ describe("LocaleToggle", () => {
     renderWithI18n(<LocaleToggle />);
 
     const button = screen.getByRole("button");
-    expect(button).toHaveAttribute("aria-label", "Ganti ke Bahasa Indonesia");
+    expect(button).toHaveAttribute("aria-label", "EN — Switch to Indonesian");
   });
 
   it("toggles locale from id to en on click", () => {
@@ -56,6 +60,14 @@ describe("LocaleToggle", () => {
     fireEvent.click(screen.getByRole("button"));
 
     expect(useLocaleStore.getState().locale).toBe("id");
+  });
+
+  it("updates the document language when the locale changes", () => {
+    renderWithI18n(<LocaleToggle />);
+
+    fireEvent.click(screen.getByRole("button"));
+
+    expect(document.documentElement.lang).toBe("en");
   });
 
   it("has minimum 44x44px touch target", () => {

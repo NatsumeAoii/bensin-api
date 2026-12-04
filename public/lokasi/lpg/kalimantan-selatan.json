@@ -1,0 +1,136 @@
+{
+  "family": "lpg",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "count": 18,
+  "agent_count": 11,
+  "outlet_count": 7,
+  "locations": [
+    {
+      "id": "868a3c9b-43e4-4a8d-bd98-5baf54ab85ed",
+      "name": "AGEN LPG CHAIRIL WARDI",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan 9 Oktober Nusa Indah III/73"
+    },
+    {
+      "id": "cb5151e4-662f-483c-bbc2-7f731a3b29d2",
+      "name": "AGEN LPG PT AMALIA BAROKAH BERSAUDARA",
+      "type": "Agen",
+      "city": "Kab. Hulu Sungai Selatan",
+      "address": "Gambah Luar Muka"
+    },
+    {
+      "id": "1b1cfb95-3b67-4565-9118-1a685809bab4",
+      "name": "AGEN LPG PT CAMELLIAJAYA",
+      "type": "Agen",
+      "city": "Kab. Hulu Sungai Utara",
+      "address": "Jalan Amuntai Kelua Desa Pakapuran"
+    },
+    {
+      "id": "a70079ad-0978-432e-8786-521576742a7c",
+      "name": "AGEN LPG PT CITRA KARUNIA ILAHI",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Lingkar Selatan No 01 RT 011 RW 001 Kelurahan Basirih Kecamatan Banjarmasin Barat Kota Banjarmasin Kalimantan Selatan"
+    },
+    {
+      "id": "d25b0eff-26db-44ef-862f-987b919efa30",
+      "name": "AGEN LPG PT EQUATOR YUNEAS MEBAS",
+      "type": "Agen",
+      "city": "Kab. Tabalong",
+      "address": "Jalan A Yani RT 05 No 005"
+    },
+    {
+      "id": "807a6035-2a52-4b63-846d-7b9fcf645d1d",
+      "name": "AGEN LPG PT GOAUTAMA SINARBATUAH",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Rk Ilir No 242 Banjarmasin"
+    },
+    {
+      "id": "76a7cf64-14fc-48d3-8639-96080d93fd3a",
+      "name": "AGEN LPG PT MANDIRI WIJAYA UTAMA",
+      "type": "Agen",
+      "city": "Kab. Banjar",
+      "address": "Komp Citra Graha Cluster Mawar RT RW 028 009 Kelurahan Gambut Kecamatan Gambut"
+    },
+    {
+      "id": "c5f2c9e9-0a88-4f45-951b-4195b3a1f1fa",
+      "name": "AGEN LPG PT MBE",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Mt Haryono Nomor 29"
+    },
+    {
+      "id": "8f188e09-315d-49a9-a984-38cf9fceeee2",
+      "name": "AGEN LPG PT PUNGGAWA PUTRA KENCANA",
+      "type": "Agen",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Perintis Kemerdekaan No 21a RT 022 RW 000 Pasar Lama Banjarmasin Tengah"
+    },
+    {
+      "id": "a728dbca-4664-431c-a291-e5faf4562c73",
+      "name": "AGEN LPG PT SUMBER ENERGI BERKAT BERSAMA",
+      "type": "Agen",
+      "city": "Kab. Banjar",
+      "address": "Jalan A Yani Km 37 Gg Saadah 2 Kel Sungai Paring Kec Martapura"
+    },
+    {
+      "id": "27693da6-db3e-42b6-9847-21631952104a",
+      "name": "AGEN LPG PT WAHANA ENERGI BAUNTUNG",
+      "type": "Agen",
+      "city": "Kab. Balangan",
+      "address": "Jalan A Yani Km 205 RT 003"
+    },
+    {
+      "id": "cbea9f9f-ed94-41f5-9c69-f04754d55fdd",
+      "name": "OUTLET LPG NPSO - AGUNG JAYA",
+      "type": "Outlet",
+      "city": "Kab. Tanah Bumbu",
+      "address": "Jalan Transmigrasi Sebamban 6 Ds Giri Mulya Kec Kuranji"
+    },
+    {
+      "id": "aef8c763-90ad-4e2d-a648-6e2baf2aab55",
+      "name": "OUTLET LPG NPSO - AZIZ",
+      "type": "Outlet",
+      "city": "Kab. Tanah Bumbu",
+      "address": "Jalan A Yani RT 04 No 10 Ds Pasar Baru Kec Kusan Hilir"
+    },
+    {
+      "id": "adc35cbb-2adf-46da-96b3-b611dc09c27c",
+      "name": "OUTLET LPG NPSO - DAMAR",
+      "type": "Outlet",
+      "city": "Kab. Tanah Bumbu",
+      "address": "Jalan Provinsi Km 217 Sebamban 1 Blok C Damar Indah"
+    },
+    {
+      "id": "65b32814-8af2-4683-8785-063f55069775",
+      "name": "OUTLET LPG NPSO - PT DHB",
+      "type": "Outlet",
+      "city": "Kab. Tanah Laut",
+      "address": "Jalan A Yani Km 33 No 2"
+    },
+    {
+      "id": "f63569b0-661e-436d-8014-a43caa5a86c2",
+      "name": "OUTLET LPG NPSO - RUSDI",
+      "type": "Outlet",
+      "city": "Kab. Tanah Laut",
+      "address": "Jalan Sawahan RT 25 RW 06"
+    },
+    {
+      "id": "c70037e5-41d9-4d46-8098-62eb7e46b415",
+      "name": "OUTLET LPG NPSO - SILVANA",
+      "type": "Outlet",
+      "city": "Kota Banjarmasin",
+      "address": "Jalan Laksana Intan Gg Biduri No 19"
+    },
+    {
+      "id": "b022cb09-6b3d-4c7c-81e7-92ada0f5979f",
+      "name": "OUTLET LPG NPSO - WAHID",
+      "type": "Outlet",
+      "city": "Kab. Hulu Sungai Selatan",
+      "address": "Jalan  Ahmad Yani Km 3 RT 002 RW 001 No 31 Gambah Luar Kecamatan Kandangan Kabupaten Hulu Sungai Selatan Kalimantan Selatan Kodepos 71216"
+    }
+  ]
+}

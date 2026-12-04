@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Wonogiri (Kabupaten)",
+  "city_slug": "wonogiri-kabupaten",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "4457601",
+      "address": "Jl. Sambijajar"
+    },
+    {
+      "id": "4457602",
+      "address": "Jl. Raya Baturetno - Solo Km. 03 Talun Talunombo"
+    },
+    {
+      "id": "4457604",
+      "address": "Jl. Raya Ngadirojo Wonogiri Km7"
+    },
+    {
+      "id": "4457606",
+      "address": "Jl. Sigereng"
+    },
+    {
+      "id": "4457608",
+      "address": "Jl. Rm Said Singodutan Wonogiri"
+    },
+    {
+      "id": "4457609",
+      "address": "Jl. Ds. Sabiroto Pracimantoro"
+    },
+    {
+      "id": "4457610",
+      "address": "Jl. Raya Wonogiri-Pacitan, Dsn. Melikan, Kel. Kedungrejo, Nguntoronadi, Wonogiri"
+    },
+    {
+      "id": "4457612",
+      "address": "Jl. Diponegoro No 50"
+    },
+    {
+      "id": "4457614",
+      "address": "Jl. Sumberejo,Sambiroto,Pracimantoro"
+    }
+  ]
+}

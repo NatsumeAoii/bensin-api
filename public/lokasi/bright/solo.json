@@ -1,0 +1,45 @@
+{
+  "family": "bright",
+  "city": "SOLO",
+  "city_slug": "solo",
+  "count": 5,
+  "stores": 5,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 79,
+      "kind": "store",
+      "name": "BRIGHT SOLO ADI SUCIPTO",
+      "city": "SOLO",
+      "address": "JL. ADI SUCIPTO NO. 112, LAWEYAN, SURAKARTA"
+    },
+    {
+      "id": 80,
+      "kind": "store",
+      "name": "BRIGHT SOLO GLADAK",
+      "city": "SOLO",
+      "address": "JL. JEND. SUDIRMAN NO. 22, SOLO"
+    },
+    {
+      "id": 81,
+      "kind": "store",
+      "name": "BRIGHT SOLO KARTASURA",
+      "city": "SOLO",
+      "address": "JL. A. YANI NO. 55, KARTASURA"
+    },
+    {
+      "id": 82,
+      "kind": "store",
+      "name": "BRIGHT SOLO MANAHAN",
+      "city": "SOLO",
+      "address": "JL. ADI SUMARMO NO. 102, SOLO"
+    },
+    {
+      "id": 84,
+      "kind": "store",
+      "name": "BRIGHT SOLO PURWOSARI",
+      "city": "SOLO",
+      "address": "JL. SLAMET RIYADI NO. 328, SOLO"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Karawang (Kabupaten)",
+  "city_slug": "karawang-kabupaten",
+  "count": 43,
+  "outlets": [
+    {
+      "id": "3341301",
+      "address": "Jl. Raya Interchange"
+    },
+    {
+      "id": "3441303",
+      "address": "Jl. Raya Jatisari - Cikampek"
+    },
+    {
+      "id": "3441304",
+      "address": "Jl. Raya Pancawati"
+    },
+    {
+      "id": "3441305",
+      "address": "Jl. Ayani Km 5 Purwasari"
+    },
+    {
+      "id": "3441306",
+      "address": "Jl. Proklamasi"
+    },
+    {
+      "id": "3441308",
+      "address": "Jl. Moch Toha No 212"
+    },
+    {
+      "id": "3441309",
+      "address": "Jl. Raya Jatisari Dusun Bakan Kiara Ds Pangulah Utara Kab. Karawang"
+    },
+    {
+      "id": "3441310",
+      "address": "Jl. Interchange Tol Karawang Barat"
+    },
+    {
+      "id": "3441311",
+      "address": "Jl. Bakan Maja"
+    },
+    {
+      "id": "3441313",
+      "address": "Jl. Raya Jomin Timur"
+    },
+    {
+      "id": "3441315",
+      "address": "Jl. Ahmad Yani Dawuan Timur, Cikampek"
+    },
+    {
+      "id": "3441316",
+      "address": "Jl. Raya Kosambi"
+    },
+    {
+      "id": "3441317",
+      "address": "Jl. Rawa Gabus"
+    },
+    {
+      "id": "3441318",
+      "address": "Jl. Balonggandu"
+    },
+    {
+      "id": "3441320",
+      "address": "Jl. Interchange Karawang Timur"
+    },
+    {
+      "id": "3441321",
+      "address": "Jl. Raya Kedung Asem"
+    },
+    {
+      "id": "3441322",
+      "address": "Jl. Dusun Karajan Iv Pasir Bogor"
+    },
+    {
+      "id": "3441323",
+      "address": "Jl. Raya Teluk Jambe No 99"
+    },
+    {
+      "id": "3441325",
+      "address": "Jl. Raya Rengas Dengklok"
+    },
+    {
+      "id": "3441327",
+      "address": "Jl. Kawasan Sektor C Kota Bukit Indah"
+    },
+    {
+      "id": "3441328",
+      "address": "Jl. Raya Interchange Tol.Karawang Barat"
+    },
+    {
+      "id": "3441329",
+      "address": "Jl. Raya Pangulah Utara"
+    },
+    {
+      "id": "3441332",
+      "address": "Jl. Interchange Tol Dawuan"
+    },
+    {
+      "id": "3441333",
+      "address": "Jl. Pangulah Selatan Kotabaru Karawang"
+    },
+    {
+      "id": "3441334",
+      "address": "Jl. Raya Cirebon Jakarta Km 104 Jatisari Karawang"
+    },
+    {
+      "id": "3441335",
+      "address": "Jl. Kp. Sukasenang"
+    },
+    {
+      "id": "3441336",
+      "address": "Jl. Raya Cikangkung Rengasdengklok Karawang"
+    },
+    {
+      "id": "3441337",
+      "address": "Jl. Kaum Pedes, Kel. Payungsari Pedes."
+    },
+    {
+      "id": "3441338",
+      "address": "Jl. Walahar"
+    },
+    {
+      "id": "3441339",
+      "address": "Jl. Raya Galuh Mas"
+    },
+    {
+      "id": "3441340",
+      "address": "Jl. Tol Jakarta-Cikampek Km 57"
+    },
+    {
+      "id": "3441341",
+      "address": "Jl. Raya Klari"
+    },
+    {
+      "id": "3441342",
+      "address": "Jl. Raya Rengasdengklok Batu Jaya"
+    },
+    {
+      "id": "3441344",
+      "address": "Jl. Raya Pangkal Perjuangan No 99 By Paas, Tanjung Pura Karawang Barat"
+    },
+    {
+      "id": "3441345",
+      "address": "Jl. Tol Jakarta Cikampek Km 42,3"
+    },
+    {
+      "id": "3441346",
+      "address": "Jl. Ruas Tol Jakarta-Cikampek Km 62"
+    },
+    {
+      "id": "3441348",
+      "address": "Jl. Wirasaba Teluk Jambe Karawang"
+    },
+    {
+      "id": "3441350",
+      "address": "Jl. Permata Raya Supporting Area.Kawasan Industri Kiic Karawang"
+    },
+    {
+      "id": "3441351",
+      "address": "Jl. Raya Kosambi Telaga Sari Rt0/Rw03, Cibalong Sari 1"
+    },
+    {
+      "id": "3441352",
+      "address": "Jl. Raya Surotokunto Rawagabus Karawang Timur"
+    },
+    {
+      "id": "3441353",
+      "address": "Jl. Lingkar Luar Karawang Ds.Kepuh 2"
+    },
+    {
+      "id": "3441354",
+      "address": "Jl. Alternatif Baru Tanjung Pura Karawang"
+    },
+    {
+      "id": "3441359",
+      "address": "Jl. Kampung Karang Tengah Dusun Banir"
+    }
+  ]
+}

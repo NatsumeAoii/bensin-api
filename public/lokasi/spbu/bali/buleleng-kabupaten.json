@@ -1,0 +1,70 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Buleleng (Kabupaten)",
+  "city_slug": "buleleng-kabupaten",
+  "count": 15,
+  "outlets": [
+    {
+      "id": "5481102",
+      "address": "Jl. Panglima Besar Sudirman No.83, Banyuasri, Buleleng, Bali"
+    },
+    {
+      "id": "5481104",
+      "address": "Jl. Jelantik Gingsir No 15"
+    },
+    {
+      "id": "5481105",
+      "address": "Jl. Raya Seririt - Gilimanuk"
+    },
+    {
+      "id": "5481106",
+      "address": "Jl. Sembiran-Air Sanih"
+    },
+    {
+      "id": "5481107",
+      "address": "Jl. Banjar Dinas Munduk Sari"
+    },
+    {
+      "id": "5481108",
+      "address": "Jl. Dusun Pasek"
+    },
+    {
+      "id": "5481110",
+      "address": "Jl. Ds. Dangin Yeh Ds, Giri Emas"
+    },
+    {
+      "id": "5481112",
+      "address": "Jl. Desa Pemuteran"
+    },
+    {
+      "id": "5481113",
+      "address": "Jl. Musi"
+    },
+    {
+      "id": "5481114",
+      "address": "Jl. Gajah Mada No.132"
+    },
+    {
+      "id": "5481115",
+      "address": "Jl. Ahmad Yani 105 Singaraja"
+    },
+    {
+      "id": "5481116",
+      "address": "Jl. Surapati No. 12 Seririt"
+    },
+    {
+      "id": "5481117",
+      "address": "Jl. Laksamana Baktiseraga"
+    },
+    {
+      "id": "5481118",
+      "address": "Jl. Seririt-Singaraja"
+    },
+    {
+      "id": "5481119",
+      "address": "Jl. Singaraja"
+    }
+  ]
+}

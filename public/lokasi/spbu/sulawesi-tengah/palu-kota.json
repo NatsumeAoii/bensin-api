@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Tengah",
+  "province_slug": "sulawesi-tengah",
+  "city": "Palu (Kota)",
+  "city_slug": "palu-kota",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "7494101",
+      "address": "Jl. Pramuka.15"
+    },
+    {
+      "id": "7494105",
+      "address": "Jl. Re Martadinata Kelurahan Talise Kecamatan Mantikulore"
+    },
+    {
+      "id": "7494109",
+      "address": "Jl. Yossudarso"
+    },
+    {
+      "id": "7494116",
+      "address": "Jl. Tj. Manimbaya"
+    },
+    {
+      "id": "7494202",
+      "address": "Jl. Imam Bonjol No.24"
+    },
+    {
+      "id": "7494205",
+      "address": "Jl. Diponegoro No 29"
+    },
+    {
+      "id": "7494206",
+      "address": "Jl. Sis Aljufri"
+    },
+    {
+      "id": "7494209",
+      "address": "Jl. I Gusti Ngurah Rai"
+    },
+    {
+      "id": "7494313",
+      "address": "Jl. Raya Tawaeli"
+    }
+  ]
+}

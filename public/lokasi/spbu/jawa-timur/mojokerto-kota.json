@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Mojokerto (Kota)",
+  "city_slug": "mojokerto-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "5461301",
+      "address": "Jl. Raya Bypass Km. 50 Mojokerto"
+    },
+    {
+      "id": "5461328",
+      "address": "Jl. Gajah Mada No.55"
+    },
+    {
+      "id": "5461332",
+      "address": "Jl. Empunala No 408-410"
+    },
+    {
+      "id": "5461338",
+      "address": "Jl. Raya Surodinawan"
+    }
+  ]
+}

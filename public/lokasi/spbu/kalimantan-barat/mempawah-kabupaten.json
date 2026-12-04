@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Mempawah (Kabupaten)",
+  "city_slug": "mempawah-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "6478301",
+      "address": "Jl. Raya Sungai Pinyuh"
+    },
+    {
+      "id": "6478304",
+      "address": "Jl. Raya Paoh Anjongan"
+    },
+    {
+      "id": "6478306",
+      "address": "Jl. Raya Purun"
+    },
+    {
+      "id": "6478307",
+      "address": "Jl. Opu Daeng Manambon Kel Pasir Wan Salim Rt 13/ Rw 06 Kec Mempawah Timur"
+    },
+    {
+      "id": "6478315",
+      "address": "Jl. Gusti Sulung Lelanang, Desa Pasir"
+    }
+  ]
+}

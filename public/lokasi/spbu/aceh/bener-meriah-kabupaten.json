@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Bener Meriah (Kabupaten)",
+  "city_slug": "bener-meriah-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14245105",
+      "address": null
+    },
+    {
+      "id": "14245464",
+      "address": null
+    }
+  ]
+}

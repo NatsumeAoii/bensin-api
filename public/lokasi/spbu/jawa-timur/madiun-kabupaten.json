@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Madiun (Kabupaten)",
+  "city_slug": "madiun-kabupaten",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "5163126",
+      "address": "Rest Area Ruas Tol Trans Jawa Km 626B Saradan Madiun"
+    },
+    {
+      "id": "5463101",
+      "address": "Jl. A. Yani Bangunsari Mejayan Madiun"
+    },
+    {
+      "id": "5463106",
+      "address": "Jl. Ds. Purworejo, Geger , Madiun"
+    },
+    {
+      "id": "5463108",
+      "address": "Jl. Raya Nglames No.379"
+    },
+    {
+      "id": "5463110",
+      "address": "Jl. Raya Saradan Madiun"
+    },
+    {
+      "id": "5463112",
+      "address": "Jl. Ponorogo Km 08 Ds Mlilir, Dolopo"
+    },
+    {
+      "id": "5463114",
+      "address": "Jl. Raya Dungus"
+    },
+    {
+      "id": "5463119",
+      "address": "Jl. Raya Madiun-Ponorogo"
+    },
+    {
+      "id": "5463121",
+      "address": "Jl. Raya Dungus"
+    },
+    {
+      "id": "5463122",
+      "address": "Jl. Raya Madiun Surabaya"
+    },
+    {
+      "id": "5463123",
+      "address": "Jl. Ds. Kwangsen Jiwan Madiun"
+    }
+  ]
+}

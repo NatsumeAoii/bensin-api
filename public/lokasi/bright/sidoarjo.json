@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "SIDOARJO",
+  "city_slug": "sidoarjo",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 124,
+      "kind": "store",
+      "name": "BRIGHT SIDOARJO AHMAD YANI",
+      "city": "SIDOARJO",
+      "address": "JL. AHMAD YANI NO. 45, SIDOARJO"
+    },
+    {
+      "id": 125,
+      "kind": "store",
+      "name": "BRIGHT SIDOARJO WARU",
+      "city": "SIDOARJO",
+      "address": "JL. RAYA WARU NO. 100, SIDOARJO"
+    }
+  ]
+}

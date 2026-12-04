@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Bangka Belitung",
+  "province_slug": "bangka-belitung",
+  "city": "Pangkal Pinang (Kota)",
+  "city_slug": "pangkal-pinang-kota",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "2333111",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "24331102",
+      "address": "Jl. Ayani Dalam (Pasar Pagi)"
+    },
+    {
+      "id": "24331104",
+      "address": "Jl. Re Martadinata No 157"
+    },
+    {
+      "id": "24331116",
+      "address": "Jl. Depati Hamzah"
+    },
+    {
+      "id": "24331144",
+      "address": "Jl. Fatmawati Indah"
+    },
+    {
+      "id": "24331151",
+      "address": "Jl. Alexander"
+    },
+    {
+      "id": "2433168",
+      "address": "Jl. Soekarno Hatta"
+    },
+    {
+      "id": "2433169",
+      "address": "Jl. Jenderal Sudirman Selindung Baru"
+    },
+    {
+      "id": "2433170",
+      "address": "Jl. Depati Amir"
+    }
+  ]
+}

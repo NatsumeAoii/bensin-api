@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Pare Pare (Kota)",
+  "city_slug": "pare-pare-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "7491101",
+      "address": "Jl. Bau Massepe"
+    },
+    {
+      "id": "7491152",
+      "address": "Jl. Ahmad Yani No.125"
+    },
+    {
+      "id": "7491160",
+      "address": "Jl. Karaeng Burane No. 28"
+    },
+    {
+      "id": "7491172",
+      "address": "Jl. Jendral Muh M Yusuf"
+    }
+  ]
+}

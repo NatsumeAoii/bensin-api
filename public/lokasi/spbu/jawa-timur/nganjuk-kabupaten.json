@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Nganjuk (Kabupaten)",
+  "city_slug": "nganjuk-kabupaten",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "5164407",
+      "address": "Jl. Raya Bagor Guyangan Nganjuuk"
+    },
+    {
+      "id": "5464404",
+      "address": "Jl. Raya Desa Candirejo"
+    },
+    {
+      "id": "5464405",
+      "address": "Jl. Gatot Subroto 97"
+    },
+    {
+      "id": "5464406",
+      "address": "Jl. Awar-Awar"
+    },
+    {
+      "id": "5464411",
+      "address": "Jl. Raya Surabaya"
+    },
+    {
+      "id": "5464412",
+      "address": "Jl. Klinter"
+    },
+    {
+      "id": "5464415",
+      "address": "Jl. Surabaya - Madiun"
+    },
+    {
+      "id": "5464417",
+      "address": "Jl. Supriadi Timur 46"
+    },
+    {
+      "id": "5464422",
+      "address": "Jl. Ds. Sekarputih"
+    }
+  ]
+}

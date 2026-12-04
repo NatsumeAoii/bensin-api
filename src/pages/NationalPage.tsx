@@ -1,18 +1,10 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import { Link, useSearchParams } from "react-router";
-import {
-  BarChart3,
-  Clock,
-  MapPin,
-  TrendingUp,
-  TrendingDown,
-  ArrowUpDown,
-  Layers,
-} from "lucide-react";
+import { ArrowUpDown, Layers, TrendingUp, TrendingDown } from "lucide-react";
 import { useFuelStore } from "@/stores/fuel-store";
 import { sortByPrice } from "@/utils/sort";
 import { groupByRegion, REGION_MAP } from "@/utils/regions";
-import { extractDistinctProducts, getProductColor } from "@/utils/products";
+import { extractDistinctProducts, sortProductNames } from "@/utils/products";
 import { formatPrice, formatRupiah } from "@/utils/format";
 import { formatSyncTime } from "@/utils/date";
 import { filterByName } from "@/utils/search";
@@ -23,6 +15,7 @@ import { EmptyState } from "@/components/EmptyState";
 import { RefreshButton } from "@/components/RefreshButton";
 import { StaleTimeBanner } from "@/components/StaleTimeBanner";
 import { RegionGroup } from "@/components/RegionGroup";
+import { PageHeader } from "@/components/PageHeader";
 import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
 import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
@@ -31,7 +24,6 @@ import { useDataChangeAnnouncer } from "@/utils/use-data-change-announcer";
 import { useTranslation } from "@/i18n";
 import { exportToCsv } from "@/utils/csv-export";
 import { ShareButton } from "@/components/ShareButton";
-import { SourceStatusBanner } from "@/components/SourceStatusBanner";
 import {
   buildComparisonQuery,
   calculateComparison,
@@ -86,7 +78,7 @@ export default function NationalPage() {
 
   const productNames = useMemo(() => {
     if (!national) return [];
-    return extractDistinctProducts(national.provinces);
+    return sortProductNames(extractDistinctProducts(national.provinces));
   }, [national]);
 
   // Derive the effective selected product — no effect needed
@@ -247,9 +239,10 @@ export default function NationalPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 rounded-2xl bg-gradient-hero-light p-6 dark:bg-gradient-hero bg-mesh">
-          <div className="h-8 w-48 rounded-lg shimmer" />
-          <div className="mt-2 h-4 w-32 rounded-md shimmer" />
+        <div className="mb-6 space-y-3">
+          <div className="h-4 w-52 rounded-md shimmer" />
+          <div className="h-9 w-64 rounded-lg shimmer" />
+          <div className="h-4 w-80 rounded-md shimmer" />
         </div>
         <SkeletonLoader count={9} />
       </div>
@@ -261,13 +254,11 @@ export default function NationalPage() {
     return (
       <div>
         <NationalHeader />
-        <div className="mt-6">
-          <ErrorState
-            message={nationalError}
-            onRetry={() => retry("national")}
-            disabled={(retryCount["national"] ?? 0) >= 3}
-          />
-        </div>
+        <ErrorState
+          message={nationalError}
+          onRetry={() => retry("national")}
+          disabled={(retryCount["national"] ?? 0) >= 3}
+        />
       </div>
     );
   }
@@ -279,55 +270,39 @@ export default function NationalPage() {
   }
 
   return (
-    <div>
-      {/* Hero header */}
+    <div className="pb-2">
       <NationalHeader
         provinceCount={national.provinces.length}
         syncedAt={national.synced_at}
+        sourceStatus={national.source_status}
         onRefresh={handleRefresh}
         loading={nationalLoading}
       />
 
-      {/* Stale time banner */}
-      <div className="mt-4">
-        <SourceStatusBanner
-          status={national.source_status}
-          sourceSnapshotAt={national.source_snapshot_at}
-        />
-        <div className="mt-3">
-          <StaleTimeBanner syncedAt={national.synced_at} />
-        </div>
+      <div className="mb-5">
+        <StaleTimeBanner syncedAt={national.synced_at} />
       </div>
 
       {/* Product selector pills */}
-      <nav aria-label={t("national.selectProduct")} className="mt-6">
+      <nav aria-label={t("national.selectProduct")} className="mb-4">
         <div
-          className="flex flex-wrap gap-2"
+          className="flex flex-wrap gap-1.5"
           role="group"
           aria-label={t("national.products")}
         >
           {productNames.map((name) => {
             const isActive = effectiveProduct === name;
-            const color = getProductColor(name);
             return (
               <button
                 key={name}
                 type="button"
                 onClick={() => handleProductChange(name)}
                 aria-pressed={isActive}
-                className={`min-h-[44px] min-w-[44px] rounded-xl px-4 py-2.5 text-sm font-semibold transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
+                className={`inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
                   isActive
-                    ? "text-white shadow-md"
-                    : "border border-stone-200 bg-white text-stone-700 hover:border-stone-300 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:border-stone-600"
+                    ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+                    : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
                 }`}
-                style={
-                  isActive
-                    ? {
-                        background: `linear-gradient(135deg, ${color.from}, ${color.to})`,
-                        boxShadow: `0 4px 12px ${color.from}33`,
-                      }
-                    : undefined
-                }
               >
                 {name}
               </button>
@@ -337,16 +312,16 @@ export default function NationalPage() {
       </nav>
 
       {/* Sort + Region controls */}
-      <div className="mt-4 flex flex-wrap items-center gap-2">
+      <div className="mb-4 flex flex-wrap items-center gap-1.5">
         <button
           type="button"
           onClick={handleToggleSort}
           aria-label={
             urlSort === "asc" ? t("national.sortDesc") : t("national.sortAsc")
           }
-          className="inline-flex min-h-[44px] min-w-[44px] items-center gap-1.5 rounded-xl border border-stone-200 bg-white px-3 py-2 text-xs font-semibold text-stone-700 transition-all hover:border-stone-300 hover:bg-stone-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:border-stone-600"
+          className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
         >
-          <ArrowUpDown size={14} aria-hidden="true" />
+          <ArrowUpDown size={13} aria-hidden="true" />
           {urlSort === "asc" ? "↑" : "↓"}
         </button>
         <button
@@ -364,19 +339,19 @@ export default function NationalPage() {
             )
           }
           aria-pressed={urlGroupByIsland}
-          className={`inline-flex min-h-[44px] min-w-[44px] items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
+          className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full px-3 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
             urlGroupByIsland
-              ? "bg-orange-500 text-white shadow-md"
-              : "border border-stone-200 bg-white text-stone-700 hover:border-stone-300 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:border-stone-600"
+              ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+              : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
           }`}
         >
-          <Layers size={14} aria-hidden="true" />
+          <Layers size={13} aria-hidden="true" />
           {t("national.groupByRegion")}
         </button>
       </div>
 
       <section
-        className="mt-6 rounded-2xl border border-orange-200 bg-orange-50/60 p-4 dark:border-orange-900/50 dark:bg-orange-950/20"
+        className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
         aria-labelledby="comparison-title"
       >
         <div className="flex flex-wrap items-start justify-between gap-3">
@@ -394,7 +369,7 @@ export default function NationalPage() {
               })}
             </p>
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-1.5">
             <ShareButton
               title={t("national.compareTitle")}
               text={t("national.compareShareText")}
@@ -423,7 +398,7 @@ export default function NationalPage() {
                   ])
                 )
               }
-              className="min-h-[44px] rounded-xl border border-stone-200 bg-white px-3 text-xs font-semibold disabled:opacity-50 dark:border-stone-700 dark:bg-stone-800"
+              className="min-h-[36px] rounded-full border border-stone-200 bg-stone-50 px-3 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
             >
               {t("national.exportComparison")}
             </button>
@@ -431,7 +406,7 @@ export default function NationalPage() {
               type="button"
               disabled={!selectedSlugs.length}
               onClick={() => updateComparison([])}
-              className="min-h-[44px] rounded-xl border border-stone-200 bg-white px-3 text-xs font-semibold disabled:opacity-50 dark:border-stone-700 dark:bg-stone-800"
+              className="min-h-[36px] rounded-full border border-stone-200 bg-stone-50 px-3 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
             >
               {t("national.clearComparison")}
             </button>
@@ -447,12 +422,12 @@ export default function NationalPage() {
             ].map(([key, value]) => (
               <div
                 key={key}
-                className="rounded-xl bg-white/80 p-3 dark:bg-stone-900/70"
+                className="rounded-[9px] border border-stone-200 bg-stone-100/70 p-2.5 dark:border-stone-700 dark:bg-stone-800/60"
               >
-                <div className="text-[11px] uppercase tracking-wide text-stone-500">
+                <div className="text-[10.5px] font-bold uppercase tracking-[0.045em] text-stone-500 dark:text-stone-400">
                   {t(`national.${key}` as never)}
                 </div>
-                <div className="mt-1 text-sm font-bold text-stone-900 dark:text-white">
+                <div className="mt-1 text-[13.5px] font-bold tabular-nums text-stone-900 dark:text-white">
                   {value === null
                     ? t("price.unavailableLabel")
                     : formatRupiah(value as number)}
@@ -461,13 +436,13 @@ export default function NationalPage() {
             ))}
           </div>
         )}
-        <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        <div className="mt-4 grid gap-1.5 sm:grid-cols-2">
           {filteredProvinces.map((province) => {
             const checked = selectedSlugs.includes(province.province_slug);
             return (
               <label
                 key={province.province_slug}
-                className="flex min-h-[44px] items-center gap-2 rounded-xl bg-white/70 px-3 text-sm dark:bg-stone-900/60"
+                className="flex min-h-[36px] items-center gap-2 rounded-[9px] border border-stone-200 bg-white/70 px-3 text-[13px] text-stone-700 dark:border-stone-700 dark:bg-stone-900/60 dark:text-stone-200"
               >
                 <input
                   type="checkbox"
@@ -494,15 +469,15 @@ export default function NationalPage() {
 
       {/* Price stats bar */}
       {(lowestPrice !== null || averagePrice !== null) && (
-        <div className="mt-5 flex flex-wrap items-center gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-1.5">
           {lowestPrice !== null && (
-            <div className="flex items-center gap-2 rounded-xl bg-emerald-50 px-3.5 py-2 dark:bg-emerald-950/30">
+            <div className="flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1.5 dark:bg-emerald-950/30">
               <TrendingDown
-                size={14}
+                size={13}
                 className="text-emerald-600 dark:text-emerald-400"
                 aria-hidden="true"
               />
-              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+              <span className="text-[12px] font-semibold text-emerald-700 dark:text-emerald-300">
                 {t("national.cheapestPrice", {
                   price: formatPrice(lowestPrice, t("price.unavailableLabel")),
                 })}
@@ -510,8 +485,8 @@ export default function NationalPage() {
             </div>
           )}
           {averagePrice !== null && (
-            <div className="flex items-center gap-2 rounded-xl border border-dashed border-stone-300 px-3.5 py-2 dark:border-stone-600">
-              <span className="text-xs font-semibold text-stone-600 dark:text-stone-400">
+            <div className="flex items-center gap-1.5 rounded-full border border-dashed border-stone-300 px-3 py-1.5 dark:border-stone-600">
+              <span className="text-[12px] font-semibold text-stone-600 dark:text-stone-400">
                 {t("national.averagePrice", {
                   price: formatRupiah(averagePrice),
                 })}
@@ -519,13 +494,13 @@ export default function NationalPage() {
             </div>
           )}
           {highestPrice !== null && (
-            <div className="flex items-center gap-2 rounded-xl bg-red-50 px-3.5 py-2 dark:bg-red-950/30">
+            <div className="flex items-center gap-1.5 rounded-full bg-red-50 px-3 py-1.5 dark:bg-red-950/30">
               <TrendingUp
-                size={14}
+                size={13}
                 className="text-red-600 dark:text-red-400"
                 aria-hidden="true"
               />
-              <span className="text-xs font-semibold text-red-700 dark:text-red-300">
+              <span className="text-[12px] font-semibold text-red-700 dark:text-red-300">
                 {t("national.mostExpensivePrice", {
                   price: formatPrice(highestPrice, t("price.unavailableLabel")),
                 })}
@@ -537,7 +512,7 @@ export default function NationalPage() {
 
       {/* Availability filter pills */}
       <div
-        className="mt-4 flex flex-wrap gap-2"
+        className="mt-4 flex flex-wrap gap-1.5"
         role="group"
         aria-label="Filter ketersediaan"
       >
@@ -574,10 +549,10 @@ export default function NationalPage() {
               )
             }
             aria-pressed={urlAvailabilityFilter === opt.key}
-            className={`min-h-[44px] rounded-full px-4 py-2 text-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 ${
+            className={`inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
               urlAvailabilityFilter === opt.key
-                ? "bg-stone-900 text-white dark:bg-white dark:text-stone-900"
-                : "border border-stone-200 bg-white text-stone-600 hover:bg-stone-50 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-400 dark:hover:bg-stone-700"
+                ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+                : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
             }`}
           >
             {opt.label}
@@ -589,7 +564,7 @@ export default function NationalPage() {
       </div>
 
       {/* Search filter */}
-      <div className="mt-5">
+      <div className="mt-4">
         <SearchFilter
           value={searchQuery}
           onChange={setSearchQuery}
@@ -614,7 +589,7 @@ export default function NationalPage() {
         })}
       >
         {effectiveProduct && (
-          <h2 className="mb-3 text-sm font-bold text-stone-700 dark:text-stone-300">
+          <h2 className="mb-3 text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
             {t("national.pricePerProvince", { product: effectiveProduct })}
           </h2>
         )}
@@ -627,7 +602,7 @@ export default function NationalPage() {
             }}
           />
         ) : urlGroupByIsland ? (
-          <div className="space-y-3">
+          <div className="space-y-2.5">
             {(() => {
               const groups = groupByRegion(filteredProvinces);
               const regionEntries = [...groups.entries()].map(
@@ -652,7 +627,7 @@ export default function NationalPage() {
               return regionEntries.map(({ key, region, provinces }) => (
                 <div
                   key={key}
-                  className="overflow-hidden rounded-2xl border border-stone-200/80 bg-white dark:border-stone-700/60 dark:bg-stone-900"
+                  className="overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
                 >
                   <RegionGroup
                     name={region.name}
@@ -666,8 +641,8 @@ export default function NationalPage() {
             })()}
           </div>
         ) : (
-          <div className="overflow-hidden rounded-2xl border border-stone-200/80 bg-white dark:border-stone-700/60 dark:bg-stone-900">
-            <ul className="divide-y divide-stone-100 dark:divide-stone-800">
+          <div className="overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+            <ul className="divide-y divide-stone-200 dark:divide-stone-800">
               {filteredProvinces.map((province, index) => {
                 const price = priceMap.get(province.province_slug) ?? null;
                 const isLowest = price === lowestPrice && price !== null;
@@ -677,32 +652,32 @@ export default function NationalPage() {
                   <li key={province.province_slug}>
                     <Link
                       to={`/provinsi/${province.province_slug}`}
-                      className="touch-active flex items-center justify-between gap-3 px-4 py-3.5 transition-colors hover:bg-orange-50/50 dark:hover:bg-orange-950/20"
+                      className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
                     >
-                      <div className="flex items-center gap-3">
+                      <div className="flex min-w-0 items-center gap-2.5">
                         {/* Rank number */}
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-stone-100 text-xs font-bold text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+                        <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-[6px] bg-stone-100 text-[11px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
                           {index + 1}
                         </span>
-                        <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
+                        <span className="truncate text-[13.5px] font-semibold text-stone-800 dark:text-stone-200">
                           {province.province}
                         </span>
                       </div>
-                      <span className="flex items-center gap-2">
+                      <span className="flex shrink-0 items-center gap-2">
                         {/* Text marker so cheapest/priciest is not conveyed by
                             color alone (accessibility). */}
                         {isLowest && (
-                          <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
+                          <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                             {t("national.cheapest")}
                           </span>
                         )}
                         {isHighest && (
-                          <span className="rounded-full bg-red-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
+                          <span className="rounded-full bg-red-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
                             {t("national.mostExpensive")}
                           </span>
                         )}
                         <span
-                          className={`text-sm font-bold ${
+                          className={`text-[13.5px] font-bold tabular-nums ${
                             price === null
                               ? "text-stone-400 dark:text-stone-600"
                               : isLowest
@@ -730,6 +705,7 @@ export default function NationalPage() {
 interface NationalHeaderProps {
   provinceCount?: number;
   syncedAt?: string;
+  sourceStatus?: "fresh" | "fallback";
   onRefresh?: () => void;
   loading?: boolean;
 }
@@ -737,37 +713,59 @@ interface NationalHeaderProps {
 function NationalHeader({
   provinceCount,
   syncedAt,
+  sourceStatus,
   onRefresh,
   loading = false,
 }: NationalHeaderProps) {
   const { t } = useTranslation();
   return (
-    <header className="rounded-2xl bg-gradient-hero-light p-6 dark:bg-gradient-hero bg-mesh">
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500 to-red-500 shadow-md shadow-orange-500/20">
-            <BarChart3 size={20} className="text-white" aria-hidden="true" />
-          </div>
-          <div>
-            <h1 className="text-xl font-extrabold tracking-tight text-stone-900 sm:text-2xl dark:text-white">
-              {t("national.title")}
-            </h1>
-            {provinceCount !== undefined && syncedAt && (
-              <div className="mt-0.5 flex flex-wrap items-center gap-3 text-xs text-stone-500 dark:text-stone-400">
-                <span className="inline-flex items-center gap-1">
-                  <MapPin size={12} aria-hidden="true" />
-                  {t("national.provinceCount", { count: provinceCount })}
-                </span>
-                <span className="inline-flex items-center gap-1">
-                  <Clock size={12} aria-hidden="true" />
-                  {t("national.updated", { time: formatSyncTime(syncedAt) })}
-                </span>
-              </div>
-            )}
-          </div>
-        </div>
-        {onRefresh && <RefreshButton onRefresh={onRefresh} loading={loading} />}
-      </div>
-    </header>
+    <PageHeader
+      breadcrumbLabel={t("layout.breadcrumb")}
+      crumbs={[
+        { label: t("nav.overview"), to: "/" },
+        { label: t("nav.national") },
+      ]}
+      title={t("national.title")}
+      lede={t("national.lede")}
+      badges={
+        provinceCount !== undefined && syncedAt
+          ? [
+              {
+                label: t("national.provinceCount", { count: provinceCount }),
+                tone: "brand" as const,
+              },
+              {
+                label: t("national.updated", {
+                  time: formatSyncTime(syncedAt),
+                }),
+                tone: "neutral" as const,
+              },
+              ...(sourceStatus
+                ? [
+                    {
+                      label: t("matrix.sourcePill", {
+                        status: sourceStatus,
+                      }),
+                      tone:
+                        sourceStatus === "fresh"
+                          ? ("success" as const)
+                          : ("warn" as const),
+                    },
+                  ]
+                : []),
+              {
+                label: t("national.matrixLink"),
+                tone: "neutral" as const,
+                to: "/harga",
+              },
+            ]
+          : undefined
+      }
+      action={
+        onRefresh ? (
+          <RefreshButton onRefresh={onRefresh} loading={loading} />
+        ) : undefined
+      }
+    />
   );
 }

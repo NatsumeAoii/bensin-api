@@ -1,0 +1,110 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Cianjur (Kabupaten)",
+  "city_slug": "cianjur-kabupaten",
+  "count": 25,
+  "outlets": [
+    {
+      "id": "3343201",
+      "address": "Jl. Raya Sindangbarang"
+    },
+    {
+      "id": "3443201",
+      "address": "Jl. Raya Bandung Km 3.5 Cianjur"
+    },
+    {
+      "id": "3443202",
+      "address": "Jl. Raya Cibeber Km.12 Cianjur"
+    },
+    {
+      "id": "3443203",
+      "address": "Jl. Ry Bandung-Cianjur"
+    },
+    {
+      "id": "3443205",
+      "address": "Jl. Bandug No 46"
+    },
+    {
+      "id": "3443206",
+      "address": "Jl. Cianjur - Sukabumi"
+    },
+    {
+      "id": "3443207",
+      "address": "Jl. Raya Ciherang"
+    },
+    {
+      "id": "3443209",
+      "address": "Jl. Raya Cianjur Cipanas Km 7"
+    },
+    {
+      "id": "3443210",
+      "address": "Jl. Perintis Kemerdekaan / Jebrod"
+    },
+    {
+      "id": "3443211",
+      "address": "Jl. Raya Tungturunan"
+    },
+    {
+      "id": "3443212",
+      "address": "Jl. Raya Cinangsi, Cikalong Kulon, Cianjur"
+    },
+    {
+      "id": "3443213",
+      "address": "Jl. Raya Sukanagara"
+    },
+    {
+      "id": "3443214",
+      "address": "Jl. Raya Cibeber Km 7 Cilaku-Cianjur"
+    },
+    {
+      "id": "3443215",
+      "address": "Jl. K.H. Abdullah Bin Nuh No. 88"
+    },
+    {
+      "id": "3443216",
+      "address": "Jl. Raya Sukabumi Km 12"
+    },
+    {
+      "id": "3443217",
+      "address": "Jl. Kp. Cisaar / Jl. Raya Bandung - Cianjur Km.27"
+    },
+    {
+      "id": "3443218",
+      "address": "Jl. Terusan Aria Wiratanu Datar"
+    },
+    {
+      "id": "3443221",
+      "address": "Jl. Raya Cugenang Km 7 Cianjur"
+    },
+    {
+      "id": "3443223",
+      "address": "Jl. Raya Baru Jonggol Tungturunan"
+    },
+    {
+      "id": "3443224",
+      "address": "Jl. Raya Cibeber Km 10,5 Cianjur"
+    },
+    {
+      "id": "3443225",
+      "address": "Jl. Raya Cianjur Sukabumi Km.06 Des. Jambudipa Kec. Warungkondang Kab. Cianjur Jawa Barat"
+    },
+    {
+      "id": "3443226",
+      "address": "Jl. Raya Cimacan Km. 85"
+    },
+    {
+      "id": "3443227",
+      "address": "Jl. Perintis Kemerdekaan No.92 Cianjur"
+    },
+    {
+      "id": "3443228",
+      "address": "Jl. Raya Tanggeung Km 3"
+    },
+    {
+      "id": "3443229",
+      "address": "Jl. Kp. Pelabuhan Jayanti"
+    }
+  ]
+}

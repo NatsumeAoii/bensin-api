@@ -1,0 +1,70 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Magetan (Kabupaten)",
+  "city_slug": "magetan-kabupaten",
+  "count": 15,
+  "outlets": [
+    {
+      "id": "5463301",
+      "address": "Jl. Raya Gubernur Suryo"
+    },
+    {
+      "id": "5463302",
+      "address": "Jl. Mt. Haryono"
+    },
+    {
+      "id": "5463303",
+      "address": "Jl. Raya Takeran -Magetan"
+    },
+    {
+      "id": "5463304",
+      "address": "Jl. Raya Sarangan Km.8"
+    },
+    {
+      "id": "5463305",
+      "address": "Jl. Raya Solo No.3"
+    },
+    {
+      "id": "5463306",
+      "address": "Jl. Raya Ngawi - Maospati"
+    },
+    {
+      "id": "5463308",
+      "address": "Jl. Raya Barat"
+    },
+    {
+      "id": "5463310",
+      "address": "Jl. Monginsidi No 40"
+    },
+    {
+      "id": "5463311",
+      "address": "Jl. Raya Magetan - Maospati"
+    },
+    {
+      "id": "5463312",
+      "address": "Jl. Raya Gorang Gareng-Maospati"
+    },
+    {
+      "id": "5463313",
+      "address": "Jl. Joketro Parang Magetan"
+    },
+    {
+      "id": "5463314",
+      "address": "Jl. Mayjend Sukowati, Kepolorejo, Magetan"
+    },
+    {
+      "id": "5463315",
+      "address": "Jl. Raya Panekan Tawang Anom"
+    },
+    {
+      "id": "5463316",
+      "address": "Jl. Gorang Gareng Ds.Mojopurno Kec.Mojopurno"
+    },
+    {
+      "id": "5463317",
+      "address": "Jl. Raya Madiun Maospati"
+    }
+  ]
+}

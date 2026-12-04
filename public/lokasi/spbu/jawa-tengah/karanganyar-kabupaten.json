@@ -1,0 +1,98 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Karanganyar (Kabupaten)",
+  "city_slug": "karanganyar-kabupaten",
+  "count": 22,
+  "outlets": [
+    {
+      "id": "4357719",
+      "address": "Jl. Gatot Subroto - Ngijo"
+    },
+    {
+      "id": "4457105",
+      "address": "Jl. Adisucipto Paulan Colomadu Kra"
+    },
+    {
+      "id": "4457206",
+      "address": "Jl. Raya Sragen-Batujamus Km 10"
+    },
+    {
+      "id": "4457702",
+      "address": "Jl. Raya Solo Sragen Km 10"
+    },
+    {
+      "id": "4457703",
+      "address": "Jl. Raya Solo-Sragen Waru Kebakkramat"
+    },
+    {
+      "id": "4457704",
+      "address": "Jl. Raya Solo - Tawangmangu Km.27"
+    },
+    {
+      "id": "4457705",
+      "address": "Jl. Raya Solo - Purwodadi Km. 9,5"
+    },
+    {
+      "id": "4457706",
+      "address": "Jl. Raya Solo-Tawangmangu Km.19 Popongan Karanganyar"
+    },
+    {
+      "id": "4457707",
+      "address": "Jl. Badranmulyo"
+    },
+    {
+      "id": "4457708",
+      "address": "Jl. Lingkar Utara Solo - Sragen"
+    },
+    {
+      "id": "4457709",
+      "address": "Jl. Tentara Pelajar Bolon"
+    },
+    {
+      "id": "4457710",
+      "address": "Jl. Adi Sucipto, Blulukan, Colomadu, Karanganyar"
+    },
+    {
+      "id": "4457711",
+      "address": "Jl. Ringroad Utara Kalikebo"
+    },
+    {
+      "id": "4457712",
+      "address": "Jl. Adi Sumarmo"
+    },
+    {
+      "id": "4457713",
+      "address": "Jl. Solo-Tawangmangu Km.7"
+    },
+    {
+      "id": "4457714",
+      "address": "Jl. Karanganyar-Beyan Dawung Matesih"
+    },
+    {
+      "id": "4457715",
+      "address": "Jl. Raya Solo-Sragen Km.9"
+    },
+    {
+      "id": "4457716",
+      "address": "Jl. Solo-Sragen Km 11 Kemiri Kebakkramat Karanganyar"
+    },
+    {
+      "id": "4457717",
+      "address": "Jl. Lawu Bejen"
+    },
+    {
+      "id": "4457718",
+      "address": "Jl. Sebuah Kulon"
+    },
+    {
+      "id": "4457720",
+      "address": "Jl. Tegalrejo"
+    },
+    {
+      "id": "4457721",
+      "address": "Jl. Grompol Jamus Batu Jamus Kerjo Karanganyar"
+    }
+  ]
+}

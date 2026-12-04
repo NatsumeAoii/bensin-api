@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Lahat (Kabupaten)",
+  "city_slug": "lahat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "2431444",
+      "address": "Jl. Lintas Sumatera Kel Pagar Agung Kecamatan Lahat Kabupaten Lahat Sumatera Selatan"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Bojonegoro (Kabupaten)",
+  "city_slug": "bojonegoro-kabupaten",
+  "count": 15,
+  "outlets": [
+    {
+      "id": "5362117",
+      "address": "Jl. Lettu Suyitno Desa Kalirejo Bojonegoro"
+    },
+    {
+      "id": "5362120",
+      "address": "Jl. Raya Padangan-Ngawi Km 3,8"
+    },
+    {
+      "id": "5462102",
+      "address": "Jl. Raya Babat - Bojonegoro Km 19"
+    },
+    {
+      "id": "5462103",
+      "address": "Jl. Surabaya No.125 Padangan"
+    },
+    {
+      "id": "5462104",
+      "address": "Jl. A Yani No.10"
+    },
+    {
+      "id": "5462106",
+      "address": "Jl. Sawunggaling"
+    },
+    {
+      "id": "5462107",
+      "address": "Jl. Dukuh Dangkep Desa Mlaten Kecamatan Kalitidu Kabupaten Bojonegoro"
+    },
+    {
+      "id": "5462108",
+      "address": "Jl. Ds. Sumberarum Kec Ngraho"
+    },
+    {
+      "id": "5462109",
+      "address": "Jl. Hos Cokroaminoto Km. 13 Bojonegoro"
+    },
+    {
+      "id": "5462110",
+      "address": "Jl. A. Yani No 103 Ds. Baureno"
+    },
+    {
+      "id": "5462112",
+      "address": "Jl. Raya Ds. Glagahwangi"
+    },
+    {
+      "id": "5462113",
+      "address": "Jl. Veteran"
+    },
+    {
+      "id": "5462114",
+      "address": "Jl. Ds. Trojalu Kec.Baureno Kab. Bojonegoro"
+    },
+    {
+      "id": "5462115",
+      "address": "Jl. Raya Jono - Temayang"
+    },
+    {
+      "id": "5462122",
+      "address": "Jl. Dsn. Kerdu"
+    }
+  ]
+}

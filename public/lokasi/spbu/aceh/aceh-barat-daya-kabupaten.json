@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Barat Daya (Kabupaten)",
+  "city_slug": "aceh-barat-daya-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14237418",
+      "address": null
+    },
+    {
+      "id": "14237473",
+      "address": null
+    }
+  ]
+}

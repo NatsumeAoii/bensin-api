@@ -1,0 +1,24 @@
+{
+  "family": "bright",
+  "city": "MATARAM",
+  "city_slug": "mataram",
+  "count": 2,
+  "stores": 2,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 133,
+      "kind": "store",
+      "name": "BRIGHT MATARAM CILINAYA",
+      "city": "MATARAM",
+      "address": "JL. CILINAYA NO. 55, MATARAM"
+    },
+    {
+      "id": 134,
+      "kind": "store",
+      "name": "BRIGHT MATARAM SUDIRMAN",
+      "city": "MATARAM",
+      "address": "JL. JEND. SUDIRMAN NO. 32, MATARAM"
+    }
+  ]
+}

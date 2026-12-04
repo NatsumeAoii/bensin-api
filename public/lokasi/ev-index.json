@@ -1,0 +1,37 @@
+{
+  "family": "ev",
+  "total": 54,
+  "spklu_total": 17,
+  "spbklu_total": 48,
+  "province_count": 4,
+  "provinces": {
+    "bali": {
+      "name": "Bali",
+      "province_slug": "bali",
+      "count": 1,
+      "spklu_count": 0,
+      "spbklu_count": 1
+    },
+    "banten": {
+      "name": "Banten",
+      "province_slug": "banten",
+      "count": 4,
+      "spklu_count": 1,
+      "spbklu_count": 3
+    },
+    "dki-jakarta": {
+      "name": "DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "count": 43,
+      "spklu_count": 13,
+      "spbklu_count": 41
+    },
+    "jawa-barat": {
+      "name": "Jawa Barat",
+      "province_slug": "jawa-barat",
+      "count": 6,
+      "spklu_count": 3,
+      "spbklu_count": 3
+    }
+  }
+}

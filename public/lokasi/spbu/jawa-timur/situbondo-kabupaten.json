@@ -1,0 +1,50 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Situbondo (Kabupaten)",
+  "city_slug": "situbondo-kabupaten",
+  "count": 10,
+  "outlets": [
+    {
+      "id": "5468301",
+      "address": "Jl. Raya Banyuwangi"
+    },
+    {
+      "id": "5468302",
+      "address": "Jl. Raya Suboh Situbondo"
+    },
+    {
+      "id": "5468303",
+      "address": "Jl. Raya Bondowoso Kotakan Situbondo"
+    },
+    {
+      "id": "5468304",
+      "address": "Jl. Gudang Asembagus"
+    },
+    {
+      "id": "5468305",
+      "address": "Jl. Pb Sudirman"
+    },
+    {
+      "id": "5468306",
+      "address": "Jl. Raya Kalianget 606"
+    },
+    {
+      "id": "5468307",
+      "address": "Jl. Raya Pasir Putih, Bungatan - Situbondo"
+    },
+    {
+      "id": "5468309",
+      "address": "Jl.Kampung Sabrang"
+    },
+    {
+      "id": "5468312",
+      "address": "Jl. Basuki Rahmad No 216 Situbondo"
+    },
+    {
+      "id": "5468313",
+      "address": "Jl. Raya Banyuwangi Desa Landangan Kecamatan Kapongan Kabupaten Situbondo"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "BANYUWANGI",
+  "city_slug": "banyuwangi",
+  "count": 1,
+  "stores": 1,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 121,
+      "kind": "store",
+      "name": "BRIGHT BANYUWANGI BRAWIJAYA",
+      "city": "BANYUWANGI",
+      "address": "JL. BRAWIJAYA NO. 44, BANYUWANGI"
+    }
+  ]
+}

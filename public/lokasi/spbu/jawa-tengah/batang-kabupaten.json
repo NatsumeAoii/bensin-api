@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Batang (Kabupaten)",
+  "city_slug": "batang-kabupaten",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "4151201",
+      "address": "Jl. Raya Batang-Semarang Km.13 Jrakahpayung , Tulis - Batang"
+    },
+    {
+      "id": "4151202",
+      "address": "Tol Transjawa Rest Area Km 360 B"
+    },
+    {
+      "id": "4151203",
+      "address": "Tol Trans Jawa Km 379A"
+    },
+    {
+      "id": "4451201",
+      "address": "Jl. Raya Banyuputih"
+    },
+    {
+      "id": "4451202",
+      "address": "Jl. Plelen"
+    },
+    {
+      "id": "4451203",
+      "address": "Jl. Raya Beji No 2, Tulis"
+    },
+    {
+      "id": "4451204",
+      "address": "Jl. Raya Jatisari Km 71 Subah Batang Jateng"
+    },
+    {
+      "id": "4451205",
+      "address": "Jl. Jend. Sudirman No.17"
+    },
+    {
+      "id": "4451206",
+      "address": "Jl. Raya Limpung Banyuputih"
+    },
+    {
+      "id": "4451207",
+      "address": "Jl. Raya Bakalan Kandeman Batang"
+    },
+    {
+      "id": "4451208",
+      "address": "Jl. Sambong"
+    },
+    {
+      "id": "4451209",
+      "address": "Jl. Raya Banyuputih-Penundan Batng"
+    },
+    {
+      "id": "4451211",
+      "address": "Jl. Raya Pantura Batang-Semarang"
+    },
+    {
+      "id": "4451212",
+      "address": "Jl. Pemuda Kadilangu Batang"
+    },
+    {
+      "id": "4451213",
+      "address": "Jl. Raya Sidomulyo Bandar"
+    },
+    {
+      "id": "4451214",
+      "address": "Jl. Walisongo"
+    }
+  ]
+}

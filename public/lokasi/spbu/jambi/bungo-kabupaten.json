@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Jambi",
+  "province_slug": "jambi",
+  "city": "Bungo (Kabupaten)",
+  "city_slug": "bungo-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "2337213",
+      "address": "Jl. Raya Perwira (Jln Lingkar)"
+    },
+    {
+      "id": "2437221",
+      "address": "Jl. Jend. Sudirman"
+    },
+    {
+      "id": "2437222",
+      "address": "Jl. Lintas Sumatera Km7"
+    },
+    {
+      "id": "2437225",
+      "address": "Jl. Lintas Sumatra Km 49"
+    },
+    {
+      "id": "2437248",
+      "address": "Jl. Rangkayo Hitam"
+    },
+    {
+      "id": "2437260",
+      "address": "Jl. Lintas Jambi-Bungo Km 15"
+    }
+  ]
+}

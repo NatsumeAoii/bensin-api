@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Bukit Tinggi (Kota)",
+  "city_slug": "bukit-tinggi-kota",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14261557",
+      "address": "Jl. By Pass"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Bireuen (Kabupaten)",
+  "city_slug": "bireuen-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "14242474",
+      "address": "Jl. Bireuen-Takengon Km.1,5"
+    },
+    {
+      "id": "14243427",
+      "address": "Jl. Medan Banda Aceh"
+    },
+    {
+      "id": "14243444",
+      "address": "Jl. Banda Aceh -Medan Desa Blang Mee Thimu"
+    }
+  ]
+}

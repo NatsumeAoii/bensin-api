@@ -1,0 +1,38 @@
+{
+  "family": "bright",
+  "city": "DENPASAR",
+  "city_slug": "denpasar",
+  "count": 4,
+  "stores": 4,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 130,
+      "kind": "store",
+      "name": "BRIGHT DENPASAR DEWI SRI",
+      "city": "DENPASAR",
+      "address": "JL. DEWI SRI NO. 21, KUTA, BADUNG"
+    },
+    {
+      "id": 132,
+      "kind": "store",
+      "name": "BRIGHT DENPASAR RENON",
+      "city": "DENPASAR",
+      "address": "JL. CIUMBELEUIT RENON NO. 19, DENPASAR"
+    },
+    {
+      "id": 131,
+      "kind": "store",
+      "name": "BRIGHT DENPASAR SANUR",
+      "city": "DENPASAR",
+      "address": "JL. BYPASS NGURAH RAI SANUR NO. 22, DENPASAR"
+    },
+    {
+      "id": 129,
+      "kind": "store",
+      "name": "BRIGHT DENPASAR TEUKU UMAR",
+      "city": "DENPASAR",
+      "address": "JL. TEUKU UMAR NO. 170, DENPASAR"
+    }
+  ]
+}

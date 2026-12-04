@@ -1,0 +1,73 @@
+{
+  "family": "bright",
+  "city": "BEKASI",
+  "city_slug": "bekasi",
+  "count": 9,
+  "stores": 9,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 55,
+      "kind": "store",
+      "name": "BRIGHT BEKASI GRAND GALAXY",
+      "city": "BEKASI",
+      "address": "JL. BOULEVARD UTARA GRAND GALAXY, BEKASI SELATAN, BEKASI"
+    },
+    {
+      "id": 56,
+      "kind": "store",
+      "name": "BRIGHT BEKASI HARAPAN INDAH",
+      "city": "BEKASI",
+      "address": "JL. RAYA HARAPAN INDAH, MEDAN SATRIA, BEKASI"
+    },
+    {
+      "id": 58,
+      "kind": "store",
+      "name": "BRIGHT BEKASI PONDOK GEDE",
+      "city": "BEKASI",
+      "address": "JL. RAYA PONDOK GEDE, JATIASIH, BEKASI"
+    },
+    {
+      "id": 60,
+      "kind": "store",
+      "name": "BRIGHT BEKASI RAWALUMBU",
+      "city": "BEKASI",
+      "address": "JL. RAYA RAWALUMBU, BEKASI"
+    },
+    {
+      "id": 59,
+      "kind": "store",
+      "name": "BRIGHT BEKASI RAYA KALIMALANG",
+      "city": "BEKASI",
+      "address": "JL. KH. NOER ALIE KALIMALANG, BEKASI"
+    },
+    {
+      "id": 61,
+      "kind": "store",
+      "name": "BRIGHT BEKASI SUMMARECON",
+      "city": "BEKASI",
+      "address": "JL. BOULEVARD SUMMARECON, BEKASI UTARA"
+    },
+    {
+      "id": 62,
+      "kind": "store",
+      "name": "BRIGHT BEKASI TAMBUN",
+      "city": "BEKASI",
+      "address": "JL. RAYA TAMBUN, BEKASI"
+    },
+    {
+      "id": 63,
+      "kind": "store",
+      "name": "BRIGHT BEKASI UJUNG HARAPAN",
+      "city": "BEKASI",
+      "address": "JL. RAYA UJUNG HARAPAN, BABELAN, BEKASI"
+    },
+    {
+      "id": 18,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KLENDER",
+      "city": "BEKASI",
+      "address": "JL. RAYA BEKASI TIMUR KM.17 KELENDER"
+    }
+  ]
+}

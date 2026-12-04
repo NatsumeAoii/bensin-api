@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Singkawang (Kota)",
+  "city_slug": "singkawang-kota",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6479101",
+      "address": "Jl. Pahlawan"
+    },
+    {
+      "id": "6479102",
+      "address": "Jl. Alianyang"
+    },
+    {
+      "id": "6479116",
+      "address": "Jl. Raya Pasir Panjang"
+    }
+  ]
+}

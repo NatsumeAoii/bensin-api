@@ -10,7 +10,7 @@
  * is a compile-time guard: if the hand-written interface and the runtime schema
  * drift apart, `tsc` fails here rather than silently at runtime.
  */
-import { z } from "zod";
+import { z } from "./zod";
 import type {
   HistoryIndexResponse,
   HistoryResponse,
@@ -77,6 +77,8 @@ export const nationalResponseSchema: z.ZodType<NationalResponse> = z.object({
   version: z.string(),
   synced_at: z.string(),
   pertamina_updated_at: z.string().nullable(),
+  source_status: z.enum(["fresh", "fallback"]).optional(),
+  source_snapshot_at: z.string().nullable().optional(),
   provinces: z.array(provinceResponseSchema),
 });
 

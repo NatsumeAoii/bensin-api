@@ -1,0 +1,186 @@
+{
+  "family": "spbu",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "city": "Jakarta Barat (Kota)",
+  "city_slug": "jakarta-barat-kota",
+  "count": 44,
+  "outlets": [
+    {
+      "id": "3111401",
+      "address": "Jl. Letjend S. Parman Kav.70"
+    },
+    {
+      "id": "3111403",
+      "address": "Jl. Daan Mogot Km 1 Kav 2"
+    },
+    {
+      "id": "3111404",
+      "address": "Jl. Tomang Raya No.42"
+    },
+    {
+      "id": "3111405",
+      "address": "Jl. Tomang Raya No 59"
+    },
+    {
+      "id": "3111501",
+      "address": "Jl. Kedoya Raya No 14"
+    },
+    {
+      "id": "3111601",
+      "address": "Jl. Meruya Ilir Raya"
+    },
+    {
+      "id": "3111602",
+      "address": "Jl. Kembangan Utara No.238"
+    },
+    {
+      "id": "3111702",
+      "address": "Jl. Daan Mogot Km 10 Pesing Poglar"
+    },
+    {
+      "id": "3111802",
+      "address": "Jl. Daan Mogot Km.16"
+    },
+    {
+      "id": "3311301",
+      "address": "Jl. Pangeran Tubagus Angke No.10 Jakarta Barat"
+    },
+    {
+      "id": "3411103",
+      "address": "Jl. Ks. Tubun No. 20"
+    },
+    {
+      "id": "3411104",
+      "address": "Jl. Hayam Wuruk 74-75"
+    },
+    {
+      "id": "3411201",
+      "address": "Jl. Kh.Moh. Mansyur No.133"
+    },
+    {
+      "id": "3411403",
+      "address": "Jl. Kemanggisan Utama Raya No 6-8"
+    },
+    {
+      "id": "3411404",
+      "address": "Jl. Prof. Dr. Latumenten Raya. No. 20"
+    },
+    {
+      "id": "3411405",
+      "address": "Jl. Palmerah Utara No. 56"
+    },
+    {
+      "id": "3411407",
+      "address": "Jl. Kemanggisan Utama Raya No 52A"
+    },
+    {
+      "id": "3411502",
+      "address": "Jl. Arteri Ring Road Green Garden"
+    },
+    {
+      "id": "3411506",
+      "address": "Jl. Kedoya Raya No 23"
+    },
+    {
+      "id": "3411507",
+      "address": "Jl. Arteri Kelapa Dua Kebon Jeruk"
+    },
+    {
+      "id": "3411508",
+      "address": "Jl. Kelapa Dua Raya"
+    },
+    {
+      "id": "3411509",
+      "address": "Jl. Panjang Arteri Kelapa Dua"
+    },
+    {
+      "id": "3411510",
+      "address": "Jl. Raya Panjang No 38"
+    },
+    {
+      "id": "3411511",
+      "address": "Jl. Kemanggisan Raya No.14"
+    },
+    {
+      "id": "3411512",
+      "address": "Jl. Panjang No 45C"
+    },
+    {
+      "id": "3411601",
+      "address": "Jl. Meruya Ilir"
+    },
+    {
+      "id": "3411602",
+      "address": "Jl. Puri Kembangan Raya No.81"
+    },
+    {
+      "id": "3411604",
+      "address": "Jl. Swadarma Raya Rt/Rw 009/03, Srengseng Jakarta Barat"
+    },
+    {
+      "id": "3411607",
+      "address": "Jl. Meruya Utara Raya Blok 7 A No 8"
+    },
+    {
+      "id": "3411608",
+      "address": "Jl. Raya Pos Pengumben"
+    },
+    {
+      "id": "3411609",
+      "address": "Jl. Joglo Raya No 77"
+    },
+    {
+      "id": "3411611",
+      "address": "Jl. Kembangan"
+    },
+    {
+      "id": "3411612",
+      "address": "Jl. Kembang Kerep No.56"
+    },
+    {
+      "id": "3411704",
+      "address": "Jl. Daan Mogot Raya No.19"
+    },
+    {
+      "id": "3411705",
+      "address": "Jl. Lingkar Luar Barat No.17, Duri Kosambi, Cengkareng Jakarta Barat"
+    },
+    {
+      "id": "3411706",
+      "address": "Jl. Daan Mogot Km 14,5"
+    },
+    {
+      "id": "3411707",
+      "address": "Jl. Kamal Raya Outer Ring Road"
+    },
+    {
+      "id": "3411708",
+      "address": "Jl. Raya Duri Kosambi No.59"
+    },
+    {
+      "id": "3411711",
+      "address": "Jl. Cendrawasih Raya No. 99"
+    },
+    {
+      "id": "3411712",
+      "address": "Jl. Daan Mogot Km 12"
+    },
+    {
+      "id": "3411714",
+      "address": "Jl. Lingkar Luar Barat No 11"
+    },
+    {
+      "id": "3411802",
+      "address": "Jl. Kanal Raya No. 20"
+    },
+    {
+      "id": "3411803",
+      "address": "Jl. Daan Mogot Km. 18 No. 15"
+    },
+    {
+      "id": "3411804",
+      "address": "Jl. Peta Barat No. 108 Kel. Kalideres, Kec. Kalideres Jakarta Barat"
+    }
+  ]
+}

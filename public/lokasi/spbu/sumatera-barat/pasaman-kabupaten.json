@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Pasaman (Kabupaten)",
+  "city_slug": "pasaman-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14263589",
+      "address": "Jl. Adam Malik"
+    },
+    {
+      "id": "14263596",
+      "address": "Jl. Padang-Medan Km210"
+    }
+  ]
+}

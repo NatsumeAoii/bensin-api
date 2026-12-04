@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Papua Barat",
+  "province_slug": "papua-barat",
+  "city": "Sorong (Kabupaten)",
+  "city_slug": "sorong-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8498403",
+      "address": "Jl. Sorong - Klamono Km 18"
+    }
+  ]
+}

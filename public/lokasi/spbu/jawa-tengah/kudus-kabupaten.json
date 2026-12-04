@@ -1,0 +1,78 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Kudus (Kabupaten)",
+  "city_slug": "kudus-kabupaten",
+  "count": 17,
+  "outlets": [
+    {
+      "id": "4359318",
+      "address": "Jl. Lingkar Utara No.17"
+    },
+    {
+      "id": "4458104",
+      "address": "Jl. Lingkar Utara"
+    },
+    {
+      "id": "4459107",
+      "address": "Jl. Kudus- Jepara Km 9 Kudus"
+    },
+    {
+      "id": "4459301",
+      "address": "Jl. Raya Kudus-Jepara Km 2 Prambatan Kidul Ludus Jawa Tengah"
+    },
+    {
+      "id": "4459302",
+      "address": "Jl. Raya Kudus - Pati Km. 5 Dersalam Bae Kudus"
+    },
+    {
+      "id": "4459304",
+      "address": "Jl. A Yani No. 3 Kudus"
+    },
+    {
+      "id": "4459305",
+      "address": "Jl. Desa Tanjungkarang"
+    },
+    {
+      "id": "4459308",
+      "address": "Jl. Lingkar Selatan"
+    },
+    {
+      "id": "4459309",
+      "address": "Jl. Raya Kudus - Pati Km. 08 Hadipolo Jekulo"
+    },
+    {
+      "id": "4459310",
+      "address": "Jl. Lingkar Selatan Kudus"
+    },
+    {
+      "id": "4459311",
+      "address": "Jl. Raya Kudus - Pati Km 12"
+    },
+    {
+      "id": "4459312",
+      "address": "Jl. Raya Kudus Purwodadi Km 14"
+    },
+    {
+      "id": "4459313",
+      "address": "Jl. Raya Kudus - Jepara Km. 5"
+    },
+    {
+      "id": "4459314",
+      "address": "Jl. Kudus Colo Km9 Cendono"
+    },
+    {
+      "id": "4459316",
+      "address": "Jl. Kudus - Purwodadi Km 2"
+    },
+    {
+      "id": "4459317",
+      "address": "Jl. Raya Kudus-Pati Ds. Terban Jekulo Kudus"
+    },
+    {
+      "id": "4459319",
+      "address": "Jl. Lingkar Barat-Selatan Kudus, Garung Kidul, Kaliwungu - Kudus"
+    }
+  ]
+}

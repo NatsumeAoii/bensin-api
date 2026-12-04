@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Lombok Timur (Kabupaten)",
+  "city_slug": "lombok-timur-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "5383611",
+      "address": "Jl. Raya Masbagik - Pancor Km 45"
+    },
+    {
+      "id": "5483601",
+      "address": "Jl. Raya Sikur Paok Motong"
+    },
+    {
+      "id": "5483602",
+      "address": "Jl. Tgkh Zainuddin Abd. Madjid No.039"
+    },
+    {
+      "id": "5483603",
+      "address": "Jl. Jurusan Aikmel - Labuhan Lombok"
+    },
+    {
+      "id": "5483604",
+      "address": "Jl. Raya Sekarteja - Sukamulia"
+    },
+    {
+      "id": "5483605",
+      "address": "Jl. Keruak Praya Desa Sepapan"
+    },
+    {
+      "id": "5483606",
+      "address": "Jl. Dusun Cemporonan"
+    },
+    {
+      "id": "5483607",
+      "address": "Jl. Raya Rarang - Terara"
+    },
+    {
+      "id": "5483608",
+      "address": "Jl. Rumbuk"
+    },
+    {
+      "id": "5483609",
+      "address": "Jl. Raya Lenek Kec. Aikmel, Lombok Timur"
+    },
+    {
+      "id": "5483610",
+      "address": "Jl. Raya Sisik Labuhan Haji"
+    },
+    {
+      "id": "5483613",
+      "address": "Jl. Raya Labuan Lombok-Sambelia"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Sumbawa (Kabupaten)",
+  "city_slug": "sumbawa-kabupaten",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "5184301",
+      "address": "Jl. Kebayan Brang Biji"
+    },
+    {
+      "id": "5484301",
+      "address": "Jl. Raya Sumbawa Bima Km4"
+    },
+    {
+      "id": "5484302",
+      "address": "Jl. Raya Sering"
+    },
+    {
+      "id": "5484305",
+      "address": "Jl. Bonto"
+    },
+    {
+      "id": "5484307",
+      "address": "Jl. Lintas Sbw-Bima. Km. 60, Sejari, Plampang"
+    },
+    {
+      "id": "5484308",
+      "address": "Jl. Desa Usar Mapin"
+    },
+    {
+      "id": "5484309",
+      "address": "Jl. Dsn. Bukit Tinggi Ds. Dete Kec. Lape"
+    },
+    {
+      "id": "5484312",
+      "address": "Jl. Garuda Km 07"
+    }
+  ]
+}

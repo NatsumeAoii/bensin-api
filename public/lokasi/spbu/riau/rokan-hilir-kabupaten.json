@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Rokan Hilir (Kabupaten)",
+  "city_slug": "rokan-hilir-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14287611",
+      "address": "Jl. Jend Sudirman Km 3"
+    }
+  ]
+}

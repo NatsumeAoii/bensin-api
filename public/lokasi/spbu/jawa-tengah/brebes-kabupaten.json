@@ -1,0 +1,126 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Brebes (Kabupaten)",
+  "city_slug": "brebes-kabupaten",
+  "count": 29,
+  "outlets": [
+    {
+      "id": "4152201",
+      "address": "Rest Area Km. 260 Tol Ruas Brebes-Pejagan, Desa Banjaratma, Kec. Bulakamba, Kab. Brebes, Jawa Tengah"
+    },
+    {
+      "id": "4452201",
+      "address": "Jl. Karangsari"
+    },
+    {
+      "id": "4452202",
+      "address": "Jl. Raya Klampok Brebes"
+    },
+    {
+      "id": "4452203",
+      "address": "Jl. Raya Krakahan Tanjung Brebes"
+    },
+    {
+      "id": "4452204",
+      "address": "Jl. Raya Brebes - Tegal, Ds.Trengguli,Kec.Tanjung"
+    },
+    {
+      "id": "4452205",
+      "address": "Jl. Pangeran Diponegoro"
+    },
+    {
+      "id": "4452206",
+      "address": "Jl. Raya Paguyangan Km 6"
+    },
+    {
+      "id": "4452207",
+      "address": "Jl. Raya Klampok No.177 Brebes"
+    },
+    {
+      "id": "4452208",
+      "address": "Jl. Raya Kalisalak-Bumiayu"
+    },
+    {
+      "id": "4452209",
+      "address": "Jl. Jenderal Sudirman Rt. 01 Rw. 03 Ketanggungan"
+    },
+    {
+      "id": "4452210",
+      "address": "Jl. Kemiriamba Jatibarang Brebes"
+    },
+    {
+      "id": "4452211",
+      "address": "Jl. A Yani"
+    },
+    {
+      "id": "4452212",
+      "address": "Jl. Raya Klampok Wanasari"
+    },
+    {
+      "id": "4452213",
+      "address": "Jl. Raya Kaliwadas No 45-47 Bumiayu Brebes"
+    },
+    {
+      "id": "4452214",
+      "address": "Jl. Karangbale"
+    },
+    {
+      "id": "4452215",
+      "address": "Jl. Lingkar Bumiayu Km.3"
+    },
+    {
+      "id": "4452216",
+      "address": "Jl. Lingkar Bumiayu Km 0,5 Talok, Dukuhturi"
+    },
+    {
+      "id": "4452217",
+      "address": "Jl. Kutamendala Tonjong Kab. Brebes"
+    },
+    {
+      "id": "4452218",
+      "address": "Jl. Jend. Sudirman No.1"
+    },
+    {
+      "id": "4452219",
+      "address": "Jl. Pemuda No.20"
+    },
+    {
+      "id": "4452220",
+      "address": "Jl. Raya Bangsri"
+    },
+    {
+      "id": "4452221",
+      "address": "Jl. Raya Pejagan-Ketanggungan"
+    },
+    {
+      "id": "4452222",
+      "address": "Jl. P. Dipenogoro"
+    },
+    {
+      "id": "4452223",
+      "address": "Jl. Raya Janegara Jatibarang Brebes"
+    },
+    {
+      "id": "4452224",
+      "address": "Jl. Merdeka"
+    },
+    {
+      "id": "4452225",
+      "address": "Rengaspendawa, Kec. Larangan, Kabupaten Brebes"
+    },
+    {
+      "id": "4452226",
+      "address": "Jl. Raya Pasar Wage Bumiayu"
+    },
+    {
+      "id": "4452228",
+      "address": "Jl. Raya Larangan, Desa Larangan, Kecamatan Larangan, Kab. Brebed"
+    },
+    {
+      "id": "4452229",
+      "address": "Jl. A. Yani Bulakelor Brebes"
+    }
+  ]
+}

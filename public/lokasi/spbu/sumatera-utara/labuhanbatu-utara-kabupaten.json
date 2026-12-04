@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Labuhanbatu Utara (Kabupaten)",
+  "city_slug": "labuhanbatu-utara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "13214104",
+      "address": "Jl. Jalinsum Desa Damuli Pekan"
+    }
+  ]
+}

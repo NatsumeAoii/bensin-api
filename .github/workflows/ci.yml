@@ -68,6 +68,9 @@ jobs:
       - name: Run pipeline tests
         run: python -m pytest pipeline/tests/
 
+      - name: Validate committed location directory
+        run: python -m pipeline.locations --check --output public/lokasi
+
   security:
     name: Dependency audit
     runs-on: ubuntu-latest

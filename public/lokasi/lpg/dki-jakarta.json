@@ -1,0 +1,339 @@
+{
+  "family": "lpg",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "count": 47,
+  "agent_count": 8,
+  "outlet_count": 39,
+  "locations": [
+    {
+      "id": "94f0b59e-df1d-447d-9966-8c649badcfa1",
+      "name": "AGEN LPG AERO",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Damai IV No 1a Petukangan Selatan Pesanggrahan"
+    },
+    {
+      "id": "f53ae351-0938-4e32-9de2-b18c17b742b9",
+      "name": "AGEN LPG PT ARTHA KREASI UTAMA",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Raya Kebayoran Lama Blok B1 No 194 RT 001 RW 011 Grogol Selatan Kebayoran Lama JakaRTa Selatan"
+    },
+    {
+      "id": "45293a01-d5cb-47c7-b17e-d6d9839cedff",
+      "name": "AGEN LPG PT BANGUNREKA SAKTIMANDIRI",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Raya Kelapa Dua Wetan No 67 Ciracas Kota Jakarta Timur"
+    },
+    {
+      "id": "a6af73fb-012c-4444-9484-4fd2789d45d4",
+      "name": "AGEN LPG PT SAPTA EKA DAYA",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Raya Jagakarsa No 05 RT 3 RW 1 Jagakarsa Jakarta Kota Jakarta Selatan Daerah Khusus Ibukota Jakarta"
+    },
+    {
+      "id": "9e4c12b9-45e3-4ed6-809a-38de711630ab",
+      "name": "AGEN LPG PT SATRIA BAKTI PERTIWI",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Rawasari Selatan No 34"
+    },
+    {
+      "id": "6edd64e4-76c9-4299-b0a9-e996cbdc3a5b",
+      "name": "AGEN LPG PT YASRI PRAMESTI",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan H Saaba No 45 RT 03 RW 01 Joglo Kembangan Jakarta Barat"
+    },
+    {
+      "id": "7f44b816-2c61-476d-b337-542f372b21d2",
+      "name": "AGEN LPG PTICM",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalann Pandan Permai V No 136"
+    },
+    {
+      "id": "a47a6b49-5a99-48d7-8c58-bddcda1a66cd",
+      "name": "AGEN LPG TOKO DEWI",
+      "type": "Agen",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Kemuning Raya No 24 RT 08 RW 06 Pejaten Timur Pasar Minggu Jak Sel"
+    },
+    {
+      "id": "6f52f9fb-0a17-48e7-9db4-64ed69c127c3",
+      "name": "OUTLET LPG NPSO -  SALIM",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Raya Poncol RT 009 RW 009"
+    },
+    {
+      "id": "1e36ea3f-1ca8-4211-84ba-3fba39b55edd",
+      "name": "OUTLET LPG NPSO - ANDI",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Utara",
+      "address": "Kp Sawah RT 002/011"
+    },
+    {
+      "id": "b1a8e766-0fce-45dc-b740-2619dac8d90a",
+      "name": "OUTLET LPG NPSO - AZMI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Kalisari 3 No 5 RT 01 RW 02 Jakarta Timur"
+    },
+    {
+      "id": "deb49288-36d9-4d47-9780-203c7103f573",
+      "name": "OUTLET LPG NPSO - DESI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Utara",
+      "address": "Jalan Baru No 1 Gg Dalam RT 011 RW 02 Cilincing Jakarta Utara"
+    },
+    {
+      "id": "17adf427-533f-459b-8542-a525e3164e2a",
+      "name": "OUTLET LPG NPSO - DIVA BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "ApaRTemen Taman Rasuna Tower 15 Lantai 22e Jalan Rasuna Said Kuningan Jakarta Selatan"
+    },
+    {
+      "id": "050162c4-858d-48f1-9ebf-ec0500267505",
+      "name": "OUTLET LPG NPSO - DIVANDRA BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Ali Raya No 6 RT 6 RW 5 Setu Kec Cipayung Kota Jakarta Timur"
+    },
+    {
+      "id": "f6c79576-596c-426a-87c6-001596e0def7",
+      "name": "OUTLET LPG NPSO - ERA UTAMA SENTOSA",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan Pondok Randu No 27 RT 05/02 Suri Kosambi Cengkareng Jakarta Barat"
+    },
+    {
+      "id": "1905d464-6b1a-4ccf-a56b-4d0efded557a",
+      "name": "OUTLET LPG NPSO - FAUZAH GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan Tanjung Duren Selatan II Gang 2 No 5 RT 6 RW 2 Jakarta Barat"
+    },
+    {
+      "id": "6e7cd972-2957-4409-b3f3-40f21910ab6e",
+      "name": "OUTLET LPG NPSO - HAMZAH GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Asem Raya No24 RT:8 RW:8"
+    },
+    {
+      "id": "8d0951f9-ff23-4788-ad4d-4345000a0a9f",
+      "name": "OUTLET LPG NPSO - HANNY",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan 20 Desember"
+    },
+    {
+      "id": "e72060b4-a19e-45be-a4e7-7bf54a0a3a9a",
+      "name": "OUTLET LPG NPSO - JELITA BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Pedati Utara I RT 4 RW 6 No 1 Cijantung Jakarta Timur"
+    },
+    {
+      "id": "e72060b4-a19e-45be-a4e7-7bf54a0a3a9a",
+      "name": "OUTLET LPG NPSO - JELITA BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Pedati Utara I RT 4 RW 6 No 1 Cijantung Jakarta Timur"
+    },
+    {
+      "id": "52954a8b-7984-43e5-b6e1-57e52fa2e8d1",
+      "name": "OUTLET LPG NPSO - KKMP MELAWAI",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Melawai Raya"
+    },
+    {
+      "id": "6e7ed856-dcd5-43bc-af82-e00aa171b7d6",
+      "name": "OUTLET LPG NPSO - MEI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Janur XII No 18 Blok Ch 4 Komplek Billymoon Duren Sawit Pondok Kelapa Jakarta Timur"
+    },
+    {
+      "id": "b7f822fd-6069-4e10-a948-c0dd67217c73",
+      "name": "OUTLET LPG NPSO - NELA",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Gandaria I No 29 Pekayon Jakarta Timur"
+    },
+    {
+      "id": "4fa31bad-70d7-4d7b-bd7a-b780eceaba2f",
+      "name": "OUTLET LPG NPSO - OTW GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan Pondok Randu Raya 29 C Cengkareng"
+    },
+    {
+      "id": "7e17f444-bd81-4305-957d-11260f540b19",
+      "name": "OUTLET LPG NPSO - PARI PURNA JAYA",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Sumur Batu Raya No 12 F Jakarta Pusat"
+    },
+    {
+      "id": "91738b30-473e-471a-826c-f749002af9b4",
+      "name": "OUTLET LPG NPSO - PERKASA GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Pinding No 84"
+    },
+    {
+      "id": "3af7bcb4-3cdf-4a39-ac97-dbc3731084f1",
+      "name": "OUTLET LPG NPSO - PT LUKMAN HAKIM",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan H Nurisan No 34 RT 002 RW 011"
+    },
+    {
+      "id": "1d9fa93f-dd3c-48aa-a5ab-0979d77d77a1",
+      "name": "OUTLET LPG NPSO - PT PANGKALAN H SYAFRI",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Cempaka Warna No 11"
+    },
+    {
+      "id": "4d6557de-f784-4046-8c00-fd07b4e06d03",
+      "name": "OUTLET LPG NPSO - PUSHAN BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Cendana RT 10 RW 02 No 57 Ciracas Jakarta Timur"
+    },
+    {
+      "id": "7aefc5d5-5969-42d4-9179-4388ac366424",
+      "name": "OUTLET LPG NPSO - RAJA BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Juwet RT 02 RW 03 No 32 Kampung Duku Keramat Jati"
+    },
+    {
+      "id": "bc9b99de-706a-4d43-9e9d-5e5166ed7a93",
+      "name": "OUTLET LPG NPSO - RIPTO BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Utara",
+      "address": "Jalan Boelevard Barat Raya Unit Gf Lobby 7 RT 18 RW 8 Kelapa Gading Jakarta Utara"
+    },
+    {
+      "id": "f1a4a09d-dcac-4ffa-9b72-4dac0218912e",
+      "name": "OUTLET LPG NPSO - SRIKANDI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Timur",
+      "address": "Jalan Raya Kalisari II No 5 RT 01 RW 02 Kalisari"
+    },
+    {
+      "id": "2b1209d9-9952-4486-801d-12b7578a132d",
+      "name": "OUTLET LPG NPSO - SUCI BRIGHT GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "ApaRTemen Gateway Pesanggrahan Blok 0109 Jalan Ciledug Raya No 15 Jakarta Selatan"
+    },
+    {
+      "id": "b08c1b9c-3952-41d2-9a33-31da97e1669e",
+      "name": "OUTLET LPG NPSO - TOKO BABE",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan Salam Raya No 15 RT 09 RW 03"
+    },
+    {
+      "id": "dfdad821-1418-4ba7-9e13-8b6320a34deb",
+      "name": "OUTLET LPG NPSO - TOKO SARA",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Kramat 59 Kramat Senen Jakarta Pusat"
+    },
+    {
+      "id": "9f22b21f-21c1-4e97-994e-38ba468be5b3",
+      "name": "OUTLET LPG NPSO - TOKO SARAH",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Kramat 59 Kramat Senen Jakarta Pusat"
+    },
+    {
+      "id": "849a8ed2-bb6f-4997-8a65-500fd02de04f",
+      "name": "OUTLET LPG NPSO - TOKO SENB GADING SERPONG",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Pangeran Antasari No 67ab RT4 RW 1 Cilandak Barat Jakarta Selatan"
+    },
+    {
+      "id": "9ba84fe4-13f7-4719-973f-691c5530b530",
+      "name": "OUTLET LPG NPSO - TOKO SENB LEBAK BULUS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Adhyaksa 9 RT 04 RW 05 Lebak Bulus Kec Cilandak Kota Jakarta Selatan"
+    },
+    {
+      "id": "a4470639-fea6-4086-9776-3546748faa71",
+      "name": "OUTLET LPG NPSO - TOKO SENB MAMPANG",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Mampang Prpt Raya No 3 6  RT 06/  RW 1 Mampang Prpt Kec Mampang Prpt Kota Jakarta Selatan Dki Jakarta 12790"
+    },
+    {
+      "id": "cb46a778-591c-48a0-900a-9ce291b3138a",
+      "name": "OUTLET LPG NPSO - TOKO SENB PIK",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Jalan Perumahan Grisenda"
+    },
+    {
+      "id": "7fad91d6-4074-4620-aec3-f33ff87c708f",
+      "name": "OUTLET LPG NPSO - TOKO SENB PONDOK PINANG",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan H Saikin"
+    },
+    {
+      "id": "d4f2d1cc-c121-47b2-bb69-510f88fb9046",
+      "name": "OUTLET LPG NPSO - TOKO SENB RADIO DALAM",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Dasa Raya No 51 Jakarta Selatan"
+    },
+    {
+      "id": "7e8746a1-67c4-4e2f-8402-949742a3b06a",
+      "name": "OUTLET LPG NPSO - TOKO SENB TEBET",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Tebet"
+    },
+    {
+      "id": "c9741020-c097-4e17-a654-0f2d9e911d7f",
+      "name": "OUTLET LPG NPSO - TOKO SETIA MENTENG",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Pusat",
+      "address": "Jalan Srikaya No24 Jakarta Pusat"
+    },
+    {
+      "id": "f1558bb2-4f20-4a9f-be05-60436831b341",
+      "name": "OUTLET LPG NPSO - TRI WAHYUDI",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Muchtar Raya No 57"
+    },
+    {
+      "id": "9e7a5097-362f-4734-9161-a6d09ef3a380",
+      "name": "OUTLET LPG NPSO - WARSINI",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Selatan",
+      "address": "Jalan Aselih RT 011 RW 001"
+    },
+    {
+      "id": "4b0349ea-a362-4178-9958-de9db3246250",
+      "name": "OUTLET LPG NPSO - WIDIAWATI GAS",
+      "type": "Outlet",
+      "city": "Kota Adm. Jakarta Barat",
+      "address": "Pspatra Jalan Patra Raya RT03 RW02"
+    }
+  ]
+}

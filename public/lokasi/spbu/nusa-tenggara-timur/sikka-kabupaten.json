@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Sikka (Kabupaten)",
+  "city_slug": "sikka-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "5486102",
+      "address": "Jl. Jendral Sudirman"
+    },
+    {
+      "id": "5486103",
+      "address": "Jl. Diponegoro"
+    }
+  ]
+}

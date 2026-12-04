@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Selatan",
+  "province_slug": "kalimantan-selatan",
+  "city": "Hulu Sungai Utara (Kabupaten)",
+  "city_slug": "hulu-sungai-utara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "6471409",
+      "address": "Jl. Jermani Husen Desa Keludan Kecil Kecamatan Banjang Kab. Hsu"
+    }
+  ]
+}

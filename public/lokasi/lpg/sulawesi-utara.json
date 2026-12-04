@@ -1,0 +1,528 @@
+{
+  "family": "lpg",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "count": 74,
+  "agent_count": 6,
+  "outlet_count": 68,
+  "locations": [
+    {
+      "id": "11ba8f59-1d7f-403f-8f09-630962707158",
+      "name": "AGEN LPG MARGARETA",
+      "type": "Agen",
+      "city": "Kab. Minahasa",
+      "address": "Jaga IV Pineleng 1"
+    },
+    {
+      "id": "b93e2856-516c-4d13-a536-23f7c9118a43",
+      "name": "AGEN LPG PT ACJ GAS SEJAHTERA",
+      "type": "Agen",
+      "city": "Kab. Minahasa Utara",
+      "address": "Jaga XVI Kel Kaima Kec Kauditan"
+    },
+    {
+      "id": "9cc707ae-fcc0-4b10-abbc-31d814d7237b",
+      "name": "AGEN LPG PT HARSA GEMILANG SOLO",
+      "type": "Agen",
+      "city": "Kota Bitung",
+      "address": "Jalan Beringin Lingkungan V Kelurahan Girian Weru Dua Kec Girian Kota Bitung"
+    },
+    {
+      "id": "6842d421-4146-4d7a-969d-5e08ec00b334",
+      "name": "AGEN LPG PT MK",
+      "type": "Agen",
+      "city": "Kab. Minahasa",
+      "address": "Jaga IV Pineleng 1"
+    },
+    {
+      "id": "e501d2ef-7e16-4c7f-b15e-feb890df199e",
+      "name": "AGEN LPG PT SINAR BERKAT ABADI",
+      "type": "Agen",
+      "city": "Kab. Gorontalo",
+      "address": "Jalan Achmad A Wahab Kel Pentadio Barat Kec Telaga Biru Kab Gorontalo"
+    },
+    {
+      "id": "7ce4069e-0a39-4a82-991f-2126ba3231c5",
+      "name": "AGEN LPG PT SULUT BRIGHT GAS",
+      "type": "Agen",
+      "city": "Kota Tomohon",
+      "address": "Lansot Kec Tomohon Selatan Kota Tomohon"
+    },
+    {
+      "id": "a2ac926b-9156-47de-ba80-7206ac00ef59",
+      "name": "OUTLET LPG NPSO -  OUTLET SYULTJE",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Selatan",
+      "address": "Matani Amurang"
+    },
+    {
+      "id": "2cf7052c-2eea-4150-8026-b917434ec331",
+      "name": "OUTLET LPG NPSO - ALLAN CHRISTIAN LIWE",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Langowan"
+    },
+    {
+      "id": "db697479-3deb-4f98-8a67-a4a1e8adb5b4",
+      "name": "OUTLET LPG NPSO - ANDRE",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Achmad Yani Sario Utara"
+    },
+    {
+      "id": "12a86bed-53c1-403d-87b0-d7612b9d80e9",
+      "name": "OUTLET LPG NPSO - ANITA PAPUTUNGAN",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "Dusun III Buyat I"
+    },
+    {
+      "id": "38a84607-68ad-4c09-bca0-a0d735eae49d",
+      "name": "OUTLET LPG NPSO - AUDY WAKAS",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Selatan",
+      "address": "Tumpaan"
+    },
+    {
+      "id": "e358220b-6e8b-4d5a-836b-d2ff2d74d7f3",
+      "name": "OUTLET LPG NPSO - BUSTAN HASANIA",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "Bulawan"
+    },
+    {
+      "id": "e358220b-6e8b-4d5a-836b-d2ff2d74d7f3",
+      "name": "OUTLET LPG NPSO - BUSTAN HASANIA",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "Bulawan"
+    },
+    {
+      "id": "dd7c6863-a079-4b57-b439-cd3cec3b8465",
+      "name": "OUTLET LPG NPSO - DAISY SHIRLY MARHAENI ENGKA",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Parigi 7 No 10a"
+    },
+    {
+      "id": "9d077a69-8a9d-4de9-8e19-4d89b3953669",
+      "name": "OUTLET LPG NPSO - DELLY PAPUTUNGAN",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "Modayag 2"
+    },
+    {
+      "id": "9afb12e1-6d0b-4a84-b1f9-422d8708f097",
+      "name": "OUTLET LPG NPSO - ELFY LISYE KAUNANG",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow",
+      "address": "Pinonobatuan Barat Dumoga Timur"
+    },
+    {
+      "id": "58b5b0ed-e55c-49e7-a576-1b4b77c2a525",
+      "name": "OUTLET LPG NPSO - ELVIE AGNES SINGAL",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow",
+      "address": "Bombanon Lolayan"
+    },
+    {
+      "id": "243972e0-4446-4e13-95a5-dad299284d52",
+      "name": "OUTLET LPG NPSO - FAUZIYAH MASTIYA DAWALI",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Lingkungan VI  Kelurahan Taas Kecamatan Tikala"
+    },
+    {
+      "id": "81bf1a15-4a2b-4502-b7ac-ec138246a22f",
+      "name": "OUTLET LPG NPSO - GATOT SETIAWAN",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "Moonow Modayag Barat"
+    },
+    {
+      "id": "1570ef4c-970e-4d91-9ddc-1b8fa8b7ba32",
+      "name": "OUTLET LPG NPSO - GRACE ROBOTH",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Perkamil Ling IV Kec Paal Dua"
+    },
+    {
+      "id": "59aed23f-bc40-4b57-a58a-8eb15e3aafd0",
+      "name": "OUTLET LPG NPSO - GRICE AGNES RARUNG",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Desa Tombulu Kab Minahasa"
+    },
+    {
+      "id": "c4d2c5da-b8eb-4c9c-8db6-599fcbb51f2c",
+      "name": "OUTLET LPG NPSO - HABIBI PAPUTUNGAN",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow",
+      "address": "Pindol Lolak"
+    },
+    {
+      "id": "5fcbbc2f-3847-4cf5-8b67-6fda2da47bd3",
+      "name": "OUTLET LPG NPSO - HALELUYA",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Tikala"
+    },
+    {
+      "id": "57528a72-8840-46c0-a5e2-53e1a1f2be9d",
+      "name": "OUTLET LPG NPSO - JACKLIN AGATA KARISSOH",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Pandu"
+    },
+    {
+      "id": "3a65a4b1-d372-432e-a172-d96a6909ef99",
+      "name": "OUTLET LPG NPSO - JEFFRY LEMPOY",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Lansot"
+    },
+    {
+      "id": "8972c0f9-61a1-4494-bb5f-48542a21e297",
+      "name": "OUTLET LPG NPSO - JEIN AGNES TUEGEH",
+      "type": "Outlet",
+      "city": "Kab. Kep. Siau Tagulandang Biaro",
+      "address": "Perumahan Gpi Lengkeng 11 Nomor 2 Kelurahan Kima Atas Kecamatan Mapanget"
+    },
+    {
+      "id": "a6b3fa70-44b8-46c4-b5f8-ba90d35d1ffb",
+      "name": "OUTLET LPG NPSO - JIFELDO",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Tikala Baru"
+    },
+    {
+      "id": "4839c9fc-c2da-4229-97ec-12b84d366d2d",
+      "name": "OUTLET LPG NPSO - KIOS ROCKY",
+      "type": "Outlet",
+      "city": "Kab. Banggai",
+      "address": "Kel Soho"
+    },
+    {
+      "id": "266f544a-03ea-4f66-b6fd-c2a909c69579",
+      "name": "OUTLET LPG NPSO - LENNY LANTU",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Malalayang Dua"
+    },
+    {
+      "id": "d3ba0762-37f5-4839-bcd6-3d8bdcd7c604",
+      "name": "OUTLET LPG NPSO - LIDYA KAPOJOS",
+      "type": "Outlet",
+      "city": "Kota Bitung",
+      "address": "Sagerat"
+    },
+    {
+      "id": "e34f66bf-2a88-4cb3-9bc2-c6c18c2350a6",
+      "name": "OUTLET LPG NPSO - LILI SURIANI",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "PuRWorejo Timur"
+    },
+    {
+      "id": "e34f66bf-2a88-4cb3-9bc2-c6c18c2350a6",
+      "name": "OUTLET LPG NPSO - LILI SURIANI",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow Timur",
+      "address": "PuRWorejo Timur"
+    },
+    {
+      "id": "0cd01712-7436-4f23-bf69-77bf23f0265f",
+      "name": "OUTLET LPG NPSO - MARLON",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Leilem 2"
+    },
+    {
+      "id": "e8a2a09a-b256-45f3-8bc5-b59e69c5f5f6",
+      "name": "OUTLET LPG NPSO - MELINDA PALI",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Utara",
+      "address": "Perum Airmadidi Permai Blok B No 42 Airmadidi Atas"
+    },
+    {
+      "id": "e8a2a09a-b256-45f3-8bc5-b59e69c5f5f6",
+      "name": "OUTLET LPG NPSO - MELINDA PALI",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Utara",
+      "address": "Perum Airmadidi Permai Blok B No 42 Airmadidi Atas"
+    },
+    {
+      "id": "0cb75cc6-2c89-418f-a9c8-876daf92eea6",
+      "name": "OUTLET LPG NPSO - MOH NURIL HUDA",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow",
+      "address": "Lolak Tambolango"
+    },
+    {
+      "id": "35e7531b-07bc-406f-a02a-1eb740f52b11",
+      "name": "OUTLET LPG NPSO - NADIR YACO",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Buha Lingkungan Vi"
+    },
+    {
+      "id": "9de0fdf0-c34f-4a7f-ab04-4dd85a6042cb",
+      "name": "OUTLET LPG NPSO - NANSY PAKAYA",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Tateli Dua"
+    },
+    {
+      "id": "31ade3d1-f64f-47d9-b960-a8e9ee134850",
+      "name": "OUTLET LPG NPSO - NETTY TOMBOKAN",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Kinilow Satu"
+    },
+    {
+      "id": "a33cfb8b-2d67-49bc-bf19-2b7e254237ac",
+      "name": "OUTLET LPG NPSO - NETTY YOHANA DAKU",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Tumatangtang 1"
+    },
+    {
+      "id": "96fc0ddf-58d2-4b21-8999-7a878b6c5a56",
+      "name": "OUTLET LPG NPSO - NOVITA CHRISTY",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Lansot Lk Ix"
+    },
+    {
+      "id": "58d787e4-e94f-41b5-9585-7917f5023b9e",
+      "name": "OUTLET LPG NPSO - NURNANINGSIH GOMA",
+      "type": "Outlet",
+      "city": "Kab. Bolaang Mongondow",
+      "address": "Ayong Sangtambolang"
+    },
+    {
+      "id": "df19bfbf-3032-48c1-a8c5-b51f588a8468",
+      "name": "OUTLET LPG NPSO - OLGA MIKE TUMBELAKA",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Lingkungan V Kelurahan Winangun Satu Kecamatan  Malayangan"
+    },
+    {
+      "id": "69cac44a-984f-4385-b9e7-f40af808d400",
+      "name": "OUTLET LPG NPSO - OUTLET ANGELO",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Tombulu"
+    },
+    {
+      "id": "2cc210ad-e1ed-4fbf-8324-fbadc22d5969",
+      "name": "OUTLET LPG NPSO - OUTLET CHRISTIAN",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Kolongan"
+    },
+    {
+      "id": "510b22a8-8d7c-4550-9b4b-7a38b1a925e2",
+      "name": "OUTLET LPG NPSO - OUTLET KIOS FADILLAH",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Kairagi 1 Kec Mapanget"
+    },
+    {
+      "id": "a6bb9c28-4d90-4540-b291-5759ccc827e6",
+      "name": "OUTLET LPG NPSO - OUTLET MUHAMMAD",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Utara",
+      "address": "Kanaan RT 02 RW 11 Kelurahan Airmadidi Atas Kec Airmadidi Kabupaten Minahasa Utara Provinsi Sulawesi Utara"
+    },
+    {
+      "id": "4619afa0-feb9-43e4-af75-039e58f2cdff",
+      "name": "OUTLET LPG NPSO - OUTLET SHERLY",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Selatan",
+      "address": "Amurang"
+    },
+    {
+      "id": "d55095c7-2603-4c50-b0f1-8176edf88d51",
+      "name": "OUTLET LPG NPSO - PANGKALAN GAS RONALD TASIAM",
+      "type": "Outlet",
+      "city": "Kab. Minahasa Utara",
+      "address": "Desa Treman Jaga 7"
+    },
+    {
+      "id": "84439767-a7cc-41dd-9265-1399edae0736",
+      "name": "OUTLET LPG NPSO - PANGKALAN GUFRON",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo Utara",
+      "address": "Desa Bulontiyo Barat Kec Sumalata Kab Gorontalo Utara"
+    },
+    {
+      "id": "4526952e-4900-4ee5-9f6a-f69919911dbd",
+      "name": "OUTLET LPG NPSO - PANGKALAN IMRAN SY PAKAYA",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo Utara",
+      "address": "Dusun Pomoala Desa Buladu Kec Sumalata Timur Kab Gorontalo Utara"
+    },
+    {
+      "id": "7d5a215e-8502-4586-8fdf-88141d7012d6",
+      "name": "OUTLET LPG NPSO - PANGKALAN KAHAR ALFASA",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Tenggela Kec Tilango Kab Gorontalo"
+    },
+    {
+      "id": "8f0aa9c1-846f-4db0-aca5-c7cf65a91a1b",
+      "name": "OUTLET LPG NPSO - PANGKALAN NAZRIL",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Dumati Kec Telaga Biru Kab Gorontalo"
+    },
+    {
+      "id": "9576e63d-5198-4b03-84b2-6802bb37cf0e",
+      "name": "OUTLET LPG NPSO - PANGKALAN NINING",
+      "type": "Outlet",
+      "city": "Kab. Bone Bolango",
+      "address": "Jalan Tapa Kabila Desa Talumopatu Kec Tapa Kab Bonebolango"
+    },
+    {
+      "id": "27169fab-96b2-4715-ae55-e2f0dcf9db0b",
+      "name": "OUTLET LPG NPSO - PANGKALAN POLAYIO",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Pone Kec Limboto Barat Kab Gorontalo"
+    },
+    {
+      "id": "b757ae6c-ecee-4eff-88a6-94e7d640b87e",
+      "name": "OUTLET LPG NPSO - PANGKALAN RAHMI",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Jalan Raya Batudaa Desa Huntu Kec Batudaa Kab Gorontalo"
+    },
+    {
+      "id": "427a4084-53b6-4caa-8d5d-1701f59d8d3b",
+      "name": "OUTLET LPG NPSO - PANGKALAN WIRNAWATY",
+      "type": "Outlet",
+      "city": "Kab. Gorontalo",
+      "address": "Desa Haya Haya Kec Limboto Barat Kab Gorontalo"
+    },
+    {
+      "id": "add09357-443d-4aeb-9543-e0b69c2caabc",
+      "name": "OUTLET LPG NPSO - PRIYONOTO NANDITA",
+      "type": "Outlet",
+      "city": "Kab. Minahasa",
+      "address": "Tateli 2"
+    },
+    {
+      "id": "468aee45-1e93-4673-a954-4f67e5452018",
+      "name": "OUTLET LPG NPSO - RATNANIS KATUWU",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalann Pancuran 9 Ling 6"
+    },
+    {
+      "id": "03c0df71-314c-4383-b2fe-aaf4d8f27c08",
+      "name": "OUTLET LPG NPSO - RISHA",
+      "type": "Outlet",
+      "city": "Kab. Maluku Tengah",
+      "address": "Jalan Rambutan RT 18"
+    },
+    {
+      "id": "9a1e28f1-96bf-4b4b-9607-ee5a2167c6ee",
+      "name": "OUTLET LPG NPSO - RUSMAN",
+      "type": "Outlet",
+      "city": "Kota Bitung",
+      "address": "Perum Risky Blok B"
+    },
+    {
+      "id": "2f78b677-bfc8-426c-8aef-8be392c48c5a",
+      "name": "OUTLET LPG NPSO - SINDY",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Wolter Monginsidi Bahu"
+    },
+    {
+      "id": "054a100e-0ad8-463f-b675-12c67603f292",
+      "name": "OUTLET LPG NPSO - SRI MULYANI",
+      "type": "Outlet",
+      "city": "Kota Bitung",
+      "address": "Manembo Nembo Tengah"
+    },
+    {
+      "id": "e150d8f2-1827-4da8-916d-12ba600d3474",
+      "name": "OUTLET LPG NPSO - STELLA CHRISTIN MONINGKEY",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Parigi 7 Blok M No 28 Ling 10"
+    },
+    {
+      "id": "e150d8f2-1827-4da8-916d-12ba600d3474",
+      "name": "OUTLET LPG NPSO - STELLA CHRISTIN MONINGKEY",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Parigi 7 Blok M No 28 Ling 10"
+    },
+    {
+      "id": "97bd1452-8ba2-4b7c-8afe-5d585ed2a3f2",
+      "name": "OUTLET LPG NPSO - SYENI MANDAGI",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Kakaskasen 2 Lk Xi"
+    },
+    {
+      "id": "b2943bf4-74ee-4796-a686-9e2884439947",
+      "name": "OUTLET LPG NPSO - TOKO 3M",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Maesa Ling 1 Paal Dua"
+    },
+    {
+      "id": "63a9f039-f1b4-4db3-aa3c-ed9e46e413f1",
+      "name": "OUTLET LPG NPSO - TOKO EMON",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalann Dr Sutomo No 52 Kelurahan Pinaesaan Lingkungan 2 Kecamatan Wenang Kota Manado"
+    },
+    {
+      "id": "e5436019-f9da-478d-917f-83d0e0e178b3",
+      "name": "OUTLET LPG NPSO - TOKO GAYA INDAH",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Sudirman"
+    },
+    {
+      "id": "e5436019-f9da-478d-917f-83d0e0e178b3",
+      "name": "OUTLET LPG NPSO - TOKO GAYA INDAH",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Jalan Sudirman"
+    },
+    {
+      "id": "a5662028-b956-4c2b-b7da-46a6230a728f",
+      "name": "OUTLET LPG NPSO - TRIYANTO",
+      "type": "Outlet",
+      "city": "Kota Bitung",
+      "address": "Manembo Nembo Tengah"
+    },
+    {
+      "id": "0dcb8f86-fd91-4157-8bdc-7e920d7313f1",
+      "name": "OUTLET LPG NPSO - UD GLORYA",
+      "type": "Outlet",
+      "city": "Kota Bitung",
+      "address": "Pinokalan"
+    },
+    {
+      "id": "9f2d4f71-44ee-4663-af5f-7b902763424f",
+      "name": "OUTLET LPG NPSO - VONY",
+      "type": "Outlet",
+      "city": "Kota Tomohon",
+      "address": "Kaskasen"
+    },
+    {
+      "id": "67d4449f-4557-4434-a3c7-6a7426fd5b97",
+      "name": "OUTLET LPG NPSO - YENNY D RAMBING",
+      "type": "Outlet",
+      "city": "Kota Manado",
+      "address": "Perum Bumi Kilu Permai Blok B 367"
+    }
+  ]
+}

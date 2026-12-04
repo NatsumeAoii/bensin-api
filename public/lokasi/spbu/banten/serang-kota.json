@@ -1,0 +1,74 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Serang (Kota)",
+  "city_slug": "serang-kota",
+  "count": 16,
+  "outlets": [
+    {
+      "id": "3142101",
+      "address": "Jl. Jendral Ahmad Yani Nomer 87-88 Serang"
+    },
+    {
+      "id": "3442103",
+      "address": "Jl. Yusuf Martadilaga No. 37"
+    },
+    {
+      "id": "3442105",
+      "address": "Jl. Raya Serang - Cilegon Km.6, Serang"
+    },
+    {
+      "id": "3442106",
+      "address": "Jl. Raya Pandeglang Km. 05 Nancang Kota Serang"
+    },
+    {
+      "id": "3442108",
+      "address": "Jl. Raya Jakarta Km 4,5 Parung Serang"
+    },
+    {
+      "id": "3442109",
+      "address": "Jl. Lingkungan Bogeg Jl.Tol Merak-Tagerang Km 68B"
+    },
+    {
+      "id": "3442110",
+      "address": "Jl. Ling Bogeg"
+    },
+    {
+      "id": "3442111",
+      "address": "Jl. Lingkar Selatan Ciracas Serang"
+    },
+    {
+      "id": "3442112",
+      "address": "Jl. Raya Kangantu Km 5"
+    },
+    {
+      "id": "3442113",
+      "address": "Jl. Jenderal Sudirman No.6"
+    },
+    {
+      "id": "3442114",
+      "address": "Jl. Raya Serang Km7 Sukalila"
+    },
+    {
+      "id": "3442115",
+      "address": "Jl. Mayor Syafei No. 77"
+    },
+    {
+      "id": "3442118",
+      "address": "Jl. Palima Pakupatan"
+    },
+    {
+      "id": "3442121",
+      "address": "Jl. Raya Serang Jakarta Km. 4 Pakupatan S"
+    },
+    {
+      "id": "3442131",
+      "address": "Jl. Kiajurum No 101 Serabg Banten"
+    },
+    {
+      "id": "3442132",
+      "address": "Jl. Ayip Usman Kebaharan Dukuh"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Kupang (Kota)",
+  "city_slug": "kupang-kota",
+  "count": 9,
+  "outlets": [
+    {
+      "id": "5485102",
+      "address": "Jl. Cak Doko"
+    },
+    {
+      "id": "5485103",
+      "address": "Jl. Timor Raya No. 128"
+    },
+    {
+      "id": "5485105",
+      "address": "Jl. Timor Raya"
+    },
+    {
+      "id": "5485106",
+      "address": "Jl. Timor Raya Km. 8"
+    },
+    {
+      "id": "5485109",
+      "address": "Jl. Perintis Kemerdekaan Ii"
+    },
+    {
+      "id": "5485110",
+      "address": "Jl. Piet A. Tallo Kupang"
+    },
+    {
+      "id": "5485114",
+      "address": "Jl. Frans Seda"
+    },
+    {
+      "id": "5485116",
+      "address": "Jl. Perintis Kemerdekaan No. 99"
+    },
+    {
+      "id": "5485120",
+      "address": "Jl. Sumatra No. 1"
+    }
+  ]
+}

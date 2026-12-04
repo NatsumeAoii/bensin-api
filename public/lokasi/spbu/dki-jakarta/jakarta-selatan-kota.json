@@ -1,0 +1,218 @@
+{
+  "family": "spbu",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "city": "Jakarta Selatan (Kota)",
+  "city_slug": "jakarta-selatan-kota",
+  "count": 52,
+  "outlets": [
+    {
+      "id": "3112104",
+      "address": "Jl. Gandaria I Kav.27-28"
+    },
+    {
+      "id": "3112203",
+      "address": "Jl. Arteri Tentara Pelajar Permata Hijau"
+    },
+    {
+      "id": "3112204",
+      "address": "Jl. Sultan Iskandarmuda Arteri Pondok Indah"
+    },
+    {
+      "id": "3112401",
+      "address": "Jl. Fatmawati No.06"
+    },
+    {
+      "id": "3112402",
+      "address": "Jl. Rs Fatmawati No. 16 - 19"
+    },
+    {
+      "id": "3112601",
+      "address": "Jl. Lenteng Agung Raya No 8"
+    },
+    {
+      "id": "3112701",
+      "address": "Jl. Kemang Selatan Raya 105A"
+    },
+    {
+      "id": "3112702",
+      "address": "Jl. Kapten Tendean No. 38"
+    },
+    {
+      "id": "3112902",
+      "address": "Jl. Hr Rasuna Said"
+    },
+    {
+      "id": "3412105",
+      "address": "Jl. Kemang Raya No 39"
+    },
+    {
+      "id": "3412113",
+      "address": "Jl. Pangeran Antasari No.10A"
+    },
+    {
+      "id": "3412115",
+      "address": "Jl. Raya Radio Dalam No 123"
+    },
+    {
+      "id": "3412204",
+      "address": "Jl. Rawa Kemiri Kebayoran Lama"
+    },
+    {
+      "id": "3412205",
+      "address": "Jl. Palmerah Barat No 37"
+    },
+    {
+      "id": "3412208",
+      "address": "Jl. Ciputat Raya"
+    },
+    {
+      "id": "3412209",
+      "address": "Jl. Ciledug Raya"
+    },
+    {
+      "id": "3412213",
+      "address": "Jl. Ciputat Raya No 41 Kebayoran Lama Jakarta Selatan"
+    },
+    {
+      "id": "3412214",
+      "address": "Jl. Rs Veteran No 35 Tanah Kusir,Kebayoran Lama Jakarta Selatan, Jakarta Selatan-DKI Jakarta"
+    },
+    {
+      "id": "3412301",
+      "address": "Jl. Rc Veteran"
+    },
+    {
+      "id": "3412302",
+      "address": "Jl. Sultan Iskandar Muda"
+    },
+    {
+      "id": "3412303",
+      "address": "Jl. Bintaro Raya"
+    },
+    {
+      "id": "3412304",
+      "address": "Jl. Bintaro Permai No 45 Pesanggrahan Jakarta Selatan"
+    },
+    {
+      "id": "3412305",
+      "address": "Jl. Pahlawan"
+    },
+    {
+      "id": "3412306",
+      "address": "Jl. Kesehatan Raya No. 15, Bintaro"
+    },
+    {
+      "id": "3412307",
+      "address": "Jl. Ciputat Raya No. 12"
+    },
+    {
+      "id": "3412401",
+      "address": "Jl. Rs. Fatmawati No. 4"
+    },
+    {
+      "id": "3412407",
+      "address": "Jl. Terogong Raya No.1"
+    },
+    {
+      "id": "3412409",
+      "address": "Jl. Karang Tengah Raya No.20"
+    },
+    {
+      "id": "3412410",
+      "address": "Jl. Karang Tengah Raya No. 7-8 Lebak Bulus"
+    },
+    {
+      "id": "3412411",
+      "address": "Jl. Margaguna Raya No.11"
+    },
+    {
+      "id": "3412503",
+      "address": "Jl. Raya Pasar Minggu No.100"
+    },
+    {
+      "id": "3412504",
+      "address": "Jl. Ampera Raya No. 16"
+    },
+    {
+      "id": "3412505",
+      "address": "Jl. Raya Tanjung Barat No.156 Jakarta Selatan"
+    },
+    {
+      "id": "3412507",
+      "address": "Jl. Raya Cilandak Kko"
+    },
+    {
+      "id": "3412508",
+      "address": "Jl. Raya Jagakarsa 2 No 4"
+    },
+    {
+      "id": "3412509",
+      "address": "Jl. Taman Margasatwa No. 21-22"
+    },
+    {
+      "id": "3412512",
+      "address": "Jl. Taman Margasatwa Raya No 28"
+    },
+    {
+      "id": "3412601",
+      "address": "Jl. Jakarta Selatan"
+    },
+    {
+      "id": "3412602",
+      "address": "Jl. Lenteng Agung No. 93"
+    },
+    {
+      "id": "3412604",
+      "address": "Jl. Raya Tanjung Barat"
+    },
+    {
+      "id": "3412605",
+      "address": "Jl. Raya Lenteng Agung"
+    },
+    {
+      "id": "3412606",
+      "address": "Jl. Moh. Kahfi I, Ciganjur, Jakarta Selatan"
+    },
+    {
+      "id": "3412608",
+      "address": "Jl. Raya Jagakarsa No 1B"
+    },
+    {
+      "id": "3412610",
+      "address": "Jl. M. Kahfi 2 No. 17 Jagakarsa"
+    },
+    {
+      "id": "3412701",
+      "address": "Jl. Warung Jati Barat No.24"
+    },
+    {
+      "id": "3412702",
+      "address": "Jl. Kapten Tendean No. 34"
+    },
+    {
+      "id": "3412703",
+      "address": "Jl. Raya Pasar Minggu No. 14 A"
+    },
+    {
+      "id": "3412706",
+      "address": "Jl. Mampang Prapatan Raya No. 98"
+    },
+    {
+      "id": "3412707",
+      "address": "Jl. Raya Pasar Minggu"
+    },
+    {
+      "id": "3412805",
+      "address": "Jl. Casablanca Menteng Dalam"
+    },
+    {
+      "id": "3412901",
+      "address": "Jl. Minangkabau Timur No.33"
+    },
+    {
+      "id": "3412902",
+      "address": "Jl. Jend Gatot Subroto Kav31"
+    }
+  ]
+}

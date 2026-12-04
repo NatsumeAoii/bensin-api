@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Lombok Utara (Kabupaten)",
+  "city_slug": "lombok-utara-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5483305",
+      "address": "Jl. Desa Pemenang Timur"
+    }
+  ]
+}

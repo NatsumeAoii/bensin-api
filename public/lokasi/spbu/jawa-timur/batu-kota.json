@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Batu (Kota)",
+  "city_slug": "batu-kota",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "5465118",
+      "address": "Jl. Ir. Soekarno No.107"
+    },
+    {
+      "id": "5465152",
+      "address": "Jl. Raya Ir.Soekarno. 135"
+    },
+    {
+      "id": "5465167",
+      "address": "Jl. Raya Pandanrejo No.138"
+    },
+    {
+      "id": "5465309",
+      "address": "Jl. Diponegoro No. 86"
+    },
+    {
+      "id": "5465334",
+      "address": "Jl. Raya Songgoriti No. 02"
+    },
+    {
+      "id": "5465335",
+      "address": "Jl. Panglima Sudirman No 84"
+    }
+  ]
+}

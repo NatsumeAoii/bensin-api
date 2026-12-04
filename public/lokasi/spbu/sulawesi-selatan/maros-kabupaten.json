@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Maros (Kabupaten)",
+  "city_slug": "maros-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "7490501",
+      "address": "Jl. Poros Bantimurung Km.6"
+    },
+    {
+      "id": "7490503",
+      "address": "Jl. Jenderal Sudirman"
+    },
+    {
+      "id": "7490515",
+      "address": "Jl. Ap.Pettarani No.93"
+    },
+    {
+      "id": "7490531",
+      "address": "Jl. Poros Makassar - Maros Km.23"
+    },
+    {
+      "id": "7490588",
+      "address": "Jl. Lingk. Sambotara"
+    }
+  ]
+}

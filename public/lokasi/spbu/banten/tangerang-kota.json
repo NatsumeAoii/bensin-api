@@ -1,0 +1,186 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Tangerang (Kota)",
+  "city_slug": "tangerang-kota",
+  "count": 44,
+  "outlets": [
+    {
+      "id": "3115102",
+      "address": "Jl. Hartono Raya Modernland"
+    },
+    {
+      "id": "3115103",
+      "address": "Jl. Taman Royal"
+    },
+    {
+      "id": "3115104",
+      "address": "Jl. Ra Kartini Ruko Cybr Park No.200"
+    },
+    {
+      "id": "3115105",
+      "address": "Jl. Parimeter Utara Cengkareng, Kodya Tangerang - Banten"
+    },
+    {
+      "id": "3415101",
+      "address": "Jl. Jend. Sudirman"
+    },
+    {
+      "id": "3415102",
+      "address": "Jl. Hos Cokroaminoto Ciledug"
+    },
+    {
+      "id": "3415103",
+      "address": "Jl. Moh. Toha Km.2"
+    },
+    {
+      "id": "3415104",
+      "address": "Jl. Gatot Subroto Km. 3.5 Tangerang"
+    },
+    {
+      "id": "3415106",
+      "address": "Jl. Kh.Hasyim Ashari"
+    },
+    {
+      "id": "3415107",
+      "address": "Jl. Imam Bonjol No 61"
+    },
+    {
+      "id": "3415108",
+      "address": "Jl. Tanah Tinggi, Kodya Tangerang - Banten"
+    },
+    {
+      "id": "3415109",
+      "address": "Jl. Gatot Subroto Km.7, Kp.Kebon Cau"
+    },
+    {
+      "id": "3415110",
+      "address": "Jl. H.O.S Cokroaminoto"
+    },
+    {
+      "id": "3415111",
+      "address": "Jl. Kh.Hasyim Ashari No.5"
+    },
+    {
+      "id": "3415113",
+      "address": "Jl. Jend Sudirman No. 52"
+    },
+    {
+      "id": "3415115",
+      "address": "Jl. Dr. Sitanala"
+    },
+    {
+      "id": "3415116",
+      "address": "Jl. Raden Saleh-Ciledug-Tangerang"
+    },
+    {
+      "id": "3415117",
+      "address": "Jl. Raden Fatah"
+    },
+    {
+      "id": "3415118",
+      "address": "Jl. Kh. Hasyim Ashari No 90"
+    },
+    {
+      "id": "3415119",
+      "address": "Jl. Hs. Sastranegara No.14"
+    },
+    {
+      "id": "3415121",
+      "address": "Jl. Prabukiansantang"
+    },
+    {
+      "id": "3415122",
+      "address": "Jl. Imam Bonjol Karawaci"
+    },
+    {
+      "id": "3415123",
+      "address": "Jl. Dr. Cipto Mangunkusumo No.66A"
+    },
+    {
+      "id": "3415124",
+      "address": "Jl. Gatot Subroto Km 5.5"
+    },
+    {
+      "id": "3415125",
+      "address": "Jl. Suryadama No.10"
+    },
+    {
+      "id": "3415126",
+      "address": "Jl. Raden Fatah Rt. 004/Rw. 01 Parung Serab, Kota Tangerang"
+    },
+    {
+      "id": "3415127",
+      "address": "Jl. Moch Toha. Pasar Baru"
+    },
+    {
+      "id": "3415128",
+      "address": "Jl. Gatot Subroto, Km 4.5"
+    },
+    {
+      "id": "3415129",
+      "address": "Jl. Benteng Betawi Rt.004/015"
+    },
+    {
+      "id": "3415130",
+      "address": "Jl. Mh.Thamrin,Kebon Nanas, Kota Tangerang"
+    },
+    {
+      "id": "3415134",
+      "address": "Jl Kh. Hasyim Ashari No 77"
+    },
+    {
+      "id": "3415135",
+      "address": "Jl. Merdeka"
+    },
+    {
+      "id": "3415136",
+      "address": "Jl. Raden Saleh No. 90"
+    },
+    {
+      "id": "3415137",
+      "address": "Jl. Tol Tangerang Km. 14"
+    },
+    {
+      "id": "3415138",
+      "address": "Jl. Toll Jakarta-Merak Km.13,5 Kota Tangerang"
+    },
+    {
+      "id": "3415139",
+      "address": "Jl. Kh Hasyim Ashari"
+    },
+    {
+      "id": "3415140",
+      "address": "Jl. Kh,Maulana Hasanudin Poris Gaga Batu Ceper Tangerang"
+    },
+    {
+      "id": "3415141",
+      "address": "Jl. Dr.Ciptomangunkusumo No27 Paninggilan Utara Ciledug, Tangerang"
+    },
+    {
+      "id": "3415143",
+      "address": "Jl. Otto Iskandardinata"
+    },
+    {
+      "id": "3415144",
+      "address": "Jl. Daan Mogot Km.20"
+    },
+    {
+      "id": "3415145",
+      "address": "Jl. Halim Perdana Kusuma"
+    },
+    {
+      "id": "3415146",
+      "address": "Jl. Pembangunan 3"
+    },
+    {
+      "id": "3415147",
+      "address": "Jl. Kh. Mansyur"
+    },
+    {
+      "id": "3415149",
+      "address": "Jl. Hos Cokroaminoto Sudimara Timur"
+    }
+  ]
+}

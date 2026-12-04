@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Papua",
+  "province_slug": "papua",
+  "city": "Jayapura (Kota)",
+  "city_slug": "jayapura-kota",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "8399101",
+      "address": "Jl. Abepura, Kelurahan Padang Bulan, Kota Jayapura"
+    },
+    {
+      "id": "8499103",
+      "address": "Jl. Kelapa Dua Entrop"
+    },
+    {
+      "id": "8499105",
+      "address": "Jl. Raya Sentani Km.18, Waena Expo"
+    },
+    {
+      "id": "8499106",
+      "address": "Jl. Abepura Kotaraja No. 77"
+    }
+  ]
+}

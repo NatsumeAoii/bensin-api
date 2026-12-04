@@ -1,0 +1,367 @@
+{
+  "family": "lpg",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "count": 51,
+  "agent_count": 2,
+  "outlet_count": 49,
+  "locations": [
+    {
+      "id": "19bf329c-3631-40f0-af9d-2dcb3827a092",
+      "name": "AGEN LPG PT HRM",
+      "type": "Agen",
+      "city": "Kab. Nagan Raya",
+      "address": "Jalan Meulaboh Medan Gampong Lhok Kecamatan Kuala Pesisir"
+    },
+    {
+      "id": "aa5381e0-90f4-46f9-8bc6-5d40dfd078c7",
+      "name": "AGEN LPG RATU MULIYA JAYA",
+      "type": "Agen",
+      "city": "Kota Sabang",
+      "address": "Jalan Aneuk Laot Paya Seunara"
+    },
+    {
+      "id": "43f42114-da6c-4b3f-92f3-480b2529d3bb",
+      "name": "OUTLET LPG NPSO - ABI UMI GAS",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Malahayati Desa Benteng Kecamatan Kota Sigli Kabupaten Pidie"
+    },
+    {
+      "id": "2dd4ccd8-8139-4beb-a280-81e7dcdb0b40",
+      "name": "OUTLET LPG NPSO - ALAM JAYA SEUJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Jaya",
+      "address": "Jalan Banda Aceh Calang Desa Gle Putoh Kecamatan Jaya Kabupaten Aceh Jaya"
+    },
+    {
+      "id": "95aa2bb2-3712-4464-9a8d-1f9d59c95a5d",
+      "name": "OUTLET LPG NPSO - ALAM JAYA TABINA",
+      "type": "Outlet",
+      "city": "Kab. Pidie Jaya",
+      "address": "Jalan Rel Kereta Api"
+    },
+    {
+      "id": "dce75874-c9c7-4db2-99a7-e7c682a18c3a",
+      "name": "OUTLET LPG NPSO - ALMA",
+      "type": "Outlet",
+      "city": "Kota Langsa",
+      "address": "Jalan Ahmad Yani Kp Jawa Depan"
+    },
+    {
+      "id": "cbefbe8b-f3cb-4feb-a052-3735ee9045f6",
+      "name": "OUTLET LPG NPSO - ASMALINA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Barat Daya",
+      "address": "Jalann Nasional Desa Geulumpang Payong Kecamatan Blanagpidie Kabupaten Aceh Barat Daya"
+    },
+    {
+      "id": "f6bf4353-6cfc-48ff-8eb4-069ac4439cac",
+      "name": "OUTLET LPG NPSO - ASWADI",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Blang Bintang Lama"
+    },
+    {
+      "id": "bc121cbb-4698-444c-8c26-dce1db294076",
+      "name": "OUTLET LPG NPSO - ATA NA GAS",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Desa Lamlumpu Kecamatan Peukan Bada"
+    },
+    {
+      "id": "e9112234-4b11-400a-a69d-87bdb5f7d617",
+      "name": "OUTLET LPG NPSO - BERKAT KAMEELA",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan  Sigli Garot Desa Keude Klibeut Kecamatan Pidie Kabupaten Pidie"
+    },
+    {
+      "id": "e9112234-4b11-400a-a69d-87bdb5f7d617",
+      "name": "OUTLET LPG NPSO - BERKAT KAMEELA",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan  Sigli Garot Desa Keude Klibeut Kecamatan Pidie Kabupaten Pidie"
+    },
+    {
+      "id": "2062f1b4-e5cb-4525-a44d-df8b2f9e48e6",
+      "name": "OUTLET LPG NPSO - BERKAT PI SANG",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Tibang Laweung Desa Kulee Kec Batee Kab Pidie"
+    },
+    {
+      "id": "f485977b-9446-4f9f-93a3-bc159ee7ae68",
+      "name": "OUTLET LPG NPSO - DARUL IHSAN",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalann Tgk Glee Iniem Gampong Siem"
+    },
+    {
+      "id": "1b96649f-3057-4c7e-8bd7-b5855d41fa24",
+      "name": "OUTLET LPG NPSO - DUA PUTRA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Blang Bintang Lama"
+    },
+    {
+      "id": "8b95136c-2baa-41f1-b0bc-75947b1b4f38",
+      "name": "OUTLET LPG NPSO - ENERGI SENTOSA ACEH",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Tgk Glee Iniem Gampong Siem"
+    },
+    {
+      "id": "517ec94a-8d44-4279-bc5f-76077ded853b",
+      "name": "OUTLET LPG NPSO - ENJOY GAS",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Tgk Chik Di Tiro No 29 Desa Meunasah Peukan Kecamatan Kota Sigli Kabupaten Pidie"
+    },
+    {
+      "id": "828d656d-1bdd-4d12-b1f8-396f1b36b26f",
+      "name": "OUTLET LPG NPSO - IKHSAN",
+      "type": "Outlet",
+      "city": "Kab. Aceh Barat Daya",
+      "address": "Jalann Letkol Bb Djalal Desa Durian Rampak Kecamatan Susoh Kabupaten Aceh Barat Daya"
+    },
+    {
+      "id": "bae06f32-da28-42fd-b7e8-063a954f7f39",
+      "name": "OUTLET LPG NPSO - ILHAM BARU",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalann  Kbtanjong Pasie Lhok Asan Kumbang Kec Kembang Tanjong Kab Pidie"
+    },
+    {
+      "id": "a4711a69-2a1c-4662-9206-aaebf654c99b",
+      "name": "OUTLET LPG NPSO - IWAN GAS",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Desa Barabung Kecamatan Darussalam"
+    },
+    {
+      "id": "bec98cfb-d931-4f4e-b3b4-b48b5099d377",
+      "name": "OUTLET LPG NPSO - JAILANI",
+      "type": "Outlet",
+      "city": "Kab. Aceh Barat",
+      "address": "Jalan Meulaboh Tutut Dusun Taruna Jaya Desa Sawang Teube"
+    },
+    {
+      "id": "38b1e809-34e9-4f80-ac08-be01cbd87155",
+      "name": "OUTLET LPG NPSO - JAYA PERKASA",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Cot Teungoh Tijue"
+    },
+    {
+      "id": "f5e4278b-6d0a-49d0-aea3-20a9dca6226f",
+      "name": "OUTLET LPG NPSO - KANA LOM",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan  Jabal Ghafur Desa Blang Garot Kec Indra Jaya Kab Pidie"
+    },
+    {
+      "id": "29a4bf7c-0c29-423a-8aeb-565905e3a21d",
+      "name": "OUTLET LPG NPSO - KHAIDIR",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Ujong Fatihah"
+    },
+    {
+      "id": "6fd3f1b0-2835-4ef2-8919-62dec84078ed",
+      "name": "OUTLET LPG NPSO - MAAR BERNUEN",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Banda Aceh Medan Desa Baro Yaman Kec Mutiara Kab Pidie"
+    },
+    {
+      "id": "35475bf6-b140-41d8-9c5e-ed7ccc2449a4",
+      "name": "OUTLET LPG NPSO - MEDAN JAYA",
+      "type": "Outlet",
+      "city": "Kota Sabang",
+      "address": "Jalan Perdagangan No 58"
+    },
+    {
+      "id": "b0281fab-2690-4120-8064-0e60b86f682e",
+      "name": "OUTLET LPG NPSO - MEME",
+      "type": "Outlet",
+      "city": "Kab. Aceh Selatan",
+      "address": "Jalan Rukun"
+    },
+    {
+      "id": "ef7cd0fb-7294-4c4f-ac14-566f673f004f",
+      "name": "OUTLET LPG NPSO - MESRA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Blang Bintang Lama"
+    },
+    {
+      "id": "82c1c97d-3640-49db-84e8-4bc8a355376a",
+      "name": "OUTLET LPG NPSO - MITABU GAS",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Desa Lambitra Kecamatan Darussalam"
+    },
+    {
+      "id": "017403de-b4d8-4952-b1dc-e57e31edf2bd",
+      "name": "OUTLET LPG NPSO - MITRA ALAM JAYA",
+      "type": "Outlet",
+      "city": "Kota Banda Aceh",
+      "address": "Jalan Tengku Dilhong II Gampong Lhong Raya"
+    },
+    {
+      "id": "e7a2aafb-d66d-447e-81ab-e10aae867ff4",
+      "name": "OUTLET LPG NPSO - MUHAMMAD IRFANSYAH",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong PuRWodadi"
+    },
+    {
+      "id": "73a1f5f2-162e-4dde-8a92-8b87a20583d0",
+      "name": "OUTLET LPG NPSO - MULIA DUA",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan T Raja Husen Reubee Desa Mesjid Reubee Kecamatan Delima Kabupaten Pidie"
+    },
+    {
+      "id": "b2056be2-c374-4534-8e94-cd72c18b970e",
+      "name": "OUTLET LPG NPSO - MUSLEM",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Gampong Baro Rawa Desa Gampong Baro Kecamatan Pidie Kabupaten Pidie"
+    },
+    {
+      "id": "6da0e0bd-c4d2-4c83-8841-7a9a9f008bde",
+      "name": "OUTLET LPG NPSO - NA SABEE",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalann Mesjid Aree Pante Aree Desa Mesjid Aree Kecamatan Delima Kabupaten Pidie"
+    },
+    {
+      "id": "40493228-092d-4675-a574-9286906ba28f",
+      "name": "OUTLET LPG NPSO - NORO WEDI",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Suka Raja"
+    },
+    {
+      "id": "817af7f8-4d02-4718-8c0b-337a602b2777",
+      "name": "OUTLET LPG NPSO - NOVIANTO",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Rantau Selamat"
+    },
+    {
+      "id": "e5745888-0040-418c-a0d2-15733213ece1",
+      "name": "OUTLET LPG NPSO - OUTLET LPG NPSO - Q MEELA JAYA",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan  Sigli Garot"
+    },
+    {
+      "id": "db2f3078-b17f-4eb4-88a7-3023e55c83f9",
+      "name": "OUTLET LPG NPSO - PASTI JAYA GAH",
+      "type": "Outlet",
+      "city": "Kab. Aceh Barat",
+      "address": "Jalan Meulaboh Kuala Bhee Desa Beurawang Kec Bubon"
+    },
+    {
+      "id": "da5bf196-79b5-43cb-8097-3b81fd3cc786",
+      "name": "OUTLET LPG NPSO - PELANGI LPG",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan  Gro Grong  Bateedesa Bie Kec Pidie Kab Pidie"
+    },
+    {
+      "id": "dc944662-6bbc-45ee-b4e8-c47f6c3d1f8d",
+      "name": "OUTLET LPG NPSO - RAZALI GOGO",
+      "type": "Outlet",
+      "city": "Kab. Pidie",
+      "address": "Jalan Gogo Batee Desa Seukeumbrok Berabo Kecamatan Padang Tiji Kabupaten Pidie"
+    },
+    {
+      "id": "e86846a1-6bce-4a24-9d59-f861711c498a",
+      "name": "OUTLET LPG NPSO - RISKI GAS VIDIYA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Laksamana Malahayati"
+    },
+    {
+      "id": "e86846a1-6bce-4a24-9d59-f861711c498a",
+      "name": "OUTLET LPG NPSO - RISKI GAS VIDIYA",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Laksamana Malahayati"
+    },
+    {
+      "id": "64cdcb1a-799b-4de2-8d31-21ed5c09f5fe",
+      "name": "OUTLET LPG NPSO - RIZAL EFENDI",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Suka Mulia"
+    },
+    {
+      "id": "2990cb45-f4bd-487c-8713-8b907eb382d6",
+      "name": "OUTLET LPG NPSO - SEPAKAT GAH",
+      "type": "Outlet",
+      "city": "Kab. Aceh Barat",
+      "address": "Jalan Syah Kuala"
+    },
+    {
+      "id": "eb0aeeac-8efb-4f96-8564-d31b83993504",
+      "name": "OUTLET LPG NPSO - SPDN LAMPU 1",
+      "type": "Outlet",
+      "city": "Kab. Merauke",
+      "address": "Jalan Bhinaloka Lampu 1"
+    },
+    {
+      "id": "eb0aeeac-8efb-4f96-8564-d31b83993504",
+      "name": "OUTLET LPG NPSO - SPDN LAMPU 1",
+      "type": "Outlet",
+      "city": "Kab. Merauke",
+      "address": "Jalan Bhinaloka Lampu 1"
+    },
+    {
+      "id": "79abf2eb-79ba-4249-b148-1a3516f6a209",
+      "name": "OUTLET LPG NPSO - SUHADI",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Jalan Blang Bintang Lama"
+    },
+    {
+      "id": "d42bae8f-8288-4607-a61f-5fee2495cb2b",
+      "name": "OUTLET LPG NPSO - SYAWANI",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Suka Raja"
+    },
+    {
+      "id": "97ab4ea7-62f7-4163-ab48-8c10b479017b",
+      "name": "OUTLET LPG NPSO - TIGA SAUDARA GAS",
+      "type": "Outlet",
+      "city": "Kab. Aceh Besar",
+      "address": "Dusun Lamseunong Lama Desa Kajhu"
+    },
+    {
+      "id": "af87bd42-9a7a-4fea-b613-d7c797d30601",
+      "name": "OUTLET LPG NPSO - UBAIDILLAH",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Kulam Jeureuneh"
+    },
+    {
+      "id": "4da38997-9610-4580-805f-22795d110d55",
+      "name": "OUTLET LPG NPSO - ZAENAL BAHRI",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Blang Bintang"
+    },
+    {
+      "id": "d354e0d1-60d4-4c85-9e6f-d625488a6fcb",
+      "name": "OUTLET LPG NPSO - ZAINUDDIN",
+      "type": "Outlet",
+      "city": "Kab. Nagan Raya",
+      "address": "Gampong Paya Undan"
+    }
+  ]
+}

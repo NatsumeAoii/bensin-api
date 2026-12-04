@@ -34,20 +34,20 @@ export function RegionGroup({
 
   return (
     <details open className="group">
-      <summary className="flex cursor-pointer items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-stone-800 transition-colors hover:bg-stone-50 dark:text-stone-200 dark:hover:bg-stone-800/50">
+      <summary className="flex cursor-pointer items-center gap-2.5 px-3.5 py-2.5 text-[13.5px] font-semibold text-stone-800 transition-colors hover:bg-stone-100/70 dark:text-stone-200 dark:hover:bg-stone-800/50">
         <span className="flex-1">{name}</span>
-        <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-bold text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+        <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
           {provinces.length}
         </span>
         {avg !== null && (
-          <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
+          <span className="text-[11.5px] font-medium tabular-nums text-stone-500 dark:text-stone-400">
             {t("national.averagePrice", {
               price: formatPrice(avg, t("price.unavailableLabel")),
             })}
           </span>
         )}
       </summary>
-      <ul className="ml-2 divide-y divide-stone-100 border-l border-stone-200/60 dark:divide-stone-800 dark:border-stone-700/60">
+      <ul className="ml-3 divide-y divide-stone-200 border-l border-stone-200 dark:divide-stone-800 dark:border-stone-700">
         {provinces.map((province) => {
           const found = province.products.find((pr) => pr.product === product);
           const price = found?.price_rupiah ?? null;
@@ -58,24 +58,24 @@ export function RegionGroup({
             <li key={province.province_slug}>
               <Link
                 to={`/provinsi/${province.province_slug}`}
-                className="touch-active flex items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-orange-50/50 dark:hover:bg-orange-950/20"
+                className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
               >
-                <span className="text-sm font-medium text-stone-700 dark:text-stone-300">
+                <span className="text-[13px] font-medium text-stone-700 dark:text-stone-300">
                   {province.province}
                 </span>
                 <span className="flex items-center gap-2">
                   {isLowest && (
-                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
+                    <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                       {t("national.cheapest")}
                     </span>
                   )}
                   {isHighest && (
-                    <span className="rounded-full bg-red-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
+                    <span className="rounded-full bg-red-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
                       {t("national.mostExpensive")}
                     </span>
                   )}
                   <span
-                    className={`text-sm font-bold ${
+                    className={`text-[13px] font-bold tabular-nums ${
                       price === null
                         ? "text-stone-400 dark:text-stone-600"
                         : isLowest

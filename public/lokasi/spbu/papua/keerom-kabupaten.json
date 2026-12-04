@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Papua",
+  "province_slug": "papua",
+  "city": "Keerom (Kabupaten)",
+  "city_slug": "keerom-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8499401",
+      "address": "Jl. Arso Ii Kabupaten Keerom"
+    }
+  ]
+}

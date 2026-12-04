@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Gorontalo",
+  "province_slug": "gorontalo",
+  "city": "Boalemo (Kabupaten)",
+  "city_slug": "boalemo-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7496205",
+      "address": "Jl. Trans Sulawesi"
+    },
+    {
+      "id": "7496206",
+      "address": "Jl. Bhayangkara"
+    }
+  ]
+}

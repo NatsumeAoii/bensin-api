@@ -10,6 +10,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 20150
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 24200
       }
     ],
     "PERTALITE": [
@@ -60,6 +64,10 @@
       {
         "date": "2026-06-30",
         "price_rupiah": 21650
+      },
+      {
+        "date": "2026-09-02",
+        "price_rupiah": 25750
       }
     ]
   }

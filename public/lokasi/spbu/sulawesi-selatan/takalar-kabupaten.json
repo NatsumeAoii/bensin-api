@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Takalar (Kabupaten)",
+  "city_slug": "takalar-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7492202",
+      "address": "Jl. Jendral Sudirman"
+    },
+    {
+      "id": "7492247",
+      "address": "Jl. Ranggong Dg Romo Km39 Takalar"
+    }
+  ]
+}

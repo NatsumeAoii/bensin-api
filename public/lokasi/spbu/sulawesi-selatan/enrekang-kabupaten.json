@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Enrekang (Kabupaten)",
+  "city_slug": "enrekang-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7491764",
+      "address": "Jl. Poros Enrekang Tator"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 /* eslint-disable react-refresh/only-export-components */
-import { createContext, useContext, useCallback, type ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useCallback,
+  useEffect,
+  type ReactNode,
+} from "react";
 import { useLocaleStore } from "@/stores/locale-store";
 import {
   resolveTranslation,
@@ -18,6 +24,12 @@ const I18nContext = createContext<I18nContextValue | null>(null);
 export function I18nProvider({ children }: { children: ReactNode }) {
   const locale = useLocaleStore((s) => s.locale);
   const storeSetLocale = useLocaleStore((s) => s.setLocale);
+
+  // Keep the document language in sync with the visible copy so screen readers
+  // switch pronunciation when the visitor changes locale.
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
 
   const t = useCallback(
     (key: TranslationKey, params?: Record<string, string | number>) =>

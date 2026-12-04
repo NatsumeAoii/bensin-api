@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Utara",
+  "province_slug": "sulawesi-utara",
+  "city": "Tomohon (Kota)",
+  "city_slug": "tomohon-kota",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7495313",
+      "address": "Jl. Raya Tomohon Walian 1"
+    },
+    {
+      "id": "7495320",
+      "address": "Jl. Kakaskasen 2"
+    }
+  ]
+}

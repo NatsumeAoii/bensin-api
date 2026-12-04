@@ -1,0 +1,66 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Probolinggo (Kabupaten)",
+  "city_slug": "probolinggo-kabupaten",
+  "count": 14,
+  "outlets": [
+    {
+      "id": "5167202",
+      "address": "Jl. Raya Nasional Lumajang No. 25 Kec. Leces Kab. Probolinggo"
+    },
+    {
+      "id": "5467201",
+      "address": "Jl. Raya Dringu Desa Kalisalam"
+    },
+    {
+      "id": "5467205",
+      "address": "Jl. Raya Kebonagung"
+    },
+    {
+      "id": "5467207",
+      "address": "Jl. Raya Paiton Probolinggo Km.136"
+    },
+    {
+      "id": "5467208",
+      "address": "Jl. Raya Tongas"
+    },
+    {
+      "id": "5467209",
+      "address": "Jl. Semampir"
+    },
+    {
+      "id": "5467212",
+      "address": "Jl. Raya Pajurangan"
+    },
+    {
+      "id": "5467213",
+      "address": "Jl. Klenang Lor"
+    },
+    {
+      "id": "5467214",
+      "address": "Jl. Raya Banjarsari"
+    },
+    {
+      "id": "5467215",
+      "address": "Jl. Raya Lumajang"
+    },
+    {
+      "id": "5467216",
+      "address": "Jl. Karang Anyar"
+    },
+    {
+      "id": "5467217",
+      "address": "Jl. Raya Brumbungan Lor"
+    },
+    {
+      "id": "5467220",
+      "address": "Jl. Raya Bromo Sukapura"
+    },
+    {
+      "id": "5467221",
+      "address": "Jl. Raya Panglima Sudirman Curah Sawo"
+    }
+  ]
+}

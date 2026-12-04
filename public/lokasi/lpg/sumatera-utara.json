@@ -1,0 +1,640 @@
+{
+  "family": "lpg",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "count": 90,
+  "agent_count": 21,
+  "outlet_count": 69,
+  "locations": [
+    {
+      "id": "f6b896b9-9e20-454e-ae92-a58494b01eda",
+      "name": "AGEN LPG  PT ADIRAS SENTRA PERKASA",
+      "type": "Agen",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Kutilang Kel Bulian Kec Bajenis"
+    },
+    {
+      "id": "82d3391c-ee66-4e3a-8308-2fb8838aad8b",
+      "name": "AGEN LPG BAROKAH ABADI",
+      "type": "Agen",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Aceh Bandar Khalipah"
+    },
+    {
+      "id": "5512aeef-a288-4a41-be97-560742b7a6ee",
+      "name": "AGEN LPG CITRA NITO MIGAS",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Marelan Raya Ps II No 212  Rengas Pulau Kecamatan Medan Marelan Kota Medan Sumatera Utara 20255"
+    },
+    {
+      "id": "1200b386-6a61-48da-81ff-604f1f9ff65d",
+      "name": "AGEN LPG DONNY SIHOMBING",
+      "type": "Agen",
+      "city": "Kab. Dairi",
+      "address": "Amborgang"
+    },
+    {
+      "id": "0ab1d93b-cf1b-4032-9344-efef6bc7795e",
+      "name": "AGEN LPG EMMA",
+      "type": "Agen",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan P Kemerdekaan No 52"
+    },
+    {
+      "id": "dd84bdf8-c304-4c51-99e8-73b945ad8236",
+      "name": "AGEN LPG FAJAR INDAH KUSUMA",
+      "type": "Agen",
+      "city": "Kab. Toli Toli",
+      "address": "Jalan Sultan Hasanudin No 19"
+    },
+    {
+      "id": "4120a473-c74e-4cae-8917-d5739cc35d6d",
+      "name": "AGEN LPG HAKI JAYA GASINDO",
+      "type": "Agen",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Eka Surya Dusun VIII No 111"
+    },
+    {
+      "id": "6c9fb816-8641-4d7b-916b-d725f8e7b6f8",
+      "name": "AGEN LPG KEDAI K21",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Keruntung No 21 Medan"
+    },
+    {
+      "id": "467f923c-c009-4611-92fb-afb3b4001c1d",
+      "name": "AGEN LPG NPSO PT JALAHAN ARTA PRIMA",
+      "type": "Agen",
+      "city": "Kab. Labuhanbatu",
+      "address": "Jalan Sm Raja  Kec Rantau Selatan Kab Labuhanbatu Sumatera Utara 21418"
+    },
+    {
+      "id": "3205d5aa-7469-4870-bdab-b6fd96f9fbd6",
+      "name": "AGEN LPG PRIATIK",
+      "type": "Agen",
+      "city": "Kab. Simalungun",
+      "address": "Huta III Dusun Pengkolan"
+    },
+    {
+      "id": "41fb19cf-77ff-4d33-8b67-3ddf83d6b2da",
+      "name": "AGEN LPG PT CAHAYA TAPANULI SEJAHTERA",
+      "type": "Agen",
+      "city": "Kab. Tapanuli Selatan",
+      "address": "Jalan  Padangsidimpuan Sibolga Desa Sumuran Kec Batang Toru Kab Tapanuli Selatan"
+    },
+    {
+      "id": "68ab0663-5e9f-4201-ab3c-48474ff858d2",
+      "name": "AGEN LPG PT CHARINA PUTRI JAYA",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Bunga Sedap Malam III G No 22 Lk 1 Desa/Kelurahan Sempakata Kec Medan Selayang Kota Medan Provinsi Sumatera Utara"
+    },
+    {
+      "id": "a0a49044-ad44-40ef-b1a8-3402c4593ed3",
+      "name": "AGEN LPG PT DUTA GASINDO SARANA",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Sekip Baru 40"
+    },
+    {
+      "id": "07e00657-260e-4441-bdfb-7f9f4779a234",
+      "name": "AGEN LPG PT INDAH SENTOSA",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Bahagia By Pass Medan Helvetia"
+    },
+    {
+      "id": "f5c20599-1a1f-4a8e-917c-d115f93f642a",
+      "name": "AGEN LPG PT KARYA ELGAS",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Brigjend Katamso No 32"
+    },
+    {
+      "id": "897d7bd1-f338-40b3-a971-220544d741e3",
+      "name": "AGEN LPG PT MILOSTI ZAITUN GANTARI",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Kapten Sumarsono No 44 Lingkungan Ix"
+    },
+    {
+      "id": "c1ab4f7b-85cb-47d6-8794-96773e07ae85",
+      "name": "AGEN LPG PT PETRUS PAULUS SIRAIT",
+      "type": "Agen",
+      "city": "Kab. Toba",
+      "address": "Desa Aek Natolu Jaya"
+    },
+    {
+      "id": "e9b15cf3-13d6-4a90-8512-0ea5db3dcf41",
+      "name": "AGEN LPG PT SABUNGAN JAYA GASINDO",
+      "type": "Agen",
+      "city": "Kab. Tapanuli Utara",
+      "address": "Jalan D I Panjaitan No 24"
+    },
+    {
+      "id": "d6d176ba-b01e-4f35-b3ad-b30482919ae5",
+      "name": "AGEN LPG PT SONDANG TIURMA JAYA",
+      "type": "Agen",
+      "city": "Kab. Tapanuli Selatan",
+      "address": "Kelurahan Marisi Tapanuli Selatan"
+    },
+    {
+      "id": "f64238cf-0491-477c-bf66-b3d440a79f05",
+      "name": "AGEN LPG PT WALIWI CITRA MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Perhubungan Dusun II Teratai, Desa Laut Dendang, Kecamatan Percut Sei Tuan, Kabupaten Deli Serdang"
+    },
+    {
+      "id": "0cb15b8b-362f-4cac-91aa-eb70c6cebb3f",
+      "name": "AGEN LPG PTADIKUASAGASINDO",
+      "type": "Agen",
+      "city": "Kota Medan",
+      "address": "Jalan Tuamang No 225 Medan"
+    },
+    {
+      "id": "30112673-dd56-4e32-915f-06da4418964d",
+      "name": "OUTLET LPG NPSO - AGINTA GAS",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Perjuangan Dusun IV Delitua"
+    },
+    {
+      "id": "a5102abc-19a5-4f6a-8df3-cbae333730d4",
+      "name": "OUTLET LPG NPSO - AKBAR",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Tengah",
+      "address": "Sibuluan Indah"
+    },
+    {
+      "id": "5653c77b-9dc8-4090-9e29-0f9dbaf21802",
+      "name": "OUTLET LPG NPSO - ALI AHMAN HARAHAP",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Waru Lk VI"
+    },
+    {
+      "id": "c6d93ff7-39cb-4d8b-b4fd-6d72d3cb3070",
+      "name": "OUTLET LPG NPSO - AMIGOS",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Speksi Kanal Sungai Deli Ruko Green Park No 53"
+    },
+    {
+      "id": "38938e74-51cf-47d8-8cfe-33b5a3ca63cf",
+      "name": "OUTLET LPG NPSO - AMOS GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jiln Ahmad Yani No 270"
+    },
+    {
+      "id": "0c4ca7eb-16d6-4896-9583-0c94cfa889ac",
+      "name": "OUTLET LPG NPSO - AZMAL EFENDI",
+      "type": "Outlet",
+      "city": "Kota Padang Panjang",
+      "address": "Jalan H Agus Salim No 68 RT 09"
+    },
+    {
+      "id": "56d4a784-9876-477d-8803-27f177ff60f9",
+      "name": "OUTLET LPG NPSO - BASTIAN PONSEL",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Tengah",
+      "address": "Jalan Oswald Siahaan"
+    },
+    {
+      "id": "c0bf4897-f54a-4ab0-89cf-61de757de253",
+      "name": "OUTLET LPG NPSO - BATDIN GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Bahtongguran Kanan No 93"
+    },
+    {
+      "id": "f75a8ac9-47f1-4ec2-98ef-7f5d2a9abe37",
+      "name": "OUTLET LPG NPSO - BOEN KIAK",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Cokroaminoto 205"
+    },
+    {
+      "id": "66aaaef8-ed29-4ae0-bf48-1558b199016e",
+      "name": "OUTLET LPG NPSO - BUDIMAN MANIK",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Patuan Anggi No 34"
+    },
+    {
+      "id": "aa154ef5-2f69-48b8-a091-30f926985cb1",
+      "name": "OUTLET LPG NPSO - BUNDA ENERGI PERSADA",
+      "type": "Outlet",
+      "city": "Kab. Pasaman Barat",
+      "address": "Jalan Lintas Simpang 4 Ujung Gading Km 4 Jorong Batang Linkin Desa Gadang Kecamatan Pasaman Kab Pasaman Barat Provinsi  Sumatera Barat"
+    },
+    {
+      "id": "183b7439-742a-41b2-a620-f1b990987960",
+      "name": "OUTLET LPG NPSO - CACA",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Cempaka No 74 C"
+    },
+    {
+      "id": "15233607-bb8b-4062-8646-988731d8eef5",
+      "name": "OUTLET LPG NPSO - CHAEL",
+      "type": "Outlet",
+      "city": "Kab. Nias Selatan",
+      "address": "Jalan Desa Sinar Inoo"
+    },
+    {
+      "id": "3d323d54-2cee-4397-986b-e59cec6fb7d2",
+      "name": "OUTLET LPG NPSO - COLAWI GAS",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Pijer Podi No13 Lkiv Medan"
+    },
+    {
+      "id": "9cca6a46-9b40-441f-bd77-dae5d4114065",
+      "name": "OUTLET LPG NPSO - DARMA GIFSON",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Pasar Senin"
+    },
+    {
+      "id": "7ac42666-db00-421e-bb02-b1a43a5dd396",
+      "name": "OUTLET LPG NPSO - DESTRIPEN",
+      "type": "Outlet",
+      "city": "Kab. Simalungun",
+      "address": "Jalan Seribo Dolok"
+    },
+    {
+      "id": "8f49b540-e1b0-44de-b408-bd39f173903b",
+      "name": "OUTLET LPG NPSO - DEWI GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Mataram No 39"
+    },
+    {
+      "id": "a6c36f59-9d03-4aa2-bfb6-077d0c2ec146",
+      "name": "OUTLET LPG NPSO - DEWI KURNIA SABRI",
+      "type": "Outlet",
+      "city": "Kab. Dharmasraya",
+      "address": "Sungai Rumbai"
+    },
+    {
+      "id": "3b5e1cd4-e965-4588-9db2-4c592d078206",
+      "name": "OUTLET LPG NPSO - DODY",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Selatan",
+      "address": "Jalann Sidimpuan Sibolga Km 15"
+    },
+    {
+      "id": "15f9269d-d5a9-415c-8926-ce35f43f9025",
+      "name": "OUTLET LPG NPSO - FUAD HARRIS NASUTION",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Dusun VI Anggrek"
+    },
+    {
+      "id": "ba2edf0c-14fa-4048-8d97-34901a2e917f",
+      "name": "OUTLET LPG NPSO - HASANUDDIN NAINGGOLAN",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Medan Km 5"
+    },
+    {
+      "id": "3cdf4715-99fe-4dca-ac41-b522eedeaf4c",
+      "name": "OUTLET LPG NPSO - HASIAN",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Tengah",
+      "address": "Pancuran Gerobak"
+    },
+    {
+      "id": "16ef55d6-66c2-48d5-9fe4-b21c3d41971a",
+      "name": "OUTLET LPG NPSO - IDA TARULI PURBA",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Ragi Hidup No 13"
+    },
+    {
+      "id": "911a7053-6b2b-441c-b23f-03bc776579ba",
+      "name": "OUTLET LPG NPSO - INDRA S",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Sunggal No 326"
+    },
+    {
+      "id": "e83aeb39-ad31-4875-8f68-38d5d22e515f",
+      "name": "OUTLET LPG NPSO - IRMA ASIDO GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan  Sriwijaya No 130"
+    },
+    {
+      "id": "e83aeb39-ad31-4875-8f68-38d5d22e515f",
+      "name": "OUTLET LPG NPSO - IRMA ASIDO GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan  Sriwijaya No 130"
+    },
+    {
+      "id": "e75e57d3-ff21-4b5b-8644-3152f7f47bc1",
+      "name": "OUTLET LPG NPSO - JACUB",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Baja Lk I"
+    },
+    {
+      "id": "e75e57d3-ff21-4b5b-8644-3152f7f47bc1",
+      "name": "OUTLET LPG NPSO - JACUB",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Baja Lk I"
+    },
+    {
+      "id": "5a50471f-44ff-4801-a0d4-904899145a28",
+      "name": "OUTLET LPG NPSO - JOHAN GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan  Tanah Jawa No 4"
+    },
+    {
+      "id": "09fdce4a-d181-4a70-8e8b-a22ed83ffd58",
+      "name": "OUTLET LPG NPSO - JORDAN",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Tengah",
+      "address": "Sarudik"
+    },
+    {
+      "id": "a4c3b7d0-c3ed-4ff0-8c2e-01cc2e6cde9b",
+      "name": "OUTLET LPG NPSO - JULIANTO",
+      "type": "Outlet",
+      "city": "Kab. Mandailing Natal",
+      "address": "Sido Makmur"
+    },
+    {
+      "id": "348ac636-0cf5-4c26-89fd-bbf788b3b068",
+      "name": "OUTLET LPG NPSO - LOLA GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalann Rakuta Sembiring"
+    },
+    {
+      "id": "762fd235-a1cd-41cd-9348-d5da85fe64ad",
+      "name": "OUTLET LPG NPSO - M ISMET",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Pematang Pasir Simpang Kawat 5 Lk  Xi Kel Tanjung Mulia Hilir Kec Medan Deli Kota Medan"
+    },
+    {
+      "id": "35e4cc79-ff7b-457a-bafa-3eec647b1e2a",
+      "name": "OUTLET LPG NPSO - M RIDHO NASUTION",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan  Gotong Royong Lingkungan II"
+    },
+    {
+      "id": "46d38833-ac8c-4c7c-a656-33bb4fd225d0",
+      "name": "OUTLET LPG NPSO - MARIAHMAN GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalann Rakutta Sembiring"
+    },
+    {
+      "id": "e0ec9ef9-b48d-4a29-8fab-dc3d0cd4c3fd",
+      "name": "OUTLET LPG NPSO - MAS JUNAIDI",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Kutilang (Simpang Perumahan Purnama Deli)"
+    },
+    {
+      "id": "e0ec9ef9-b48d-4a29-8fab-dc3d0cd4c3fd",
+      "name": "OUTLET LPG NPSO - MAS JUNAIDI",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Kutilang (Simpang Perumahan Purnama Deli)"
+    },
+    {
+      "id": "69126fbb-789c-4d45-85ea-030383ad6c97",
+      "name": "OUTLET LPG NPSO - MIA GAS",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Gaperta No 144"
+    },
+    {
+      "id": "778bded0-d4cb-47cf-9f36-5d6a9e2c1d44",
+      "name": "OUTLET LPG NPSO - MINE MANIK",
+      "type": "Outlet",
+      "city": "Kab. Tapanuli Utara",
+      "address": "Jalan Td Pardede"
+    },
+    {
+      "id": "f4fe8732-9970-42d1-b01c-15da3b3f2c08",
+      "name": "OUTLET LPG NPSO - MUHAMMAD YUSUF",
+      "type": "Outlet",
+      "city": "Kota Tebing Tinggi",
+      "address": "Jalan Jend Gatot Subroto Lk III RT 03"
+    },
+    {
+      "id": "0f643d73-0c0e-45e6-af91-06bf72ea3f95",
+      "name": "OUTLET LPG NPSO - MULYONO DELI",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Gang Sidodadi Lk VII"
+    },
+    {
+      "id": "a78105b3-02b6-46bc-8ae2-7d8670ad2996",
+      "name": "OUTLET LPG NPSO - MUNTHE GAS",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Kemiri No 71 F"
+    },
+    {
+      "id": "ba977d8f-2ac9-41a5-866a-49fd1891370d",
+      "name": "OUTLET LPG NPSO - NDUA GAS",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Gaperta No 19a"
+    },
+    {
+      "id": "d9fff558-0e83-4d2c-9ff3-b89aed7585d6",
+      "name": "OUTLET LPG NPSO - NPSO BILAH BARAT GASSINDO",
+      "type": "Outlet",
+      "city": "Kab. Labuhanbatu",
+      "address": "Jalan H Adam Malik"
+    },
+    {
+      "id": "2ab16532-3044-48a2-a0d2-f9f184b20de7",
+      "name": "OUTLET LPG NPSO - NPSO MNHS",
+      "type": "Outlet",
+      "city": "Kab. Labuhanbatu",
+      "address": "Jalan Sm Raja No 8h"
+    },
+    {
+      "id": "60ee9b3c-39bf-4509-9cbc-ecfcfa00187c",
+      "name": "OUTLET LPG NPSO - NPSO RANTAU WIJAYA SUKSES",
+      "type": "Outlet",
+      "city": "Kab. Labuhanbatu",
+      "address": "Bulu Cina A"
+    },
+    {
+      "id": "10f6aec7-795a-4190-ae29-118014ef147b",
+      "name": "OUTLET LPG NPSO - NPSO SUKSES TIGA SERANGKAI",
+      "type": "Outlet",
+      "city": "Kab. Labuhanbatu Utara",
+      "address": "Jalan Utama Lk V Panjang Bidang I"
+    },
+    {
+      "id": "b51e472e-b009-43a9-80a9-62aeadeff5c6",
+      "name": "OUTLET LPG NPSO - NURMAIDA",
+      "type": "Outlet",
+      "city": "Kab. Simalungun",
+      "address": "Jalan Asahan Km 17 Huta IV"
+    },
+    {
+      "id": "38654b2e-36ff-4e62-95aa-61b73277ccde",
+      "name": "OUTLET LPG NPSO - OUTLET RAMADA",
+      "type": "Outlet",
+      "city": "Kab. Mandailing Natal",
+      "address": "Jalan Lintas Pidoli Dolok"
+    },
+    {
+      "id": "091e568e-5083-483d-a82e-14133ea04306",
+      "name": "OUTLET LPG NPSO - OUTLET TABITA TARIGAN",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Karya No 187"
+    },
+    {
+      "id": "736db161-0969-4c6d-b085-d9cc18ba75f5",
+      "name": "OUTLET LPG NPSO - OUTLET ZAKARIA GINTING",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Karya No 256"
+    },
+    {
+      "id": "831e9fc4-00e0-40c4-98a0-5a298e8a25d5",
+      "name": "OUTLET LPG NPSO - PORDOMUAN SIALLAGAN",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan  Medan Km 3"
+    },
+    {
+      "id": "a521cbd3-e03d-408b-8efe-b96f6ca703b3",
+      "name": "OUTLET LPG NPSO - PRIATIK",
+      "type": "Outlet",
+      "city": "Kab. Simalungun",
+      "address": "Huta III Dusun Pengkolan"
+    },
+    {
+      "id": "3d239241-c46d-47e2-9512-b3b46d7a768e",
+      "name": "OUTLET LPG NPSO - PRIMA GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalann Rakuta Sembiring"
+    },
+    {
+      "id": "c5d64486-59a2-4116-836b-4d09ddc1b24d",
+      "name": "OUTLET LPG NPSO - PUPUT DIANA",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalann Sidomulyo"
+    },
+    {
+      "id": "e6f7a0c8-c94a-4573-ad8a-8267296dc547",
+      "name": "OUTLET LPG NPSO - PURI GAS MANDIRI",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Bahagia By Pass No 36"
+    },
+    {
+      "id": "e6f7a0c8-c94a-4573-ad8a-8267296dc547",
+      "name": "OUTLET LPG NPSO - PURI GAS MANDIRI",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalann Bahagia By Pass No 36"
+    },
+    {
+      "id": "e2a8fd05-25dd-452c-9d50-d881fab0f561",
+      "name": "OUTLET LPG NPSO - PUTRI WULANDARI",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan  Yos Sudarso Gg  Panitra Lk  IV"
+    },
+    {
+      "id": "e2a8fd05-25dd-452c-9d50-d881fab0f561",
+      "name": "OUTLET LPG NPSO - PUTRI WULANDARI",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan  Yos Sudarso Gg  Panitra Lk  IV"
+    },
+    {
+      "id": "e103e01b-41af-4f84-a0ea-573bd5cf1bf1",
+      "name": "OUTLET LPG NPSO - RASLAHKITA JORE",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Pijer Podi No 13 Medan"
+    },
+    {
+      "id": "e103e01b-41af-4f84-a0ea-573bd5cf1bf1",
+      "name": "OUTLET LPG NPSO - RASLAHKITA JORE",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Pijer Podi No 13 Medan"
+    },
+    {
+      "id": "1f2ce31e-babd-4609-b624-eb756bd082fc",
+      "name": "OUTLET LPG NPSO - REZEKI BERKAH",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalan Besar Medan Deli Tua Km 10 Koma 5"
+    },
+    {
+      "id": "dd14cd9e-8a92-4368-8363-912d47add776",
+      "name": "OUTLET LPG NPSO - ROMA ULI SIMANGUNSONG GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan Dalil Tani Gg Unggul 46"
+    },
+    {
+      "id": "66878bc7-c04e-487a-b03d-821e4f12b3ca",
+      "name": "OUTLET LPG NPSO - RONALD GAS",
+      "type": "Outlet",
+      "city": "Kota Pematangsiantar",
+      "address": "Jalan  Medan Km 5 No 29"
+    },
+    {
+      "id": "d347103c-bd13-416d-992b-db38db4c31f7",
+      "name": "OUTLET LPG NPSO - SPBU 142031149",
+      "type": "Outlet",
+      "city": "Kab. Deli Serdang",
+      "address": "Jalann Perhubungan Desa Laut Dendang , Kec Percut Sei Tuan Kab Deli Serdang"
+    },
+    {
+      "id": "5fd58811-aede-47f9-a51f-01dd2f815dcf",
+      "name": "OUTLET LPG NPSO - SUPARNO",
+      "type": "Outlet",
+      "city": "Kab. Dharmasraya",
+      "address": "Jorong Tawakal"
+    },
+    {
+      "id": "d41bb5b7-be0a-4dd3-8fcb-1159f1e9b930",
+      "name": "OUTLET LPG NPSO - TASYA GASINDO",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Karya  No 218"
+    },
+    {
+      "id": "799b98f1-c535-41a6-84ec-85ba8c2d019e",
+      "name": "OUTLET LPG NPSO - TOKO MARPAUNG",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan K H Wahid Hasyim No 123"
+    },
+    {
+      "id": "4e3706d5-6241-4f78-81ff-774f5ce75177",
+      "name": "OUTLET LPG NPSO - TOKO SINAGA",
+      "type": "Outlet",
+      "city": "Kota Medan",
+      "address": "Jalan Denai No 129"
+    }
+  ]
+}

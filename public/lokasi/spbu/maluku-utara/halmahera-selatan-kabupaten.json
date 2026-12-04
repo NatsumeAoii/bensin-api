@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Halmahera Selatan (Kabupaten)",
+  "city_slug": "halmahera-selatan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497707",
+      "address": "Jl. Oesma Syah"
+    }
+  ]
+}

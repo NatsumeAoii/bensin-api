@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "CIREBON",
+  "city_slug": "cirebon",
+  "count": 1,
+  "stores": 1,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 44,
+      "kind": "store",
+      "name": "BRIGHT BANDUNG CIREBON RAYA",
+      "city": "CIREBON",
+      "address": "JL. RAYA CIREBON – KUNINGAN, CIREBON"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Mojokerto (Kabupaten)",
+  "city_slug": "mojokerto-kabupaten",
+  "count": 28,
+  "outlets": [
+    {
+      "id": "5461302",
+      "address": "Jl. Raya Jabon"
+    },
+    {
+      "id": "5461303",
+      "address": "Jl. Raya Pungging"
+    },
+    {
+      "id": "5461304",
+      "address": "Jl. R.A.Basuni 1-3"
+    },
+    {
+      "id": "5461305",
+      "address": "Jl. Raya Jatipasar Trowulan Mojokerto"
+    },
+    {
+      "id": "5461307",
+      "address": "Jl. Gajah Mada 40 Mojosari"
+    },
+    {
+      "id": "5461308",
+      "address": "Jl. Desa Watesnegoro Kec Ngoro Kab Mojokerto"
+    },
+    {
+      "id": "5461309",
+      "address": "Jl. Raya Terusan Gedeg Kab Mojokerto"
+    },
+    {
+      "id": "5461310",
+      "address": "Jl. Ds. Awang-Awang Kec. Mojosari Mojokerto"
+    },
+    {
+      "id": "5461311",
+      "address": "Jl. Mojokerto"
+    },
+    {
+      "id": "5461313",
+      "address": "Jl. Desa Gemekan"
+    },
+    {
+      "id": "5461314",
+      "address": "Jl. Raya Ngetrep No 1 Sedati Ngoro Mojokerto"
+    },
+    {
+      "id": "5461316",
+      "address": "Jl. Raya Pacing- Bangsal"
+    },
+    {
+      "id": "5461317",
+      "address": "Jl. Desa Pugeran Kec. Gondang Mojokerto"
+    },
+    {
+      "id": "5461318",
+      "address": "Jl. Perning Jetis Mojokerto"
+    },
+    {
+      "id": "5461319",
+      "address": "Jl. Raya Gedeg"
+    },
+    {
+      "id": "5461321",
+      "address": "Jl. Brawijaya No 35"
+    },
+    {
+      "id": "5461322",
+      "address": "Jl. Raya Sumber Sono"
+    },
+    {
+      "id": "5461324",
+      "address": "Jl. Dusun Belahan"
+    },
+    {
+      "id": "5461325",
+      "address": "Jl. Ds. Jatipasar"
+    },
+    {
+      "id": "5461326",
+      "address": "Jl. Raya By Pass Balong Mojo Puri"
+    },
+    {
+      "id": "5461327",
+      "address": "Jl. Raya Mojosari"
+    },
+    {
+      "id": "5461329",
+      "address": "Jl. Desa Pandanarum Kec. Pacet Mojokerto"
+    },
+    {
+      "id": "5461330",
+      "address": "Jl. Raya Kedung Lengkong"
+    },
+    {
+      "id": "5461331",
+      "address": "Jl. Ds. Canggu Kec. Jetis Kab. Mojokerto"
+    },
+    {
+      "id": "5461334",
+      "address": "Jl. Ds. Jambuwok Kec. Trowulan Kab. Mojokerto"
+    },
+    {
+      "id": "5461335",
+      "address": "Jl. By Pass Surabaya-Mojokerto Km.46 Ds. Lekong Kec. Mojoanyar Kab. Mojokerto"
+    },
+    {
+      "id": "5461336",
+      "address": "Jl. By Pas Km 54 Jampirogo"
+    },
+    {
+      "id": "5461337",
+      "address": "Jl. Sampang Agung"
+    }
+  ]
+}

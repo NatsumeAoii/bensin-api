@@ -1,0 +1,98 @@
+{
+  "family": "spbu",
+  "province": "Jawa Tengah",
+  "province_slug": "jawa-tengah",
+  "city": "Jepara (Kabupaten)",
+  "city_slug": "jepara-kabupaten",
+  "count": 22,
+  "outlets": [
+    {
+      "id": "4459402",
+      "address": "Jl. Raya Jepara Kudus"
+    },
+    {
+      "id": "4459403",
+      "address": "Jl. Raya Jepara-Bangsri"
+    },
+    {
+      "id": "4459404",
+      "address": "Jl. Raya Kudus - Jepara"
+    },
+    {
+      "id": "4459405",
+      "address": "Jl. Raya Jepara-Tayu"
+    },
+    {
+      "id": "4459406",
+      "address": "Jl. Kol Sugiono No 1"
+    },
+    {
+      "id": "4459407",
+      "address": "Jl. Welahan - Jepara"
+    },
+    {
+      "id": "4459408",
+      "address": "Jl. Raya Bapangan"
+    },
+    {
+      "id": "4459409",
+      "address": "Jl. Raya Bangsri Jepara"
+    },
+    {
+      "id": "4459410",
+      "address": "Jl. Ds. Wedelan"
+    },
+    {
+      "id": "4459411",
+      "address": "Jl. Ds. Kelet, Keling - Jepara"
+    },
+    {
+      "id": "4459412",
+      "address": "Jl. Kudus - Jepara"
+    },
+    {
+      "id": "4459413",
+      "address": "Jl. Desa Troso Rt 8 Rw10"
+    },
+    {
+      "id": "4459414",
+      "address": "Jl. Raya Bugel Pecangaan"
+    },
+    {
+      "id": "4459415",
+      "address": "Jl. Jepara Kudus Km 22"
+    },
+    {
+      "id": "4459416",
+      "address": "Jl. Pecangaan-Damaran, Rw.03 Pulodarat Pecangaan"
+    },
+    {
+      "id": "4459417",
+      "address": "Jl. Soekarno Hatta Km 5 Jepara"
+    },
+    {
+      "id": "4459418",
+      "address": "Jl. Raya Ds. Krasak, Kec. Bangsri, Kab. Jepara"
+    },
+    {
+      "id": "4459419",
+      "address": "Jl. Raya Pecangaan Kulon"
+    },
+    {
+      "id": "4459420",
+      "address": "Jl. Shima No.59 Mulyoharjo Jepara"
+    },
+    {
+      "id": "4459421",
+      "address": "Jl. Raya Bawu Ngabul"
+    },
+    {
+      "id": "4459422",
+      "address": "Jl. Ratu Kalinyamat No.11 Krapyak Jepara"
+    },
+    {
+      "id": "4459424",
+      "address": "Jl. Hm. Sulchan"
+    }
+  ]
+}

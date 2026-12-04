@@ -1,0 +1,52 @@
+{
+  "family": "bright",
+  "city": "JAKARTA BARAT",
+  "city_slug": "jakarta-barat",
+  "count": 6,
+  "stores": 6,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 8,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA DAAN MOGOT",
+      "city": "JAKARTA BARAT",
+      "address": "JL. RAYA DAAN MOGOT DEPAN HOTEL CIPUTRA, GROGOL, JAKARTA BARAT"
+    },
+    {
+      "id": 14,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KALIDERES",
+      "city": "JAKARTA BARAT",
+      "address": "JL. RAYA DAAN MOGOT KM 10 JAKARTA BARAT"
+    },
+    {
+      "id": 17,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA KEMANGGISAN",
+      "city": "JAKARTA BARAT",
+      "address": "JL. RAYA KEMANGGISAN, RAWA BELONG, JAKARTA BARAT"
+    },
+    {
+      "id": 25,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA PESING",
+      "city": "JAKARTA BARAT",
+      "address": "JL. DAAN MOGOT PESING, RT 1/RW 5, KEDAUNG KALI ANGKE, CENGKARENG JAKARTA BARAT"
+    },
+    {
+      "id": 31,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA S PARMAN",
+      "city": "JAKARTA BARAT",
+      "address": "JL. RAYA S. PARMAN KAV.70, SLIPI, JAKARTA BARAT"
+    },
+    {
+      "id": 35,
+      "kind": "store",
+      "name": "BRIGHT JAKARTA TOMANG",
+      "city": "JAKARTA BARAT",
+      "address": "JL. RAYA TOMANG, JAKARTA BARAT"
+    }
+  ]
+}

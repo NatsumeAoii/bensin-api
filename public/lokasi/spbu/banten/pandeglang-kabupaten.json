@@ -1,0 +1,58 @@
+{
+  "family": "spbu",
+  "province": "Banten",
+  "province_slug": "banten",
+  "city": "Pandeglang (Kabupaten)",
+  "city_slug": "pandeglang-kabupaten",
+  "count": 12,
+  "outlets": [
+    {
+      "id": "3442201",
+      "address": "Jl. Raya Labuan Km 18 Pandeglang"
+    },
+    {
+      "id": "3442202",
+      "address": "Jl. Raya Serang-Pandeglang Km.04"
+    },
+    {
+      "id": "3442204",
+      "address": "Jl. Raya Labuan Km. 4"
+    },
+    {
+      "id": "3442205",
+      "address": "Jl. Raya Labuan Kp. Kubang Barat"
+    },
+    {
+      "id": "3442206",
+      "address": "Jl. Raya Pandeglang Rangkas Bitung Km 2"
+    },
+    {
+      "id": "3442207",
+      "address": "Jl. Ry Tanjung Lesung Km.3"
+    },
+    {
+      "id": "3442208",
+      "address": "Jl. Raya Labuan"
+    },
+    {
+      "id": "3442210",
+      "address": "Jl. Raya Labuan Km.21 Sindanghayu Saketi"
+    },
+    {
+      "id": "3442211",
+      "address": "Jl. Raya Labuan Km13 Cisantri,Pandeglang"
+    },
+    {
+      "id": "3442212",
+      "address": "Jl. Sukajadi Kec.Cibaliung Kab.Pandeglang Rt02/Rw06"
+    },
+    {
+      "id": "3442213",
+      "address": "Jl. Raya Carita Km 17"
+    },
+    {
+      "id": "3442305",
+      "address": "Jl. Pasar Picung"
+    }
+  ]
+}

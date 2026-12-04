@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Bone (Kabupaten)",
+  "city_slug": "bone-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "7492742",
+      "address": "Jl. Gatot Subroto"
+    }
+  ]
+}

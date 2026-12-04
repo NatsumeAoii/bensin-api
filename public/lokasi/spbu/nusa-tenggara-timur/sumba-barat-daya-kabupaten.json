@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "city": "Sumba Barat Daya (Kabupaten)",
+  "city_slug": "sumba-barat-daya-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "5487202",
+      "address": "Jl. Radamata"
+    },
+    {
+      "id": "5487204",
+      "address": "Desa Wee Rena, Kota Tambolaka"
+    }
+  ]
+}

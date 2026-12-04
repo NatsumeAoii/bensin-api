@@ -1,0 +1,59 @@
+{
+  "family": "bright",
+  "city": "BOGOR",
+  "city_slug": "bogor",
+  "count": 7,
+  "stores": 7,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 64,
+      "kind": "store",
+      "name": "BRIGHT BOGOR BUBULAK",
+      "city": "BOGOR",
+      "address": "JL. RAYA BUBULAK NO. 98, BOGOR BARAT, BOGOR"
+    },
+    {
+      "id": 65,
+      "kind": "store",
+      "name": "BRIGHT BOGOR CIBINONG",
+      "city": "BOGOR",
+      "address": "JL. RAYA CIBINONG NO. 89, BOGOR"
+    },
+    {
+      "id": 66,
+      "kind": "store",
+      "name": "BRIGHT BOGOR DRAMAGA",
+      "city": "BOGOR",
+      "address": "JL. RAYA DRAMAGA NO. 12, BOGOR"
+    },
+    {
+      "id": 67,
+      "kind": "store",
+      "name": "BRIGHT BOGOR JALAK HARUPAT",
+      "city": "BOGOR",
+      "address": "JL. JALAK HARUPAT NO. 5, BOGOR"
+    },
+    {
+      "id": 68,
+      "kind": "store",
+      "name": "BRIGHT BOGOR KEBON PEDES",
+      "city": "BOGOR",
+      "address": "JL. KEBON PEDES NO. 17, BOGOR"
+    },
+    {
+      "id": 69,
+      "kind": "store",
+      "name": "BRIGHT BOGOR PADJAJARAN",
+      "city": "BOGOR",
+      "address": "JL. PADJAJARAN NO. 2, BOGOR"
+    },
+    {
+      "id": 70,
+      "kind": "store",
+      "name": "BRIGHT BOGOR TAJUR",
+      "city": "BOGOR",
+      "address": "JL. RAYA TAJUR NO. 55, BOGOR"
+    }
+  ]
+}

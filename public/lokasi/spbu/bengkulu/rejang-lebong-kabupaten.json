@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Bengkulu",
+  "province_slug": "bengkulu",
+  "city": "Rejang Lebong (Kabupaten)",
+  "city_slug": "rejang-lebong-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "2439106",
+      "address": "Jl. Jendral Sudirman"
+    },
+    {
+      "id": "2439114",
+      "address": "Jl. Lintas Curup-Lubuk Linggau. Kel:Simpang Nangka Kec:Selupu Rejang Kab:Rejang Lebong.Prov: Bengkulu"
+    },
+    {
+      "id": "2439129",
+      "address": "Jl. Lintas Curup-Lubuklinggau"
+    }
+  ]
+}

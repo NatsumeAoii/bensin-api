@@ -1,0 +1,24 @@
+{
+  "family": "lpg",
+  "province": "Papua Selatan",
+  "province_slug": "papua-selatan",
+  "count": 2,
+  "agent_count": 1,
+  "outlet_count": 1,
+  "locations": [
+    {
+      "id": "b78e2372-ec05-47b7-ac02-a81529b52458",
+      "name": "AGEN LPG PT LINTAS PAPUA UTAMA",
+      "type": "Agen",
+      "city": "Kab. Merauke",
+      "address": "Jalan Tmp Polder"
+    },
+    {
+      "id": "740ef4b5-3890-4f2a-81f1-119ea542db25",
+      "name": "OUTLET LPG NPSO - BOVEN DIGOEL",
+      "type": "Outlet",
+      "city": "Kab. Merauke",
+      "address": "Jalan Ternate"
+    }
+  ]
+}

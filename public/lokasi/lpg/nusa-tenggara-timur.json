@@ -1,0 +1,31 @@
+{
+  "family": "lpg",
+  "province": "Nusa Tenggara Timur",
+  "province_slug": "nusa-tenggara-timur",
+  "count": 3,
+  "agent_count": 3,
+  "outlet_count": 0,
+  "locations": [
+    {
+      "id": "9ad8b336-8597-4927-9c13-b0fd33a6ee59",
+      "name": "AGEN LPG NPSO PT SHELLY INDAH ENERGI",
+      "type": "Agen",
+      "city": "Kab. Kupang",
+      "address": "Jalan Raya Waitabula"
+    },
+    {
+      "id": "a0e28e3d-be4f-431e-bc40-3bf59d06d929",
+      "name": "AGEN LPG PT PRIMA MOTOR INDO",
+      "type": "Agen",
+      "city": "Kab. Sikka",
+      "address": "Jalan Gajah Mada Kel Nangalimang Kec Alok"
+    },
+    {
+      "id": "ccc2de44-2a62-46e9-99f2-dcf6c1a1f201",
+      "name": "AGEN LPG PT ROVIN JAYA",
+      "type": "Agen",
+      "city": "Kab. Sikka",
+      "address": "Jalan Moa Toda No 2"
+    }
+  ]
+}

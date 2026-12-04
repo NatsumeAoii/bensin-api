@@ -1,0 +1,17 @@
+{
+  "family": "bright",
+  "city": "GRESIK",
+  "city_slug": "gresik",
+  "count": 1,
+  "stores": 1,
+  "cafes": 0,
+  "outlets": [
+    {
+      "id": 126,
+      "kind": "store",
+      "name": "BRIGHT GRESIK VETERAN",
+      "city": "GRESIK",
+      "address": "JL. VETERAN NO. 22, GRESIK"
+    }
+  ]
+}

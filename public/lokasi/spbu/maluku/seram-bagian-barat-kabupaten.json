@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Maluku",
+  "province_slug": "maluku",
+  "city": "Seram Bagian Barat (Kabupaten)",
+  "city_slug": "seram-bagian-barat-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "8497505",
+      "address": "Jl. Desa Waipirit Kec Kairatu Kab Seram Bagian Barat"
+    }
+  ]
+}

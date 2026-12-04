@@ -1,0 +1,34 @@
+{
+  "family": "spbu",
+  "province": "Bali",
+  "province_slug": "bali",
+  "city": "Bangli (Kabupaten)",
+  "city_slug": "bangli-kabupaten",
+  "count": 6,
+  "outlets": [
+    {
+      "id": "5480601",
+      "address": "Jl. Brigjen Ngurah Rai Bebalang Bangli"
+    },
+    {
+      "id": "5480603",
+      "address": "Jl. Br.Bunutin"
+    },
+    {
+      "id": "5480604",
+      "address": "Jl. Nusantara"
+    },
+    {
+      "id": "5480605",
+      "address": "Jl. Desa catur"
+    },
+    {
+      "id": "5480606",
+      "address": "Jl. Pasar Kayuambua Susut Bangli"
+    },
+    {
+      "id": "5480607",
+      "address": "Jl. Batur Selatan"
+    }
+  ]
+}

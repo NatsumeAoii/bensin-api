@@ -1,0 +1,892 @@
+{
+  "family": "lpg",
+  "province": "DI Yogyakarta",
+  "province_slug": "di-yogyakarta",
+  "count": 126,
+  "agent_count": 13,
+  "outlet_count": 113,
+  "locations": [
+    {
+      "id": "fc9152b0-60c7-4381-aea4-26419cc925cf",
+      "name": "AGEN LPG  PT SURYA SAMBI MANDIRI",
+      "type": "Agen",
+      "city": "Kab. Gunungkidul",
+      "address": "Karangtengah III RT 001 RW 001 Karangtengah Wonosari Gunungkidul"
+    },
+    {
+      "id": "093ce02b-ef39-44e9-832b-61ecd24c06ef",
+      "name": "AGEN LPG AZIZ MANUNGGAL",
+      "type": "Agen",
+      "city": "Kab. Bantul",
+      "address": "Karasan Palbapang Bantul"
+    },
+    {
+      "id": "986b9e66-33f3-4a12-ab9f-847ee8eef479",
+      "name": "AGEN LPG DAYBOX STADION MAGUWOHARJO",
+      "type": "Agen",
+      "city": "Kab. Sleman",
+      "address": "Jalan Kepuhsari Krodan Maguwoharjo Depok Sleman Daerah Istimawa Yogyakarta 55282"
+    },
+    {
+      "id": "afb85f59-0630-4c90-98fe-7fe112914e30",
+      "name": "AGEN LPG GENI ASKARA BIRU",
+      "type": "Agen",
+      "city": "Kab. Bantul",
+      "address": "Sindon Gesikan Iroyudan Guwosari Pajangan Bantul Yogyakarta"
+    },
+    {
+      "id": "fa647ee8-d45e-4c80-a0f5-e1882e8cc86f",
+      "name": "AGEN LPG PAMUNGKAS GAS INDONESIA",
+      "type": "Agen",
+      "city": "Kab. Sleman",
+      "address": "Jalan Umbul Umbulmartani Ngemplak Sleman Yogyakarta"
+    },
+    {
+      "id": "a79791eb-20c0-4a60-97cb-c0be221274d5",
+      "name": "AGEN LPG PT AJISETYA PERMANA",
+      "type": "Agen",
+      "city": "Kab. Kulon Progo",
+      "address": "Jangkanglor RT 29 RW 15 Sentolo"
+    },
+    {
+      "id": "e0f7b0ff-5bba-43fc-92d8-987643fd6571",
+      "name": "AGEN LPG PT GES",
+      "type": "Agen",
+      "city": "Kab. Sleman",
+      "address": "Jalan Umbul Kalurahan Umbulmartani Kecamatan Ngemplak Kabupaten Sleman"
+    },
+    {
+      "id": "c5adebc7-1b4b-4af9-930d-491fb19a3645",
+      "name": "AGEN LPG PT KARYA PELITA ABADI",
+      "type": "Agen",
+      "city": "Kota Yogyakarta",
+      "address": "Puro Pakualaman Yogyakarta"
+    },
+    {
+      "id": "0c5e1884-0230-474e-812f-9461b612bbd3",
+      "name": "AGEN LPG PT LARAS GUNITA",
+      "type": "Agen",
+      "city": "Kab. Bantul",
+      "address": "Jalan Sitimulyo Segoroyoso No 1 Madugondo Sitimulyo Kec Piyungan Kabupaten Bantul Daerah Istimewa Yogyakarta 55792"
+    },
+    {
+      "id": "9bdf4958-0920-4bbe-b160-927246b4c037",
+      "name": "AGEN LPG PT MIJIL LESTARI",
+      "type": "Agen",
+      "city": "Kab. Bantul",
+      "address": "Jalan Ambarbinangun No 13 Ngestiharjo Kasihan Bantul"
+    },
+    {
+      "id": "6c27b623-c563-4218-a20c-715b68fbbf8c",
+      "name": "AGEN LPG PT TELAGA MADU",
+      "type": "Agen",
+      "city": "Kab. Kulon Progo",
+      "address": "Jalan Brosot Nagung Km 3 ,Jogahan RT 28 RW 13 Bumirejo Lendah Kulon Progo ,Yogyakarta"
+    },
+    {
+      "id": "0fee6432-2303-4770-9fc0-7ce8ae38a209",
+      "name": "AGEN LPG RESTUAGUNG",
+      "type": "Agen",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Kebonsari Jt 3 / 463 Yogyakarta"
+    },
+    {
+      "id": "a71fd869-cc9e-40cd-a41e-5ea43b2120e5",
+      "name": "AGEN LPG TOKO ALFATH",
+      "type": "Agen",
+      "city": "Kab. Sleman",
+      "address": "Jalan Anggajaya Gejayan Condongcatur"
+    },
+    {
+      "id": "3e23a969-a423-47b5-9d76-5c6b9df415b8",
+      "name": "OUTLET LPG NPSO -  PKLN YOGA DAM",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Sendangsari Pengasih Kulonprogo"
+    },
+    {
+      "id": "265bc2fc-12a2-4654-aa97-c25f2107c619",
+      "name": "OUTLET LPG NPSO -  SPN",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Pasar Kembang No 59 Yogyakarta"
+    },
+    {
+      "id": "55798375-86e4-4206-aa83-5d14b0ed712c",
+      "name": "OUTLET LPG NPSO - ACHMADZEINKADIR",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Degolan Bumirejo Lendah Kulonprogo"
+    },
+    {
+      "id": "b09c08bb-ef41-43b6-9dcc-3e4b84e045f2",
+      "name": "OUTLET LPG NPSO - ADIMASWIJAYAMUKTI",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Tritunggal RT 068 RW 018"
+    },
+    {
+      "id": "4c28d258-e378-42d6-b5fb-f88309780ec7",
+      "name": "OUTLET LPG NPSO - ADITYAKARYAMANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Raya Janti No 3b Karangjambe"
+    },
+    {
+      "id": "28d47506-189c-4225-a3ea-99ecb0d17414",
+      "name": "OUTLET LPG NPSO - AKASWARASINDONESIA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Salak Km 1 Kepitu"
+    },
+    {
+      "id": "530e90c6-fb0e-4e2c-8b5a-fab0424a8525",
+      "name": "OUTLET LPG NPSO - ALBERTUSPURWAWINARTA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Nglahar RT 001 RW 030 Desa Sumbersari Kecamatan Moyudan Kabupaten Sleman Di Yogyakarta"
+    },
+    {
+      "id": "ed776657-3432-4ba1-b0a5-04d98fef56d0",
+      "name": "OUTLET LPG NPSO - AMBARA BHUMI KARYA",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Dukuh Sidomulyo Pengasih Kulon Progo"
+    },
+    {
+      "id": "ed776657-3432-4ba1-b0a5-04d98fef56d0",
+      "name": "OUTLET LPG NPSO - AMBARA BHUMI KARYA",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Dukuh Sidomulyo Pengasih Kulon Progo"
+    },
+    {
+      "id": "4be9e7ca-62b0-4b72-a413-5fe9aa831087",
+      "name": "OUTLET LPG NPSO - ANDELA",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Sindon Gesikan Iroyudan Guwosari Pajangan Bantul Yogyakarta"
+    },
+    {
+      "id": "a07e7b46-6ed1-4ff7-bfdf-8674b753219b",
+      "name": "OUTLET LPG NPSO - ANGKASABIRUSEMBADA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Drono RT 003 RW 026 Tridadi Sleman"
+    },
+    {
+      "id": "45623ede-c8ff-444a-9e9c-fea297c9c781",
+      "name": "OUTLET LPG NPSO - ARTIASKARABIRU",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Grogol 1 Bejiharjo Karangmojo Gunungkidul"
+    },
+    {
+      "id": "91b8d54a-6551-4ceb-bbe2-8fc2274cc983",
+      "name": "OUTLET LPG NPSO - ARZAPUTRAMANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Semarangan SidokaRTo"
+    },
+    {
+      "id": "a63428a5-4669-4754-a0ca-32b52c0de76b",
+      "name": "OUTLET LPG NPSO - AZMY",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Temuwuh Lor Balecatur Gamping Sleman"
+    },
+    {
+      "id": "69e32b39-8415-4705-813a-473e7ab74480",
+      "name": "OUTLET LPG NPSO - BENOEA BERKAH LANGGENG",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Jalan Wates Km 16 Sentolo Sentolo"
+    },
+    {
+      "id": "6a94879c-4748-4f6b-9784-5e7ced42d989",
+      "name": "OUTLET LPG NPSO - BENTALA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Jalan Playen Dlingo Ngawu RT03 RW01 Ngawu Playen"
+    },
+    {
+      "id": "b411fa0e-b87d-4745-be34-262ed9faf10e",
+      "name": "OUTLET LPG NPSO - BINTANGARAAFJAYA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Maredan No 57 Maredan SendangtiRTo Berbah Sleman"
+    },
+    {
+      "id": "21818892-abaa-43cd-8a25-60586cd1bdfe",
+      "name": "OUTLET LPG NPSO - BUDIBAKTIMULIA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Nyi Pembayun No 27 RT 021 RW 005 Prenggan Kotagede Yogyakarta"
+    },
+    {
+      "id": "16c989bf-c5fb-4420-8a42-83c114c832eb",
+      "name": "OUTLET LPG NPSO - BUMMY HARAPAN UMAT",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Ploso RT 12 RW 06 Banguncipto Sentolo Kulonprogo"
+    },
+    {
+      "id": "493df6a3-a7b2-4516-affd-cc0c87e718cf",
+      "name": "OUTLET LPG NPSO - DEWI SRI BINAR ABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Gerso"
+    },
+    {
+      "id": "33ae7ba8-ae06-4240-a243-f3cf82d94675",
+      "name": "OUTLET LPG NPSO - DIANKANIAS",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Rejosari RT 003 RT 004 Baleharjo"
+    },
+    {
+      "id": "340a2c41-194e-4c34-a0b4-9bac47be0e17",
+      "name": "OUTLET LPG NPSO - DIANKANIASARI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Rejosari RT 003 RW 004 Baleharjo Wonosari"
+    },
+    {
+      "id": "9a37dc15-4696-425e-8286-b7162ff08295",
+      "name": "OUTLET LPG NPSO - DIGASDA TIGA PUTRI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Nglanjaran RT 06 RW 16"
+    },
+    {
+      "id": "daca3e27-ce13-40f6-b777-29f243c3914f",
+      "name": "OUTLET LPG NPSO - DJUNIARTO",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Garuni 2 Gg Swadaya 1 No 2 Kledokan Caturtunggal Depok Sleman Yogyakarta"
+    },
+    {
+      "id": "58a4aca3-55c3-40ee-a1ca-92896345f376",
+      "name": "OUTLET LPG NPSO - DUTAGAS",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Cebongan Beluran"
+    },
+    {
+      "id": "cc44d9fc-a94c-4518-826a-95ea5f13b1df",
+      "name": "OUTLET LPG NPSO - DWIERNAWATI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Ngaliyan RT 006 RW 005 Nglipar"
+    },
+    {
+      "id": "2c1ab2e2-ebf4-4665-aa35-3dd6a0cf9635",
+      "name": "OUTLET LPG NPSO - DWIYANTO",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Wonorejo RT 005 RW 008"
+    },
+    {
+      "id": "16729e74-f3de-49a6-9f99-fc13d515fa5d",
+      "name": "OUTLET LPG NPSO - ENY FUJIARTATI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Puntuk Wetan RT 12 RW 03 Ngleri"
+    },
+    {
+      "id": "be7231f2-b4be-48da-8e07-ca10b1bd5843",
+      "name": "OUTLET LPG NPSO - ERY ANDRIAWAN",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Ngaje RT 04 RW 25"
+    },
+    {
+      "id": "bfcb1ca4-7a61-47c4-9752-c5d55b3fb804",
+      "name": "OUTLET LPG NPSO - EXPRABARU",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Kabupaten No 87"
+    },
+    {
+      "id": "6a3a5d14-6be5-432c-bb19-69478097165c",
+      "name": "OUTLET LPG NPSO - FAISAL AMROZI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Kh Hasyim Asy Ari Ringin Harjo Bantul Yogyakarta"
+    },
+    {
+      "id": "2275e261-04bd-4e9b-a75a-9f6ef601d7bd",
+      "name": "OUTLET LPG NPSO - FENTINA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Perkutut 244 Demangan"
+    },
+    {
+      "id": "99d6f252-5ea1-4d97-a9e3-12f9eaeb7a64",
+      "name": "OUTLET LPG NPSO - GAS RIYADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Maguwo Kidul No 721 RT 17 RW 28 Banguntapan"
+    },
+    {
+      "id": "347d9ab2-b607-4cf1-bf15-60ab1db196ae",
+      "name": "OUTLET LPG NPSO - GASINDOKERTORAHARJO",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Ngawis 1 Ngawis Karangmojo, Gunungkidul"
+    },
+    {
+      "id": "aeb89067-e997-4478-9476-5085c27a5ca5",
+      "name": "OUTLET LPG NPSO - GASINDOPUTRAMANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Kh Ali Maksum No 86 Panggungharjo Sewon Bantul"
+    },
+    {
+      "id": "3d97c9b5-4eef-4ea6-82e2-c9e28ec9bf46",
+      "name": "OUTLET LPG NPSO - GATRATRIPUTRATAMA",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Ambarbinangun 29 Soboman Ngestiharjo Kasihan Bantul"
+    },
+    {
+      "id": "617a41fd-ea8c-4972-9a25-813f9982246d",
+      "name": "OUTLET LPG NPSO - ITA SARA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Tompeyan Tr III/164 RT03 RW01 Tegalrejo"
+    },
+    {
+      "id": "2c61e678-a596-4068-9524-d3eec9344a40",
+      "name": "OUTLET LPG NPSO - JAVAS ANUGERAH PRADIPTA",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalann Jokeling Lor Selogedong RT 061 Argodadi Sedayu Bantul"
+    },
+    {
+      "id": "7a673534-faa4-4e40-ad7f-a8ed73f624f9",
+      "name": "OUTLET LPG NPSO - KARIBAN TUNGGAL LEKSONO",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Potorono No 39 Potorono Banguntapan  Bantul"
+    },
+    {
+      "id": "57b08a10-a6bb-4e7e-9936-696821bfea3e",
+      "name": "OUTLET LPG NPSO - KERJAPATRAMANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Jangkanglor RT 29 RW 15 Sentolo"
+    },
+    {
+      "id": "ed300c88-a4ce-4cd3-876c-1fafa060380d",
+      "name": "OUTLET LPG NPSO - KOPANA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Gatak I SelomaRTani Kalasan"
+    },
+    {
+      "id": "ed300c88-a4ce-4cd3-876c-1fafa060380d",
+      "name": "OUTLET LPG NPSO - KOPANA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Gatak I SelomaRTani Kalasan"
+    },
+    {
+      "id": "1931f31b-1c0f-4b1e-a801-75637be99701",
+      "name": "OUTLET LPG NPSO - KUNTIADITAMA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Jalan Kh Agus Salim No 12 Kepek Wonosari"
+    },
+    {
+      "id": "db354437-aad8-4aee-acf3-5d23bac9f803",
+      "name": "OUTLET LPG NPSO - LA PATRA EBJ",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Wonosari No 262 Kalangan  Baturetno Banguntapan Bantul Diy 55197"
+    },
+    {
+      "id": "0b7b3192-0522-4358-9a97-3c713073c668",
+      "name": "OUTLET LPG NPSO - LINDASETIANINGRUM",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Pemuda Gandekan Guwosari Pajangan"
+    },
+    {
+      "id": "3c0455df-f1ce-47db-85b9-b24daad51d1c",
+      "name": "OUTLET LPG NPSO - LINTANGANUGERAHABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Dusun Tanjung RT 001 Temuwuh Dlingo Bantul"
+    },
+    {
+      "id": "f035ceb8-a81b-485e-94ba-ef3bce82eed0",
+      "name": "OUTLET LPG NPSO - LIPUTSO",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Karang Nongko Tegal Krapyak RT 02"
+    },
+    {
+      "id": "37454a07-757e-469e-b983-6aac29ce82fe",
+      "name": "OUTLET LPG NPSO - MARGOREDJO",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Sendangsari Pengasih Kulonprogo"
+    },
+    {
+      "id": "7518560c-11be-4a3a-b965-6adaf162308d",
+      "name": "OUTLET LPG NPSO - MERAPI PERKASA ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Gg Bougenville No 9"
+    },
+    {
+      "id": "f700477b-d9ee-4f62-ab77-4287423d30eb",
+      "name": "OUTLET LPG NPSO - MERYANA KUSUMANINGSIH",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Letjend S Parman Sindurejan RT 43/RW 09 Patangpuluhan Wirobrajan"
+    },
+    {
+      "id": "3967063b-f2a4-4f21-b84b-a0a7f9a0211e",
+      "name": "OUTLET LPG NPSO - MITAJAYAPRATAMA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Jangkang Koroulon Km 1 No 88 Cawan Pucangan Widodomartani Ngemplak Sleman"
+    },
+    {
+      "id": "31252ed8-7801-4686-bb8a-ce6416639b74",
+      "name": "OUTLET LPG NPSO - MITAVERA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Sorosutan No 17"
+    },
+    {
+      "id": "afbb30a0-5ff2-406d-b209-2e2465d5f69e",
+      "name": "OUTLET LPG NPSO - MUHAMMAD ASROFI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Blali RT 05 Seloharjo Pundong Bantul"
+    },
+    {
+      "id": "e6a20f44-e6ad-448c-9c7d-7e08632237ef",
+      "name": "OUTLET LPG NPSO - NB BAROKAH",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Nglawang No 69 RT 021/RW 008"
+    },
+    {
+      "id": "c6f501bf-c333-46ea-9cf6-86d6cb37471a",
+      "name": "OUTLET LPG NPSO - NUR DAYATI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Gandok RT 04 RW 25"
+    },
+    {
+      "id": "c11f3a24-4656-40fd-b6c0-16832925946a",
+      "name": "OUTLET LPG NPSO - NUSABHAKTIADJI",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Kebonsari Jt 3 / 463 Yogyakarta"
+    },
+    {
+      "id": "93ec156d-4414-4e08-9941-28db2e67e42e",
+      "name": "OUTLET LPG NPSO - OUTLET AGUNG WISNU",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Bantul"
+    },
+    {
+      "id": "37121bb3-2064-4b5b-8dd1-c57cb0e04321",
+      "name": "OUTLET LPG NPSO - OUTLET DWI ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Pakeljaluk RT 004 RW 005 Piyaman Wonosari Gunungkidul D I Yogyakarta"
+    },
+    {
+      "id": "bcdeeb7e-e1ea-4a10-8ddc-a37db9df97a6",
+      "name": "OUTLET LPG NPSO - OUTLET GAS KIDUL",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Margo Utomo"
+    },
+    {
+      "id": "6275d7aa-ea5e-40cd-93c9-7885df9ba21c",
+      "name": "OUTLET LPG NPSO - OUTLET PPJ",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Jalan Kasatrian Panjatan"
+    },
+    {
+      "id": "a39226e9-dcd8-40a2-aee8-87b0090b70c2",
+      "name": "OUTLET LPG NPSO - OUTLET PURAAGUNGSENTOSAUTAMA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Jirak 002/026 Bokoharjo Prambanan Sleman Diy"
+    },
+    {
+      "id": "ef00cd65-1a22-4989-b7fb-8d1c4e4b0f69",
+      "name": "OUTLET LPG NPSO - OUTLET REDJO PRAWIRO PUTRA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Sitisewu Gt I No 363 Sossromenduran Gedongtengen Yogyakarta"
+    },
+    {
+      "id": "6bc000f5-57ff-4a11-8236-10960d21bbc9",
+      "name": "OUTLET LPG NPSO - OUTLET SAGUH JAYA",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Dsn Tunjungan RT 031 RW 012 Kel Pengasih Kec Pengasih Kab Kulon Progo Diy"
+    },
+    {
+      "id": "53c11f15-3e3b-4daa-a58a-74dd2de07aa8",
+      "name": "OUTLET LPG NPSO - OUTLET SIDO MANUNGGAL JAYA",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Mrisi"
+    },
+    {
+      "id": "3f36e865-6996-4b9b-b1e7-83cc4e495d21",
+      "name": "OUTLET LPG NPSO - OUTLET SRI WIJIYATI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Plumbungan RT 001 Sumbermulyo Bambanglipuro Bantul"
+    },
+    {
+      "id": "74d69c46-87a2-44f8-b704-b75667bd78df",
+      "name": "OUTLET LPG NPSO - OUTLET SUBARMI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Pendulan RT 04 RW 21 Sumberagung Moyudan Sleman"
+    },
+    {
+      "id": "24074206-ae22-4ea3-afa4-7ddc382ad7fe",
+      "name": "OUTLET LPG NPSO - OUTLET TRIHANDOKOSAPUTRO",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Kowang 05/03 TamanmaRTani Kalasan Sleman Diy"
+    },
+    {
+      "id": "cb13ccf6-fcba-47ab-a8ed-cea30052d7e3",
+      "name": "OUTLET LPG NPSO - OUTLET WINA PUTRA JAYA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Kyai Mojo No 65"
+    },
+    {
+      "id": "8366115d-106a-4597-ad1f-abc8a3e12863",
+      "name": "OUTLET LPG NPSO - PADMADUTASENTOSA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Ketingan RT 01 RW 020 TiRToadi Mlati Sleman Yogyakarta"
+    },
+    {
+      "id": "8a1e28e9-e763-4078-83f7-201727eb5a46",
+      "name": "OUTLET LPG NPSO - PATRADEWI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Karanganyar Kalimati Tirtomartani Kalasan Sleman"
+    },
+    {
+      "id": "08770a18-e425-41ca-b989-fcadc12e9dc8",
+      "name": "OUTLET LPG NPSO - PT ADYA ASKARA BIRU",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Rejoso"
+    },
+    {
+      "id": "3496b063-bfba-4b81-9f13-e31a8d9d17d4",
+      "name": "OUTLET LPG NPSO - PT YOGYA ENERGI PERKASA",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Siwalan Desa Salamrejo Kecamatan Sentolo Kabupaten Kulon Progo Yogyakarta"
+    },
+    {
+      "id": "657b4d0a-93c9-4cbd-988e-de8f43f060da",
+      "name": "OUTLET LPG NPSO - PUPUS SINOM MUKTI LESTARI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Jalan Baron Km 8  Karangasem Mulo Wonosari"
+    },
+    {
+      "id": "31f076b1-cb71-46c2-af0d-02305490af85",
+      "name": "OUTLET LPG NPSO - PUTRAEKACIPTA GADING",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Srimulyo Kabupaten Bantul Daerah Istimewa Yogyakarta"
+    },
+    {
+      "id": "9dfdfa42-4b29-4b2f-a587-6295502005df",
+      "name": "OUTLET LPG NPSO - PUTRAPRANATAUTAMA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Cangkringan"
+    },
+    {
+      "id": "911a1d6f-794d-414c-a8cd-9e937cf23d12",
+      "name": "OUTLET LPG NPSO - PUTRIGEMILANGGASINDO",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Tobanan Raya Jati Wonokromo"
+    },
+    {
+      "id": "733b287c-88d6-4dec-8843-1c59c9b5438a",
+      "name": "OUTLET LPG NPSO - PUTROPRANOTOUTOMO",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Koroulon Kidul Bimomartani"
+    },
+    {
+      "id": "4a2236cf-3eaa-45a5-b538-841febb5ba38",
+      "name": "OUTLET LPG NPSO - R ANANTO PRAHANTORO",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Kibon RT 011/RW 004 Kebon Rejo Temon Kulon Progo"
+    },
+    {
+      "id": "69df1a22-d2ff-4b13-b439-a4b7970f88ac",
+      "name": "OUTLET LPG NPSO - RA SRI UMI NURHAYATI",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Nogobondo RT 024 RW 08 Rejowinangun Kotagede Yogyakarta"
+    },
+    {
+      "id": "31da4f99-443b-4c42-994d-b9be5e1ac31b",
+      "name": "OUTLET LPG NPSO - RAFANO PUTRA MANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Wates Km 9 Pereng Dawe Balecatur Gamping Sleman Yogyakarta"
+    },
+    {
+      "id": "c77d33ad-b583-4901-983e-87617fd8c9ef",
+      "name": "OUTLET LPG NPSO - RAHAYU BINTANG ENERGI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jurangjero Klarangan RT 006 RW 003"
+    },
+    {
+      "id": "2fe66a02-845d-49b9-9834-6355af065776",
+      "name": "OUTLET LPG NPSO - RAPIJALIMAKMURLESTARI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Bakulan  Barongan Sumberagung Kecamatan Jetis Kabupaten Bantul Daerah Istimewa Yogyakarta"
+    },
+    {
+      "id": "dbd119c2-cead-405d-95b4-bed759415a8a",
+      "name": "OUTLET LPG NPSO - RICHI PRAKASTIWI",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Kembang RT 017 RW 009 Margosari Pengasih Kulon Progo"
+    },
+    {
+      "id": "79db5d3a-9e03-4546-9faf-525047730117",
+      "name": "OUTLET LPG NPSO - SANTOSO",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Gembongan RT 031/RW 016"
+    },
+    {
+      "id": "a1a36b27-467e-4948-924c-b90a745f942a",
+      "name": "OUTLET LPG NPSO - SARI MADU ABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Jalan Kemasan Salakan Potorono Banguntapan Bantul"
+    },
+    {
+      "id": "70165847-4495-4c74-8732-4ca1f038a33c",
+      "name": "OUTLET LPG NPSO - SARIMULYAPATRABAKTI",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan C Simanjuntak 74 Terban Gondokusuman"
+    },
+    {
+      "id": "35d8e617-38a7-4d5a-92a9-63197696ce92",
+      "name": "OUTLET LPG NPSO - SARIPUTRAPATRAKARYA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Jalan Lingkar Utara Budegan Piyaman Wonosari"
+    },
+    {
+      "id": "e2324bc8-c2e8-48b4-9028-bbf2fb3c56f4",
+      "name": "OUTLET LPG NPSO - SATRIAPERMANAJAYA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Gadungsari No 253 RT 10 RW 13"
+    },
+    {
+      "id": "e2324bc8-c2e8-48b4-9028-bbf2fb3c56f4",
+      "name": "OUTLET LPG NPSO - SATRIAPERMANAJAYA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Gadungsari No 253 RT 10 RW 13"
+    },
+    {
+      "id": "cc1e8447-041e-40af-8f72-36cc11917753",
+      "name": "OUTLET LPG NPSO - SEKAWANGASABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Banjar RT 010 Tamanan Banguntapan Bantul"
+    },
+    {
+      "id": "27fd54a4-88d4-480b-a8d9-d80ac9485a48",
+      "name": "OUTLET LPG NPSO - SHINTARACHMAWATI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Kaliurang Km 8 Prujakan Sinduharjo Ngaglik Sleman"
+    },
+    {
+      "id": "46533a47-5bf1-4518-a21a-0f00bafc70b5",
+      "name": "OUTLET LPG NPSO - SIGIT CAHYO WIDODO",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Rejodani RT 002 RW 003"
+    },
+    {
+      "id": "324522c5-7a32-4fdc-af91-69d95832ab5e",
+      "name": "OUTLET LPG NPSO - SINARPUTRAPERTAM",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Sembungan RT 04 Bangunjiwo Kasihan"
+    },
+    {
+      "id": "48056a78-5a9a-41e1-bb3c-2d863c46bfbd",
+      "name": "OUTLET LPG NPSO - SOEKATIRAH",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Warungboto Uh 4/967"
+    },
+    {
+      "id": "edcda6b3-b0a5-4d7a-b391-ae9acd5d577f",
+      "name": "OUTLET LPG NPSO - SRIKAYAUTAMAABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Srontakan RT 04 Argomulyo Sedayu"
+    },
+    {
+      "id": "edcda6b3-b0a5-4d7a-b391-ae9acd5d577f",
+      "name": "OUTLET LPG NPSO - SRIKAYAUTAMAABADI",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Srontakan RT 04 Argomulyo Sedayu"
+    },
+    {
+      "id": "dce9e43c-2b7e-4523-b951-2d61bdee836f",
+      "name": "OUTLET LPG NPSO - SRISUPARDISEJAHTERA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Kedungpoh Kidul RT 001 RW 001 Kedungpoh Nglipar Gunungkidul Daerah Istimewa Yogyakarta"
+    },
+    {
+      "id": "7274c307-a13b-440e-b5a0-a73a8dc33ad9",
+      "name": "OUTLET LPG NPSO - SUGIARTO",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Suryodiningratan RT 11 RW 04 Suryodiningratan Mantrijeron Yogyakarta"
+    },
+    {
+      "id": "22fea703-f7ec-4fd7-a0d3-71ab7e7f7aec",
+      "name": "OUTLET LPG NPSO - SUMBERGASABADI",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Kedunggalih RT 11/ RW 03"
+    },
+    {
+      "id": "3cb7dcc6-17bf-4f08-a5f0-9f0064129662",
+      "name": "OUTLET LPG NPSO - SURYASAMBIMANDIRI",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Karangtengah III RT 001 RW 003 Karangteng Wonosari Gunungkidul"
+    },
+    {
+      "id": "025cb027-23db-4305-b4dc-c9d2bb23099b",
+      "name": "OUTLET LPG NPSO - SUWATASIH",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Veteran"
+    },
+    {
+      "id": "daf942f1-531f-4f8c-a081-5391cd04bac3",
+      "name": "OUTLET LPG NPSO - TAMI CIPTA MANDIRI BHAKTI",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Pete 08 RT 002 RW 016 Sidomoyo Godean Kabupaten Sleman"
+    },
+    {
+      "id": "b45b5860-803b-40cb-babb-5cb859c6ecf4",
+      "name": "OUTLET LPG NPSO - THERUSKARYASEJAHTERA",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Pugeran Mj II/323 RT 012  RW 004"
+    },
+    {
+      "id": "0b389f4a-9cf0-4377-972f-21800257cc13",
+      "name": "OUTLET LPG NPSO - TIGAPATRAMULIA",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Sonosewu 70"
+    },
+    {
+      "id": "f6133f18-bc4b-4580-8955-e6c9fc71d2ab",
+      "name": "OUTLET LPG NPSO - TRILESTARI",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Kenteng Pedukuhan VII RT 025 RW 013 Banaran Galur"
+    },
+    {
+      "id": "2aaacac4-376d-49bf-bfe7-af8085df51f8",
+      "name": "OUTLET LPG NPSO - URIP URUP KAYANA",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Polodadi Kulur Temon"
+    },
+    {
+      "id": "a9a16564-110e-4ca2-b38f-75868efb6fdf",
+      "name": "OUTLET LPG NPSO - WADAH REJEKI BERKAH",
+      "type": "Outlet",
+      "city": "Kab. Bantul",
+      "address": "Sorobayan / Soko Dk V  RT 004"
+    },
+    {
+      "id": "dad4dc84-b140-49fc-b401-0a1324772755",
+      "name": "OUTLET LPG NPSO - WIDYABAKTIMULIA",
+      "type": "Outlet",
+      "city": "Kab. Gunungkidul",
+      "address": "Jalan Awar Awar No 02 RT 012 RW 019 Tawarsari Wonosari Gunungkidul"
+    },
+    {
+      "id": "a3ab42cb-e783-4890-88af-97e2ca07a40f",
+      "name": "OUTLET LPG NPSO - WINA BUNDA UTAMA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Magelang Km 11 Dukuh Tridadi Sleman"
+    },
+    {
+      "id": "b02fc1ee-454e-48cf-84ad-8d0cd3fe0ae9",
+      "name": "OUTLET LPG NPSO - WIRATAANDELALASMANA",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Jalan Tangkilan Dusun Tangkilan Sidoarum Godean Sleman Yogyakarta"
+    },
+    {
+      "id": "6663a1ca-ec16-4d6c-b03b-6f672f1be959",
+      "name": "OUTLET LPG NPSO - WOLUROGOMANDIRI",
+      "type": "Outlet",
+      "city": "Kota Yogyakarta",
+      "address": "Jalan Taman Siswa No 150"
+    },
+    {
+      "id": "7f34abb2-590d-45be-bc2a-b6c5dd87b3b5",
+      "name": "OUTLET LPG NPSO - YOGYASAMUDRAENERGIGEMILANG",
+      "type": "Outlet",
+      "city": "Kab. Sleman",
+      "address": "Bawuk – Karangjati RT 029 RW 011"
+    },
+    {
+      "id": "2ae5a101-05b3-4704-8359-f99f24fd4e80",
+      "name": "OUTLET LPG NPSO - ZAINUR ROHMAN",
+      "type": "Outlet",
+      "city": "Kab. Kulon Progo",
+      "address": "Bangeran RT 031/RW014 Bumirejo Lendah Kulon Progo"
+    }
+  ]
+}

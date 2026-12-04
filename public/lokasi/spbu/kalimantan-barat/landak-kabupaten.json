@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Barat",
+  "province_slug": "kalimantan-barat",
+  "city": "Landak (Kabupaten)",
+  "city_slug": "landak-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "6478303",
+      "address": "Jl. Raya Ngabang - Sanggau"
+    },
+    {
+      "id": "6479304",
+      "address": "Jl. Raya Pontianak Ngabang Km 88"
+    },
+    {
+      "id": "6479305",
+      "address": "Jl. Km 10 Ngabang Pontianak"
+    }
+  ]
+}

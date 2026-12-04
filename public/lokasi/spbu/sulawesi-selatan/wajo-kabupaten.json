@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Selatan",
+  "province_slug": "sulawesi-selatan",
+  "city": "Wajo (Kabupaten)",
+  "city_slug": "wajo-kabupaten",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "7490901",
+      "address": "Jl. Bosowa Timur"
+    },
+    {
+      "id": "7490902",
+      "address": "Jl. Poros Sengkang Palopo"
+    },
+    {
+      "id": "7490903",
+      "address": "Jl. Poros Makassar Palopo"
+    },
+    {
+      "id": "7490972",
+      "address": "Jl. Poros Palopo - Makassar"
+    },
+    {
+      "id": "7490977",
+      "address": "Jl. Pahlawan No.21"
+    },
+    {
+      "id": "7490978",
+      "address": "Jl. Andimalingkaan No 28 Sengkang"
+    },
+    {
+      "id": "7490991",
+      "address": "Jl. Sawerigading Sengkang"
+    },
+    {
+      "id": "7490992",
+      "address": "Jl P.oros Palopo Tarumpakkae"
+    }
+  ]
+}

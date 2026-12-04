@@ -1,0 +1,130 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Purwakarta (Kabupaten)",
+  "city_slug": "purwakarta-kabupaten",
+  "count": 30,
+  "outlets": [
+    {
+      "id": "3141101",
+      "address": "Jl. Tol Purbaleunyi Km 88"
+    },
+    {
+      "id": "3141102",
+      "address": "Jl. Citapen"
+    },
+    {
+      "id": "3341101",
+      "address": "Jl. Kp. Sukamanah"
+    },
+    {
+      "id": "3441101",
+      "address": "Jl. Raya Bendul Sukatani Km 9 Purwakarta"
+    },
+    {
+      "id": "3441102",
+      "address": "Jl. Raya Cilalawi Sukatani Purwakarta"
+    },
+    {
+      "id": "3441103",
+      "address": "Jl. Veteran No.79"
+    },
+    {
+      "id": "3441105",
+      "address": "Jl. Raya Cibening"
+    },
+    {
+      "id": "3441106",
+      "address": "Jl. Raya Campaka, Sadang,Purwakarta"
+    },
+    {
+      "id": "3441107",
+      "address": "Jl. Raya Cikopo"
+    },
+    {
+      "id": "3441108",
+      "address": "Jl. Terusan Kapten Halim"
+    },
+    {
+      "id": "3441109",
+      "address": "Jl. Raya Lebak Wangi Darangdan"
+    },
+    {
+      "id": "3441110",
+      "address": "Jl. Desa Karyamekar"
+    },
+    {
+      "id": "3441111",
+      "address": "Jl. Raya Bungursari - Purwakarta"
+    },
+    {
+      "id": "3441112",
+      "address": "Jl. Citeko - Plered"
+    },
+    {
+      "id": "3441113",
+      "address": "Jl. Raya Citapen"
+    },
+    {
+      "id": "3441114",
+      "address": "Jl. Raya Purwakarta Km 14"
+    },
+    {
+      "id": "3441115",
+      "address": "Jl. Raya Cibening Km. 10, Pwk"
+    },
+    {
+      "id": "3441116",
+      "address": "Jl. Pramuka No.19"
+    },
+    {
+      "id": "3441117",
+      "address": "Jl. Kp. Mulyasari Ds.Cikopo Kec Bungursari"
+    },
+    {
+      "id": "3441118",
+      "address": "Jl. Veteran 130, Purwakarta."
+    },
+    {
+      "id": "3441120",
+      "address": "Jl. Raya Sadang"
+    },
+    {
+      "id": "3441121",
+      "address": "Jl. Raya Wanasari Wanayasa"
+    },
+    {
+      "id": "3441122",
+      "address": "Jl. Raya Sadang - Subang Desa Cibatu Kec Cibatu Kab Purwakarta"
+    },
+    {
+      "id": "3441123",
+      "address": "Jl. Raya Industri Maracang"
+    },
+    {
+      "id": "3441124",
+      "address": "Jl. Raya Anjun Kp. Neglasari"
+    },
+    {
+      "id": "3441125",
+      "address": "Jl. Kp. Sukamanah"
+    },
+    {
+      "id": "3441126",
+      "address": "Jl. Basuki Rahmat No. 129"
+    },
+    {
+      "id": "3441127",
+      "address": "Jl. Kp. Nenggeng"
+    },
+    {
+      "id": "3441128",
+      "address": "Tol Cipularang Km 97+800 (B)"
+    },
+    {
+      "id": "3441129",
+      "address": "Jl. Kampung Cikubang"
+    }
+  ]
+}

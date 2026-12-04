@@ -1,0 +1,26 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Lombok Tengah (Kabupaten)",
+  "city_slug": "lombok-tengah-kabupaten",
+  "count": 4,
+  "outlets": [
+    {
+      "id": "5483506",
+      "address": "Jl. Raya Mataram - Praya Km 24"
+    },
+    {
+      "id": "5483507",
+      "address": "Jl. Raya Mujur-Keruak"
+    },
+    {
+      "id": "5483509",
+      "address": "Jl. Raya Mantang - Kopang Desa Peresak Bujak"
+    },
+    {
+      "id": "5483511",
+      "address": "Jl. Pahlawan, Praya"
+    }
+  ]
+}

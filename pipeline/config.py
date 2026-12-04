@@ -3,7 +3,13 @@ import os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PRICE_FILE = os.path.join(ROOT, 'price.json')
 RAW_DIR = os.path.join(ROOT, 'raw')
-UPSTREAM_URL = 'https://api.web.mypertamina.id/price'
+API_BASE = 'https://api.web.mypertamina.id'
+PRICING_SOURCE_URL = f'{API_BASE}/v2/price/check-source?code=PRICING_SOURCE'
+UPSTREAM_URL = f'{API_BASE}/price'
+PRICE_URL_BY_SOURCE = {
+    'NOPROFIT': UPSTREAM_URL,
+    'PROFIT': f'{API_BASE}/v2/price',
+}
 OUT_DIR = os.path.join(ROOT, 'v1')
 PROV_DIR = os.path.join(OUT_DIR, 'provinsi')
 

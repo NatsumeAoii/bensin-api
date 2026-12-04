@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Blitar (Kota)",
+  "city_slug": "blitar-kota",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "5466103",
+      "address": "Jl. Tanjung No 198 Pakunden- Sukorejo- Kota Blitar"
+    },
+    {
+      "id": "5466104",
+      "address": "Jl. Soedanco Supriyadi"
+    },
+    {
+      "id": "5466106",
+      "address": "Jl. S. Supriadi No 135 Gedog Blitar"
+    },
+    {
+      "id": "5466107",
+      "address": "Jl. Cemara 221 Karangsari, Sukorejo, Kota Blitar."
+    },
+    {
+      "id": "5466108",
+      "address": "Jl. Kenari No. 69"
+    }
+  ]
+}

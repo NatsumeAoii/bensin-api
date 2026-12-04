@@ -1,0 +1,42 @@
+{
+  "family": "spbu",
+  "province": "Jawa Barat",
+  "province_slug": "jawa-barat",
+  "city": "Sukabumi (Kota)",
+  "city_slug": "sukabumi-kota",
+  "count": 8,
+  "outlets": [
+    {
+      "id": "3143101",
+      "address": "Jl. Tipar Gede"
+    },
+    {
+      "id": "3443101",
+      "address": "Jl. Kh. A. Sanusi No. 30"
+    },
+    {
+      "id": "3443104",
+      "address": "Jl. Pelabuhan Ii Km4 Cipanengah"
+    },
+    {
+      "id": "3443105",
+      "address": "Jl. Jend. Sudirman No. 78"
+    },
+    {
+      "id": "3443107",
+      "address": "Jl. H Didi Sukardi No 215"
+    },
+    {
+      "id": "3443111",
+      "address": "Jl. Raya Baros No. 234"
+    },
+    {
+      "id": "3443116",
+      "address": "Jl. Ra Kosasih Kibodas Ciaul"
+    },
+    {
+      "id": "3443118",
+      "address": "Jl. Pelabuhan Ii Km. 7"
+    }
+  ]
+}

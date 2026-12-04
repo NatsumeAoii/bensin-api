@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Jawa Timur",
+  "province_slug": "jawa-timur",
+  "city": "Pacitan (Kabupaten)",
+  "city_slug": "pacitan-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "5463506",
+      "address": "Jl. Raya Pacitan Ponorogo"
+    }
+  ]
+}

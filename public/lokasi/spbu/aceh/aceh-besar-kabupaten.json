@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Aceh",
+  "province_slug": "aceh",
+  "city": "Aceh Besar (Kabupaten)",
+  "city_slug": "aceh-besar-kabupaten",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "13233404",
+      "address": "Jl. Soekarno Hatta Lamsayeun Aceh Besa"
+    },
+    {
+      "id": "14231407",
+      "address": "Jl. Banda Aceh - Meulaboh Km. 09"
+    },
+    {
+      "id": "14233401",
+      "address": "Jl. Banda Aceh - Medan Km.14"
+    },
+    {
+      "id": "14233408",
+      "address": "Jl. Banda Aceh - Medan"
+    },
+    {
+      "id": "14233463",
+      "address": "Jl. Blang Bintang Lama"
+    },
+    {
+      "id": "14239402",
+      "address": null
+    },
+    {
+      "id": "14239478",
+      "address": null
+    }
+  ]
+}

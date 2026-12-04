@@ -1,0 +1,38 @@
+{
+  "family": "spbu",
+  "province": "Nusa Tenggara Barat",
+  "province_slug": "nusa-tenggara-barat",
+  "city": "Mataram (Kota)",
+  "city_slug": "mataram-kota",
+  "count": 7,
+  "outlets": [
+    {
+      "id": "5483203",
+      "address": "Jl. Majapahit No. 40 Mataram"
+    },
+    {
+      "id": "5483204",
+      "address": "Jl. Raya Jendral Sudirman Sayang Sayang Mataram"
+    },
+    {
+      "id": "5483206",
+      "address": "Jl. Prabu Rangka Sari"
+    },
+    {
+      "id": "5483208",
+      "address": "Jl. Tgh. Ali Batu No 1 Kota Mataram"
+    },
+    {
+      "id": "5483209",
+      "address": "Jl. Adisucipto"
+    },
+    {
+      "id": "5483210",
+      "address": "Jl. Gora Ii Selagalas, Sandubaya, Mataram, Ntb"
+    },
+    {
+      "id": "5483212",
+      "address": "Jl. Gajah Mada Pagesangan Mataram"
+    }
+  ]
+}

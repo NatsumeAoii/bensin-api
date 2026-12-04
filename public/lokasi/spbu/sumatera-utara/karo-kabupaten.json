@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Karo (Kabupaten)",
+  "city_slug": "karo-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "14221244",
+      "address": "Jl. Kabanjahe-Sidikalang Desa Merek"
+    },
+    {
+      "id": "14221250",
+      "address": "Jl. Simpangdokan"
+    }
+  ]
+}

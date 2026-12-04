@@ -1,0 +1,30 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Selatan",
+  "province_slug": "sumatera-selatan",
+  "city": "Banyuasin (Kabupaten)",
+  "city_slug": "banyuasin-kabupaten",
+  "count": 5,
+  "outlets": [
+    {
+      "id": "24307132",
+      "address": "Jl. Palembang - Pangkalan Balai Km28 Desa Rejodadi"
+    },
+    {
+      "id": "24307145",
+      "address": "Jl. Palembang-Jambi Km 58 Kab. Banyuasin"
+    },
+    {
+      "id": "2430724",
+      "address": "Jl. Palembang Betung Km 29"
+    },
+    {
+      "id": "2430736",
+      "address": "Jl. Raya Palembang - Jambi Km.65"
+    },
+    {
+      "id": "2430783",
+      "address": "Jl. Pangkalan Balai"
+    }
+  ]
+}

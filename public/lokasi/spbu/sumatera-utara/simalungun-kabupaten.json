@@ -1,0 +1,14 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Utara",
+  "province_slug": "sumatera-utara",
+  "city": "Simalungun (Kabupaten)",
+  "city_slug": "simalungun-kabupaten",
+  "count": 1,
+  "outlets": [
+    {
+      "id": "14211289",
+      "address": "Jl. Lintas Perdagangan Km.4"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "family": "spbu",
+  "province": "Riau",
+  "province_slug": "riau",
+  "city": "Pekanbaru (Kota)",
+  "city_slug": "pekanbaru-kota",
+  "count": 25,
+  "outlets": [
+    {
+      "id": "11282604",
+      "address": "Jl. Ababil No. 18 Pekanbaru"
+    },
+    {
+      "id": "13282604",
+      "address": "Jl. Bukit Barisan"
+    },
+    {
+      "id": "13282605",
+      "address": "Jl. Dahlia No.30"
+    },
+    {
+      "id": "13282606",
+      "address": "Jl. Rawamangun No 66"
+    },
+    {
+      "id": "13282610",
+      "address": "Jl. Paus Ujung No.1"
+    },
+    {
+      "id": "13282611",
+      "address": "Jl. Dharma Bakti"
+    },
+    {
+      "id": "13282614",
+      "address": "Jl. Suka Karya"
+    },
+    {
+      "id": "14281609",
+      "address": "Jl. Tanjung Batu No. 178"
+    },
+    {
+      "id": "14281616",
+      "address": "Jl. Yos Sudarso"
+    },
+    {
+      "id": "14281629",
+      "address": "Jl. Durian No.88"
+    },
+    {
+      "id": "14281649",
+      "address": "Jl. Diponegoro Xi Nomor. 12"
+    },
+    {
+      "id": "14282603",
+      "address": "Jl. Jendral Sudirman No. 468"
+    },
+    {
+      "id": "142826113",
+      "address": "Jl. Sukarnohatta"
+    },
+    {
+      "id": "142826117",
+      "address": "Jl. Hr Subrantas"
+    },
+    {
+      "id": "142826125",
+      "address": "Jl. Hangtuah No 153"
+    },
+    {
+      "id": "14282621",
+      "address": "Jl. Jendral Sudirman"
+    },
+    {
+      "id": "14282630",
+      "address": "Jl. H. Imam Munandar No. 11"
+    },
+    {
+      "id": "14282648",
+      "address": "Jl. Siak 2"
+    },
+    {
+      "id": "14282650",
+      "address": "Jl. Kaharuddin Nst No1"
+    },
+    {
+      "id": "14282667",
+      "address": "Jl. Hang Tuah Ujung Kulim No.337 - Pekanbaru"
+    },
+    {
+      "id": "14282668",
+      "address": "Jl. H.Imam Munandar No 282Kel.Tangkerang Labuaikec.Bukit Rayapekanbaru"
+    },
+    {
+      "id": "14282685",
+      "address": "Jl. Soekarno Hatta No 155"
+    },
+    {
+      "id": "14282686",
+      "address": "Jl. Siak Ii"
+    },
+    {
+      "id": "14282696",
+      "address": "Jl. Lintas Timur Hang Tuah Ujung"
+    },
+    {
+      "id": "14284623",
+      "address": "Jl. Hr Soebrantas Km13,5"
+    }
+  ]
+}

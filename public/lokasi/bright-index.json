@@ -1,0 +1,287 @@
+{
+  "family": "bright",
+  "total": 144,
+  "city_count": 40,
+  "cities": {
+    "bandung": {
+      "name": "BANDUNG",
+      "city_slug": "bandung",
+      "count": 13,
+      "stores": 13,
+      "cafes": 0
+    },
+    "banten": {
+      "name": "BANTEN",
+      "city_slug": "banten",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "banyuwangi": {
+      "name": "BANYUWANGI",
+      "city_slug": "banyuwangi",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "bekasi": {
+      "name": "BEKASI",
+      "city_slug": "bekasi",
+      "count": 9,
+      "stores": 9,
+      "cafes": 0
+    },
+    "blitar": {
+      "name": "BLITAR",
+      "city_slug": "blitar",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "bogor": {
+      "name": "BOGOR",
+      "city_slug": "bogor",
+      "count": 7,
+      "stores": 7,
+      "cafes": 0
+    },
+    "cimahi": {
+      "name": "CIMAHI",
+      "city_slug": "cimahi",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "cirebon": {
+      "name": "CIREBON",
+      "city_slug": "cirebon",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "denpasar": {
+      "name": "DENPASAR",
+      "city_slug": "denpasar",
+      "count": 4,
+      "stores": 4,
+      "cafes": 0
+    },
+    "depok": {
+      "name": "DEPOK",
+      "city_slug": "depok",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "dki-jakarta-10450": {
+      "name": "DKI JAKARTA 10450",
+      "city_slug": "dki-jakarta-10450",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "dki-jakarta-12940": {
+      "name": "DKI JAKARTA 12940",
+      "city_slug": "dki-jakarta-12940",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "gresik": {
+      "name": "GRESIK",
+      "city_slug": "gresik",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "indonesia": {
+      "name": "INDONESIA",
+      "city_slug": "indonesia",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "jakarta-barat": {
+      "name": "JAKARTA BARAT",
+      "city_slug": "jakarta-barat",
+      "count": 6,
+      "stores": 6,
+      "cafes": 0
+    },
+    "jakarta-pusat": {
+      "name": "JAKARTA PUSAT",
+      "city_slug": "jakarta-pusat",
+      "count": 7,
+      "stores": 6,
+      "cafes": 1
+    },
+    "jakarta-selatan": {
+      "name": "JAKARTA SELATAN",
+      "city_slug": "jakarta-selatan",
+      "count": 11,
+      "stores": 11,
+      "cafes": 0
+    },
+    "jakarta-timur": {
+      "name": "JAKARTA TIMUR",
+      "city_slug": "jakarta-timur",
+      "count": 8,
+      "stores": 8,
+      "cafes": 0
+    },
+    "jakarta-utara": {
+      "name": "JAKARTA UTARA",
+      "city_slug": "jakarta-utara",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "jawa-barat-40132": {
+      "name": "JAWA BARAT 40132",
+      "city_slug": "jawa-barat-40132",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "jawa-barat-40266": {
+      "name": "JAWA BARAT 40266",
+      "city_slug": "jawa-barat-40266",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "jawa-timur-60244": {
+      "name": "JAWA TIMUR 60244",
+      "city_slug": "jawa-timur-60244",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "jember": {
+      "name": "JEMBER",
+      "city_slug": "jember",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "kalimantan-timur-76123": {
+      "name": "KALIMANTAN TIMUR 76123",
+      "city_slug": "kalimantan-timur-76123",
+      "count": 1,
+      "stores": 0,
+      "cafes": 1
+    },
+    "karanganyar": {
+      "name": "KARANGANYAR",
+      "city_slug": "karanganyar",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "kediri": {
+      "name": "KEDIRI",
+      "city_slug": "kediri",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "kupang": {
+      "name": "KUPANG",
+      "city_slug": "kupang",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "madiun": {
+      "name": "MADIUN",
+      "city_slug": "madiun",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "malang": {
+      "name": "MALANG",
+      "city_slug": "malang",
+      "count": 5,
+      "stores": 5,
+      "cafes": 0
+    },
+    "mataram": {
+      "name": "MATARAM",
+      "city_slug": "mataram",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "mojokerto": {
+      "name": "MOJOKERTO",
+      "city_slug": "mojokerto",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "pasuruan": {
+      "name": "PASURUAN",
+      "city_slug": "pasuruan",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "probolinggo": {
+      "name": "PROBOLINGGO",
+      "city_slug": "probolinggo",
+      "count": 1,
+      "stores": 1,
+      "cafes": 0
+    },
+    "semarang": {
+      "name": "SEMARANG",
+      "city_slug": "semarang",
+      "count": 8,
+      "stores": 8,
+      "cafes": 0
+    },
+    "sidoarjo": {
+      "name": "SIDOARJO",
+      "city_slug": "sidoarjo",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "solo": {
+      "name": "SOLO",
+      "city_slug": "solo",
+      "count": 5,
+      "stores": 5,
+      "cafes": 0
+    },
+    "sumedang": {
+      "name": "SUMEDANG",
+      "city_slug": "sumedang",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "surabaya": {
+      "name": "SURABAYA",
+      "city_slug": "surabaya",
+      "count": 22,
+      "stores": 22,
+      "cafes": 0
+    },
+    "tangerang": {
+      "name": "TANGERANG",
+      "city_slug": "tangerang",
+      "count": 2,
+      "stores": 2,
+      "cafes": 0
+    },
+    "yogyakarta": {
+      "name": "YOGYAKARTA",
+      "city_slug": "yogyakarta",
+      "count": 6,
+      "stores": 6,
+      "cafes": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "family": "spbu",
+  "province": "Sumatera Barat",
+  "province_slug": "sumatera-barat",
+  "city": "Padang (Kota)",
+  "city_slug": "padang-kota",
+  "count": 11,
+  "outlets": [
+    {
+      "id": "11251502",
+      "address": "Jl. S. Parman"
+    },
+    {
+      "id": "11252501",
+      "address": "Jl. Sutan Syahrir No. 08"
+    },
+    {
+      "id": "14251503",
+      "address": "Jl. Ir. H. Juanda Lolong"
+    },
+    {
+      "id": "14251509",
+      "address": "Jl. Veteran No 49"
+    },
+    {
+      "id": "14251518",
+      "address": "Jl. By Pass Km7"
+    },
+    {
+      "id": "14251520",
+      "address": "Jl. By Pass Km 19"
+    },
+    {
+      "id": "14251523",
+      "address": "Jl. Khatib Sulaiman No 50"
+    },
+    {
+      "id": "14251576",
+      "address": "Jl. Adinegoro No 36"
+    },
+    {
+      "id": "14251583",
+      "address": "Jl. Khatib Sulaiman.Padang"
+    },
+    {
+      "id": "14252514",
+      "address": "Jl. Batang Arau No. 68"
+    },
+    {
+      "id": "14252582",
+      "address": "Jl. Perintis Kemerdekaan No 45. Padang"
+    }
+  ]
+}

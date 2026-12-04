@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Sulawesi Barat",
+  "province_slug": "sulawesi-barat",
+  "city": "Mamuju Tengah (Kabupaten)",
+  "city_slug": "mamuju-tengah-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "7491504",
+      "address": "Jl. Trans Topoyo-Palu"
+    },
+    {
+      "id": "7491508",
+      "address": "Jl. Trans Mamuju-Palu"
+    }
+  ]
+}

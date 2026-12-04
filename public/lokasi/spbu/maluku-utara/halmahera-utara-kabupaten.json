@@ -1,0 +1,22 @@
+{
+  "family": "spbu",
+  "province": "Maluku Utara",
+  "province_slug": "maluku-utara",
+  "city": "Halmahera Utara (Kabupaten)",
+  "city_slug": "halmahera-utara-kabupaten",
+  "count": 3,
+  "outlets": [
+    {
+      "id": "8497704",
+      "address": "Jl. Kemakmuran - Spbu Wosia"
+    },
+    {
+      "id": "8497705",
+      "address": "Jl. Lintas Tobelo - Galela"
+    },
+    {
+      "id": "8497706",
+      "address": "Jl. Trans Halmahera - Desa Gayok"
+    }
+  ]
+}

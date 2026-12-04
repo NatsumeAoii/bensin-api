@@ -1,0 +1,164 @@
+{
+  "family": "lpg",
+  "province": "Sulawesi Tenggara",
+  "province_slug": "sulawesi-tenggara",
+  "count": 22,
+  "agent_count": 6,
+  "outlet_count": 16,
+  "locations": [
+    {
+      "id": "8f718569-6575-44ab-a225-3ea8146134d8",
+      "name": "AGEN LPG PT ASGA ENERGI PRATAMA",
+      "type": "Agen",
+      "city": "Kab. Konawe Selatan",
+      "address": "Jalan Mayjen Katamso No 288 Kelurahan Lebo Jaya Kecamatan Konda"
+    },
+    {
+      "id": "693eba70-f080-4c99-9442-eb6d4f499c48",
+      "name": "AGEN LPG PT SUMBER REJEKI POLEANG",
+      "type": "Agen",
+      "city": "Kab. Bombana",
+      "address": "Jalan Yos Sudarso Desa Lantawonua Kecamatan Rumbia Kabupaten Bombana"
+    },
+    {
+      "id": "625e62c0-7516-4f9e-a11e-05d704aacb45",
+      "name": "AGEN LPG PT TARUNA PRATAMA MANDIRI",
+      "type": "Agen",
+      "city": "Kota Kendari",
+      "address": "Jalan Rambutan No 6"
+    },
+    {
+      "id": "b61d10bd-94cd-4d67-b917-645762e069b7",
+      "name": "AGEN LPG PT TB",
+      "type": "Agen",
+      "city": "Kota Bau Bau",
+      "address": "Jalan Yos Sudarso No 16"
+    },
+    {
+      "id": "1f677c59-f574-4285-b83a-9ed9c6594c9e",
+      "name": "AGEN LPG PT TJ ABADI",
+      "type": "Agen",
+      "city": "Kota Bau Bau",
+      "address": "Jalan Yos Sudarso No 16"
+    },
+    {
+      "id": "f2c5975a-df00-4fbc-a79e-5f1298374d00",
+      "name": "AGEN LPG UD GAS MAJU",
+      "type": "Agen",
+      "city": "Kab. Konawe Selatan",
+      "address": "Desa Sumber Sari Kecamatan Moramo Kabupaten Konawe Selatan Provinsi Sulawesi Tenggara"
+    },
+    {
+      "id": "ebb63738-b810-4e3b-afe1-8c1185a38dcb",
+      "name": "OUTLET LPG NPSO - ALFIAN",
+      "type": "Outlet",
+      "city": "Kab. Kolaka",
+      "address": "Kelurahan Ulunggolaka Kecamatan Latambaga Kabupaten Kolaka"
+    },
+    {
+      "id": "ebb63738-b810-4e3b-afe1-8c1185a38dcb",
+      "name": "OUTLET LPG NPSO - ALFIAN",
+      "type": "Outlet",
+      "city": "Kab. Kolaka",
+      "address": "Kelurahan Ulunggolaka Kecamatan Latambaga Kabupaten Kolaka"
+    },
+    {
+      "id": "6ca69f06-bd5f-4dec-add4-cbc82d6934cb",
+      "name": "OUTLET LPG NPSO - ANDI MASYITHA MANDAFI",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Kosgoro Perumahan Baruga Alam Lestari"
+    },
+    {
+      "id": "d92a946c-b7c1-4685-bae9-bc8d6c67f29e",
+      "name": "OUTLET LPG NPSO - BUSTAM",
+      "type": "Outlet",
+      "city": "Kab. Kolaka",
+      "address": "Jalan Konggoasa No 60"
+    },
+    {
+      "id": "24c5ec83-6961-48b0-8f37-2a9c7eab28d4",
+      "name": "OUTLET LPG NPSO - CAHAYA BENSA GAS",
+      "type": "Outlet",
+      "city": "Kab. Konawe Selatan",
+      "address": "Jalan Mayjend Katamso Dusun 02 Desa Konda Satu"
+    },
+    {
+      "id": "a6cef4c4-7f43-4f67-9c75-b5c6ae716731",
+      "name": "OUTLET LPG NPSO - DAVIGAS",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Ahmad Yani No 172 Kel Wua Wua"
+    },
+    {
+      "id": "c3f8026c-9657-469b-9de9-974d448c539c",
+      "name": "OUTLET LPG NPSO - FADIL",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan R Suprapto No 167"
+    },
+    {
+      "id": "8212ba72-3a32-40f1-9e5c-5d2bf5bef65e",
+      "name": "OUTLET LPG NPSO - LA ODE",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Btn Graha Reksa Kencana Blok R 16"
+    },
+    {
+      "id": "0b183f83-6c52-4055-b57f-ebd5ee23f8ad",
+      "name": "OUTLET LPG NPSO - MASHUDA",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Ahmad Yani Lr Sahabat No 44a"
+    },
+    {
+      "id": "66cbcf36-d52b-4790-99e2-11adcb4ad117",
+      "name": "OUTLET LPG NPSO - NURHAYANI",
+      "type": "Outlet",
+      "city": "Kab. Wakatobi",
+      "address": "Kota Kelurahan Mandati I Wangi Wangi Selatan"
+    },
+    {
+      "id": "4e11e337-42aa-4c44-8e03-1f6c4e9e71be",
+      "name": "OUTLET LPG NPSO - SHAKY TARIKA GASINDO",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Made Sabara"
+    },
+    {
+      "id": "0c2edaed-ccb9-4e20-86d4-a8cf37992e05",
+      "name": "OUTLET LPG NPSO - SUKRISNA TARIGASINDO",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Made Sabara Kelurahan Sorumba Kecamatan Mandonga"
+    },
+    {
+      "id": "cb915869-78d6-4f69-ab0c-ce3dc1f5d2dc",
+      "name": "OUTLET LPG NPSO - TOKO MULIA JAYA",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Malaka Kelurahan Kambu Kecamatan Kambu"
+    },
+    {
+      "id": "8056881f-3296-4a54-9585-b922ac9aa5dc",
+      "name": "OUTLET LPG NPSO - UFRIANTI",
+      "type": "Outlet",
+      "city": "Kab. Konawe Selatan",
+      "address": "Desa Matambawi Kecamatan Tinanggea Kabupaten Konawe Selatan"
+    },
+    {
+      "id": "8813af8e-2390-4062-a7b0-05311d5d1555",
+      "name": "OUTLET LPG NPSO - YARTON",
+      "type": "Outlet",
+      "city": "Kota Kendari",
+      "address": "Jalan Kapten P Tendean"
+    },
+    {
+      "id": "9dc56826-aaf0-488b-a6cf-5b1ee960bdfb",
+      "name": "OUTLET LPG NPSO - ZAIDIQ",
+      "type": "Outlet",
+      "city": "Kab. Konawe Selatan",
+      "address": "Desa Matambawi Kec Tinanggea"
+    }
+  ]
+}

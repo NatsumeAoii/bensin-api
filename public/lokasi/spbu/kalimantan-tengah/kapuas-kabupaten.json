@@ -1,0 +1,18 @@
+{
+  "family": "spbu",
+  "province": "Kalimantan Tengah",
+  "province_slug": "kalimantan-tengah",
+  "city": "Kapuas (Kabupaten)",
+  "city_slug": "kapuas-kabupaten",
+  "count": 2,
+  "outlets": [
+    {
+      "id": "6473501",
+      "address": "Jl. Trans Kalimantan"
+    },
+    {
+      "id": "6473503",
+      "address": "Jl. Trans Kalimantan, Kapuas"
+    }
+  ]
+}

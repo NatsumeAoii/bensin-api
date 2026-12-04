@@ -1,0 +1,158 @@
+{
+  "family": "spbu",
+  "province": "DKI Jakarta",
+  "province_slug": "dki-jakarta",
+  "city": "Jakarta Utara (Kota)",
+  "city_slug": "jakarta-utara-kota",
+  "count": 37,
+  "outlets": [
+    {
+      "id": "3314201",
+      "address": "Jl. Pegangsaan Dua No.81"
+    },
+    {
+      "id": "3314401",
+      "address": "Jl. Pluit Raya No.3"
+    },
+    {
+      "id": "3414101",
+      "address": "Jl. Tipar Cakung No.48"
+    },
+    {
+      "id": "3414103",
+      "address": "Jl. Plumpang Semper No.54"
+    },
+    {
+      "id": "3414105",
+      "address": "Jl. Raya Cakung Cilincing No.89"
+    },
+    {
+      "id": "3414106",
+      "address": "Jl. Bidara No. 5 Marunda"
+    },
+    {
+      "id": "3414107",
+      "address": "Jl. Raya Cacing Kbn Cakung"
+    },
+    {
+      "id": "3414108",
+      "address": "Jl. Surabaya Kav. C 3-4, Kbn Marunda"
+    },
+    {
+      "id": "3414109",
+      "address": "Jl. Raya Cilincing"
+    },
+    {
+      "id": "3414201",
+      "address": "Jl. Boulevard Barat Blok XB"
+    },
+    {
+      "id": "3414203",
+      "address": "Jl. Raya Cakung Cilingcing"
+    },
+    {
+      "id": "3414205",
+      "address": "Jl. Boulevard Timur"
+    },
+    {
+      "id": "3414206",
+      "address": "Jl. Pegangsaan 2 Kelapa Gading"
+    },
+    {
+      "id": "3414208",
+      "address": "Jl. Boulevard Artha Gading Kav A3"
+    },
+    {
+      "id": "3414209",
+      "address": "Jl. Logistik Pegangsaan Dua No.85"
+    },
+    {
+      "id": "3414210",
+      "address": "Jl. Bulevard Artha Gading Blok D No. 2"
+    },
+    {
+      "id": "3414301",
+      "address": "Jl. Danau Sunter Utara Blok F20 No.30 Sunter Agung"
+    },
+    {
+      "id": "3414304",
+      "address": "Jl. Tongkol No. 7"
+    },
+    {
+      "id": "3414305",
+      "address": "Jl. Sunter Kemayoran No. 45"
+    },
+    {
+      "id": "3414306",
+      "address": "Jl. Danau Sunter Selatan"
+    },
+    {
+      "id": "3414307",
+      "address": "Jl. Danau Sunter Selatan Blok O5 No.10"
+    },
+    {
+      "id": "3414308",
+      "address": "Jl. Enggano 14-16"
+    },
+    {
+      "id": "3414310",
+      "address": "Jl. Gaya Motor Raya No. 13"
+    },
+    {
+      "id": "3414401",
+      "address": "Jl. Pluit Raya Selatan 10"
+    },
+    {
+      "id": "3414402",
+      "address": "Jl. Lodan Raya No 103 Marina Jaya Ancol"
+    },
+    {
+      "id": "3414403",
+      "address": "Jl. Raya Pluit Selatan No.10 Jakarta Utara"
+    },
+    {
+      "id": "3414405",
+      "address": "Jl. Kampung Bandan No 30"
+    },
+    {
+      "id": "3414406",
+      "address": "Jl. Komplek Pelelangan Ikan"
+    },
+    {
+      "id": "3414407",
+      "address": "Jl. Jembatan Tiga Blok F 4-5"
+    },
+    {
+      "id": "3414408",
+      "address": "Jl. Budi Mulya Raya"
+    },
+    {
+      "id": "3414409",
+      "address": "Jl. Kapuk Kamal Raya No.133"
+    },
+    {
+      "id": "3414410",
+      "address": "Jl. Kapuk Raya No. 36, Kamal Muara Penjaringan Jakarta Utara"
+    },
+    {
+      "id": "3414411",
+      "address": "Jl. Kapuk Kamal Raya No.1A Penjaringan Jakarta Utara"
+    },
+    {
+      "id": "3414413",
+      "address": "Jl. Benyamin Sueb Blok C4"
+    },
+    {
+      "id": "3414414",
+      "address": "Jl. Gedong Panjang No.44"
+    },
+    {
+      "id": "3414415",
+      "address": "Jl. Bukit Golf Mediterania Pantai Indah Kapuk"
+    },
+    {
+      "id": "3414416",
+      "address": "Jl. Pluit Permai Raya"
+    }
+  ]
+}
