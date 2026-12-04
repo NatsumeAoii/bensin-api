@@ -135,7 +135,7 @@ pipeline falls back to `/price` so a metadata outage does not stop the refresh.
 Production base URL:
 
 ```text
-https://nasgunawann.github.io/bensin-api
+https://portfolio.whub.my.id/bensin-api
 ```
 
 | Endpoint                           | Purpose                                                                |
