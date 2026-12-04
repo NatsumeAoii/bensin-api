@@ -2,7 +2,7 @@
   "province": "Prov. Aceh",
   "province_slug": "aceh",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-04T08:17:15.206331Z",
+  "synced_at": "2026-12-04T08:41:37.453851Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-04T08:17:15.206116Z",
+  "generated_at": "2026-12-04T08:41:37.453567Z",
   "source_status": "fallback",
-  "source_snapshot_at": "2026-12-04T08:17:04.102042Z",
+  "source_snapshot_at": "2026-12-04T08:41:24.825320Z",
   "source_fetched_at": null,
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
