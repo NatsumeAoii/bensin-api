@@ -102,9 +102,23 @@ staged tree, and swaps it into `public/lokasi/` only after validation passes.
 MyPertamina serves these location feeds through a CloudFront distribution that
 returns `403 Forbidden` outside Indonesia (verified: Indonesian IPs get `200`,
 Singapore and every other tested country get `403`). Run this command from an
-Indonesian network. GitHub-hosted runners cannot fetch these feeds, so
-`sync.yml` treats the location step as non-fatal, refreshes prices regardless,
-and writes a warning to the job summary.
+Indonesian network. GitHub-hosted runners cannot fetch these feeds directly.
+
+For the scheduled workflow, `scripts/location-relay.py` runs on an Indonesian
+machine and is exposed through a Cloudflare Tunnel. The workflow reads
+`LOCATION_RELAY_URL` (repository variable) and `LOCATION_RELAY_TOKEN`
+(repository secret); unset values fall back to the direct API. If the relay is
+down, the location step is non-fatal, prices still publish, and the job summary
+shows a warning.
+
+```powershell
+$env:LOCATION_RELAY_TOKEN = "<token>"
+python scripts/location-relay.py
+cloudflared tunnel --config "$env:USERPROFILE\.cloudflared\config.yml" run bensin-location
+```
+
+The relay binds to `127.0.0.1:8787`, only proxies the known location paths, and
+requires the token header.
 
 The generator writes `v1/index.json`, `v1/nasional.json`,
 `v1/provinsi/*.json`, and `v1/history/` through a temporary staging tree. The

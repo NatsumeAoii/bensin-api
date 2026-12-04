@@ -39,7 +39,10 @@ import httpx
 from pipeline.config import ROOT
 from pipeline.fetch_normalize import slugify
 
-API_BASE = "https://api.web.mypertamina.id"
+API_BASE = (
+    os.environ.get("LOCATION_API_BASE") or "https://api.web.mypertamina.id"
+).rstrip("/")
+LOCATION_API_TOKEN = os.environ.get("LOCATION_API_TOKEN", "").strip()
 LOCATION_DIR = os.path.join(ROOT, "public", "lokasi")
 PAGE_LIMIT = 100
 SPBU_PAGE_LIMIT = 10
@@ -57,6 +60,8 @@ API_HEADERS = {
         "Chrome/131.0.0.0 Safari/537.36"
     ),
 }
+if LOCATION_API_TOKEN:
+    API_HEADERS["x-relay-token"] = LOCATION_API_TOKEN
 
 # Upstream JSON feeds used by the MyPertamina location pages. Kept in one
 # place so the published summary can name the exact sources it validated.
