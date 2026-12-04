@@ -181,3 +181,25 @@ def test_publish_keeps_the_previous_tree_when_the_build_fails(tmp_path, monkeypa
         locations.publish(_raw(), str(target))
 
     assert (target / "keep.txt").read_text(encoding="utf-8") == "keep"
+
+class _ForbiddenResponse:
+    status_code = 403
+
+    def raise_for_status(self):
+        raise AssertionError("403 should be handled before raise_for_status")
+
+
+class _ForbiddenClient:
+    def __init__(self):
+        self.calls = 0
+
+    def get(self, path, params=None):
+        self.calls += 1
+        return _ForbiddenResponse()
+
+
+def test_get_json_reports_the_indonesia_only_geo_block_without_retrying():
+    client = _ForbiddenClient()
+    with pytest.raises(PermissionError, match="only allows Indonesian IPs"):
+        locations._get_json(client, "/channel")
+    assert client.calls == 1

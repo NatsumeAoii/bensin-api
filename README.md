@@ -99,6 +99,13 @@ python -m pipeline.locations --fetch
 The location command validates the upstream headline counts, writes a complete
 staged tree, and swaps it into `public/lokasi/` only after validation passes.
 
+MyPertamina serves these location feeds through a CloudFront distribution that
+returns `403 Forbidden` outside Indonesia (verified: Indonesian IPs get `200`,
+Singapore and every other tested country get `403`). Run this command from an
+Indonesian network. GitHub-hosted runners cannot fetch these feeds, so
+`sync.yml` treats the location step as non-fatal, refreshes prices regardless,
+and writes a warning to the job summary.
+
 The generator writes `v1/index.json`, `v1/nasional.json`,
 `v1/provinsi/*.json`, and `v1/history/` through a temporary staging tree. The
 published tree is replaced only after schema, cross-file, history, and sanity

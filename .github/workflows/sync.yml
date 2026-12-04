@@ -38,9 +38,26 @@ jobs:
       - name: Run generator (fetch upstream)
         run: |
           python pipeline/fetch_normalize.py --fetch
+      # MyPertamina's location feeds sit behind a CloudFront country allowlist:
+      # only Indonesian IPs get 200. GitHub-hosted runners are outside Indonesia,
+      # so this step cannot succeed there. Keep it non-fatal so price/history
+      # updates still commit and deploy; the warning below makes the gap visible.
       - name: Generate location directory (fetch upstream)
+        id: locations
+        continue-on-error: true
         run: |
           python -m pipeline.locations --fetch
+      - name: Report location refresh status
+        if: steps.locations.outcome == 'failure'
+        run: |
+          echo "::warning title=Location feeds blocked::MyPertamina returns 403 outside Indonesia; prices will still be committed."
+          {
+            echo "### Location refresh skipped"
+            echo ""
+            echo "MyPertamina's CloudFront allowlist returned 403 for the location feeds."
+            echo "Only Indonesian IPs can fetch SPBU, LPG, EV, and Bright data."
+            echo "Prices and history were still refreshed."
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Validate location directory
         run: |
           python -m pipeline.locations --check

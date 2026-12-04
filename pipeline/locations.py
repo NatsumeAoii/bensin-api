@@ -169,6 +169,12 @@ def _get_json(
     for attempt in range(1, FETCH_RETRIES + 1):
         try:
             response = client.get(path, params=params)
+            if response.status_code == 403:
+                raise PermissionError(
+                    f"{path} returned 403 Forbidden. MyPertamina's CDN only "
+                    "allows Indonesian IPs; run the location refresh from an "
+                    "Indonesian network or an Indonesian relay."
+                )
             response.raise_for_status()
             payload = response.json()
             if payload.get("status") != "success":
@@ -177,6 +183,8 @@ def _get_json(
                     f"{payload.get('message')!r}"
                 )
             return payload
+        except PermissionError:
+            raise
         except Exception as exc:  # noqa: BLE001 - network boundary
             last_error = exc
             if attempt < FETCH_RETRIES:
