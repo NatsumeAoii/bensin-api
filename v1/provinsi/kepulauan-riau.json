@@ -2,7 +2,7 @@
   "province": "Prov. Kepulauan Riau",
   "province_slug": "kepulauan-riau",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-05T15:14:53.316849Z",
+  "synced_at": "2026-12-05T23:48:43.821719Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-05T15:14:53.314951Z",
-  "source_status": "fresh",
-  "source_snapshot_at": "2026-12-05T15:14:53.309601Z",
-  "source_fetched_at": "2026-12-05T15:14:53.309663Z",
+  "generated_at": "2026-12-05T23:48:43.818608Z",
+  "source_status": "fallback",
+  "source_snapshot_at": "2026-12-05T23:48:19.845708Z",
+  "source_fetched_at": null,
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
