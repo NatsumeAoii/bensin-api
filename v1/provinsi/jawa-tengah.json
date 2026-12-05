@@ -2,7 +2,7 @@
   "province": "Prov. Jawa Tengah",
   "province_slug": "jawa-tengah",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-05T05:56:05.608512Z",
+  "synced_at": "2026-12-05T09:34:14.611079Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-05T05:56:05.605314Z",
+  "generated_at": "2026-12-05T09:34:14.607584Z",
   "source_status": "fresh",
-  "source_snapshot_at": "2026-12-05T05:56:05.595746Z",
-  "source_fetched_at": "2026-12-05T05:56:05.595796Z",
+  "source_snapshot_at": "2026-12-05T09:34:14.603649Z",
+  "source_fetched_at": "2026-12-05T09:34:14.603693Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
