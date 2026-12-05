@@ -3,11 +3,11 @@
   "version": "v1",
   "author": "Nasrullah Gunawan",
   "github_repository": "https://github.com/NatsumeAoii/bensin-api",
-  "synced_at": "2026-12-05T05:08:13.025216Z",
-  "generated_at": "2026-12-05T05:08:13.025225Z",
-  "source_status": "fallback",
-  "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-  "source_fetched_at": null,
+  "synced_at": "2026-12-05T05:24:23.295492Z",
+  "generated_at": "2026-12-05T05:24:23.295500Z",
+  "source_status": "fresh",
+  "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+  "source_fetched_at": "2026-12-05T05:24:23.286195Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
   "provinsi_count": 40,
@@ -17,360 +17,360 @@
       "slug": "aceh",
       "path": "/v1/provinsi/aceh.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.025515Z",
+      "synced_at": "2026-12-05T05:24:23.295572Z",
       "products_count": 9,
-      "file_size_bytes": 1936
+      "file_size_bytes": 1958
     },
     "free-trade-zone-ftz-sabang": {
       "name": "Free Trade Zone (FTZ) Sabang",
       "slug": "free-trade-zone-ftz-sabang",
       "path": "/v1/provinsi/free-trade-zone-ftz-sabang.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026009Z",
+      "synced_at": "2026-12-05T05:24:23.296002Z",
       "products_count": 9,
-      "file_size_bytes": 1978
+      "file_size_bytes": 2000
     },
     "sumatera-utara": {
       "name": "Prov. Sumatera Utara",
       "slug": "sumatera-utara",
       "path": "/v1/provinsi/sumatera-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026302Z",
+      "synced_at": "2026-12-05T05:24:23.296230Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "sumatera-barat": {
       "name": "Prov. Sumatera Barat",
       "slug": "sumatera-barat",
       "path": "/v1/provinsi/sumatera-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026570Z",
+      "synced_at": "2026-12-05T05:24:23.296424Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "riau": {
       "name": "Prov. Riau",
       "slug": "riau",
       "path": "/v1/provinsi/riau.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026828Z",
+      "synced_at": "2026-12-05T05:24:23.296616Z",
       "products_count": 9,
-      "file_size_bytes": 1936
+      "file_size_bytes": 1958
     },
     "kepulauan-riau": {
       "name": "Prov. Kepulauan Riau",
       "slug": "kepulauan-riau",
       "path": "/v1/provinsi/kepulauan-riau.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.027114Z",
+      "synced_at": "2026-12-05T05:24:23.296805Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "free-trade-zone-ftz-batam": {
       "name": "Free Trade Zone (FTZ) Batam",
       "slug": "free-trade-zone-ftz-batam",
       "path": "/v1/provinsi/free-trade-zone-ftz-batam.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.028566Z",
+      "synced_at": "2026-12-05T05:24:23.296992Z",
       "products_count": 9,
-      "file_size_bytes": 1974
+      "file_size_bytes": 1996
     },
     "jambi": {
       "name": "Prov. Jambi",
       "slug": "jambi",
       "path": "/v1/provinsi/jambi.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.028832Z",
+      "synced_at": "2026-12-05T05:24:23.297191Z",
       "products_count": 9,
-      "file_size_bytes": 1938
+      "file_size_bytes": 1960
     },
     "bengkulu": {
       "name": "Prov. Bengkulu",
       "slug": "bengkulu",
       "path": "/v1/provinsi/bengkulu.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029107Z",
+      "synced_at": "2026-12-05T05:24:23.297420Z",
       "products_count": 9,
-      "file_size_bytes": 1944
+      "file_size_bytes": 1966
     },
     "sumatera-selatan": {
       "name": "Prov. Sumatera Selatan",
       "slug": "sumatera-selatan",
       "path": "/v1/provinsi/sumatera-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029365Z",
+      "synced_at": "2026-12-05T05:24:23.297598Z",
       "products_count": 9,
-      "file_size_bytes": 1960
+      "file_size_bytes": 1982
     },
     "bangka-belitung": {
       "name": "Prov. Bangka-Belitung",
       "slug": "bangka-belitung",
       "path": "/v1/provinsi/bangka-belitung.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029623Z",
+      "synced_at": "2026-12-05T05:24:23.297777Z",
       "products_count": 9,
-      "file_size_bytes": 1958
+      "file_size_bytes": 1980
     },
     "lampung": {
       "name": "Prov. Lampung",
       "slug": "lampung",
       "path": "/v1/provinsi/lampung.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029877Z",
+      "synced_at": "2026-12-05T05:24:23.297947Z",
       "products_count": 9,
-      "file_size_bytes": 1942
+      "file_size_bytes": 1964
     },
     "dki-jakarta": {
       "name": "Prov. DKI Jakarta",
       "slug": "dki-jakarta",
       "path": "/v1/provinsi/dki-jakarta.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030154Z",
+      "synced_at": "2026-12-05T05:24:23.298136Z",
       "products_count": 9,
-      "file_size_bytes": 1949
+      "file_size_bytes": 1971
     },
     "banten": {
       "name": "Prov. Banten",
       "slug": "banten",
       "path": "/v1/provinsi/banten.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030416Z",
+      "synced_at": "2026-12-05T05:24:23.298320Z",
       "products_count": 9,
-      "file_size_bytes": 1939
+      "file_size_bytes": 1961
     },
     "jawa-barat": {
       "name": "Prov. Jawa Barat",
       "slug": "jawa-barat",
       "path": "/v1/provinsi/jawa-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030668Z",
+      "synced_at": "2026-12-05T05:24:23.298500Z",
       "products_count": 9,
-      "file_size_bytes": 1947
+      "file_size_bytes": 1969
     },
     "jawa-tengah": {
       "name": "Prov. Jawa Tengah",
       "slug": "jawa-tengah",
       "path": "/v1/provinsi/jawa-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030923Z",
+      "synced_at": "2026-12-05T05:24:23.298677Z",
       "products_count": 9,
-      "file_size_bytes": 1949
+      "file_size_bytes": 1971
     },
     "di-yogyakarta": {
       "name": "Prov. DI Yogyakarta",
       "slug": "di-yogyakarta",
       "path": "/v1/provinsi/di-yogyakarta.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031204Z",
+      "synced_at": "2026-12-05T05:24:23.298846Z",
       "products_count": 9,
-      "file_size_bytes": 1953
+      "file_size_bytes": 1975
     },
     "jawa-timur": {
       "name": "Prov. Jawa Timur",
       "slug": "jawa-timur",
       "path": "/v1/provinsi/jawa-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031454Z",
+      "synced_at": "2026-12-05T05:24:23.299029Z",
       "products_count": 9,
-      "file_size_bytes": 1947
+      "file_size_bytes": 1969
     },
     "bali": {
       "name": "Prov. Bali",
       "slug": "bali",
       "path": "/v1/provinsi/bali.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031704Z",
+      "synced_at": "2026-12-05T05:24:23.299218Z",
       "products_count": 9,
-      "file_size_bytes": 1936
+      "file_size_bytes": 1958
     },
     "nusa-tenggara-barat": {
       "name": "Prov. Nusa Tenggara Barat",
       "slug": "nusa-tenggara-barat",
       "path": "/v1/provinsi/nusa-tenggara-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031961Z",
+      "synced_at": "2026-12-05T05:24:23.299396Z",
       "products_count": 9,
-      "file_size_bytes": 1966
+      "file_size_bytes": 1988
     },
     "nusa-tenggara-timur": {
       "name": "Prov. Nusa Tenggara Timur",
       "slug": "nusa-tenggara-timur",
       "path": "/v1/provinsi/nusa-tenggara-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032234Z",
+      "synced_at": "2026-12-05T05:24:23.299572Z",
       "products_count": 9,
-      "file_size_bytes": 1965
+      "file_size_bytes": 1987
     },
     "kalimantan-barat": {
       "name": "Prov. Kalimantan Barat",
       "slug": "kalimantan-barat",
       "path": "/v1/provinsi/kalimantan-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032488Z",
+      "synced_at": "2026-12-05T05:24:23.299747Z",
       "products_count": 9,
-      "file_size_bytes": 1960
+      "file_size_bytes": 1982
     },
     "kalimantan-tengah": {
       "name": "Prov. Kalimantan Tengah",
       "slug": "kalimantan-tengah",
       "path": "/v1/provinsi/kalimantan-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032803Z",
+      "synced_at": "2026-12-05T05:24:23.299920Z",
       "products_count": 9,
-      "file_size_bytes": 1962
+      "file_size_bytes": 1984
     },
     "kalimantan-selatan": {
       "name": "Prov. Kalimantan Selatan",
       "slug": "kalimantan-selatan",
       "path": "/v1/provinsi/kalimantan-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033077Z",
+      "synced_at": "2026-12-05T05:24:23.300108Z",
       "products_count": 9,
-      "file_size_bytes": 1964
+      "file_size_bytes": 1986
     },
     "kalimantan-timur": {
       "name": "Prov. Kalimantan Timur",
       "slug": "kalimantan-timur",
       "path": "/v1/provinsi/kalimantan-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033330Z",
+      "synced_at": "2026-12-05T05:24:23.300285Z",
       "products_count": 9,
-      "file_size_bytes": 1960
+      "file_size_bytes": 1982
     },
     "kalimantan-utara": {
       "name": "Prov. Kalimantan Utara",
       "slug": "kalimantan-utara",
       "path": "/v1/provinsi/kalimantan-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033578Z",
+      "synced_at": "2026-12-05T05:24:23.300509Z",
       "products_count": 9,
-      "file_size_bytes": 1960
+      "file_size_bytes": 1982
     },
     "sulawesi-utara": {
       "name": "Prov. Sulawesi Utara",
       "slug": "sulawesi-utara",
       "path": "/v1/provinsi/sulawesi-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033865Z",
+      "synced_at": "2026-12-05T05:24:23.300687Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "gorontalo": {
       "name": "Prov. Gorontalo",
       "slug": "gorontalo",
       "path": "/v1/provinsi/gorontalo.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034175Z",
+      "synced_at": "2026-12-05T05:24:23.300858Z",
       "products_count": 9,
-      "file_size_bytes": 1946
+      "file_size_bytes": 1968
     },
     "sulawesi-tengah": {
       "name": "Prov. Sulawesi Tengah",
       "slug": "sulawesi-tengah",
       "path": "/v1/provinsi/sulawesi-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034433Z",
+      "synced_at": "2026-12-05T05:24:23.301029Z",
       "products_count": 9,
-      "file_size_bytes": 1958
+      "file_size_bytes": 1980
     },
     "sulawesi-tenggara": {
       "name": "Prov. Sulawesi Tenggara",
       "slug": "sulawesi-tenggara",
       "path": "/v1/provinsi/sulawesi-tenggara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034691Z",
+      "synced_at": "2026-12-05T05:24:23.301218Z",
       "products_count": 9,
-      "file_size_bytes": 1962
+      "file_size_bytes": 1984
     },
     "sulawesi-selatan": {
       "name": "Prov. Sulawesi Selatan",
       "slug": "sulawesi-selatan",
       "path": "/v1/provinsi/sulawesi-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034950Z",
+      "synced_at": "2026-12-05T05:24:23.301396Z",
       "products_count": 9,
-      "file_size_bytes": 1960
+      "file_size_bytes": 1982
     },
     "sulawesi-barat": {
       "name": "Prov. Sulawesi Barat",
       "slug": "sulawesi-barat",
       "path": "/v1/provinsi/sulawesi-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035227Z",
+      "synced_at": "2026-12-05T05:24:23.301562Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "maluku": {
       "name": "Prov. Maluku",
       "slug": "maluku",
       "path": "/v1/provinsi/maluku.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035479Z",
+      "synced_at": "2026-12-05T05:24:23.301746Z",
       "products_count": 9,
-      "file_size_bytes": 1942
+      "file_size_bytes": 1964
     },
     "maluku-utara": {
       "name": "Prov. Maluku Utara",
       "slug": "maluku-utara",
       "path": "/v1/provinsi/maluku-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035729Z",
+      "synced_at": "2026-12-05T05:24:23.301927Z",
       "products_count": 9,
-      "file_size_bytes": 1954
+      "file_size_bytes": 1976
     },
     "papua": {
       "name": "Prov. Papua",
       "slug": "papua",
       "path": "/v1/provinsi/papua.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035976Z",
+      "synced_at": "2026-12-05T05:24:23.302109Z",
       "products_count": 9,
-      "file_size_bytes": 1939
+      "file_size_bytes": 1961
     },
     "papua-barat": {
       "name": "Prov. Papua Barat",
       "slug": "papua-barat",
       "path": "/v1/provinsi/papua-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036252Z",
+      "synced_at": "2026-12-05T05:24:23.302290Z",
       "products_count": 9,
-      "file_size_bytes": 1951
+      "file_size_bytes": 1973
     },
     "papua-selatan": {
       "name": "Prov. Papua Selatan",
       "slug": "papua-selatan",
       "path": "/v1/provinsi/papua-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036499Z",
+      "synced_at": "2026-12-05T05:24:23.302463Z",
       "products_count": 9,
-      "file_size_bytes": 1956
+      "file_size_bytes": 1978
     },
     "papua-pegunungan": {
       "name": "Prov. Papua Pegunungan",
       "slug": "papua-pegunungan",
       "path": "/v1/provinsi/papua-pegunungan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036751Z",
+      "synced_at": "2026-12-05T05:24:23.302630Z",
       "products_count": 9,
-      "file_size_bytes": 1962
+      "file_size_bytes": 1984
     },
     "papua-tengah": {
       "name": "Prov. Papua Tengah",
       "slug": "papua-tengah",
       "path": "/v1/provinsi/papua-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.037019Z",
+      "synced_at": "2026-12-05T05:24:23.302803Z",
       "products_count": 9,
-      "file_size_bytes": 1954
+      "file_size_bytes": 1976
     },
     "papua-barat-daya": {
       "name": "Prov. Papua Barat Daya",
       "slug": "papua-barat-daya",
       "path": "/v1/provinsi/papua-barat-daya.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.037274Z",
+      "synced_at": "2026-12-05T05:24:23.302984Z",
       "products_count": 9,
-      "file_size_bytes": 1961
+      "file_size_bytes": 1983
     }
   },
   "endpoints": {

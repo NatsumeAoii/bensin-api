@@ -1,13 +1,13 @@
 {
   "version": "v1",
-  "synced_at": "2026-12-05T05:08:13.025216Z",
+  "synced_at": "2026-12-05T05:24:23.295492Z",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
   "provinces": [
     {
       "province": "Prov. Aceh",
       "province_slug": "aceh",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.025515Z",
+      "synced_at": "2026-12-05T05:24:23.295572Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -64,17 +64,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Free Trade Zone (FTZ) Sabang",
       "province_slug": "free-trade-zone-ftz-sabang",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026009Z",
+      "synced_at": "2026-12-05T05:24:23.296002Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -131,17 +131,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sumatera Utara",
       "province_slug": "sumatera-utara",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026302Z",
+      "synced_at": "2026-12-05T05:24:23.296230Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -198,17 +198,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sumatera Barat",
       "province_slug": "sumatera-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026570Z",
+      "synced_at": "2026-12-05T05:24:23.296424Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -265,17 +265,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Riau",
       "province_slug": "riau",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.026828Z",
+      "synced_at": "2026-12-05T05:24:23.296616Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -332,17 +332,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kepulauan Riau",
       "province_slug": "kepulauan-riau",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.027114Z",
+      "synced_at": "2026-12-05T05:24:23.296805Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -399,17 +399,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Free Trade Zone (FTZ) Batam",
       "province_slug": "free-trade-zone-ftz-batam",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.028566Z",
+      "synced_at": "2026-12-05T05:24:23.296992Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -466,17 +466,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Jambi",
       "province_slug": "jambi",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.028832Z",
+      "synced_at": "2026-12-05T05:24:23.297191Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -533,17 +533,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Bengkulu",
       "province_slug": "bengkulu",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029107Z",
+      "synced_at": "2026-12-05T05:24:23.297420Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -600,17 +600,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sumatera Selatan",
       "province_slug": "sumatera-selatan",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029365Z",
+      "synced_at": "2026-12-05T05:24:23.297598Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -667,17 +667,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Bangka-Belitung",
       "province_slug": "bangka-belitung",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029623Z",
+      "synced_at": "2026-12-05T05:24:23.297777Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -734,17 +734,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Lampung",
       "province_slug": "lampung",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.029877Z",
+      "synced_at": "2026-12-05T05:24:23.297947Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -801,17 +801,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. DKI Jakarta",
       "province_slug": "dki-jakarta",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030154Z",
+      "synced_at": "2026-12-05T05:24:23.298136Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -868,17 +868,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Banten",
       "province_slug": "banten",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030416Z",
+      "synced_at": "2026-12-05T05:24:23.298320Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -935,17 +935,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Jawa Barat",
       "province_slug": "jawa-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030668Z",
+      "synced_at": "2026-12-05T05:24:23.298500Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1002,17 +1002,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Jawa Tengah",
       "province_slug": "jawa-tengah",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.030923Z",
+      "synced_at": "2026-12-05T05:24:23.298677Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1069,17 +1069,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. DI Yogyakarta",
       "province_slug": "di-yogyakarta",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031204Z",
+      "synced_at": "2026-12-05T05:24:23.298846Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1136,17 +1136,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Jawa Timur",
       "province_slug": "jawa-timur",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031454Z",
+      "synced_at": "2026-12-05T05:24:23.299029Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1203,17 +1203,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Bali",
       "province_slug": "bali",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031704Z",
+      "synced_at": "2026-12-05T05:24:23.299218Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1270,17 +1270,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Nusa Tenggara Barat",
       "province_slug": "nusa-tenggara-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.031961Z",
+      "synced_at": "2026-12-05T05:24:23.299396Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1337,17 +1337,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Nusa Tenggara Timur",
       "province_slug": "nusa-tenggara-timur",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032234Z",
+      "synced_at": "2026-12-05T05:24:23.299572Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1404,17 +1404,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kalimantan Barat",
       "province_slug": "kalimantan-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032488Z",
+      "synced_at": "2026-12-05T05:24:23.299747Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1471,17 +1471,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kalimantan Tengah",
       "province_slug": "kalimantan-tengah",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.032803Z",
+      "synced_at": "2026-12-05T05:24:23.299920Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1538,17 +1538,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kalimantan Selatan",
       "province_slug": "kalimantan-selatan",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033077Z",
+      "synced_at": "2026-12-05T05:24:23.300108Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1605,17 +1605,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kalimantan Timur",
       "province_slug": "kalimantan-timur",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033330Z",
+      "synced_at": "2026-12-05T05:24:23.300285Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1672,17 +1672,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Kalimantan Utara",
       "province_slug": "kalimantan-utara",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033578Z",
+      "synced_at": "2026-12-05T05:24:23.300509Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1739,17 +1739,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sulawesi Utara",
       "province_slug": "sulawesi-utara",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.033865Z",
+      "synced_at": "2026-12-05T05:24:23.300687Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1806,17 +1806,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Gorontalo",
       "province_slug": "gorontalo",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034175Z",
+      "synced_at": "2026-12-05T05:24:23.300858Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1873,17 +1873,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sulawesi Tengah",
       "province_slug": "sulawesi-tengah",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034433Z",
+      "synced_at": "2026-12-05T05:24:23.301029Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -1940,17 +1940,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sulawesi Tenggara",
       "province_slug": "sulawesi-tenggara",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034691Z",
+      "synced_at": "2026-12-05T05:24:23.301218Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2007,17 +2007,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sulawesi Selatan",
       "province_slug": "sulawesi-selatan",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.034950Z",
+      "synced_at": "2026-12-05T05:24:23.301396Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2074,17 +2074,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Sulawesi Barat",
       "province_slug": "sulawesi-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035227Z",
+      "synced_at": "2026-12-05T05:24:23.301562Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2141,17 +2141,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Maluku",
       "province_slug": "maluku",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035479Z",
+      "synced_at": "2026-12-05T05:24:23.301746Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2208,17 +2208,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Maluku Utara",
       "province_slug": "maluku-utara",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035729Z",
+      "synced_at": "2026-12-05T05:24:23.301927Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2275,17 +2275,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua",
       "province_slug": "papua",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.035976Z",
+      "synced_at": "2026-12-05T05:24:23.302109Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2342,17 +2342,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua Barat",
       "province_slug": "papua-barat",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036252Z",
+      "synced_at": "2026-12-05T05:24:23.302290Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2409,17 +2409,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua Selatan",
       "province_slug": "papua-selatan",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036499Z",
+      "synced_at": "2026-12-05T05:24:23.302463Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2476,17 +2476,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua Pegunungan",
       "province_slug": "papua-pegunungan",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.036751Z",
+      "synced_at": "2026-12-05T05:24:23.302630Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2543,17 +2543,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua Tengah",
       "province_slug": "papua-tengah",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.037019Z",
+      "synced_at": "2026-12-05T05:24:23.302803Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2610,17 +2610,17 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     },
     {
       "province": "Prov. Papua Barat Daya",
       "province_slug": "papua-barat-daya",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-05T05:08:13.037274Z",
+      "synced_at": "2026-12-05T05:24:23.302984Z",
       "products": [
         {
           "product": "DEXLITE",
@@ -2677,16 +2677,16 @@
           "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
         }
       ],
-      "generated_at": "2026-12-05T05:08:13.025225Z",
-      "source_status": "fallback",
-      "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-      "source_fetched_at": null,
+      "generated_at": "2026-12-05T05:24:23.295500Z",
+      "source_status": "fresh",
+      "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+      "source_fetched_at": "2026-12-05T05:24:23.286195Z",
       "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
     }
   ],
-  "generated_at": "2026-12-05T05:08:13.025225Z",
-  "source_status": "fallback",
-  "source_snapshot_at": "2026-12-05T05:08:00.293571Z",
-  "source_fetched_at": null,
+  "generated_at": "2026-12-05T05:24:23.295500Z",
+  "source_status": "fresh",
+  "source_snapshot_at": "2026-12-05T05:24:23.286150Z",
+  "source_fetched_at": "2026-12-05T05:24:23.286195Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
