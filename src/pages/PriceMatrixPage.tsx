@@ -115,6 +115,10 @@ export default function PriceMatrixPage() {
     ? national.pertamina_updated_at.slice(0, 10)
     : "—";
   const syncedDate = national.synced_at.slice(0, 10);
+  const checkedDate = (national.source_fetched_at ?? national.synced_at).slice(
+    0,
+    10
+  );
 
   return (
     <div className="pb-2">
@@ -148,6 +152,10 @@ export default function PriceMatrixPage() {
             : []),
           {
             label: t("matrix.pertaminaPill", { date: pertaminaDate }),
+            tone: "neutral",
+          },
+          {
+            label: t("matrix.checkedPill", { date: checkedDate }),
             tone: "neutral",
           },
           {
