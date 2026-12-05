@@ -6,6 +6,7 @@ errno 18 (``EXDEV``). The pipeline must not abort or leave a half-published
 tree in that case.
 """
 import errno
+import json
 import os
 
 import pytest
@@ -121,6 +122,31 @@ def test_replace_tree_propagates_unexpected_errors_and_restores(tmp_path, monkey
 
     assert excinfo.value.errno == errno.EACCES
     assert (out / 'old.json').read_text(encoding='utf-8') == 'old'
+
+
+def test_publish_outputs_rejects_partial_province_feed(tmp_path, monkeypatch):
+    """M2: publishing must stop before staging when a province disappears."""
+    out = tmp_path / 'v1'
+    out.mkdir()
+    _write(str(out / 'index.json'), json.dumps({
+        'provinsi': {
+            'aceh': {'slug': 'aceh'},
+            'bali': {'slug': 'bali'},
+        }
+    }))
+    monkeypatch.setattr(fn, 'OUT_DIR', str(out))
+    monkeypatch.setattr(fn, 'ROOT', str(tmp_path))
+
+    with pytest.raises(ValueError, match='missing previously published provinces'):
+        fn.publish_outputs(
+            [{'province': 'Prov. Aceh', 'list_price': [
+                {'product': 'PERTAMAX', 'price': '12600'}
+            ]}],
+            'fresh',
+            None,
+            None,
+            None,
+        )
 
 
 def test_publish_outputs_stages_next_to_destination(tmp_path, monkeypatch):

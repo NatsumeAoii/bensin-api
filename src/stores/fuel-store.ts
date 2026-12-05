@@ -14,6 +14,9 @@ const RETRY_RESET_MS = 30_000;
 /** Module-level timers for retry count reset — not part of Zustand state. */
 const retryResetTimers: Record<string, ReturnType<typeof setTimeout>> = {};
 
+/** In-flight requests keyed by retry key, so concurrent callers share one fetch. */
+const inFlightRequests = new Map<string, Promise<void>>();
+
 interface FuelState {
   // Index data
   index: IndexResponse | null;
@@ -73,12 +76,17 @@ function parseRequestKey(key: string): {
  * Schedules a retry count reset after RETRY_RESET_MS when the max is hit, so a
  * user stranded by transient failures can try again once the window elapses.
  */
-function scheduleRetryReset(key: string, get: StoreGet, set: StoreSet): void {
+function scheduleRetryReset(
+  key: string,
+  get: StoreGet,
+  set: StoreSet,
+  delayMs: number = RETRY_RESET_MS
+): void {
   clearTimeout(retryResetTimers[key]);
   retryResetTimers[key] = setTimeout(() => {
     const state = get();
     set({ retryCount: { ...state.retryCount, [key]: 0 } });
-  }, RETRY_RESET_MS);
+  }, delayMs);
 }
 
 /** Normalizes any thrown value into an ApiError. */
@@ -116,20 +124,37 @@ async function runFetch<T>(
   if (!bypassCache && hasCache) return;
   if ((get().retryCount[key] ?? 0) >= MAX_RETRY_COUNT) return;
 
-  onStart();
+  const existing = inFlightRequests.get(key);
+  if (existing) return existing;
 
-  try {
-    const data = await fetcher();
-    onSuccess(data);
-    set({ retryCount: { ...get().retryCount, [key]: 0 } });
-  } catch (error) {
-    const apiError = toApiError(error);
-    const newRetryCount = (get().retryCount[key] ?? 0) + 1;
-    onError(apiError);
-    set({ retryCount: { ...get().retryCount, [key]: newRetryCount } });
-    if (newRetryCount >= MAX_RETRY_COUNT) {
-      scheduleRetryReset(key, get, set);
+  const task = (async () => {
+    onStart();
+
+    try {
+      const data = await fetcher();
+      onSuccess(data);
+      set({ retryCount: { ...get().retryCount, [key]: 0 } });
+    } catch (error) {
+      const apiError = toApiError(error);
+      const newRetryCount = (get().retryCount[key] ?? 0) + 1;
+      onError(apiError);
+      set({ retryCount: { ...get().retryCount, [key]: newRetryCount } });
+      if (newRetryCount >= MAX_RETRY_COUNT) {
+        scheduleRetryReset(
+          key,
+          get,
+          set,
+          apiError.retryAfterMs ?? RETRY_RESET_MS
+        );
+      }
     }
+  })();
+
+  inFlightRequests.set(key, task);
+  try {
+    await task;
+  } finally {
+    inFlightRequests.delete(key);
   }
 }
 
@@ -232,6 +257,26 @@ export const useFuelStore = create<FuelState>((set, get) => ({
       get,
       set,
       async () => {
+        // Prefer the aggregate feed: one request instead of index + 40 files.
+        // Fall back to per-province loading only when the feed is not deployed
+        // yet (404/HTML) or fails validation, never on a plain network error.
+        try {
+          const feed = await apiClient.getHistoryFeed();
+          return {
+            feed: feed.events,
+            syncedAt: feed.synced_at,
+            failures: [] as string[],
+            total: feed.count,
+          };
+        } catch (error) {
+          const apiError = toApiError(error);
+          const feedUnavailable =
+            (apiError.code === "HTTP_ERROR" && apiError.status === 404) ||
+            apiError.code === "PARSE_ERROR" ||
+            apiError.code === "VALIDATION_ERROR";
+          if (!feedUnavailable) throw error;
+        }
+
         const index = await apiClient.getHistoryIndex();
         const slugs = index.provinsi.map((p) => p.slug);
         const results = await apiClient.getAllHistory(slugs);

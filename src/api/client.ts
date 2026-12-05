@@ -1,5 +1,6 @@
 import type { ZodType } from "zod";
 import type {
+  HistoryFeedResponse,
   HistoryIndexResponse,
   HistoryResponse,
   IndexResponse,
@@ -19,6 +20,7 @@ import type {
   SpbuIndexResponse,
 } from "../types/location";
 import {
+  historyFeedResponseSchema,
   historyIndexResponseSchema,
   historyResponseSchema,
   indexResponseSchema,
@@ -72,14 +74,37 @@ function getApiBaseUrl(): string {
  * messages.
  */
 export class ApiError extends Error {
+  readonly code: ApiErrorCode;
+  readonly status?: number;
+  readonly retryAfterMs?: number;
+
   constructor(
     message: string,
-    public readonly code: ApiErrorCode,
-    public readonly status?: number
+    code: ApiErrorCode,
+    status?: number,
+    retryAfterMs?: number
   ) {
     super(message);
     this.name = "ApiError";
+    this.code = code;
+    this.status = status;
+    this.retryAfterMs = retryAfterMs;
   }
+}
+
+/**
+ * Parse an HTTP ``Retry-After`` header (delta-seconds or HTTP date) into
+ * milliseconds. Returns undefined when the value is absent or unparseable.
+ */
+function parseRetryAfter(value: string | null): number | undefined {
+  if (!value) return undefined;
+  const trimmed = value.trim();
+  if (/^\d+$/.test(trimmed)) {
+    return Number(trimmed) * 1000;
+  }
+  const date = Date.parse(trimmed);
+  if (Number.isNaN(date)) return undefined;
+  return Math.max(0, date - Date.now());
 }
 
 /**
@@ -123,7 +148,8 @@ async function fetchJson<T>(
       throw new ApiError(
         `HTTP ${response.status}`,
         "HTTP_ERROR",
-        response.status
+        response.status,
+        parseRetryAfter(response.headers.get("retry-after"))
       );
     }
 
@@ -206,6 +232,11 @@ export const apiClient = {
     fetchJson<HistoryIndexResponse>(
       "/v1/history/index.json",
       historyIndexResponseSchema
+    ),
+  getHistoryFeed: () =>
+    fetchJson<HistoryFeedResponse>(
+      "/v1/history/feed.json",
+      historyFeedResponseSchema
     ),
   getAllHistory: async (slugs: string[], concurrency = 5) => {
     const validSlugs = [...new Set(slugs)].filter(isValidSlug);

@@ -153,6 +153,8 @@ https://portfolio.whub.my.id/bensin-api
 | `/v1/index.json`                   | Lightweight index of provinces, paths, product counts, and file sizes. |
 | `/v1/nasional.json`                | Full national payload containing all provinces.                        |
 | `/v1/provinsi/{slug}.json`         | Fuel prices for one province slug.                                     |
+| `/v1/history/index.json`           | Index of provinces that have recorded price history.                   |
+| `/v1/history/feed.json`            | Aggregate change feed used by `/perubahan` in a single request.        |
 | `/v1/history/provinsi/{slug}.json` | Change-based price history for one province slug.                      |
 
 Example:
@@ -206,6 +208,11 @@ The directory root contains `catalog.json`, `ringkasan.json`, and one index per
 family (`spbu-index.json`, `lpg-index.json`, `ev-index.json`,
 `bright-index.json`). Record payloads are partitioned under `spbu/{province}/{city}.json`,
 `lpg/{province}.json`, `ev/{province}.json`, and `bright/{city}.json`.
+
+SPBU payloads expose the upstream station `id` and `address` only; the feed does
+not provide a station name. The UI therefore shows “SPBU {id}” as the display
+title, and a small number of records with a `null` upstream address show no
+street line. This is an upstream data limitation, not a missing join.
 
 Dashboard routes:
 
@@ -281,7 +288,7 @@ Observed configuration values:
 | `npm run dev`            | Starts the Vite dev server.                                   |
 | `npm run build`          | Runs TypeScript typecheck, Vite build, and bundle-size check. |
 | `npm run preview`        | Serves the production build locally.                          |
-| `npm run typecheck`      | Runs `tsc --noEmit`.                                          |
+| `npm run typecheck`      | Type-checks the app and Node config projects separately.      |
 | `npm run lint`           | Runs ESLint.                                                  |
 | `npm run test`           | Runs Vitest once.                                             |
 | `npm run test:watch`     | Runs Vitest in watch mode.                                    |
@@ -346,21 +353,28 @@ Three GitHub Actions workflows are present:
    LPG, EV, and Bright Store/Cafe feeds into `public/lokasi/`.
 6. Validates both generated trees and runs `python -m pytest pipeline/tests/`.
 7. Runs the shared data sanity check via `python -m pipeline.sanity_check`:
-   - `v1/index.json` must contain at least 30 provinces.
+   - `v1/index.json` must contain at least 38 provinces.
+   - No previously published province may disappear without an explicit
+     `--allow-province-drop` run.
    - At least 50% of product entries must have non-null `price_rupiah`.
    - `v1/nasional.json` must be between 10 KB and 10 MB.
-8. Verifies that only `price.json`, `v1/`, and `public/lokasi/` changed, then
-   commits and pushes those generated paths directly to `main`.
+8. Compares the new index with the previous snapshot via
+   `python -m pipeline.health_check` and runs
+   `python -m pipeline.generated_tree_check` (including the history feed).
+9. Verifies that only `price.json`, `v1/`, and `public/lokasi/` changed using
+   NUL-delimited `git status -z` parsing, then commits and pushes those
+   generated paths directly to `main`.
 
 `.github/workflows/ci.yml` enforces code quality on push and pull request: a
-frontend job (`npm ci`, lint, typecheck, format check, test, build), a pipeline
-job (pytest), and a dependency audit job.
+frontend job (`npm ci`, lint, real project typecheck, format check,
+`test:coverage`, build, coverage upload), a pipeline job (pytest, location
+check, sanity check, generated-tree check), and a dependency audit job.
 
 `.github/workflows/deploy-pages.yml` builds the dashboard and deploys it to
 GitHub Pages on push to `main`, after a successful sync run, or on manual
-dispatch. Before uploading, it runs lint, the frontend tests, and the production
-build, copies `index.html` to `404.html`, refreshes `dist/v1` from the committed
-snapshots, and validates the required metadata assets plus every location
+dispatch. Lint, typecheck, tests, and coverage stay in CI; the deploy job runs
+the production build, copies `index.html` to `404.html`, and validates the
+required metadata assets, history feed, CSP meta tag, and every location
 payload. GitHub Pages retains prior deployments, so rollback is a `git revert`
 on `main` (or re-running the last successful deploy workflow); there is no
 database or server-side state to migrate.
@@ -446,7 +460,11 @@ GitHub profile `@NatsumeAoii`.
 The production build injects a Content-Security-Policy meta tag with
 `script-src 'self'` and a SHA-256 hash for the inline theme bootstrap. Plus
 Jakarta Sans is self-hosted, and Zod's eval-based JIT compilation is disabled,
-so the policy does not need `'unsafe-eval'`.
+so the policy does not need `'unsafe-eval'`. `object-src` is `'none'`, and
+`connect-src` automatically includes the origin of an absolute
+`VITE_API_BASE_URL` at build time. GitHub Pages cannot send response headers,
+so `frame-ancestors` is not enforceable from the meta tag; clickjacking
+protection would need a hosting-layer control.
 
 ## License
 

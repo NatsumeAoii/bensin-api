@@ -1,4 +1,4 @@
-﻿import { defineConfig, type Plugin } from "vite";
+﻿import { defineConfig, loadEnv, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { createHash } from "crypto";
@@ -21,7 +21,30 @@ const rootDir = fileURLToPath(new URL(".", import.meta.url));
  * into the build output — NOT the dev server, where Vite's HMR needs inline
  * scripts and websocket connections that a strict CSP would block.
  */
-function buildCsp(inlineScriptHashes: string[] = []): string {
+function resolveConnectSources(apiBaseUrl?: string): string[] {
+  const sources = new Set(["'self'"]);
+  const configured = apiBaseUrl?.trim();
+  if (configured) {
+    try {
+      // Only absolute URLs need a CSP origin; relative bases stay same-origin.
+      const url = new URL(configured);
+      if (url.protocol === "http:" || url.protocol === "https:") {
+        sources.add(url.origin);
+      }
+    } catch {
+      // Relative base (for example "/bensin-api/") is covered by 'self'.
+    }
+  }
+  // Keep the canonical production API host allowed even when the build runs
+  // without an explicit VITE_API_BASE_URL.
+  sources.add("https://portfolio.whub.my.id");
+  return [...sources];
+}
+
+function buildCsp(
+  inlineScriptHashes: string[] = [],
+  connectSources: string[] = ["'self'"]
+): string {
   const scriptSrc = ["'self'", ...inlineScriptHashes].join(" ");
   return [
     "default-src 'self'",
@@ -30,14 +53,15 @@ function buildCsp(inlineScriptHashes: string[] = []): string {
     "style-src 'self' 'unsafe-inline'",
     "font-src 'self'",
     "img-src 'self' data:",
-    "connect-src 'self' https://portfolio.whub.my.id",
+    `connect-src ${connectSources.join(" ")}`,
     "manifest-src 'self'",
+    "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",
   ].join("; ");
 }
 
-function cspPlugin(): Plugin {
+function cspPlugin(connectSources: string[]): Plugin {
   return {
     name: "inject-csp-meta",
     apply: "build",
@@ -50,7 +74,7 @@ function cspPlugin(): Plugin {
         (script) =>
           `'sha256-${createHash("sha256").update(script).digest("base64")}'`
       );
-      const tag = `<meta http-equiv="Content-Security-Policy" content="${buildCsp(hashes)}" />`;
+      const tag = `<meta http-equiv="Content-Security-Policy" content="${buildCsp(hashes, connectSources)}" />`;
       const withCsp = html.replace(
         /<meta charset="[^"]+"\s*\/?>/i,
         (charset) => `${charset}\n    ${tag}`
@@ -197,45 +221,48 @@ function routeShellsPlugin(): Plugin {
   };
 }
 
-export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/bensin-api/" : "/",
-  plugins: [
-    react(),
-    tailwindcss(),
-    cspPlugin(),
-    staticApiPlugin(),
-    routeShellsPlugin(),
-  ],
-  css: {
-    transformer: "lightningcss",
-  },
-  build: {
-    cssMinify: "lightningcss",
-    rollupOptions: {
-      output: {
-        manualChunks(id: string) {
-          if (id.includes("node_modules")) {
-            // Isolate the icon library so its weight doesn't invalidate the
-            // core vendor chunk when app code changes.
-            if (id.includes("lucide-react")) {
-              return "icons";
+export default defineConfig(({ command, mode }) => {
+  const env = loadEnv(mode, rootDir, "VITE_");
+  return {
+    base: command === "build" ? "/bensin-api/" : "/",
+    plugins: [
+      react(),
+      tailwindcss(),
+      cspPlugin(resolveConnectSources(env.VITE_API_BASE_URL)),
+      staticApiPlugin(),
+      routeShellsPlugin(),
+    ],
+    css: {
+      transformer: "lightningcss",
+    },
+    build: {
+      cssMinify: "lightningcss",
+      rollupOptions: {
+        output: {
+          manualChunks(id: string) {
+            if (id.includes("node_modules")) {
+              // Isolate the icon library so its weight doesn't invalidate the
+              // core vendor chunk when app code changes.
+              if (id.includes("lucide-react")) {
+                return "icons";
+              }
+              if (
+                id.includes("/react/") ||
+                id.includes("/react-dom/") ||
+                id.includes("/react-router/") ||
+                id.includes("/zustand/")
+              ) {
+                return "vendor";
+              }
             }
-            if (
-              id.includes("/react/") ||
-              id.includes("/react-dom/") ||
-              id.includes("/react-router/") ||
-              id.includes("/zustand/")
-            ) {
-              return "vendor";
-            }
-          }
+          },
         },
       },
     },
-  },
-  resolve: {
-    alias: {
-      "@": resolve(rootDir, "src"),
+    resolve: {
+      alias: {
+        "@": resolve(rootDir, "src"),
+      },
     },
-  },
-}));
+  };
+});

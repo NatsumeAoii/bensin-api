@@ -48,7 +48,16 @@ def run_health_check(
             f'(old={old_count}, new={new_count})'
         )
 
-    # 2. Any province with 0 products
+    # 2. Any province present in the previous index but missing now. The
+    #    count-delta check alone can miss a same-size replacement.
+    old_provinsi = old_index.get('provinsi', {})
+    missing = sorted(set(old_provinsi) - set(new_provinsi))
+    if missing:
+        flags.append(
+            'Provinces missing from new index: ' + ', '.join(missing)
+        )
+
+    # 3. Any province with 0 products
     for slug, info in new_provinsi.items():
         products_count = info.get('products_count', 0)
         if products_count == 0:

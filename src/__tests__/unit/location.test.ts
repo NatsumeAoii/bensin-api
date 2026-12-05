@@ -110,6 +110,36 @@ describe("location normalization and share keys", () => {
     expect(record.status).toBe("SPKLU / SPBKLU");
   });
 
+  it("labels EV records by their actual facility flags", () => {
+    const [both] = normalizeEvRecords(evPayload);
+    expect(both.title).toBe("SPKLU/SPBKLU 3110202");
+    expect(buildMapsQuery(both)).toContain("SPKLU/SPBKLU 3110202");
+
+    const spkluOnly = normalizeEvRecords({
+      ...evPayload,
+      outlets: [
+        {
+          ...evPayload.outlets[0],
+          spbklu: false,
+          spbklu_brand: null,
+        },
+      ],
+    })[0];
+    expect(spkluOnly.title).toBe("SPKLU 3110202");
+
+    const spbkluOnly = normalizeEvRecords({
+      ...evPayload,
+      outlets: [
+        {
+          ...evPayload.outlets[0],
+          spklu: false,
+          spklu_brand: null,
+        },
+      ],
+    })[0];
+    expect(spbkluOnly.title).toBe("SPBKLU 3110202");
+  });
+
   it("builds share URLs with the record key", () => {
     const [record] = normalizeSpbuRecords(spbuPayload);
     const url = buildLocationShareUrl(record);

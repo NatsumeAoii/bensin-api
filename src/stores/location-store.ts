@@ -34,6 +34,46 @@ const emptyIndexError: Record<LocationFamily, ApiError | null> = {
   bright: null,
 };
 
+type LocationStoreGet = () => LocationState;
+type LocationStoreSet = (partial: Partial<LocationState>) => void;
+
+/**
+ * Shared payload fetch orchestration for the four location families: cache
+ * short-circuit, in-flight guard, loading/error bookkeeping, and success
+ * application. Keeps the family fetchers identical in behavior (L11).
+ */
+async function runLocationFetch<T>(
+  key: string,
+  hasCache: boolean,
+  bypassCache: boolean,
+  get: LocationStoreGet,
+  set: LocationStoreSet,
+  fetcher: () => Promise<T>,
+  onSuccess: (data: T) => void
+): Promise<void> {
+  if (!bypassCache && hasCache) return;
+  if (get().loading[key]) return;
+
+  set({
+    loading: { ...get().loading, [key]: true },
+    errors: { ...get().errors, [key]: null },
+  });
+
+  try {
+    const data = await fetcher();
+    set({
+      loading: { ...get().loading, [key]: false },
+      errors: { ...get().errors, [key]: null },
+    });
+    onSuccess(data);
+  } catch (error) {
+    set({
+      loading: { ...get().loading, [key]: false },
+      errors: { ...get().errors, [key]: toApiError(error) },
+    });
+  }
+}
+
 interface LocationState {
   catalog: LocationCatalogResponse | null;
   catalogLoading: boolean;
@@ -186,99 +226,55 @@ export const useLocationStore = create<LocationState>((set, get) => ({
     }
   },
 
-  fetchSpbuCity: async (province, city, bypassCache = false) => {
+  fetchSpbuCity: (province, city, bypassCache = false) => {
     const key = `spbu:${province}/${city}`;
-    if (!bypassCache && (get().spbuCities[key] || get().loading[key])) return;
-
-    set({
-      loading: { ...get().loading, [key]: true },
-      errors: { ...get().errors, [key]: null },
-    });
-
-    try {
-      const data = await apiClient.getSpbuCity(province, city);
-      set({
-        spbuCities: { ...get().spbuCities, [key]: data },
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: null },
-      });
-    } catch (error) {
-      set({
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: toApiError(error) },
-      });
-    }
+    return runLocationFetch(
+      key,
+      get().spbuCities[key] !== undefined,
+      bypassCache,
+      get,
+      set,
+      () => apiClient.getSpbuCity(province, city),
+      (data) => set({ spbuCities: { ...get().spbuCities, [key]: data } })
+    );
   },
 
-  fetchLpgProvince: async (slug, bypassCache = false) => {
+  fetchLpgProvince: (slug, bypassCache = false) => {
     const key = `lpg:${slug}`;
-    if (!bypassCache && (get().lpgProvinces[key] || get().loading[key])) return;
-
-    set({
-      loading: { ...get().loading, [key]: true },
-      errors: { ...get().errors, [key]: null },
-    });
-
-    try {
-      const data = await apiClient.getLpgProvince(slug);
-      set({
-        lpgProvinces: { ...get().lpgProvinces, [key]: data },
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: null },
-      });
-    } catch (error) {
-      set({
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: toApiError(error) },
-      });
-    }
+    return runLocationFetch(
+      key,
+      get().lpgProvinces[key] !== undefined,
+      bypassCache,
+      get,
+      set,
+      () => apiClient.getLpgProvince(slug),
+      (data) => set({ lpgProvinces: { ...get().lpgProvinces, [key]: data } })
+    );
   },
 
-  fetchEvProvince: async (slug, bypassCache = false) => {
+  fetchEvProvince: (slug, bypassCache = false) => {
     const key = `ev:${slug}`;
-    if (!bypassCache && (get().evProvinces[key] || get().loading[key])) return;
-
-    set({
-      loading: { ...get().loading, [key]: true },
-      errors: { ...get().errors, [key]: null },
-    });
-
-    try {
-      const data = await apiClient.getEvProvince(slug);
-      set({
-        evProvinces: { ...get().evProvinces, [key]: data },
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: null },
-      });
-    } catch (error) {
-      set({
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: toApiError(error) },
-      });
-    }
+    return runLocationFetch(
+      key,
+      get().evProvinces[key] !== undefined,
+      bypassCache,
+      get,
+      set,
+      () => apiClient.getEvProvince(slug),
+      (data) => set({ evProvinces: { ...get().evProvinces, [key]: data } })
+    );
   },
 
-  fetchBrightCity: async (slug, bypassCache = false) => {
+  fetchBrightCity: (slug, bypassCache = false) => {
     const key = `bright:${slug}`;
-    if (!bypassCache && (get().brightCities[key] || get().loading[key])) return;
-
-    set({
-      loading: { ...get().loading, [key]: true },
-      errors: { ...get().errors, [key]: null },
-    });
-
-    try {
-      const data = await apiClient.getBrightCity(slug);
-      set({
-        brightCities: { ...get().brightCities, [key]: data },
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: null },
-      });
-    } catch (error) {
-      set({
-        loading: { ...get().loading, [key]: false },
-        errors: { ...get().errors, [key]: toApiError(error) },
-      });
-    }
+    return runLocationFetch(
+      key,
+      get().brightCities[key] !== undefined,
+      bypassCache,
+      get,
+      set,
+      () => apiClient.getBrightCity(slug),
+      (data) => set({ brightCities: { ...get().brightCities, [key]: data } })
+    );
   },
 }));

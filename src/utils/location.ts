@@ -193,6 +193,18 @@ export function normalizeLpgRecords(
   });
 }
 
+function evFacilityLabel(outlet: {
+  id: string;
+  spklu?: boolean;
+  spbklu?: boolean;
+}): string {
+  const facilities = [
+    outlet.spklu ? "SPKLU" : null,
+    outlet.spbklu ? "SPBKLU" : null,
+  ].filter(Boolean);
+  return `${facilities.length ? facilities.join("/") : "EV Charging"} ${outlet.id}`;
+}
+
 export function normalizeEvRecords(
   payload: EvProvinceResponse
 ): LocationRecord[] {
@@ -213,13 +225,14 @@ export function normalizeEvRecords(
       });
     }
 
+    const title = evFacilityLabel(outlet);
     const keyParts = [outlet.id];
     return {
       family: "ev",
       shareKey: makeShareKey("ev", keyParts),
       keyParts,
       id: outlet.id,
-      title: `SPBU ${outlet.id}`,
+      title,
       kind: "EV Charging",
       address: outlet.address,
       city: outlet.city,
@@ -227,7 +240,7 @@ export function normalizeEvRecords(
       badges,
       status: badges.length ? "SPKLU / SPBKLU" : "—",
       source: "MyPertamina",
-      mapsParts: mapsParts(`SPBU ${outlet.id}`, outlet.city, payload.province),
+      mapsParts: mapsParts(title, outlet.city, payload.province),
     };
   });
 }

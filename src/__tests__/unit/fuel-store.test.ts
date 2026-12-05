@@ -2,6 +2,9 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import { useFuelStore } from "@/stores/fuel-store";
 import { ApiError } from "@/api/client";
 import type {
+  HistoryFeedResponse,
+  HistoryIndexResponse,
+  HistoryResponse,
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
@@ -17,6 +20,9 @@ vi.mock("@/api/client", async () => {
       getIndex: vi.fn(),
       getProvince: vi.fn(),
       getNational: vi.fn(),
+      getHistoryFeed: vi.fn(),
+      getHistoryIndex: vi.fn(),
+      getAllHistory: vi.fn(),
     },
   };
 });
@@ -75,6 +81,12 @@ describe("Fuel Store", () => {
       national: null,
       nationalLoading: false,
       nationalError: null,
+      historyFeed: null,
+      historyFeedLoading: false,
+      historyFeedError: null,
+      historyFeedSyncedAt: null,
+      historyFeedFailures: [],
+      historyFeedTotal: 0,
       retryCount: {},
     });
     vi.resetAllMocks();
@@ -134,6 +146,24 @@ describe("Fuel Store", () => {
       await useFuelStore.getState().fetchIndex();
 
       expect(apiClient.getIndex).not.toHaveBeenCalled();
+    });
+
+    it("shares one in-flight request across concurrent callers", async () => {
+      let resolveRequest!: (value: IndexResponse) => void;
+      vi.mocked(apiClient.getIndex).mockImplementation(
+        () =>
+          new Promise<IndexResponse>((resolve) => {
+            resolveRequest = resolve;
+          })
+      );
+
+      const first = useFuelStore.getState().fetchIndex();
+      const second = useFuelStore.getState().fetchIndex();
+
+      expect(apiClient.getIndex).toHaveBeenCalledTimes(1);
+      resolveRequest(mockIndex);
+      await Promise.all([first, second]);
+      expect(useFuelStore.getState().index).toEqual(mockIndex);
     });
   });
 
@@ -254,6 +284,89 @@ describe("Fuel Store", () => {
       expect(state.nationalLoading).toBe(false);
       expect(state.nationalError).toEqual(error);
       expect(state.retryCount["national"]).toBe(1);
+    });
+  });
+
+  describe("fetchHistoryFeed", () => {
+    const historyResponse: HistoryResponse = {
+      province: "Jawa Barat",
+      province_slug: "jawa-barat",
+      products: {
+        PERTALITE: [
+          { date: "2026-06-01", price_rupiah: 10000 },
+          { date: "2026-07-01", price_rupiah: 10500 },
+        ],
+      },
+    };
+    const historyIndex: HistoryIndexResponse = {
+      count: 1,
+      synced_at: "2026-07-01T00:00:00Z",
+      provinsi: [
+        {
+          slug: "jawa-barat",
+          name: "Jawa Barat",
+          path: "/v1/history/provinsi/jawa-barat.json",
+          point_count: 2,
+        },
+      ],
+    };
+
+    it("prefers the aggregate feed and makes one request", async () => {
+      const feed: HistoryFeedResponse = {
+        synced_at: "2026-07-01T00:00:00Z",
+        count: 1,
+        events: [
+          {
+            date: "2026-07-01",
+            province: "Jawa Barat",
+            province_slug: "jawa-barat",
+            product: "PERTALITE",
+            old_price: 10000,
+            new_price: 10500,
+            change_absolute: 500,
+            change_percent: 5,
+          },
+        ],
+      };
+      vi.mocked(apiClient.getHistoryFeed).mockResolvedValueOnce(feed);
+
+      await useFuelStore.getState().fetchHistoryFeed();
+
+      const state = useFuelStore.getState();
+      expect(state.historyFeed).toEqual(feed.events);
+      expect(state.historyFeedSyncedAt).toBe(feed.synced_at);
+      expect(state.historyFeedTotal).toBe(1);
+      expect(apiClient.getHistoryIndex).not.toHaveBeenCalled();
+      expect(apiClient.getAllHistory).not.toHaveBeenCalled();
+    });
+
+    it("falls back to per-province history when the feed is not deployed", async () => {
+      vi.mocked(apiClient.getHistoryFeed).mockRejectedValueOnce(
+        new ApiError("HTTP 404", "HTTP_ERROR", 404)
+      );
+      vi.mocked(apiClient.getHistoryIndex).mockResolvedValueOnce(historyIndex);
+      vi.mocked(apiClient.getAllHistory).mockResolvedValueOnce([
+        { status: "fulfilled", value: historyResponse },
+      ]);
+
+      await useFuelStore.getState().fetchHistoryFeed();
+
+      const state = useFuelStore.getState();
+      expect(state.historyFeed).toHaveLength(1);
+      expect(state.historyFeed?.[0].product).toBe("PERTALITE");
+      expect(state.historyFeedFailures).toEqual([]);
+      expect(apiClient.getHistoryIndex).toHaveBeenCalledOnce();
+    });
+
+    it("does not fan out to 40 requests on a network failure", async () => {
+      vi.mocked(apiClient.getHistoryFeed).mockRejectedValueOnce(
+        new ApiError("Gagal memuat data", "NETWORK_ERROR")
+      );
+
+      await useFuelStore.getState().fetchHistoryFeed();
+
+      expect(apiClient.getHistoryIndex).not.toHaveBeenCalled();
+      expect(useFuelStore.getState().historyFeedError).not.toBeNull();
     });
   });
 

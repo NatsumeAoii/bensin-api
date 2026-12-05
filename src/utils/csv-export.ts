@@ -1,6 +1,18 @@
+const FORMULA_PREFIX = /^[=+\-@\t\r]/;
+
 function escapeCell(value: string | number): string {
-  const str = String(value);
-  if (str.includes(",") || str.includes('"') || str.includes("\n")) {
+  let str = String(value);
+  // Neutralize spreadsheet formula injection before quoting. A leading single
+  // quote makes Excel/Sheets treat the cell as text.
+  if (FORMULA_PREFIX.test(str)) {
+    str = `'${str}`;
+  }
+  if (
+    str.includes(",") ||
+    str.includes('"') ||
+    str.includes("\n") ||
+    str.includes("\r")
+  ) {
     return `"${str.replace(/"/g, '""')}"`;
   }
   return str;
@@ -20,6 +32,14 @@ export function exportToCsv(
   const a = document.createElement("a");
   a.href = url;
   a.download = filename;
-  a.click();
-  URL.revokeObjectURL(url);
+  a.style.display = "none";
+  document.body.appendChild(a);
+  try {
+    a.click();
+  } finally {
+    a.remove();
+    // Some browsers cancel a download if the object URL is revoked in the same
+    // task as the click. Revoke on the next task instead.
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  }
 }

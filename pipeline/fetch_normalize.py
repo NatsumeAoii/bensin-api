@@ -34,7 +34,7 @@ import logging
 import re
 import unicodedata
 from datetime import datetime, timezone
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 logger = logging.getLogger(__name__)
 
@@ -53,6 +53,7 @@ from pipeline.config import (
     PRODUCT_CANONICAL_MAP,
 )
 from pipeline.schemas import ProvinceModel, IndexModel, NationalModel
+from pipeline.sanity_check import MIN_PROVINCE_COUNT
 
 FETCH_TIMEOUT_SECONDS = 15.0
 FETCH_MAX_RETRIES = 3
@@ -93,6 +94,76 @@ def slugify(text: str) -> str:
     s = re.sub(r"-+", '-', s)
     s = s.strip('-')
     return s or 'unknown'
+
+
+def assign_province_slugs(provinces: List[Dict[str, Any]]) -> List[str]:
+    """Assign deterministic, collision-free slugs for a province list.
+
+    A duplicate name gets a numeric suffix. Every base slug is reserved up
+    front, so a generated suffix can never overwrite a real province whose
+    name already ends in ``-2`` (L2). Order is preserved.
+    """
+    bases = [
+        slugify(str(province.get('province', '')))
+        if isinstance(province, dict)
+        else 'unknown'
+        for province in provinces
+    ]
+    reserved = set(bases)
+    used: Set[str] = set()
+    assigned: List[str] = []
+
+    for base in bases:
+        candidate = base
+        if candidate in used:
+            suffix = 2
+            while f'{base}-{suffix}' in used or f'{base}-{suffix}' in reserved:
+                suffix += 1
+            candidate = f'{base}-{suffix}'
+        used.add(candidate)
+        assigned.append(candidate)
+
+    return assigned
+
+
+def load_previous_province_slugs(index_path: Optional[str] = None) -> Optional[Set[str]]:
+    """Return the slugs in the currently published index, if one exists."""
+    path = index_path or os.path.join(OUT_DIR, 'index.json')
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, 'r', encoding='utf-8') as handle:
+            previous = json.load(handle)
+        provinsi = previous.get('provinsi')
+        if not isinstance(provinsi, dict):
+            raise ValueError('index has no provinsi object')
+        return set(provinsi)
+    except (OSError, ValueError, TypeError) as exc:
+        print(f'Warning: cannot read previous index at {path}: {exc}')
+        return None
+
+
+def validate_province_set(
+    provinces: List[Dict[str, Any]],
+    previous_slugs: Optional[Set[str]],
+    allow_province_drop: bool = False,
+) -> None:
+    """Refuse to publish a payload that drops a previously published province.
+
+    The upstream feed is trusted only as an additive/update source. Removing a
+    province requires an explicit ``--allow-province-drop`` run so a partial
+    response cannot silently prune price or history data (M2).
+    """
+    if allow_province_drop or previous_slugs is None:
+        return
+    incoming = set(assign_province_slugs(provinces))
+    missing = sorted(previous_slugs - incoming)
+    if missing:
+        raise ValueError(
+            'upstream payload is missing previously published provinces: '
+            + ', '.join(missing)
+            + ' (rerun with --allow-province-drop only if this is intentional)'
+        )
 
 
 def parse_price(raw: Any) -> Tuple[Optional[int], str]:
@@ -273,6 +344,7 @@ def is_valid_upstream_payload(
     raw_text: str,
     minimum_provinces: int = 1,
     minimum_available_ratio: float = 0.5,
+    previous_provinces: Optional[Set[str]] = None,
 ) -> bool:
     """Validate a fetched upstream payload before it overwrites ``price.json``.
 
@@ -290,6 +362,10 @@ def is_valid_upstream_payload(
     cannot replace a healthy snapshot. This mirrors the publication-time ratio
     gate in ``pipeline.sanity_check`` so a payload accepted here also passes
     the post-generation sanity check.
+
+    When ``previous_provinces`` is supplied, every previously published slug
+    must still be present. This stops a transient partial feed from pruning
+    province data and history.
     """
     try:
         parsed = json.loads(raw_text)
@@ -298,7 +374,10 @@ def is_valid_upstream_payload(
         return False
     provinces = extract_provinces(parsed)
     if len(provinces) < minimum_provinces:
-        print('Upstream payload rejected: no provinces found')
+        print(
+            f'Upstream payload rejected: {len(provinces)} provinces '
+            f'(minimum {minimum_provinces})'
+        )
         return False
     seen_slugs = set()
     total_prices = 0
@@ -337,6 +416,15 @@ def is_valid_upstream_payload(
     if total_prices and (available_prices / total_prices) < minimum_available_ratio:
         print('Upstream payload rejected: too few concrete prices')
         return False
+    if previous_provinces is not None:
+        incoming = set(assign_province_slugs(provinces))
+        missing = sorted(previous_provinces - incoming)
+        if missing:
+            print(
+                'Upstream payload rejected: missing previously published '
+                f'provinces: {", ".join(missing)}'
+            )
+            return False
     return True
 
 
@@ -448,25 +536,25 @@ def generate_outputs(provinces: List[Dict[str, Any]], output_root: Optional[str]
         'endpoints': {
             'all_provinces': '/v1/nasional.json',
             'history_index': '/v1/history/index.json',
+            'history_feed': '/v1/history/feed.json',
             'province_history': '/v1/history/provinsi/{slug}.json',
         }
     }
 
     nasional_list = []
-    slug_counts: Dict[str, int] = {}
-    for prov in provinces:
+    assigned_slugs = assign_province_slugs(provinces)
+    for prov, assigned_slug in zip(provinces, assigned_slugs):
         if not isinstance(prov, dict):
             raise ValueError('upstream province entry is not an object')
         payload = build_province_file(prov)
-        slug = payload['province_slug']
-        if slug in slug_counts:
-            slug_counts[slug] += 1
-            new_slug = f'{slug}-{slug_counts[slug]}'
-            logger.warning('Slug collision: %r already seen, renaming to %r', slug, new_slug)
-            slug = new_slug
-            payload['province_slug'] = slug
-        else:
-            slug_counts[slug] = 1
+        base_slug = payload['province_slug']
+        if assigned_slug != base_slug:
+            logger.warning(
+                'Slug collision: %r already seen, renaming to %r',
+                base_slug,
+                assigned_slug,
+            )
+        payload['province_slug'] = assigned_slug
         payload.update({
             'generated_at': index['generated_at'],
             'source_status': source_status,
@@ -474,15 +562,15 @@ def generate_outputs(provinces: List[Dict[str, Any]], output_root: Optional[str]
             'source_fetched_at': source_fetched_at,
             'source_hash': source_hash,
         })
-        prov_path = f'v1/provinsi/{slug}.json'
+        prov_path = f'v1/provinsi/{assigned_slug}.json'
         out_path = os.path.join(output_root or ROOT, prov_path)
         os.makedirs(os.path.dirname(out_path), exist_ok=True)
         write_json(out_path, payload)
         file_size = os.path.getsize(out_path)
         products_count = len(payload['products'])
-        index['provinsi'][slug] = {
+        index['provinsi'][assigned_slug] = {
             'name': payload['province'],
-            'slug': slug,
+            'slug': assigned_slug,
             'path': '/' + prov_path.replace('\\', '/'),
             'pertamina_updated_at': payload['pertamina_updated_at'],
             'synced_at': payload['synced_at'],
@@ -552,8 +640,19 @@ def _replace_tree(staged_v1: str, out_dir: str) -> None:
 
 def publish_outputs(provinces: List[Dict[str, Any]], source_status: str,
                     source_snapshot_at: Optional[str], source_fetched_at: Optional[str],
-                    source_hash: Optional[str]) -> List[Dict[str, Any]]:
+                    source_hash: Optional[str],
+                    allow_province_drop: bool = False,
+                    prune_history: bool = False) -> List[Dict[str, Any]]:
     """Generate and validate a complete tree, then replace the published tree."""
+    # Refuse to publish a partial feed before staging anything. The history
+    # tree is preserved by default, so a legitimate removal needs an explicit
+    # --allow-province-drop (and optionally --prune-history).
+    validate_province_set(
+        provinces,
+        load_previous_province_slugs(os.path.join(OUT_DIR, 'index.json')),
+        allow_province_drop=allow_province_drop,
+    )
+
     # Stage inside the destination's parent so the final swap is a same-device
     # rename. TemporaryDirectory still guarantees cleanup on failure.
     out_parent = os.path.dirname(os.path.abspath(OUT_DIR)) or ROOT
@@ -564,13 +663,9 @@ def publish_outputs(provinces: List[Dict[str, Any]], source_status: str,
         existing_history = os.path.join(OUT_DIR, 'history')
         staged_history = os.path.join(staged_v1, 'history')
         if os.path.isdir(existing_history):
-            shutil.copytree(existing_history, staged_history, ignore=lambda _path, names: [
-                name for name in names
-                if name.endswith('.json') and name.removesuffix('.json') not in {
-                    slugify(province.get('province', ''))
-                    for province in provinces if isinstance(province, dict)
-                }
-            ])
+            # Copy every history file. Provinces absent from the current feed
+            # keep their history until an explicit prune (M2).
+            shutil.copytree(existing_history, staged_history)
         nasional_list = generate_outputs(
             provinces,
             output_root=stage,
@@ -580,7 +675,7 @@ def publish_outputs(provinces: List[Dict[str, Any]], source_status: str,
             source_hash=source_hash,
         )
         from pipeline.history import update_history
-        update_history(nasional_list, output_dir=staged_v1)
+        update_history(nasional_list, output_dir=staged_v1, prune=prune_history)
         from pipeline.generated_tree_check import validate_generated_tree
         validate_generated_tree(staged_v1)
 
@@ -593,6 +688,16 @@ def main() -> None:
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--fetch', action='store_true', help='Fetch upstream data before normalizing')
+    parser.add_argument(
+        '--allow-province-drop',
+        action='store_true',
+        help='Allow the upstream feed to omit previously published provinces',
+    )
+    parser.add_argument(
+        '--prune-history',
+        action='store_true',
+        help='Delete history for provinces no longer present in the feed',
+    )
     args = parser.parse_args()
 
     # If requested, try to fetch upstream and overwrite local PRICE_FILE — but
@@ -600,13 +705,18 @@ def main() -> None:
     # the trusted committed snapshot.
     source_status = 'fresh'
     source_fetched_at = None
+    previous_slugs = load_previous_province_slugs()
     if args.fetch:
         try:
             raw = fetch_upstream()
             if raw is None:
                 source_status = 'fallback'
                 print('Warning: upstream fetch failed, continuing with existing price.json')
-            elif not is_valid_upstream_payload(raw):
+            elif not is_valid_upstream_payload(
+                raw,
+                minimum_provinces=MIN_PROVINCE_COUNT,
+                previous_provinces=None if args.allow_province_drop else previous_slugs,
+            ):
                 source_status = 'fallback'
                 print('Warning: upstream payload invalid, continuing with existing price.json')
             else:
@@ -629,7 +739,15 @@ def main() -> None:
             source_hash = hashlib.sha256(source_file.read()).hexdigest()
     except OSError:
         pass
-    publish_outputs(provinces, source_status, source_snapshot_at, source_fetched_at, source_hash)
+    publish_outputs(
+        provinces,
+        source_status,
+        source_snapshot_at,
+        source_fetched_at,
+        source_hash,
+        allow_province_drop=args.allow_province_drop,
+        prune_history=args.prune_history,
+    )
 
 
 if __name__ == '__main__':

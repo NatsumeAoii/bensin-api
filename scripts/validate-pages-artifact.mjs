@@ -15,6 +15,8 @@ const requiredFiles = [
   "fonts/OFL.txt",
   "v1/index.json",
   "v1/nasional.json",
+  "v1/history/index.json",
+  "v1/history/feed.json",
 ];
 for (const file of requiredFiles) {
   await stat(join(root, file));
@@ -24,6 +26,20 @@ const indexHtml = await readFile(join(root, "index.html"));
 const notFoundHtml = await readFile(join(root, "404.html"));
 if (!indexHtml.equals(notFoundHtml)) {
   throw new Error("Pages artifact 404.html must match index.html");
+}
+
+const indexHtmlText = indexHtml.toString("utf8");
+if (!indexHtmlText.includes('http-equiv="Content-Security-Policy"')) {
+  throw new Error("Pages artifact index.html is missing the CSP meta tag");
+}
+for (const directive of [
+  "default-src 'self'",
+  "object-src 'none'",
+  "connect-src 'self'",
+]) {
+  if (!indexHtmlText.includes(directive)) {
+    throw new Error(`Pages artifact CSP is missing: ${directive}`);
+  }
 }
 
 const webManifest = JSON.parse(
@@ -69,6 +85,54 @@ for (const entry of Object.values(index.provinsi)) {
     throw new Error(`Pages artifact file size mismatch: ${path}`);
   }
   JSON.parse(contents);
+}
+
+const historyIndex = JSON.parse(
+  await readFile(join(root, "v1/history/index.json"), "utf8")
+);
+if (historyIndex.count !== historyIndex.provinsi.length) {
+  throw new Error("Pages artifact history count is inconsistent");
+}
+const historyFeed = JSON.parse(
+  await readFile(join(root, "v1/history/feed.json"), "utf8")
+);
+if (historyFeed.count !== historyFeed.events.length) {
+  throw new Error("Pages artifact history feed count is inconsistent");
+}
+const historyFiles = new Set(
+  (await readdir(join(root, "v1/history/provinsi")))
+    .filter((name) => name.endsWith(".json"))
+    .map((name) => name.slice(0, -".json".length))
+);
+const indexedHistory = new Set(
+  historyIndex.provinsi.map((entry) => entry.slug)
+);
+if (
+  historyFiles.size !== indexedHistory.size ||
+  [...historyFiles].some((slug) => !indexedHistory.has(slug))
+) {
+  throw new Error("Pages artifact history files do not match the index");
+}
+for (const entry of historyIndex.provinsi) {
+  if (entry.path !== `/v1/history/provinsi/${entry.slug}.json`) {
+    throw new Error(`Pages artifact invalid history path: ${entry.slug}`);
+  }
+  const history = JSON.parse(
+    await readFile(
+      join(root, "v1/history/provinsi", `${entry.slug}.json`),
+      "utf8"
+    )
+  );
+  const pointCount = Object.values(history.products ?? {}).reduce(
+    (sum, points) => sum + points.length,
+    0
+  );
+  if (
+    history.province_slug !== entry.slug ||
+    pointCount !== entry.point_count
+  ) {
+    throw new Error(`Pages artifact history mismatch: ${entry.slug}`);
+  }
 }
 
 const locationRoot = join(root, "lokasi");

@@ -19,6 +19,7 @@ from pipeline.fetch_normalize import (
     is_valid_upstream_payload,
     fetch_upstream,
     resolve_upstream_url,
+    validate_province_set,
 )
 
 
@@ -180,6 +181,43 @@ def test_repository_snapshots_are_valid_upstream_payloads():
         if not path.exists():
             pytest.skip(f'{path} not present in this checkout')
         assert is_valid_upstream_payload(path.read_text(encoding='utf-8')) is True
+
+
+def test_upstream_payload_rejects_missing_previous_province():
+    raw = json.dumps({'data': [
+        {'province': 'Prov. Aceh', 'list_price': [{'product': 'PERTAMAX', 'price': '12600'}]},
+    ]})
+    assert is_valid_upstream_payload(
+        raw,
+        previous_provinces={'aceh', 'bali'},
+    ) is False
+
+
+def test_upstream_payload_accepts_superset_of_previous_provinces():
+    raw = json.dumps({'data': [
+        {'province': 'Prov. Aceh', 'list_price': [{'product': 'PERTAMAX', 'price': '12600'}]},
+        {'province': 'Prov. Bali', 'list_price': [{'product': 'PERTAMAX', 'price': '13000'}]},
+    ]})
+    assert is_valid_upstream_payload(
+        raw,
+        previous_provinces={'aceh'},
+    ) is True
+
+
+def test_validate_province_set_rejects_unexpected_drop():
+    with pytest.raises(ValueError, match='missing previously published provinces'):
+        validate_province_set(
+            [{'province': 'Prov. Aceh'}],
+            {'aceh', 'bali'},
+        )
+
+
+def test_validate_province_set_allows_explicit_drop():
+    validate_province_set(
+        [{'province': 'Prov. Aceh'}],
+        {'aceh', 'bali'},
+        allow_province_drop=True,
+    )
 
 
 

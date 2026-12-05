@@ -1,9 +1,9 @@
 /* eslint-disable react-refresh/only-export-components */
-import React, { Suspense, Component, type ReactNode } from "react";
+import React, { Suspense, type ReactNode } from "react";
 import { createBrowserRouter, Outlet } from "react-router";
-import { ErrorState } from "@/components/ErrorState";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { ChunkErrorBoundary } from "@/components/ChunkErrorBoundary";
 import { Layout } from "@/components/Layout";
 import { LocationLayout } from "@/components/LocationLayout";
 import { retryDynamicImport } from "@/utils/retry-import";
@@ -56,41 +56,6 @@ function RouteFallback() {
       <SkeletonLoader count={6} />
     </div>
   );
-}
-
-/**
- * Error boundary that catches lazy chunk load failures.
- */
-interface ChunkErrorBoundaryProps {
-  children: ReactNode;
-}
-
-interface ChunkErrorBoundaryState {
-  hasError: boolean;
-}
-
-class ChunkErrorBoundary extends Component<
-  ChunkErrorBoundaryProps,
-  ChunkErrorBoundaryState
-> {
-  state: ChunkErrorBoundaryState = { hasError: false };
-
-  static getDerivedStateFromError(): ChunkErrorBoundaryState {
-    return { hasError: true };
-  }
-
-  handleRetry = () => {
-    this.setState({ hasError: false });
-  };
-
-  render() {
-    if (this.state.hasError) {
-      return (
-        <ErrorState message="Gagal memuat halaman" onRetry={this.handleRetry} />
-      );
-    }
-    return this.props.children;
-  }
 }
 
 /**

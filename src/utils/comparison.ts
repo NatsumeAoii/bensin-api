@@ -31,7 +31,7 @@ export function calculateComparison(
   provinces: ProvinceResponse[],
   product: string
 ): { summary: ComparisonSummary; rows: ComparisonRow[] } {
-  const rows = provinces.map((province) => {
+  const rows: ComparisonRow[] = provinces.map((province): ComparisonRow => {
     const item = province.products.find((entry) => entry.product === product);
     return {
       province,

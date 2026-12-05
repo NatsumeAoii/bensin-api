@@ -7,7 +7,14 @@ import prettier from "eslint-config-prettier";
 import { defineConfig, globalIgnores } from "eslint/config";
 
 export default defineConfig([
-  globalIgnores(["dist", "coverage"]),
+  globalIgnores([
+    "dist",
+    "coverage",
+    // Untracked local experiments; not part of the production tree.
+    "data-baru",
+    "design-lab",
+    "prototype",
+  ]),
   {
     files: ["**/*.{ts,tsx}"],
     extends: [
@@ -20,6 +27,14 @@ export default defineConfig([
     ],
     languageOptions: {
       globals: globals.browser,
+    },
+  },
+  {
+    // Build config and helper scripts were previously outside the lint graph.
+    files: ["**/*.{js,mjs,cjs}"],
+    extends: [js.configs.recommended, prettier],
+    languageOptions: {
+      globals: globals.node,
     },
   },
 ]);

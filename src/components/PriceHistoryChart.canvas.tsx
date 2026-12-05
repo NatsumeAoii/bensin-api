@@ -209,6 +209,8 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
                   strokeDasharray="4 2"
                 />
               )}
+              {/* Focusable data point: it exposes its value on focus but has
+                  no activation action, so it must not claim button semantics. */}
               <rect
                 x={dc.x - 12}
                 y={PADDING.top}
@@ -224,7 +226,7 @@ export function ChartCanvas({ series, productName, labels }: ChartCanvasProps) {
                 onClick={() => setHoverIndex(i)}
                 onTouchStart={() => setHoverIndex(i)}
                 tabIndex={0}
-                role="button"
+                role="img"
                 aria-label={seriesData
                   .map((sd) => {
                     const pt = sd.points.find((p) => p.date === dc.date);

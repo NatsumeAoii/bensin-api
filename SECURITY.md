@@ -88,11 +88,17 @@ conduct reports.
   `pipeline/fetch_normalize.py`.
 - The scheduled sync workflow uses `GITHUB_TOKEN` with `contents: write` and
   pushes regenerated snapshots directly to `main`. The workflow rejects changed
-  paths outside `price.json` and `v1/`, and stages only those paths. The Pages
-  deploy workflow uses `pages: write` and `id-token: write`.
+  paths outside `price.json`, `v1/`, and `public/lokasi/` with NUL-delimited
+  `git status -z` parsing, and stages only those paths. The Pages deploy
+  workflow uses `pages: write` and `id-token: write`.
 - GitHub Actions are pinned to full commit SHAs. Pages artifacts are validated
-  for required files, generated JSON, metadata sizes, and a SHA-256 manifest
-  before upload.
+  for required files, generated JSON, history/feed consistency, the CSP meta
+  tag, metadata sizes, and a SHA-256 manifest before upload.
+- The production CSP is injected as a meta tag because GitHub Pages cannot set
+  response headers. It includes `object-src 'none'` and derives `connect-src`
+  from `VITE_API_BASE_URL` at build time. `frame-ancestors` cannot be enforced
+  through a meta tag, so clickjacking protection requires a hosting-layer
+  control; this is a documented GitHub Pages limitation.
 - No hardcoded application secrets were found in project source.
 
 ## Hardening Checklist
@@ -106,8 +112,10 @@ conduct reports.
 - Treat `raw/` payloads as untrusted upstream input; the generator validates
   fetched payloads before overwriting `price.json`.
 - Keep GitHub Actions permissions scoped to the minimum needed.
-- Frontend code is enforced before merge by `ci.yml` (lint, typecheck, format
-  check, test, build).
+- Frontend code is enforced before merge by `ci.yml` (lint, real project
+  typecheck, format check, coverage thresholds, build). The pipeline job also
+  runs pytest, the committed location check, the data sanity check, and the
+  generated-tree check.
 - `CODEOWNERS` requires maintainer review for workflows, dependencies, pipeline
   code, generated API output, and security policy changes.
 - Dependency audit exceptions must identify the package, severity, reason,

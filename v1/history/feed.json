@@ -1,0 +1,4246 @@
+{
+  "synced_at": "2026-12-05T09:30:48.873749Z",
+  "count": 424,
+  "events": [
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 22100,
+      "new_price": 26300,
+      "change_absolute": 4200,
+      "change_percent": 19.0
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19100,
+      "new_price": 20450,
+      "change_absolute": 1350,
+      "change_percent": 7.07
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "DEXLITE",
+      "old_price": 20550,
+      "new_price": 24750,
+      "change_absolute": 4200,
+      "change_percent": 20.44
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMINA DEX",
+      "old_price": 22100,
+      "new_price": 26300,
+      "change_absolute": 4200,
+      "change_percent": 19.0
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19100,
+      "new_price": 20450,
+      "change_absolute": 1350,
+      "change_percent": 7.07
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "DEXLITE",
+      "old_price": 20550,
+      "new_price": 24750,
+      "change_absolute": 4200,
+      "change_percent": 20.44
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "BIOSOLAR NON SUBSIDI",
+      "old_price": 19600,
+      "new_price": 23600,
+      "change_absolute": 4000,
+      "change_percent": 20.41
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMINA DEX",
+      "old_price": 22100,
+      "new_price": 26300,
+      "change_absolute": 4200,
+      "change_percent": 19.0
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19100,
+      "new_price": 20450,
+      "change_absolute": 1350,
+      "change_percent": 7.07
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "DEXLITE",
+      "old_price": 20550,
+      "new_price": 24750,
+      "change_absolute": 4200,
+      "change_percent": 20.44
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 22100,
+      "new_price": 26300,
+      "change_absolute": 4200,
+      "change_percent": 19.0
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19100,
+      "new_price": 20450,
+      "change_absolute": 1350,
+      "change_percent": 7.07
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "DEXLITE",
+      "old_price": 20550,
+      "new_price": 24750,
+      "change_absolute": 4200,
+      "change_percent": 20.44
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 22100,
+      "new_price": 25750,
+      "change_absolute": 3650,
+      "change_percent": 16.52
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19100,
+      "new_price": 20000,
+      "change_absolute": 900,
+      "change_percent": 4.71
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "DEXLITE",
+      "old_price": 20550,
+      "new_price": 24200,
+      "change_absolute": 3650,
+      "change_percent": 17.76
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "DEXLITE",
+      "old_price": 18450,
+      "new_price": 22150,
+      "change_absolute": 3700,
+      "change_percent": 20.05
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMINA DEX",
+      "old_price": 20100,
+      "new_price": 23950,
+      "change_absolute": 3850,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX TURBO",
+      "old_price": 17400,
+      "new_price": 18550,
+      "change_absolute": 1150,
+      "change_percent": 6.61
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "DEXLITE",
+      "old_price": 18700,
+      "new_price": 22500,
+      "change_absolute": 3800,
+      "change_percent": 20.32
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 16600,
+      "new_price": 19150,
+      "change_absolute": 2550,
+      "change_percent": 15.36
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMINA DEX",
+      "old_price": 21150,
+      "new_price": 25200,
+      "change_absolute": 4050,
+      "change_percent": 19.15
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18300,
+      "new_price": 19600,
+      "change_absolute": 1300,
+      "change_percent": 7.1
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "DEXLITE",
+      "old_price": 19700,
+      "new_price": 23700,
+      "change_absolute": 4000,
+      "change_percent": 20.3
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMINA DEX",
+      "old_price": 21650,
+      "new_price": 25750,
+      "change_absolute": 4100,
+      "change_percent": 18.94
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18700,
+      "new_price": 20000,
+      "change_absolute": 1300,
+      "change_percent": 6.95
+    },
+    {
+      "date": "2026-09-02",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "DEXLITE",
+      "old_price": 20150,
+      "new_price": 24200,
+      "change_absolute": 4050,
+      "change_percent": 20.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20150,
+      "new_price": 19100,
+      "change_absolute": -1050,
+      "change_percent": -5.21
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16900,
+      "new_price": 16550,
+      "change_absolute": -350,
+      "change_percent": -2.07
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX",
+      "old_price": 17000,
+      "new_price": 16650,
+      "change_absolute": -350,
+      "change_percent": -2.06
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20150,
+      "new_price": 19100,
+      "change_absolute": -1050,
+      "change_percent": -5.21
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16900,
+      "new_price": 16550,
+      "change_absolute": -350,
+      "change_percent": -2.07
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX",
+      "old_price": 17000,
+      "new_price": 16650,
+      "change_absolute": -350,
+      "change_percent": -2.06
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20150,
+      "new_price": 19100,
+      "change_absolute": -1050,
+      "change_percent": -5.21
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16900,
+      "new_price": 16550,
+      "change_absolute": -350,
+      "change_percent": -2.07
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX",
+      "old_price": 17000,
+      "new_price": 16650,
+      "change_absolute": -350,
+      "change_percent": -2.06
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20150,
+      "new_price": 19100,
+      "change_absolute": -1050,
+      "change_percent": -5.21
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16900,
+      "new_price": 16550,
+      "change_absolute": -350,
+      "change_percent": -2.07
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX",
+      "old_price": 17000,
+      "new_price": 16650,
+      "change_absolute": -350,
+      "change_percent": -2.06
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20150,
+      "new_price": 19100,
+      "change_absolute": -1050,
+      "change_percent": -5.21
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16900,
+      "new_price": 16550,
+      "change_absolute": -350,
+      "change_percent": -2.07
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX",
+      "old_price": 17000,
+      "new_price": 16650,
+      "change_absolute": -350,
+      "change_percent": -2.06
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 15150,
+      "new_price": 14850,
+      "change_absolute": -300,
+      "change_percent": -1.98
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "PERTAMAX",
+      "old_price": 15250,
+      "new_price": 14950,
+      "change_absolute": -300,
+      "change_percent": -1.97
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX TURBO",
+      "old_price": 18350,
+      "new_price": 17400,
+      "change_absolute": -950,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 15400,
+      "new_price": 15050,
+      "change_absolute": -350,
+      "change_percent": -2.27
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX",
+      "old_price": 15500,
+      "new_price": 15150,
+      "change_absolute": -350,
+      "change_percent": -2.26
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 17000,
+      "new_price": 16600,
+      "change_absolute": -400,
+      "change_percent": -2.35
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19300,
+      "new_price": 18300,
+      "change_absolute": -1000,
+      "change_percent": -5.18
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16150,
+      "new_price": 15850,
+      "change_absolute": -300,
+      "change_percent": -1.86
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX",
+      "old_price": 16250,
+      "new_price": 15950,
+      "change_absolute": -300,
+      "change_percent": -1.85
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19750,
+      "new_price": 18700,
+      "change_absolute": -1050,
+      "change_percent": -5.32
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 16550,
+      "new_price": 16200,
+      "change_absolute": -350,
+      "change_percent": -2.11
+    },
+    {
+      "date": "2026-07-31",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX",
+      "old_price": 16650,
+      "new_price": 16300,
+      "change_absolute": -350,
+      "change_percent": -2.1
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 25900,
+      "new_price": 22100,
+      "change_absolute": -3800,
+      "change_percent": -14.67
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21650,
+      "new_price": 20150,
+      "change_absolute": -1500,
+      "change_percent": -6.93
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "DEXLITE",
+      "old_price": 24000,
+      "new_price": 20550,
+      "change_absolute": -3450,
+      "change_percent": -14.37
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMINA DEX",
+      "old_price": 25900,
+      "new_price": 22100,
+      "change_absolute": -3800,
+      "change_percent": -14.67
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21650,
+      "new_price": 20150,
+      "change_absolute": -1500,
+      "change_percent": -6.93
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "DEXLITE",
+      "old_price": 24000,
+      "new_price": 20550,
+      "change_absolute": -3450,
+      "change_percent": -14.37
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "BIOSOLAR NON SUBSIDI",
+      "old_price": 22900,
+      "new_price": 19600,
+      "change_absolute": -3300,
+      "change_percent": -14.41
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMINA DEX",
+      "old_price": 25900,
+      "new_price": 22100,
+      "change_absolute": -3800,
+      "change_percent": -14.67
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21650,
+      "new_price": 20150,
+      "change_absolute": -1500,
+      "change_percent": -6.93
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "DEXLITE",
+      "old_price": 24000,
+      "new_price": 20550,
+      "change_absolute": -3450,
+      "change_percent": -14.37
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMINA DEX",
+      "old_price": 25900,
+      "new_price": 22100,
+      "change_absolute": -3800,
+      "change_percent": -14.67
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21650,
+      "new_price": 20150,
+      "change_absolute": -1500,
+      "change_percent": -6.93
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "DEXLITE",
+      "old_price": 24000,
+      "new_price": 20550,
+      "change_absolute": -3450,
+      "change_percent": -14.37
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMINA DEX",
+      "old_price": 25900,
+      "new_price": 22100,
+      "change_absolute": -3800,
+      "change_percent": -14.67
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21650,
+      "new_price": 20150,
+      "change_absolute": -1500,
+      "change_percent": -6.93
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "DEXLITE",
+      "old_price": 24000,
+      "new_price": 20550,
+      "change_absolute": -3450,
+      "change_percent": -14.37
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "DEXLITE",
+      "old_price": 21550,
+      "new_price": 18450,
+      "change_absolute": -3100,
+      "change_percent": -14.39
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMINA DEX",
+      "old_price": 23550,
+      "new_price": 20100,
+      "change_absolute": -3450,
+      "change_percent": -14.65
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX TURBO",
+      "old_price": 19700,
+      "new_price": 18350,
+      "change_absolute": -1350,
+      "change_percent": -6.85
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "DEXLITE",
+      "old_price": 21850,
+      "new_price": 18700,
+      "change_absolute": -3150,
+      "change_percent": -14.42
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMINA DEX",
+      "old_price": 24800,
+      "new_price": 21150,
+      "change_absolute": -3650,
+      "change_percent": -14.72
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX TURBO",
+      "old_price": 20750,
+      "new_price": 19300,
+      "change_absolute": -1450,
+      "change_percent": -6.99
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "DEXLITE",
+      "old_price": 23000,
+      "new_price": 19700,
+      "change_absolute": -3300,
+      "change_percent": -14.35
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMINA DEX",
+      "old_price": 25350,
+      "new_price": 21650,
+      "change_absolute": -3700,
+      "change_percent": -14.6
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX TURBO",
+      "old_price": 21200,
+      "new_price": 19750,
+      "change_absolute": -1450,
+      "change_percent": -6.84
+    },
+    {
+      "date": "2026-06-30",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "DEXLITE",
+      "old_price": 23500,
+      "new_price": 20150,
+      "change_absolute": -3350,
+      "change_percent": -14.26
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Utara",
+      "province_slug": "sumatera-utara",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Selatan",
+      "province_slug": "sumatera-selatan",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12800,
+      "new_price": 16900,
+      "change_absolute": 4100,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sumatera Barat",
+      "province_slug": "sumatera-barat",
+      "product": "PERTAMAX",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Utara",
+      "province_slug": "sulawesi-utara",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Tenggara",
+      "province_slug": "sulawesi-tenggara",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Tengah",
+      "province_slug": "sulawesi-tengah",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Selatan",
+      "province_slug": "sulawesi-selatan",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Sulawesi Barat",
+      "province_slug": "sulawesi-barat",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12800,
+      "new_price": 16900,
+      "change_absolute": 4100,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Riau",
+      "province_slug": "riau",
+      "product": "PERTAMAX",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Tengah",
+      "province_slug": "papua-tengah",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Selatan",
+      "province_slug": "papua-selatan",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Pegunungan",
+      "province_slug": "papua-pegunungan",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Barat Daya",
+      "province_slug": "papua-barat-daya",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua Barat",
+      "province_slug": "papua-barat",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Papua",
+      "province_slug": "papua",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Nusa Tenggara Timur",
+      "province_slug": "nusa-tenggara-timur",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Nusa Tenggara Barat",
+      "province_slug": "nusa-tenggara-barat",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Maluku Utara",
+      "province_slug": "maluku-utara",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Maluku",
+      "province_slug": "maluku",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Lampung",
+      "province_slug": "lampung",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12800,
+      "new_price": 16900,
+      "change_absolute": 4100,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kepulauan Riau",
+      "province_slug": "kepulauan-riau",
+      "product": "PERTAMAX",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12800,
+      "new_price": 16900,
+      "change_absolute": 4100,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Utara",
+      "province_slug": "kalimantan-utara",
+      "product": "PERTAMAX",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Timur",
+      "province_slug": "kalimantan-timur",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Tengah",
+      "province_slug": "kalimantan-tengah",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12800,
+      "new_price": 16900,
+      "change_absolute": 4100,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Selatan",
+      "province_slug": "kalimantan-selatan",
+      "product": "PERTAMAX",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Kalimantan Barat",
+      "province_slug": "kalimantan-barat",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Timur",
+      "province_slug": "jawa-timur",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Tengah",
+      "province_slug": "jawa-tengah",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jawa Barat",
+      "province_slug": "jawa-barat",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Jambi",
+      "province_slug": "jambi",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Gorontalo",
+      "province_slug": "gorontalo",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 11450,
+      "new_price": 15150,
+      "change_absolute": 3700,
+      "change_percent": 32.31
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Free Trade Zone (FTZ) Sabang",
+      "province_slug": "free-trade-zone-ftz-sabang",
+      "product": "PERTAMAX",
+      "old_price": 11550,
+      "new_price": 15250,
+      "change_absolute": 3700,
+      "change_percent": 32.03
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 11650,
+      "new_price": 15400,
+      "change_absolute": 3750,
+      "change_percent": 32.19
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Free Trade Zone (FTZ) Batam",
+      "province_slug": "free-trade-zone-ftz-batam",
+      "product": "PERTAMAX",
+      "old_price": 11750,
+      "new_price": 15500,
+      "change_absolute": 3750,
+      "change_percent": 31.91
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DKI Jakarta",
+      "province_slug": "dki-jakarta",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. DI Yogyakarta",
+      "province_slug": "di-yogyakarta",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bengkulu",
+      "province_slug": "bengkulu",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX GREEN 95",
+      "old_price": 12900,
+      "new_price": 17000,
+      "change_absolute": 4100,
+      "change_percent": 31.78
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Banten",
+      "province_slug": "banten",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bangka-Belitung",
+      "province_slug": "bangka-belitung",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12200,
+      "new_price": 16150,
+      "change_absolute": 3950,
+      "change_percent": 32.38
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Bali",
+      "province_slug": "bali",
+      "product": "PERTAMAX",
+      "old_price": 12300,
+      "new_price": 16250,
+      "change_absolute": 3950,
+      "change_percent": 32.11
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX PERTASHOP",
+      "old_price": 12500,
+      "new_price": 16550,
+      "change_absolute": 4050,
+      "change_percent": 32.4
+    },
+    {
+      "date": "2026-06-09",
+      "province": "Prov. Aceh",
+      "province_slug": "aceh",
+      "product": "PERTAMAX",
+      "old_price": 12600,
+      "new_price": 16650,
+      "change_absolute": 4050,
+      "change_percent": 32.14
+    }
+  ]
+}

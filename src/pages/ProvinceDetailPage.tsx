@@ -3,6 +3,7 @@ import { Link, useParams, useNavigate } from "react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useFuelStore } from "@/stores/fuel-store";
 import { formatSyncTime } from "@/utils/date";
+import { isInteractiveTarget } from "@/utils/keyboard";
 import { isValidSlug } from "@/utils/slug";
 import { getAdjacentSlugs } from "@/utils/province-nav";
 import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
@@ -47,6 +48,7 @@ export default function ProvinceDetailPage() {
     provinceError,
     retryCount,
     fetchProvince,
+    fetchIndex,
     retry,
   } = useFuelStore();
 
@@ -71,12 +73,13 @@ export default function ProvinceDetailPage() {
     [provinceList, slug]
   );
 
-  // Keyboard navigation: ArrowLeft/ArrowRight cycle provinces
+  // Keyboard navigation: ArrowLeft/ArrowRight cycle provinces. Ignore
+  // interactive targets so controls and chart points keep their own keys.
   useEffect(() => {
     if (!adjacent) return;
     function handleKeyDown(e: KeyboardEvent) {
-      const tag = (e.target as HTMLElement).tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (isInteractiveTarget(e.target)) return;
       if (e.key === "ArrowLeft" && adjacent?.prev) {
         navigate(`/provinsi/${adjacent.prev.slug}`);
       } else if (e.key === "ArrowRight" && adjacent?.next) {
@@ -110,6 +113,14 @@ export default function ProvinceDetailPage() {
       fetchProvince(slug);
     }
   }, [slug, slugValid, fetchProvince]);
+
+  // Deep links land here without visiting /provinsi first. Load the index so
+  // the pager and arrow navigation have a province list (M6).
+  useEffect(() => {
+    if (!index) {
+      fetchIndex();
+    }
+  }, [index, fetchIndex]);
 
   useDataChangeAnnouncer(
     data ? `${data.province}-${data.synced_at}-${data.products.length}` : null,

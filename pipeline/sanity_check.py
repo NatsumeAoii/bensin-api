@@ -17,7 +17,7 @@ from typing import Any, Dict, List
 
 from pipeline.config import OUT_DIR
 
-MIN_PROVINCE_COUNT = 30
+MIN_PROVINCE_COUNT = 38
 MIN_NON_NULL_RATIO = 0.5
 MIN_NASIONAL_BYTES = 10 * 1024  # 10 KB
 MAX_NASIONAL_BYTES = 10 * 1024 * 1024  # 10 MB

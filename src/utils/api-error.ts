@@ -34,7 +34,13 @@ export function isTransientError(error: ApiError): boolean {
     case "TIMEOUT":
       return true;
     case "HTTP_ERROR":
-      return error.status !== undefined && error.status >= 500;
+      return (
+        error.status !== undefined &&
+        (error.status === 408 ||
+          error.status === 425 ||
+          error.status === 429 ||
+          error.status >= 500)
+      );
     case "VALIDATION_ERROR":
     case "PARSE_ERROR":
     case "INVALID_INPUT":

@@ -12,6 +12,7 @@
  */
 import { z } from "./zod";
 import type {
+  HistoryFeedResponse,
   HistoryIndexResponse,
   HistoryResponse,
   IndexResponse,
@@ -30,6 +31,7 @@ export const productSchema: z.ZodType<Product> = z.object({
   product: z.string(),
   price_rupiah: z.number().nullable(),
   availability: availabilitySchema,
+  pertamina_updated_at: z.string().optional(),
 });
 
 export const indexResponseSchema: z.ZodType<IndexResponse> = z.object({
@@ -77,8 +79,11 @@ export const nationalResponseSchema: z.ZodType<NationalResponse> = z.object({
   version: z.string(),
   synced_at: z.string(),
   pertamina_updated_at: z.string().nullable(),
+  generated_at: z.string().optional(),
   source_status: z.enum(["fresh", "fallback"]).optional(),
   source_snapshot_at: z.string().nullable().optional(),
+  source_fetched_at: z.string().nullable().optional(),
+  source_hash: z.string().nullable().optional(),
   provinces: z.array(provinceResponseSchema),
 });
 
@@ -106,6 +111,24 @@ export const historyIndexResponseSchema: z.ZodType<HistoryIndexResponse> =
         name: z.string(),
         path: z.string(),
         point_count: z.number(),
+      })
+    ),
+  });
+
+export const historyFeedResponseSchema: z.ZodType<HistoryFeedResponse> =
+  z.object({
+    synced_at: z.string(),
+    count: z.number(),
+    events: z.array(
+      z.object({
+        date: z.string(),
+        province: z.string(),
+        province_slug: z.string(),
+        product: z.string(),
+        old_price: z.number(),
+        new_price: z.number(),
+        change_absolute: z.number(),
+        change_percent: z.number(),
       })
     ),
   });

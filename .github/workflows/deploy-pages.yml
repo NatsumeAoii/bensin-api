@@ -40,20 +40,13 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Lint
-        run: npm run lint
-
-      - name: Test
-        run: npm run test
-
+      # Lint, typecheck, tests, and coverage are enforced by ci.yml. The deploy
+      # workflow only needs the production build and artifact validation.
       - name: Build
         run: npm run build
 
       - name: Prepare Pages artifact
-        run: |
-          cp dist/index.html dist/404.html
-          rm -rf dist/v1
-          cp -R v1 dist/v1
+        run: cp dist/index.html dist/404.html
 
       - name: Validate Pages artifact
         run: node scripts/validate-pages-artifact.mjs dist

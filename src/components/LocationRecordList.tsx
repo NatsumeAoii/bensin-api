@@ -72,8 +72,18 @@ export function LocationRecordList({
     });
   }
 
+  const end = Math.min(start + PAGE_SIZE, filtered.length);
+  const pageStatus = `${t("location.showing", {
+    from: filtered.length ? start + 1 : 0,
+    to: end,
+    total: filtered.length,
+  })}. ${t("location.page", { page: safePage, total: totalPages })}`;
+
   return (
     <div ref={listRef} className="scroll-mt-24">
+      <p className="sr-only" role="status" aria-live="polite">
+        {pageStatus}
+      </p>
       <div className="mb-4 grid gap-3 rounded-xl border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[minmax(0,1fr)_auto_auto] sm:items-end">
         <div>
           <label

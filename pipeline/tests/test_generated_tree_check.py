@@ -49,3 +49,33 @@ def test_generated_tree_rejects_file_size_mismatch(tmp_path):
     index_path.write_text(json.dumps(index), encoding='utf-8')
     with pytest.raises(ValueError, match='file size mismatch'):
         validate_generated_tree(str(tree))
+
+
+def test_generated_tree_rejects_stale_history_feed(tmp_path):
+    tree = _build_tree(tmp_path)
+    feed_path = tree / 'history' / 'feed.json'
+    feed = json.loads(feed_path.read_text(encoding='utf-8'))
+    feed['count'] = 1
+    feed['events'] = [{
+        'date': '2026-08-13',
+        'province': 'Prov. Aceh',
+        'province_slug': 'aceh',
+        'product': 'PERTALITE',
+        'old_price': 9000,
+        'new_price': 10000,
+        'change_absolute': 1000,
+        'change_percent': 11.11,
+    }]
+    feed_path.write_text(json.dumps(feed), encoding='utf-8')
+    with pytest.raises(ValueError, match='history feed is stale'):
+        validate_generated_tree(str(tree))
+
+
+def test_generated_tree_rejects_feed_count_mismatch(tmp_path):
+    tree = _build_tree(tmp_path)
+    feed_path = tree / 'history' / 'feed.json'
+    feed = json.loads(feed_path.read_text(encoding='utf-8'))
+    feed['count'] += 1
+    feed_path.write_text(json.dumps(feed), encoding='utf-8')
+    with pytest.raises(ValueError, match='feed count does not match'):
+        validate_generated_tree(str(tree))

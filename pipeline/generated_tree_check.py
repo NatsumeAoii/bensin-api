@@ -5,7 +5,14 @@ import json
 import os
 from pathlib import Path
 
-from pipeline.schemas import HistoryIndexModel, HistoryModel, IndexModel, NationalModel, ProvinceModel
+from pipeline.schemas import (
+    HistoryFeedModel,
+    HistoryIndexModel,
+    HistoryModel,
+    IndexModel,
+    NationalModel,
+    ProvinceModel,
+)
 
 
 def _read(path: Path) -> dict:
@@ -52,6 +59,7 @@ def validate_generated_tree(root: str) -> None:
         raise ValueError('history files do not match history index entries')
     if history_index.count != len(indexed_history_slugs):
         raise ValueError('history count does not match history index entries')
+    expected_changes = 0
     for entry in history_index.provinsi:
         if entry.path != f'/v1/history/provinsi/{entry.slug}.json':
             raise ValueError(f'invalid history path for {entry.slug}')
@@ -59,6 +67,22 @@ def validate_generated_tree(root: str) -> None:
         point_count = sum(len(points) for points in history.products.values())
         if point_count != entry.point_count:
             raise ValueError(f'history point count mismatch for {entry.slug}')
+        # Every consecutive pair of stored points is a change event.
+        expected_changes += sum(
+            max(0, len(points) - 1) for points in history.products.values()
+        )
+
+    feed = HistoryFeedModel.model_validate(_read(base / 'history' / 'feed.json'))
+    if feed.count != len(feed.events):
+        raise ValueError('history feed count does not match its events')
+    if feed.count != expected_changes:
+        raise ValueError('history feed is stale: event count does not match history files')
+    feed_slugs = {event.province_slug for event in feed.events}
+    if not feed_slugs <= indexed_history_slugs:
+        raise ValueError('history feed references a province without history')
+    dates = [event.date for event in feed.events]
+    if dates != sorted(dates, reverse=True):
+        raise ValueError('history feed events must be newest first')
 
 
 if __name__ == '__main__':

@@ -246,3 +246,159 @@ def test_update_history_skips_bad_payload_without_raising(monkeypatch):
             {'province': 'Bad', 'province_slug': 'bad', 'products': _products(('X', 1))},
         ])
         assert n == 1
+
+
+def _read_index(history_dir):
+    with open(os.path.join(history_dir, 'index.json'), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def test_update_history_preserves_index_entry_for_failed_province(monkeypatch):
+    """H1: one failed province must not drop its old entry or orphan its file."""
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', os.path.join(tmp, 'provinsi'))
+
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+            _payload('bali', 'Prov. Bali', '2026-06-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+        before = {e['slug']: e for e in _read_index(tmp)['provinsi']}
+
+        real_write = hist.write_history
+
+        def failing_write(path, data):
+            if os.path.basename(path) == 'bali.json':
+                raise OSError('disk full')
+            return real_write(path, data)
+
+        monkeypatch.setattr(hist, 'write_history', failing_write)
+        written = update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-07-01T10:00:00Z', ('PERTAMAX', 13000)),
+            _payload('bali', 'Prov. Bali', '2026-07-01T10:00:00Z', ('PERTAMAX', 14000)),
+        ])
+
+        assert written == 1
+        index = _read_index(tmp)
+        entries = {e['slug']: e for e in index['provinsi']}
+        assert set(entries) == {'aceh', 'bali'}
+        assert entries['bali']['point_count'] == before['bali']['point_count']
+        assert os.path.exists(os.path.join(tmp, 'provinsi', 'bali.json'))
+
+
+def test_update_history_rebuilds_corrupt_existing_file(monkeypatch):
+    """A corrupt legacy file is rebuilt instead of aborting the whole sync."""
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        prov_dir = os.path.join(tmp, 'provinsi')
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', prov_dir)
+        os.makedirs(prov_dir, exist_ok=True)
+        with open(os.path.join(prov_dir, 'aceh.json'), 'w', encoding='utf-8') as f:
+            f.write('{not json')
+
+        written = update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+        ])
+
+        assert written == 1
+        loaded = load_history(os.path.join(prov_dir, 'aceh.json'))
+        assert loaded['products']['PERTAMAX'] == [
+            {'date': '2026-06-01', 'price_rupiah': 12600}
+        ]
+        assert _read_index(tmp)['provinsi'][0]['slug'] == 'aceh'
+
+
+def test_update_history_keeps_orphan_history_by_default(monkeypatch):
+    """M2: a province absent from the payload keeps its history file/index."""
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', os.path.join(tmp, 'provinsi'))
+
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+            _payload('bali', 'Prov. Bali', '2026-06-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-07-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+
+        entries = {e['slug'] for e in _read_index(tmp)['provinsi']}
+        assert entries == {'aceh', 'bali'}
+        assert os.path.exists(os.path.join(tmp, 'provinsi', 'bali.json'))
+
+
+def test_update_history_prune_removes_orphan_history(monkeypatch):
+    """Explicit pruning is the only path that deletes orphaned history."""
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', os.path.join(tmp, 'provinsi'))
+
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+            _payload('bali', 'Prov. Bali', '2026-06-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-07-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ], prune=True)
+
+        entries = {e['slug'] for e in _read_index(tmp)['provinsi']}
+        assert entries == {'aceh'}
+        assert not os.path.exists(os.path.join(tmp, 'provinsi', 'bali.json'))
+
+
+def test_update_history_writes_aggregate_feed(monkeypatch):
+    """L12: one feed file carries every change for /perubahan."""
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', os.path.join(tmp, 'provinsi'))
+
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+        ])
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-07-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+
+        with open(os.path.join(tmp, 'feed.json'), encoding='utf-8') as f:
+            feed = json.load(f)
+
+        assert feed['count'] == 1
+        assert feed['events'] == [{
+            'date': '2026-07-01',
+            'province': 'Prov. Aceh',
+            'province_slug': 'aceh',
+            'product': 'PERTAMAX',
+            'old_price': 12600,
+            'new_price': 13000,
+            'change_absolute': 400,
+            'change_percent': 3.17,
+        }]
+
+
+def test_update_history_feed_is_newest_first(monkeypatch):
+    import pipeline.history as hist
+    with tempfile.TemporaryDirectory() as tmp:
+        monkeypatch.setattr(hist, 'HISTORY_DIR', tmp)
+        monkeypatch.setattr(hist, 'HISTORY_PROV_DIR', os.path.join(tmp, 'provinsi'))
+
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-06-01T10:00:00Z', ('PERTAMAX', 12600)),
+            _payload('bali', 'Prov. Bali', '2026-06-01T10:00:00Z', ('PERTAMAX', 13000)),
+        ])
+        update_history([
+            _payload('aceh', 'Prov. Aceh', '2026-07-01T10:00:00Z', ('PERTAMAX', 13000)),
+            _payload('bali', 'Prov. Bali', '2026-08-01T10:00:00Z', ('PERTAMAX', 14000)),
+        ])
+
+        with open(os.path.join(tmp, 'feed.json'), encoding='utf-8') as f:
+            feed = json.load(f)
+
+        assert [event['date'] for event in feed['events']] == [
+            '2026-08-01',
+            '2026-07-01',
+        ]

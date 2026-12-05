@@ -149,3 +149,29 @@ class HistoryIndexModel(BaseModel):
     count: int = Field(..., ge=0)
     synced_at: NonEmptyStr
     provinsi: List[HistoryIndexEntry]
+
+
+class HistoryFeedEventModel(BaseModel):
+    """One price change in the aggregate ``history/feed.json`` payload."""
+
+    model_config = ConfigDict(extra='forbid')
+    date: str = Field(pattern=r'^\d{4}-\d{2}-\d{2}$')
+    province: NonEmptyStr
+    province_slug: NonEmptyStr
+    product: NonEmptyStr
+    old_price: int = Field(..., ge=1, le=10_000_000)
+    new_price: int = Field(..., ge=1, le=10_000_000)
+    change_absolute: int
+    change_percent: float
+
+    @field_validator('date')
+    @classmethod
+    def validate_date(cls, value: str) -> str:
+        date.fromisoformat(value)
+        return value
+
+
+class HistoryFeedModel(BaseModel):
+    synced_at: NonEmptyStr
+    count: int = Field(..., ge=0)
+    events: List[HistoryFeedEventModel]

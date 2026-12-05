@@ -36,6 +36,7 @@ export interface Product {
   product: string;
   price_rupiah: number | null;
   availability: Availability;
+  pertamina_updated_at?: string;
 }
 
 export interface ProvinceResponse {
@@ -87,11 +88,6 @@ export interface HistoryIndexResponse {
   provinsi: HistoryIndexEntry[];
 }
 
-export interface HistoryFeedFailure {
-  slug: string;
-  error: string;
-}
-
 export interface PriceChangeEvent {
   date: string;
   province: string;
@@ -101,4 +97,10 @@ export interface PriceChangeEvent {
   new_price: number;
   change_absolute: number;
   change_percent: number;
+}
+
+export interface HistoryFeedResponse {
+  synced_at: string;
+  count: number;
+  events: PriceChangeEvent[];
 }

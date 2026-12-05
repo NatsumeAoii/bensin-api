@@ -52,6 +52,19 @@ def test_province_count_delta_flags(tmp_path):
     assert any('Province count changed' in f for f in flags)
 
 
+def test_missing_province_flags_even_when_count_matches(tmp_path):
+    old = str(tmp_path / 'old' / 'index.json')
+    new = str(tmp_path / 'new' / 'index.json')
+    _write_index(old)
+    replacement = {
+        'aceh': {'slug': 'aceh', 'name': 'Prov. Aceh', 'path': '/v1/provinsi/aceh.json', 'products_count': 4},
+        'papua': {'slug': 'papua', 'name': 'Prov. Papua', 'path': '/v1/provinsi/papua.json', 'products_count': 3},
+    }
+    _write_index(new, provinsi=replacement)
+    flags = run_health_check(old, new)
+    assert any('Provinces missing from new index' in f and 'bali' in f for f in flags)
+
+
 def test_zero_products_flags(tmp_path):
     old = str(tmp_path / 'old' / 'index.json')
     new = str(tmp_path / 'new' / 'index.json')

@@ -66,7 +66,8 @@ export default function PriceChangePage() {
   useJsonLd(webPageSchema(t("changes.title")));
 
   const handleVisibilityRefresh = useCallback(() => {
-    fetchHistoryFeed(true);
+    // Cache-respecting: the feed only re-fetches when nothing is loaded.
+    fetchHistoryFeed();
   }, [fetchHistoryFeed]);
 
   useVisibilityRefresh(handleVisibilityRefresh);

@@ -18,11 +18,13 @@ describe("useMetaTags", () => {
       useMetaTags({ title: "Test Title", description: "Test desc" })
     );
 
-    const ogTitle = document.head.querySelector('meta[property="og:title"]');
+    const ogTitle = document.head.querySelector<HTMLMetaElement>(
+      'meta[property="og:title"]'
+    );
     expect(ogTitle).not.toBeNull();
     expect(ogTitle!.content).toContain("Test Title");
 
-    const ogDesc = document.head.querySelector(
+    const ogDesc = document.head.querySelector<HTMLMetaElement>(
       'meta[property="og:description"]'
     );
     expect(ogDesc).not.toBeNull();
@@ -32,7 +34,9 @@ describe("useMetaTags", () => {
   it("sets Twitter Card tags", () => {
     renderHook(() => useMetaTags({ title: "Test" }));
 
-    const twCard = document.head.querySelector('meta[name="twitter:card"]');
+    const twCard = document.head.querySelector<HTMLMetaElement>(
+      'meta[name="twitter:card"]'
+    );
     expect(twCard).not.toBeNull();
     expect(twCard!.content).toBe("summary_large_image");
   });
@@ -55,7 +59,9 @@ describe("useMetaTags", () => {
       useMetaTags({ title: "Test", url: "https://example.com" })
     );
 
-    const ogUrl = document.head.querySelector('meta[property="og:url"]');
+    const ogUrl = document.head.querySelector<HTMLMetaElement>(
+      'meta[property="og:url"]'
+    );
     expect(ogUrl).not.toBeNull();
     expect(ogUrl!.content).toBe("https://example.com");
   });
