@@ -3,10 +3,10 @@
   "version": "v1",
   "author": "Nasrullah Gunawan",
   "github_repository": "https://github.com/NatsumeAoii/bensin-api",
-  "synced_at": "2026-12-04T20:17:03.712096Z",
-  "generated_at": "2026-12-04T20:17:03.712107Z",
+  "synced_at": "2026-12-05T05:03:50.022423Z",
+  "generated_at": "2026-12-05T05:03:50.022433Z",
   "source_status": "fallback",
-  "source_snapshot_at": "2026-12-04T20:16:45.354198Z",
+  "source_snapshot_at": "2026-12-05T05:03:36.436788Z",
   "source_fetched_at": null,
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
@@ -17,7 +17,7 @@
       "slug": "aceh",
       "path": "/v1/provinsi/aceh.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.712328Z",
+      "synced_at": "2026-12-05T05:03:50.022654Z",
       "products_count": 9,
       "file_size_bytes": 1936
     },
@@ -26,7 +26,7 @@
       "slug": "free-trade-zone-ftz-sabang",
       "path": "/v1/provinsi/free-trade-zone-ftz-sabang.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.712703Z",
+      "synced_at": "2026-12-05T05:03:50.023016Z",
       "products_count": 9,
       "file_size_bytes": 1978
     },
@@ -35,7 +35,7 @@
       "slug": "sumatera-utara",
       "path": "/v1/provinsi/sumatera-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.712859Z",
+      "synced_at": "2026-12-05T05:03:50.023176Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -44,7 +44,7 @@
       "slug": "sumatera-barat",
       "path": "/v1/provinsi/sumatera-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.712989Z",
+      "synced_at": "2026-12-05T05:03:50.023308Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -53,7 +53,7 @@
       "slug": "riau",
       "path": "/v1/provinsi/riau.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.713130Z",
+      "synced_at": "2026-12-05T05:03:50.023425Z",
       "products_count": 9,
       "file_size_bytes": 1936
     },
@@ -62,7 +62,7 @@
       "slug": "kepulauan-riau",
       "path": "/v1/provinsi/kepulauan-riau.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.713260Z",
+      "synced_at": "2026-12-05T05:03:50.023537Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -71,7 +71,7 @@
       "slug": "free-trade-zone-ftz-batam",
       "path": "/v1/provinsi/free-trade-zone-ftz-batam.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.714565Z",
+      "synced_at": "2026-12-05T05:03:50.024704Z",
       "products_count": 9,
       "file_size_bytes": 1974
     },
@@ -80,7 +80,7 @@
       "slug": "jambi",
       "path": "/v1/provinsi/jambi.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.714726Z",
+      "synced_at": "2026-12-05T05:03:50.024841Z",
       "products_count": 9,
       "file_size_bytes": 1938
     },
@@ -89,7 +89,7 @@
       "slug": "bengkulu",
       "path": "/v1/provinsi/bengkulu.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.714851Z",
+      "synced_at": "2026-12-05T05:03:50.024956Z",
       "products_count": 9,
       "file_size_bytes": 1944
     },
@@ -98,7 +98,7 @@
       "slug": "sumatera-selatan",
       "path": "/v1/provinsi/sumatera-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.714969Z",
+      "synced_at": "2026-12-05T05:03:50.025065Z",
       "products_count": 9,
       "file_size_bytes": 1960
     },
@@ -107,7 +107,7 @@
       "slug": "bangka-belitung",
       "path": "/v1/provinsi/bangka-belitung.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715091Z",
+      "synced_at": "2026-12-05T05:03:50.025196Z",
       "products_count": 9,
       "file_size_bytes": 1958
     },
@@ -116,7 +116,7 @@
       "slug": "lampung",
       "path": "/v1/provinsi/lampung.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715208Z",
+      "synced_at": "2026-12-05T05:03:50.025309Z",
       "products_count": 9,
       "file_size_bytes": 1942
     },
@@ -125,7 +125,7 @@
       "slug": "dki-jakarta",
       "path": "/v1/provinsi/dki-jakarta.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715321Z",
+      "synced_at": "2026-12-05T05:03:50.025416Z",
       "products_count": 9,
       "file_size_bytes": 1949
     },
@@ -134,7 +134,7 @@
       "slug": "banten",
       "path": "/v1/provinsi/banten.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715459Z",
+      "synced_at": "2026-12-05T05:03:50.025526Z",
       "products_count": 9,
       "file_size_bytes": 1939
     },
@@ -143,7 +143,7 @@
       "slug": "jawa-barat",
       "path": "/v1/provinsi/jawa-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715581Z",
+      "synced_at": "2026-12-05T05:03:50.025633Z",
       "products_count": 9,
       "file_size_bytes": 1947
     },
@@ -152,7 +152,7 @@
       "slug": "jawa-tengah",
       "path": "/v1/provinsi/jawa-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715693Z",
+      "synced_at": "2026-12-05T05:03:50.025738Z",
       "products_count": 9,
       "file_size_bytes": 1949
     },
@@ -161,7 +161,7 @@
       "slug": "di-yogyakarta",
       "path": "/v1/provinsi/di-yogyakarta.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715805Z",
+      "synced_at": "2026-12-05T05:03:50.025843Z",
       "products_count": 9,
       "file_size_bytes": 1953
     },
@@ -170,7 +170,7 @@
       "slug": "jawa-timur",
       "path": "/v1/provinsi/jawa-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.715922Z",
+      "synced_at": "2026-12-05T05:03:50.025946Z",
       "products_count": 9,
       "file_size_bytes": 1947
     },
@@ -179,7 +179,7 @@
       "slug": "bali",
       "path": "/v1/provinsi/bali.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716034Z",
+      "synced_at": "2026-12-05T05:03:50.026050Z",
       "products_count": 9,
       "file_size_bytes": 1936
     },
@@ -188,7 +188,7 @@
       "slug": "nusa-tenggara-barat",
       "path": "/v1/provinsi/nusa-tenggara-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716154Z",
+      "synced_at": "2026-12-05T05:03:50.026175Z",
       "products_count": 9,
       "file_size_bytes": 1966
     },
@@ -197,7 +197,7 @@
       "slug": "nusa-tenggara-timur",
       "path": "/v1/provinsi/nusa-tenggara-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716269Z",
+      "synced_at": "2026-12-05T05:03:50.026290Z",
       "products_count": 9,
       "file_size_bytes": 1965
     },
@@ -206,7 +206,7 @@
       "slug": "kalimantan-barat",
       "path": "/v1/provinsi/kalimantan-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716398Z",
+      "synced_at": "2026-12-05T05:03:50.026396Z",
       "products_count": 9,
       "file_size_bytes": 1960
     },
@@ -215,7 +215,7 @@
       "slug": "kalimantan-tengah",
       "path": "/v1/provinsi/kalimantan-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716567Z",
+      "synced_at": "2026-12-05T05:03:50.026549Z",
       "products_count": 9,
       "file_size_bytes": 1962
     },
@@ -224,7 +224,7 @@
       "slug": "kalimantan-selatan",
       "path": "/v1/provinsi/kalimantan-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716685Z",
+      "synced_at": "2026-12-05T05:03:50.026659Z",
       "products_count": 9,
       "file_size_bytes": 1964
     },
@@ -233,7 +233,7 @@
       "slug": "kalimantan-timur",
       "path": "/v1/provinsi/kalimantan-timur.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716799Z",
+      "synced_at": "2026-12-05T05:03:50.026764Z",
       "products_count": 9,
       "file_size_bytes": 1960
     },
@@ -242,7 +242,7 @@
       "slug": "kalimantan-utara",
       "path": "/v1/provinsi/kalimantan-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.716909Z",
+      "synced_at": "2026-12-05T05:03:50.026874Z",
       "products_count": 9,
       "file_size_bytes": 1960
     },
@@ -251,7 +251,7 @@
       "slug": "sulawesi-utara",
       "path": "/v1/provinsi/sulawesi-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717024Z",
+      "synced_at": "2026-12-05T05:03:50.026983Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -260,7 +260,7 @@
       "slug": "gorontalo",
       "path": "/v1/provinsi/gorontalo.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717157Z",
+      "synced_at": "2026-12-05T05:03:50.027093Z",
       "products_count": 9,
       "file_size_bytes": 1946
     },
@@ -269,7 +269,7 @@
       "slug": "sulawesi-tengah",
       "path": "/v1/provinsi/sulawesi-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717276Z",
+      "synced_at": "2026-12-05T05:03:50.027213Z",
       "products_count": 9,
       "file_size_bytes": 1958
     },
@@ -278,7 +278,7 @@
       "slug": "sulawesi-tenggara",
       "path": "/v1/provinsi/sulawesi-tenggara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717411Z",
+      "synced_at": "2026-12-05T05:03:50.027323Z",
       "products_count": 9,
       "file_size_bytes": 1962
     },
@@ -287,7 +287,7 @@
       "slug": "sulawesi-selatan",
       "path": "/v1/provinsi/sulawesi-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717533Z",
+      "synced_at": "2026-12-05T05:03:50.027435Z",
       "products_count": 9,
       "file_size_bytes": 1960
     },
@@ -296,7 +296,7 @@
       "slug": "sulawesi-barat",
       "path": "/v1/provinsi/sulawesi-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717648Z",
+      "synced_at": "2026-12-05T05:03:50.027541Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -305,7 +305,7 @@
       "slug": "maluku",
       "path": "/v1/provinsi/maluku.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717759Z",
+      "synced_at": "2026-12-05T05:03:50.027644Z",
       "products_count": 9,
       "file_size_bytes": 1942
     },
@@ -314,7 +314,7 @@
       "slug": "maluku-utara",
       "path": "/v1/provinsi/maluku-utara.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717871Z",
+      "synced_at": "2026-12-05T05:03:50.027747Z",
       "products_count": 9,
       "file_size_bytes": 1954
     },
@@ -323,7 +323,7 @@
       "slug": "papua",
       "path": "/v1/provinsi/papua.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.717979Z",
+      "synced_at": "2026-12-05T05:03:50.027849Z",
       "products_count": 9,
       "file_size_bytes": 1939
     },
@@ -332,7 +332,7 @@
       "slug": "papua-barat",
       "path": "/v1/provinsi/papua-barat.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.718089Z",
+      "synced_at": "2026-12-05T05:03:50.027951Z",
       "products_count": 9,
       "file_size_bytes": 1951
     },
@@ -341,7 +341,7 @@
       "slug": "papua-selatan",
       "path": "/v1/provinsi/papua-selatan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.718199Z",
+      "synced_at": "2026-12-05T05:03:50.028052Z",
       "products_count": 9,
       "file_size_bytes": 1956
     },
@@ -350,7 +350,7 @@
       "slug": "papua-pegunungan",
       "path": "/v1/provinsi/papua-pegunungan.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.718309Z",
+      "synced_at": "2026-12-05T05:03:50.028168Z",
       "products_count": 9,
       "file_size_bytes": 1962
     },
@@ -359,7 +359,7 @@
       "slug": "papua-tengah",
       "path": "/v1/provinsi/papua-tengah.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.718439Z",
+      "synced_at": "2026-12-05T05:03:50.028278Z",
       "products_count": 9,
       "file_size_bytes": 1954
     },
@@ -368,7 +368,7 @@
       "slug": "papua-barat-daya",
       "path": "/v1/provinsi/papua-barat-daya.json",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-      "synced_at": "2026-12-04T20:17:03.718557Z",
+      "synced_at": "2026-12-05T05:03:50.028383Z",
       "products_count": 9,
       "file_size_bytes": 1961
     }
