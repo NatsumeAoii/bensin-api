@@ -106,17 +106,20 @@ python -m pipeline.locations --fetch
 The location command validates the upstream headline counts, writes a complete
 staged tree, and swaps it into `public/lokasi/` only after validation passes.
 
-MyPertamina serves these location feeds through a CloudFront distribution that
-returns `403 Forbidden` outside Indonesia (verified: Indonesian IPs get `200`,
-Singapore and every other tested country get `403`). Run this command from an
-Indonesian network. GitHub-hosted runners cannot fetch these feeds directly.
+MyPertamina serves its price and location feeds through a CloudFront
+distribution that returns `403 Forbidden` outside Indonesia (verified:
+Indonesian IPs get `200`, Singapore and every other tested country get `403`).
+Run these commands from an Indonesian network. GitHub-hosted runners cannot
+fetch the feeds directly.
 
 For the scheduled workflow, `scripts/location-relay.py` runs on an Indonesian
 machine and is exposed through a Cloudflare Tunnel. The workflow reads
 `LOCATION_RELAY_URL` (repository variable) and `LOCATION_RELAY_TOKEN`
-(repository secret); unset values fall back to the direct API. If the relay is
-down, the location step is non-fatal, prices still publish, and the job summary
-shows a warning.
+(repository secret), then uses them for both the price step
+(`PERTAMINA_API_BASE` / `PERTAMINA_API_TOKEN`) and the location step
+(`LOCATION_API_BASE` / `LOCATION_API_TOKEN`). Unset values fall back to the
+direct API. If the relay is down, prices fall back to the last committed
+snapshot, locations are skipped, and the job summary shows a warning.
 
 ```powershell
 $env:LOCATION_RELAY_TOKEN = "<token>"
@@ -124,8 +127,8 @@ python scripts/location-relay.py
 cloudflared tunnel --config "$env:USERPROFILE\.cloudflared\config.yml" run bensin-location
 ```
 
-The relay binds to `127.0.0.1:8787`, only proxies the known location paths, and
-requires the token header.
+The relay binds to `127.0.0.1:8787`, only proxies the known price and location
+paths, and requires the token header.
 
 The generator writes `v1/index.json`, `v1/nasional.json`,
 `v1/provinsi/*.json`, and `v1/history/` through a temporary staging tree. The
@@ -249,7 +252,10 @@ Generated index and national responses may include optional freshness metadata:
 `source_status` (`fresh` or `fallback`), `source_snapshot_at`,
 `source_fetched_at`, `generated_at`, and `source_hash`. Older snapshots without
 these fields remain valid. The dashboard displays fallback status explicitly
-and retains the legacy `synced_at` stale-time check.
+and retains the legacy `synced_at` stale-time check. `fresh` means the price
+fetch succeeded; `fallback` means it failed and the last committed `price.json`
+was used. `pertamina_updated_at` is the date published by MyPertamina and can
+remain unchanged across fresh fetches.
 
 ## Configuration
 

@@ -36,12 +36,18 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.lock
       - name: Run generator (fetch upstream)
+        env:
+          # Price and location endpoints share the same CloudFront country
+          # allowlist. Route both through the Indonesian relay.
+          PERTAMINA_API_BASE: ${{ vars.LOCATION_RELAY_URL }}
+          PERTAMINA_API_TOKEN: ${{ secrets.LOCATION_RELAY_TOKEN }}
         run: |
           python pipeline/fetch_normalize.py --fetch
-      # MyPertamina's location feeds sit behind a CloudFront country allowlist:
-      # only Indonesian IPs get 200. GitHub-hosted runners are outside Indonesia,
-      # so this step cannot succeed there. Keep it non-fatal so price/history
-      # updates still commit and deploy; the warning below makes the gap visible.
+      # MyPertamina's price and location feeds sit behind a CloudFront country
+      # allowlist: only Indonesian IPs get 200. GitHub-hosted runners are
+      # outside Indonesia, so this step cannot succeed there. Keep it non-fatal
+      # so price/history updates still commit and deploy; the warning below
+      # makes the gap visible.
       - name: Generate location directory (fetch upstream)
         id: locations
         continue-on-error: true
@@ -61,7 +67,7 @@ jobs:
             echo ""
             echo "MyPertamina's CloudFront allowlist returned 403 for the location feeds."
             echo "Only Indonesian IPs can fetch SPBU, LPG, EV, and Bright data."
-            echo "Prices and history were still refreshed."
+            echo "Price and history steps used the relay or the last committed snapshot."
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Validate location directory
         run: |

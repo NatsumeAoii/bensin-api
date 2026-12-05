@@ -11,7 +11,7 @@ import types
 
 import pytest
 
-from pipeline.config import PRICING_SOURCE_URL, UPSTREAM_URL
+from pipeline.config import DEFAULT_API_BASE, PRICING_SOURCE_URL, UPSTREAM_URL
 from pipeline.fetch_normalize import (
     build_province_file,
     extract_provinces,
@@ -228,8 +228,9 @@ class _FakeClient:
 def _install_fake_httpx(monkeypatch, behaviors, pricing_source=None, patch_source=True):
     created = {'urls': []}
 
-    def client_factory(timeout):
+    def client_factory(timeout, headers=None):
         created['timeout'] = timeout
+        created['headers'] = headers
         # Same behaviors list across every per-attempt client instance.
         return _FakeClient(behaviors, created['urls'])
 
@@ -252,6 +253,31 @@ def test_fetch_upstream_succeeds_first_try(monkeypatch):
     assert result == '{"ok": true}'
     assert created['timeout'] == 15.0
     assert created['urls'] == [UPSTREAM_URL]
+
+
+def test_fetch_upstream_sends_relay_token_and_browser_ua(monkeypatch):
+    monkeypatch.setattr(
+        'pipeline.fetch_normalize.API_BASE',
+        'https://bensin-sync.whub.my.id',
+    )
+    monkeypatch.setattr('pipeline.fetch_normalize.API_TOKEN', 'secret-token')
+    created = _install_fake_httpx(monkeypatch, [_FakeResponse('{"ok": true}')])
+
+    assert fetch_upstream() == '{"ok": true}'
+    assert created['headers']['x-relay-token'] == 'secret-token'
+    assert created['headers']['user-agent'].startswith('Mozilla/5.0')
+
+
+def test_fetch_upstream_omits_relay_token_for_default_api(monkeypatch):
+    monkeypatch.setattr(
+        'pipeline.fetch_normalize.API_BASE',
+        DEFAULT_API_BASE,
+    )
+    monkeypatch.setattr('pipeline.fetch_normalize.API_TOKEN', 'secret-token')
+    created = _install_fake_httpx(monkeypatch, [_FakeResponse('{"ok": true}')])
+
+    assert fetch_upstream() == '{"ok": true}'
+    assert 'x-relay-token' not in created['headers']
 
 
 def test_fetch_upstream_uses_v2_endpoint_for_profit_source(monkeypatch):

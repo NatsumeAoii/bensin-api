@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Local relay for MyPertamina location feeds.
+"""Local relay for MyPertamina price and location feeds.
 
-MyPertamina serves SPBU, LPG, EV, and Bright data through a CloudFront
+MyPertamina serves prices, SPBU, LPG, EV, and Bright data through a CloudFront
 distribution that returns 403 outside Indonesia. GitHub-hosted runners cannot
 reach it. This relay runs on an Indonesian machine, is exposed through a
 Cloudflare Tunnel, and lets the sync workflow fetch the feeds from there.
@@ -12,8 +12,8 @@ Run from the repository root:
     python scripts/location-relay.py
 
 The relay binds to 127.0.0.1 only and requires the token in ``x-relay-token``
-(or ``Authorization: Bearer``). It only proxies the known location paths; it is
-not a general-purpose proxy.
+(or ``Authorization: Bearer``). It only proxies the known price and location
+paths; it is not a general-purpose proxy.
 """
 from __future__ import annotations
 
@@ -29,6 +29,8 @@ from urllib.parse import urlsplit
 
 UPSTREAM = "https://api.web.mypertamina.id"
 ALLOWED_PATHS = (
+    "/price",
+    "/v2/price",
     "/channel",
     "/spbu",
     "/lpg-locations",
@@ -57,7 +59,7 @@ class RelayServer(ThreadingHTTPServer):
 
 
 class RelayHandler(BaseHTTPRequestHandler):
-    server_version = "BensinLocationRelay/1.0"
+    server_version = "BensinRelay/1.1"
 
     def log_message(self, fmt: str, *args) -> None:
         sys.stdout.write("%s %s\n" % (self.log_date_time_string(), fmt % args))
@@ -132,7 +134,7 @@ def main() -> int:
         parser.error("LOCATION_RELAY_TOKEN is required")
 
     server = RelayServer((args.host, args.port), token)
-    print(f"Location relay listening on http://{args.host}:{args.port}", flush=True)
+    print(f"MyPertamina relay listening on http://{args.host}:{args.port}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

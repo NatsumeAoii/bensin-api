@@ -42,6 +42,9 @@ from pipeline.config import (
     ROOT,
     PRICE_FILE,
     RAW_DIR,
+    API_BASE,
+    API_TOKEN,
+    DEFAULT_API_BASE,
     PRICING_SOURCE_URL,
     PRICE_URL_BY_SOURCE,
     UPSTREAM_URL,
@@ -54,6 +57,26 @@ from pipeline.schemas import ProvinceModel, IndexModel, NationalModel
 FETCH_TIMEOUT_SECONDS = 15.0
 FETCH_MAX_RETRIES = 3
 FETCH_BACKOFF_FACTOR = 2.0
+BROWSER_USER_AGENT = (
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+    'AppleWebKit/537.36 (KHTML, like Gecko) '
+    'Chrome/131.0.0.0 Safari/537.36'
+)
+
+
+def request_headers() -> Dict[str, str]:
+    """Headers for the MyPertamina API or the Indonesian relay.
+
+    The relay token is only sent when the configured base is not the default
+    upstream, so a misconfigured environment cannot leak it to MyPertamina.
+    """
+    headers = {
+        'accept': 'application/json, text/plain, */*',
+        'user-agent': BROWSER_USER_AGENT,
+    }
+    if API_TOKEN and API_BASE != DEFAULT_API_BASE:
+        headers['x-relay-token'] = API_TOKEN
+    return headers
 
 
 def iso_now() -> str:
@@ -328,7 +351,10 @@ def get_pricing_source() -> Optional[str]:
     import httpx
 
     try:
-        with httpx.Client(timeout=FETCH_TIMEOUT_SECONDS) as client:
+        with httpx.Client(
+            timeout=FETCH_TIMEOUT_SECONDS,
+            headers=request_headers(),
+        ) as client:
             resp = client.get(PRICING_SOURCE_URL)
             resp.raise_for_status()
             payload = resp.json()
@@ -356,7 +382,10 @@ def fetch_upstream() -> Optional[str]:
     print('Fetching upstream:', url)
     for attempt in range(1, FETCH_MAX_RETRIES + 1):
         try:
-            with httpx.Client(timeout=FETCH_TIMEOUT_SECONDS) as client:
+            with httpx.Client(
+                timeout=FETCH_TIMEOUT_SECONDS,
+                headers=request_headers(),
+            ) as client:
                 resp = client.get(url)
                 resp.raise_for_status()
                 return resp.text
