@@ -2,7 +2,7 @@
   "province": "Prov. Sumatera Barat",
   "province_slug": "sumatera-barat",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-05T09:34:14.608665Z",
+  "synced_at": "2026-12-05T15:14:53.316336Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-05T09:34:14.607584Z",
+  "generated_at": "2026-12-05T15:14:53.314951Z",
   "source_status": "fresh",
-  "source_snapshot_at": "2026-12-05T09:34:14.603649Z",
-  "source_fetched_at": "2026-12-05T09:34:14.603693Z",
+  "source_snapshot_at": "2026-12-05T15:14:53.309601Z",
+  "source_fetched_at": "2026-12-05T15:14:53.309663Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
