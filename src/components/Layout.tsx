@@ -69,7 +69,7 @@ export function Layout() {
               </span>
               <span className="flex flex-col leading-[1.15]">
                 <span className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">
-                  BBM<span className="text-orange-600">.id</span>
+                  Pertam<span className="text-orange-600">index</span>
                 </span>
                 <span className="text-[11px] font-medium text-stone-500 dark:text-stone-400">
                   {t("layout.brandSub")}

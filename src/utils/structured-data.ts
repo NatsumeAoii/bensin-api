@@ -20,9 +20,10 @@ export function websiteSchema(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "BBM Indonesia",
-    url: "https://nasgunawann.github.io/bensin-api/",
-    description: "Harga BBM Indonesia terkini dari Pertamina",
+    name: "Pertamindex",
+    url: "https://portfolio.whub.my.id/bensin-api/",
+    description:
+      "Harga BBM terkini dan direktori SPBU, LPG, EV, serta Bright Indonesia",
     inLanguage: ["id", "en"],
   };
 }
@@ -33,11 +34,11 @@ export function datasetSchema(provinceName: string): Record<string, unknown> {
     "@type": "Dataset",
     name: `Harga BBM ${provinceName}`,
     description: `Data harga BBM di ${provinceName} dari Pertamina`,
-    url: `https://nasgunawann.github.io/bensin-api/`,
+    url: `https://portfolio.whub.my.id/bensin-api/`,
     inLanguage: "id",
     publisher: {
       "@type": "Organization",
-      name: "BBM Indonesia",
+      name: "Pertamindex",
     },
   };
 }

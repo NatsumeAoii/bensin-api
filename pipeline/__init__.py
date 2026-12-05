@@ -1,4 +1,4 @@
-"""Bensin-API data pipeline.
+"""Pertamindex data pipeline.
 
 Reads a MyPertamina price snapshot (``price.json`` at the repo root), normalizes
 prices and province slugs, validates the result with Pydantic, and writes the

@@ -1,5 +1,5 @@
 /**
- * TypeScript types matching the Bensin-API JSON response structures.
+ * TypeScript types matching the Pertamindex JSON response structures.
  * Source: generated static JSON under /v1/.
  */
 

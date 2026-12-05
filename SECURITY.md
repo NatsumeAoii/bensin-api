@@ -18,14 +18,14 @@ Do not open a public issue for suspected vulnerabilities.
 Use GitHub private vulnerability reporting for this repository:
 
 ```text
-https://github.com/nasgunawann/bensin-api/security/advisories
+https://github.com/NatsumeAoii/bensin-api/security/advisories
 ```
 
 If private vulnerability reporting is unavailable, contact the maintainer
 through the visible GitHub profile:
 
 ```text
-https://github.com/nasgunawann
+https://github.com/NatsumeAoii
 ```
 
 Include:
@@ -79,7 +79,7 @@ conduct reports.
   cookies, server sessions, or user-data collection.
 - Theme preference is stored in `localStorage` under the key `theme`.
 - The frontend fetches public JSON from
-  `https://nasgunawann.github.io/bensin-api` (or `VITE_API_BASE_URL` when set)
+  `https://portfolio.whub.my.id/bensin-api` (or `VITE_API_BASE_URL` when set)
   with a 10-second timeout, and validates every response against a Zod schema
   before use.
 - The pipeline can fetch from `https://api.web.mypertamina.id/price`; fetched

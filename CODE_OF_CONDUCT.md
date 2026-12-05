@@ -58,14 +58,14 @@ request.
 Maintainer contact:
 
 ```text
-https://github.com/nasgunawann
+https://github.com/NatsumeAoii
 ```
 
 For non-sensitive project-related conduct concerns, use the repository issue
 tracker without exposing private individuals:
 
 ```text
-https://github.com/nasgunawann/bensin-api/issues
+https://github.com/NatsumeAoii/bensin-api/issues
 ```
 
 Do not use this channel to report security vulnerabilities. Follow

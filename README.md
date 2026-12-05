@@ -1,7 +1,7 @@
-# Bensin-API
+# Pertamindex
 
-Bensin-API is a public Indonesian fuel-price data project with two maintained
-parts:
+Pertamindex is a public Indonesian fuel-price and location data project with
+two maintained parts:
 
 - A static JSON API under `v1/`, generated from a MyPertamina price payload.
 - A React dashboard that reads those static JSON files from GitHub Pages.
@@ -10,6 +10,13 @@ parts:
 
 The repository has no application backend server. The Python code is a data
 generation pipeline, and the frontend is a Vite single-page app.
+
+Pertamindex is an independent open-source project. It is not affiliated with,
+endorsed by, or sponsored by PT Pertamina (Persero) or its subsidiaries. Product
+names such as Pertalite, Pertamax, and Bright belong to their respective owners.
+
+The repository and deployment path keep the `bensin-api` slug so existing API
+URLs remain stable; the public brand is Pertamindex.
 
 ## Quick Start
 
@@ -148,7 +155,7 @@ https://portfolio.whub.my.id/bensin-api
 Example:
 
 ```js
-const baseUrl = "https://nasgunawann.github.io/bensin-api";
+const baseUrl = "https://portfolio.whub.my.id/bensin-api";
 const response = await fetch(`${baseUrl}/v1/provinsi/dki-jakarta.json`);
 
 if (!response.ok) {
@@ -428,7 +435,7 @@ See `SECURITY.md`.
 
 Do not open a public issue for suspected vulnerabilities. Use the repository's
 GitHub Security Advisories page or contact the maintainer via the visible
-GitHub profile `@nasgunawann`.
+GitHub profile `@NatsumeAoii`.
 
 The production build injects a Content-Security-Policy meta tag with
 `script-src 'self'` and a SHA-256 hash for the inline theme bootstrap. Plus

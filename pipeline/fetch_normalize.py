@@ -403,10 +403,10 @@ def generate_outputs(provinces: List[Dict[str, Any]], output_root: Optional[str]
     Returns the list of per-province payloads (the national list).
     """
     index = {
-        'api_name': 'Indonesia Fuel Price API',
+        'api_name': 'Pertamindex API',
         'version': 'v1',
         'author': 'Nasrullah Gunawan',
-        'github_repository': 'https://github.com/nasgunawann/bensin-api',
+        'github_repository': 'https://github.com/NatsumeAoii/bensin-api',
         'synced_at': iso_now(),
         'generated_at': iso_now(),
         'source_status': source_status,

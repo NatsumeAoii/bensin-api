@@ -1,7 +1,7 @@
 {
-  "name": "BBM Indonesia — Harga BBM Terkini",
-  "short_name": "BBM.id",
-  "description": "Pantau harga BBM terbaru seluruh Indonesia. Perbandingan harga bensin, solar, dan Pertamax di setiap provinsi.",
+  "name": "Pertamindex — Harga BBM & Lokasi Energi",
+  "short_name": "Pertamindex",
+  "description": "Harga BBM terkini dan direktori SPBU, LPG, EV, serta Bright seluruh Indonesia.",
   "id": "./",
   "start_url": ".",
   "scope": ".",

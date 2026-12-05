@@ -1,4 +1,4 @@
-# Contributing to Bensin-API
+# Contributing to Pertamindex
 
 Terima kasih atas minat Anda untuk berkontribusi! Panduan ini menjelaskan bagaimana cara berpartisipasi secara efektif.
 
@@ -14,7 +14,7 @@ Terima kasih atas minat Anda untuk berkontribusi! Panduan ini menjelaskan bagaim
 
 ```bash
 # Clone repositori
-git clone https://github.com/nasgunawann/bensin-api.git
+git clone https://github.com/NatsumeAoii/bensin-api.git
 cd bensin-api
 
 # Frontend
@@ -118,7 +118,7 @@ melalui CSV.
 
 ## Pelaporan Bug
 
-Buka [Issue](https://github.com/nasgunawann/bensin-api/issues) dengan informasi:
+Buka [Issue](https://github.com/NatsumeAoii/bensin-api/issues) dengan informasi:
 
 - Langkah reproduksi
 - Perilaku yang diharapkan vs aktual

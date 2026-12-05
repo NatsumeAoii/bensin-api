@@ -129,10 +129,10 @@ export default function OverviewPage() {
   const fetchCatalog = useLocationStore((state) => state.fetchCatalog);
   const fetchSummary = useLocationStore((state) => state.fetchSummary);
 
-  useDocumentTitle(t("overview.title"));
+  useDocumentTitle(t("overview.metaTitle"));
   useCanonicalUrl("/");
   useMetaTags({
-    title: t("overview.title"),
+    title: t("overview.metaTitle"),
     description: t("overview.lede"),
   });
 

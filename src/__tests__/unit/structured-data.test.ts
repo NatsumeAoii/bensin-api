@@ -57,7 +57,7 @@ describe("schema generators", () => {
   it("websiteSchema returns correct type", () => {
     const schema = websiteSchema();
     expect(schema["@type"]).toBe("WebSite");
-    expect(schema.name).toBe("BBM Indonesia");
+    expect(schema.name).toBe("Pertamindex");
   });
 
   it("datasetSchema includes province name", () => {

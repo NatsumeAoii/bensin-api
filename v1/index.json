@@ -1,8 +1,8 @@
 {
-  "api_name": "Indonesia Fuel Price API",
+  "api_name": "Pertamindex API",
   "version": "v1",
   "author": "Nasrullah Gunawan",
-  "github_repository": "https://github.com/nasgunawann/bensin-api",
+  "github_repository": "https://github.com/NatsumeAoii/bensin-api",
   "synced_at": "2026-12-04T20:17:03.712096Z",
   "generated_at": "2026-12-04T20:17:03.712107Z",
   "source_status": "fallback",

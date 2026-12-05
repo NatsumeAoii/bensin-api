@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 
-const BASE_TITLE = "BBM Indonesia";
+const BASE_TITLE = "Pertamindex";
 
 /**
  * Sets the document title on mount and restores the base title on unmount.
- * Follows the pattern: "Page Name — BBM Indonesia"
+ * Follows the pattern: "Page Name — Pertamindex"
  */
 export function useDocumentTitle(title: string | null): void {
   useEffect(() => {

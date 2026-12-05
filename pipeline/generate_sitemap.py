@@ -1,11 +1,11 @@
-"""Generate sitemap.xml from v1/index.json for the Bensin-API static site."""
+"""Generate sitemap.xml from v1/index.json for the Pertamindex static site."""
 
 import json
 import sys
 from pathlib import Path
 from datetime import datetime, timezone
 
-BASE_URL = "https://nasgunawann.github.io/bensin-api"
+BASE_URL = "https://portfolio.whub.my.id/bensin-api"
 STATIC_ROUTES = [
     ("", "hourly"),
     ("nasional", "hourly"),

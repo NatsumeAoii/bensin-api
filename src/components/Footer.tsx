@@ -15,7 +15,7 @@ export function Footer() {
             <Fuel size={13} className="text-white" aria-hidden="true" />
           </span>
           <span className="text-[13px] font-bold text-stone-900 dark:text-white">
-            BBM<span className="text-orange-600">.id</span>
+            Pertam<span className="text-orange-600">index</span>
           </span>
         </div>
         <p className="max-w-md text-xs leading-relaxed text-stone-500 dark:text-stone-400">
@@ -23,7 +23,7 @@ export function Footer() {
         </p>
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-stone-500 dark:text-stone-400">
           <a
-            href="https://github.com/nasgunawann/bensin-api"
+            href="https://github.com/NatsumeAoii/bensin-api"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-[32px] items-center gap-1 font-semibold text-stone-600 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:text-orange-400"

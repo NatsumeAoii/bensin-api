@@ -17,7 +17,7 @@ def test_index_schema_validates():
         'api_name': 'Indonesia Fuel Price API',
         'version': 'v1',
         'author': 'Nasrullah Gunawan',
-        'github_repository': 'https://github.com/nasgunawann/bensin-api',
+        'github_repository': 'https://github.com/NatsumeAoii/bensin-api',
         'synced_at': '2026-06-01T11:11:11Z',
         'pertamina_updated_at': '2026-06-01T15:59:37.000Z',
         'provinsi_count': 1,

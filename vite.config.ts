@@ -30,7 +30,7 @@ function buildCsp(inlineScriptHashes: string[] = []): string {
     "style-src 'self' 'unsafe-inline'",
     "font-src 'self'",
     "img-src 'self' data:",
-    "connect-src 'self' https://nasgunawann.github.io",
+    "connect-src 'self' https://portfolio.whub.my.id",
     "manifest-src 'self'",
     "base-uri 'self'",
     "form-action 'self'",
@@ -171,7 +171,7 @@ function routeShellsPlugin(): Plugin {
         writeFileSync(resolve(directory, "index.html"), shell);
       }
 
-      const baseUrl = "https://nasgunawann.github.io/bensin-api/";
+      const baseUrl = "https://portfolio.whub.my.id/bensin-api/";
       const urls = [
         { loc: baseUrl, priority: "1.0", changefreq: "hourly" },
         ...Array.from(routes, ([route, meta]) => ({

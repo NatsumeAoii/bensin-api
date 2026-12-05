@@ -313,7 +313,7 @@ const translations = {
 
     // Footer
     "footer.description":
-      "Data harga BBM bersumber dari MyPertamina dan diperbarui secara otomatis setiap jam. Proyek open-source untuk kepentingan publik.",
+      "Data harga BBM bersumber dari MyPertamina dan diperbarui otomatis setiap 6 jam. Proyek open-source independen, tidak berafiliasi dengan PT Pertamina.",
     "footer.viewGithub": "Lihat di GitHub",
     "footer.dataSource": "Sumber data: MyPertamina \u00b7 API publik gratis",
 
@@ -349,7 +349,8 @@ const translations = {
     "nav.overview": "Ringkasan",
     "nav.prices": "Harga",
     "layout.brandSub": "Harga & Lokasi",
-    "overview.title": "Bensin-API — harga & lokasi",
+    "overview.title": "Pertamindex — harga & lokasi",
+    "overview.metaTitle": "Harga & lokasi",
     "overview.lede":
       "Produk yang sudah berjalan (harga BBM per provinsi + riwayat perubahan) berdampingan dengan perluasan baru: direktori SPBU, agen/outlet LPG, stasiun EV, dan Bright Store — semuanya dari feed MyPertamina yang sama.",
     "overview.productsPill": "{count} produk BBM",
@@ -738,7 +739,7 @@ const translations = {
 
     // Footer
     "footer.description":
-      "Fuel price data sourced from MyPertamina and updated automatically every hour. An open-source project for public benefit.",
+      "Fuel price data sourced from MyPertamina and updated automatically every 6 hours. An independent open-source project, not affiliated with PT Pertamina.",
     "footer.viewGithub": "View on GitHub",
     "footer.dataSource": "Data source: MyPertamina \u00b7 Free public API",
 
@@ -774,7 +775,8 @@ const translations = {
     "nav.overview": "Overview",
     "nav.prices": "Prices",
     "layout.brandSub": "Prices & Locations",
-    "overview.title": "Bensin-API — prices & locations",
+    "overview.title": "Pertamindex — prices & locations",
+    "overview.metaTitle": "Prices & locations",
     "overview.lede":
       "The running product (province fuel prices + change history) sits beside the new expansion: SPBU stations, LPG agents/outlets, EV charging, and Bright Store — all from the same MyPertamina feed.",
     "overview.productsPill": "{count} fuel products",

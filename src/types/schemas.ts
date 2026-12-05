@@ -1,5 +1,5 @@
 /**
- * Runtime validation schemas for the Bensin-API JSON responses.
+ * Runtime validation schemas for the Pertamindex JSON responses.
  *
  * These mirror the static TypeScript interfaces in `./api.ts` but enforce the
  * shape at runtime, at the network boundary, so a malformed or hijacked

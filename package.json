@@ -1,10 +1,10 @@
 {
-  "name": "bensin-api",
+  "name": "pertamindex",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "license": "MIT",
-  "description": "Indonesia Fuel Price API — data pipeline + web dashboard",
+  "description": "Pertamindex — Indonesian fuel price and location API + dashboard",
   "scripts": {
     "dev": "vite",
     "build": "npm run typecheck && vite build && node scripts/check-bundle-size.js",
@@ -71,5 +71,5 @@
   "bugs": {
     "url": "https://github.com/NatsumeAoii/bensin-api/issues"
   },
-  "homepage": "https://github.com/NatsumeAoii/bensin-api#readme"
+  "homepage": "https://portfolio.whub.my.id/bensin-api/"
 }

@@ -23,28 +23,28 @@ describe("useDocumentTitle", () => {
 
   it("sets the document title with the base suffix", () => {
     render(<TitleSetter title="Daftar Provinsi" />);
-    expect(document.title).toBe("Daftar Provinsi — BBM Indonesia");
+    expect(document.title).toBe("Daftar Provinsi — Pertamindex");
   });
 
   it("uses the default title when given null", () => {
     render(<TitleSetter title={null} />);
-    expect(document.title).toBe("Harga BBM Terkini — BBM Indonesia");
+    expect(document.title).toBe("Harga BBM Terkini — Pertamindex");
   });
 
   it("restores the default title on unmount", () => {
     const { unmount } = render(<TitleSetter title="Perbandingan Nasional" />);
-    expect(document.title).toBe("Perbandingan Nasional — BBM Indonesia");
+    expect(document.title).toBe("Perbandingan Nasional — Pertamindex");
 
     unmount();
-    expect(document.title).toBe("Harga BBM Terkini — BBM Indonesia");
+    expect(document.title).toBe("Harga BBM Terkini — Pertamindex");
   });
 
   it("updates the title when the prop changes", () => {
     const { rerender } = render(<TitleSetter title="Aceh" />);
-    expect(document.title).toBe("Aceh — BBM Indonesia");
+    expect(document.title).toBe("Aceh — Pertamindex");
 
     rerender(<TitleSetter title="Bali" />);
-    expect(document.title).toBe("Bali — BBM Indonesia");
+    expect(document.title).toBe("Bali — Pertamindex");
   });
 });
 

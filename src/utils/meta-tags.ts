@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 
-const BASE_TITLE = "BBM Indonesia";
+const BASE_TITLE = "Pertamindex";
 const BASE_DESCRIPTION =
-  "Harga BBM Indonesia terkini dari Pertamina. Data 40 provinsi dan 9 produk, diperbarui berkala.";
+  "Harga BBM terkini dan direktori SPBU, LPG, EV, serta Bright seluruh Indonesia. Data 40 provinsi dan 9 produk, diperbarui berkala.";
 
 interface MetaTagOptions {
   title?: string;
