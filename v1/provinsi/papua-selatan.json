@@ -2,7 +2,7 @@
   "province": "Prov. Papua Selatan",
   "province_slug": "papua-selatan",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-05T23:48:43.827499Z",
+  "synced_at": "2026-12-06T05:43:59.006221Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-05T23:48:43.818608Z",
-  "source_status": "fallback",
-  "source_snapshot_at": "2026-12-05T23:48:19.845708Z",
-  "source_fetched_at": null,
+  "generated_at": "2026-12-06T05:43:59.001574Z",
+  "source_status": "fresh",
+  "source_snapshot_at": "2026-12-06T05:43:58.998541Z",
+  "source_fetched_at": "2026-12-06T05:43:58.998577Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
