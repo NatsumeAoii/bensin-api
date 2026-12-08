@@ -2,7 +2,7 @@
   "province": "Prov. Papua Barat",
   "province_slug": "papua-barat",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-08T01:13:24.231460Z",
+  "synced_at": "2026-12-08T17:38:06.772404Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-08T01:13:24.225287Z",
+  "generated_at": "2026-12-08T17:38:06.762351Z",
   "source_status": "fresh",
-  "source_snapshot_at": "2026-12-08T01:13:24.222434Z",
-  "source_fetched_at": "2026-12-08T01:13:24.222511Z",
+  "source_snapshot_at": "2026-12-08T17:38:06.756740Z",
+  "source_fetched_at": "2026-12-08T17:38:06.756801Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
