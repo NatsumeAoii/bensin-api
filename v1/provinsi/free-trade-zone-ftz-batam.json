@@ -2,7 +2,7 @@
   "province": "Free Trade Zone (FTZ) Batam",
   "province_slug": "free-trade-zone-ftz-batam",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-08T17:38:06.764519Z",
+  "synced_at": "2026-12-09T03:11:13.608990Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-08T17:38:06.762351Z",
+  "generated_at": "2026-12-09T03:11:13.607355Z",
   "source_status": "fresh",
-  "source_snapshot_at": "2026-12-08T17:38:06.756740Z",
-  "source_fetched_at": "2026-12-08T17:38:06.756801Z",
+  "source_snapshot_at": "2026-12-09T03:11:13.603566Z",
+  "source_fetched_at": "2026-12-09T03:11:13.603612Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
