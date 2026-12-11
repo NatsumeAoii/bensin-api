@@ -2,7 +2,7 @@
   "province": "Prov. Bangka-Belitung",
   "province_slug": "bangka-belitung",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-10T12:54:00.825754Z",
+  "synced_at": "2026-12-11T08:51:38.368855Z",
   "products": [
     {
       "product": "DEXLITE",
@@ -59,9 +59,9 @@
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-10T12:54:00.823967Z",
+  "generated_at": "2026-12-11T08:51:38.366398Z",
   "source_status": "fresh",
-  "source_snapshot_at": "2026-12-10T12:54:00.820668Z",
-  "source_fetched_at": "2026-12-10T12:54:00.820716Z",
+  "source_snapshot_at": "2026-12-11T08:51:38.362514Z",
+  "source_fetched_at": "2026-12-11T08:51:38.362560Z",
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
