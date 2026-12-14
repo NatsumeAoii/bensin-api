@@ -86,8 +86,10 @@ describe("Fuel Store", () => {
       historyFeedError: null,
       historyFeedSyncedAt: null,
       historyFeedFailures: [],
+      historyFeedFailureDetails: [],
       historyFeedTotal: 0,
       retryCount: {},
+      lastFetchedAt: {},
     });
     vi.resetAllMocks();
   });
@@ -113,7 +115,7 @@ describe("Fuel Store", () => {
     });
 
     it("sets error state on failure", async () => {
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+      const error = new ApiError("NETWORK_ERROR");
       vi.mocked(apiClient.getIndex).mockRejectedValueOnce(error);
 
       await useFuelStore.getState().fetchIndex();
@@ -126,7 +128,7 @@ describe("Fuel Store", () => {
     });
 
     it("increments retry count on each failure", async () => {
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+      const error = new ApiError("NETWORK_ERROR");
       vi.mocked(apiClient.getIndex).mockRejectedValue(error);
 
       await useFuelStore.getState().fetchIndex();
@@ -193,12 +195,15 @@ describe("Fuel Store", () => {
 
       await useFuelStore.getState().fetchProvince("jawa-barat", true);
 
-      expect(apiClient.getProvince).toHaveBeenCalledWith("jawa-barat");
+      expect(apiClient.getProvince).toHaveBeenCalledWith(
+        "jawa-barat",
+        expect.objectContaining({ forceRefresh: true })
+      );
     });
 
     it("preserves stale data on refresh failure", async () => {
       useFuelStore.setState({ provinces: { "jawa-barat": mockProvince } });
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+      const error = new ApiError("NETWORK_ERROR");
       vi.mocked(apiClient.getProvince).mockRejectedValueOnce(error);
 
       await useFuelStore.getState().fetchProvince("jawa-barat", true);
@@ -209,7 +214,7 @@ describe("Fuel Store", () => {
     });
 
     it("sets error state on failure", async () => {
-      const error = new ApiError("Koneksi terlalu lama", "TIMEOUT");
+      const error = new ApiError("TIMEOUT");
       vi.mocked(apiClient.getProvince).mockRejectedValueOnce(error);
 
       await useFuelStore.getState().fetchProvince("bali");
@@ -240,7 +245,10 @@ describe("Fuel Store", () => {
 
       await useFuelStore.getState().fetchProvince("bali");
 
-      expect(apiClient.getProvince).toHaveBeenCalledWith("bali");
+      expect(apiClient.getProvince).toHaveBeenCalledWith(
+        "bali",
+        expect.objectContaining({ forceRefresh: false })
+      );
     });
   });
 
@@ -274,7 +282,7 @@ describe("Fuel Store", () => {
     });
 
     it("sets error state on failure", async () => {
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+      const error = new ApiError("NETWORK_ERROR");
       vi.mocked(apiClient.getNational).mockRejectedValueOnce(error);
 
       await useFuelStore.getState().fetchNational();
@@ -342,11 +350,15 @@ describe("Fuel Store", () => {
 
     it("falls back to per-province history when the feed is not deployed", async () => {
       vi.mocked(apiClient.getHistoryFeed).mockRejectedValueOnce(
-        new ApiError("HTTP 404", "HTTP_ERROR", 404)
+        new ApiError("HTTP_ERROR", { status: 404 })
       );
       vi.mocked(apiClient.getHistoryIndex).mockResolvedValueOnce(historyIndex);
       vi.mocked(apiClient.getAllHistory).mockResolvedValueOnce([
-        { status: "fulfilled", value: historyResponse },
+        {
+          slug: historyResponse.province_slug,
+          status: "fulfilled",
+          value: historyResponse,
+        },
       ]);
 
       await useFuelStore.getState().fetchHistoryFeed();
@@ -360,7 +372,7 @@ describe("Fuel Store", () => {
 
     it("does not fan out to 40 requests on a network failure", async () => {
       vi.mocked(apiClient.getHistoryFeed).mockRejectedValueOnce(
-        new ApiError("Gagal memuat data", "NETWORK_ERROR")
+        new ApiError("NETWORK_ERROR")
       );
 
       await useFuelStore.getState().fetchHistoryFeed();
@@ -391,7 +403,10 @@ describe("Fuel Store", () => {
 
       await useFuelStore.getState().retry("province:jawa-barat");
 
-      expect(apiClient.getProvince).toHaveBeenCalledWith("jawa-barat");
+      expect(apiClient.getProvince).toHaveBeenCalledWith(
+        "jawa-barat",
+        expect.objectContaining({ forceRefresh: true })
+      );
     });
 
     it("retries national fetch with bypassCache", async () => {
@@ -434,11 +449,11 @@ describe("Fuel Store", () => {
 
       const state = useFuelStore.getState();
       expect(state.indexError).not.toBeNull();
-      expect(state.indexError?.message).toBe("Gagal memuat data");
+      expect(state.indexError?.code).toBe("NETWORK_ERROR");
     });
 
     it("always pairs error with non-zero retry capability", async () => {
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+      const error = new ApiError("NETWORK_ERROR");
       vi.mocked(apiClient.getIndex).mockRejectedValueOnce(error);
 
       await useFuelStore.getState().fetchIndex();
@@ -451,11 +466,135 @@ describe("Fuel Store", () => {
     });
   });
 
+  describe("lastFetchedAt (ST-02)", () => {
+    it("stamps each successful fetch under its request key", async () => {
+      vi.mocked(apiClient.getIndex).mockResolvedValueOnce(mockIndex);
+      vi.mocked(apiClient.getProvince).mockResolvedValueOnce(mockProvince);
+      vi.mocked(apiClient.getNational).mockResolvedValueOnce(mockNational);
+
+      const before = Date.now();
+      await useFuelStore.getState().fetchIndex();
+      await useFuelStore.getState().fetchProvince("bali");
+      await useFuelStore.getState().fetchNational();
+
+      const stamps = useFuelStore.getState().lastFetchedAt;
+      expect(stamps["index"]).toBeGreaterThanOrEqual(before);
+      expect(stamps["province:bali"]).toBeGreaterThanOrEqual(before);
+      expect(stamps["national"]).toBeGreaterThanOrEqual(before);
+    });
+
+    it("hydrating a province from national reuses the national stamp", async () => {
+      useFuelStore.setState({
+        national: mockNational,
+        lastFetchedAt: { national: 12345 },
+      });
+
+      await useFuelStore.getState().fetchProvince("jawa-barat");
+
+      expect(useFuelStore.getState().lastFetchedAt["province:jawa-barat"]).toBe(
+        12345
+      );
+    });
+
+    it("does not stamp failed fetches", async () => {
+      vi.mocked(apiClient.getIndex).mockRejectedValueOnce(
+        new ApiError("NETWORK_ERROR")
+      );
+
+      await useFuelStore.getState().fetchIndex();
+
+      expect(useFuelStore.getState().lastFetchedAt["index"]).toBeUndefined();
+    });
+  });
+
+  describe("cancellation (UT-01)", () => {
+    it("swallows CANCELLED silently: no error, no retry count, loading cleared", async () => {
+      vi.mocked(apiClient.getIndex).mockRejectedValueOnce(
+        new ApiError("CANCELLED")
+      );
+
+      await useFuelStore.getState().fetchIndex();
+
+      const state = useFuelStore.getState();
+      expect(state.indexError).toBeNull();
+      expect(state.indexLoading).toBe(false);
+      expect(state.retryCount["index"] ?? 0).toBe(0);
+    });
+
+    it("threads an AbortSignal to the client when one is provided", async () => {
+      const controller = new AbortController();
+      vi.mocked(apiClient.getProvince).mockResolvedValueOnce(mockProvince);
+
+      await useFuelStore
+        .getState()
+        .fetchProvince("jawa-barat", true, controller.signal);
+
+      expect(apiClient.getProvince).toHaveBeenCalledWith(
+        "jawa-barat",
+        expect.objectContaining({
+          signal: controller.signal,
+          forceRefresh: true,
+        })
+      );
+    });
+  });
+
+  describe("history feed failure details (ST-02)", () => {
+    it("records slug and error code per failed province in the fallback path", async () => {
+      vi.mocked(apiClient.getHistoryFeed).mockRejectedValueOnce(
+        new ApiError("HTTP_ERROR", { status: 404 })
+      );
+      vi.mocked(apiClient.getHistoryIndex).mockResolvedValueOnce({
+        count: 2,
+        synced_at: "2026-07-01T00:00:00Z",
+        provinsi: [
+          {
+            slug: "aceh",
+            name: "Aceh",
+            path: "/v1/history/provinsi/aceh.json",
+            point_count: 1,
+          },
+          {
+            slug: "bali",
+            name: "Bali",
+            path: "/v1/history/provinsi/bali.json",
+            point_count: 1,
+          },
+        ],
+      });
+      vi.mocked(apiClient.getAllHistory).mockResolvedValueOnce([
+        {
+          slug: "aceh",
+          status: "rejected",
+          reason: new ApiError("NETWORK_ERROR"),
+        },
+        {
+          slug: "bali",
+          status: "fulfilled",
+          value: {
+            province: "Bali",
+            province_slug: "bali",
+            products: {},
+          },
+        },
+      ]);
+
+      await useFuelStore.getState().fetchHistoryFeed();
+
+      const state = useFuelStore.getState();
+      expect(state.historyFeedFailures).toEqual(["aceh"]);
+      expect(state.historyFeedFailureDetails).toEqual([
+        { slug: "aceh", code: "NETWORK_ERROR" },
+      ]);
+      expect(state.lastFetchedAt["historyFeed"]).toBeTypeOf("number");
+    });
+  });
+
   describe("retry-count reset timer", () => {
     it("re-enables fetching after the reset window once the max is hit", async () => {
       vi.useFakeTimers();
       try {
-        const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+        const error = new ApiError("NETWORK_ERROR");
         vi.mocked(apiClient.getIndex).mockRejectedValue(error);
 
         // Exhaust the retry budget.

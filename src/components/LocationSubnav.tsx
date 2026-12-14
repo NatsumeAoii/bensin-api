@@ -1,10 +1,13 @@
 import { useEffect, useRef } from "react";
 import { NavLink, useLocation } from "react-router";
+import { Search } from "lucide-react";
 import { useTranslation } from "@/i18n";
+import { LOCATION_FAMILIES } from "@/types/location";
+import { LOCATION_FAMILY_INFO } from "@/utils/location";
 
 function subnavClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "inline-flex min-h-[36px] shrink-0 items-center whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+    "inline-flex min-h-[36px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 text-[13px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
   const active =
     "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
   const inactive =
@@ -13,9 +16,10 @@ function subnavClass({ isActive }: { isActive: boolean }): string {
 }
 
 /**
- * Section nav for the location directory. Mirrors the prototype's family
- * pills so users can jump between the directory root and each family without
- * returning to the dashboard header.
+ * Section nav for the location directory. This is plain navigation between
+ * pages, deliberately NOT a tablist (CMPX-27): each item navigates to its
+ * own route, so links keep standard Tab behaviour with one stop per item.
+ * The bar sticks below the app header (top offset = header height).
  */
 export function LocationSubnav() {
   const { t } = useTranslation();
@@ -50,30 +54,24 @@ export function LocationSubnav() {
     });
   }, [pathname]);
 
-  const items = [
-    { to: "/lokasi", label: t("location.navOverview"), end: true },
-    { to: "/lokasi/spbu", label: "SPBU" },
-    { to: "/lokasi/lpg", label: "LPG" },
-    { to: "/lokasi/ev", label: "EV Charging" },
-    { to: "/lokasi/bright", label: "Bright Store & Cafe" },
-  ];
-
   return (
     <nav
       ref={navRef}
       aria-label={t("location.familyNavLabel")}
-      className="mb-4 flex gap-1 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      className="sticky top-[68px] z-40 -mx-5 mb-4 flex gap-1 overflow-x-auto bg-stone-50/95 px-5 pb-2 pt-1 backdrop-blur-xl [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:bg-stone-950/95"
     >
-      {items.map((item) => (
-        <NavLink
-          key={item.to}
-          to={item.to}
-          end={item.end}
-          className={subnavClass}
-        >
-          {item.label}
+      <NavLink to="/lokasi" end className={subnavClass}>
+        {t("location.navOverview")}
+      </NavLink>
+      {LOCATION_FAMILIES.map((family) => (
+        <NavLink key={family} to={`/lokasi/${family}`} className={subnavClass}>
+          {LOCATION_FAMILY_INFO[family].label}
         </NavLink>
       ))}
+      <NavLink to="/lokasi/cari" className={subnavClass}>
+        <Search size={13} aria-hidden="true" />
+        {t("location.searchAllTitle")}
+      </NavLink>
     </nav>
   );
 }

@@ -29,4 +29,45 @@ describe("ChunkErrorBoundary", () => {
     fireEvent.click(screen.getByRole("button"));
     expect(reload).toHaveBeenCalledOnce();
   });
+
+  it("shows localized copy instead of a hardcoded message (CMPX-02)", () => {
+    renderWithI18n(
+      <ChunkErrorBoundary onReload={vi.fn()}>
+        <BrokenChunk />
+      </ChunkErrorBoundary>
+    );
+
+    expect(screen.getByText(/Gagal memuat halaman/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Muat ulang untuk mengambil versi/)
+    ).toBeInTheDocument();
+  });
+
+  it("offers a clear-cache recovery when a service worker controls the page", () => {
+    const original = Object.getOwnPropertyDescriptor(
+      navigator,
+      "serviceWorker"
+    );
+    Object.defineProperty(navigator, "serviceWorker", {
+      value: { controller: {} },
+      configurable: true,
+    });
+    try {
+      const onClearCache = vi.fn();
+      renderWithI18n(
+        <ChunkErrorBoundary onReload={vi.fn()} onClearCache={onClearCache}>
+          <BrokenChunk />
+        </ChunkErrorBoundary>
+      );
+
+      fireEvent.click(screen.getByRole("button", { name: /Hapus cache/ }));
+      expect(onClearCache).toHaveBeenCalledOnce();
+    } finally {
+      if (original) {
+        Object.defineProperty(navigator, "serviceWorker", original);
+      } else {
+        delete (navigator as unknown as Record<string, unknown>).serviceWorker;
+      }
+    }
+  });
 });

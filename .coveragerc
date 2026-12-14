@@ -1,0 +1,9 @@
+[run]
+source = pipeline
+omit =
+    pipeline/tests/*
+    pipeline/__pycache__/*
+
+[report]
+show_missing = True
+skip_covered = False

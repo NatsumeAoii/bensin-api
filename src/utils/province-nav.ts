@@ -7,8 +7,24 @@ interface AdjacentSlugs {
 }
 
 /**
+ * Keyboard contract for province-to-province navigation on the detail page.
+ * The visible hint renders `prevLabel`/`nextLabel`; the page binds the
+ * `ArrowLeft`/`ArrowRight` keys named here.
+ */
+export const PROVINCE_NAV_HINT = {
+  prevKey: "ArrowLeft",
+  nextKey: "ArrowRight",
+  prevLabel: "←",
+  nextLabel: "→",
+} as const;
+
+/**
  * Returns the previous and next province entries relative to the current slug
  * in an alphabetically sorted list (Indonesian locale).
+ *
+ * Boundary behaviour is explicit and never wraps: at the first province
+ * `prev` is null, at the last province `next` is null, and an unknown slug
+ * yields `index: -1` with both neighbours null.
  */
 export function getAdjacentSlugs(
   provinces: IndexProvinceEntry[],

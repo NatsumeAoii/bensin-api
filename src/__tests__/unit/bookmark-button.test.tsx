@@ -48,6 +48,24 @@ describe("BookmarkButton", () => {
     );
   });
 
+  it("explains the cap via aria-describedby when full", () => {
+    const slugs = Array.from({ length: 20 }, (_, i) => `slug-${i}`);
+    useBookmarkStore.setState({ bookmarks: slugs });
+    renderWithI18n(<BookmarkButton slug="aceh" />);
+
+    const button = screen.getByRole("button");
+    const describedBy = button.getAttribute("aria-describedby");
+    expect(describedBy).toBeTruthy();
+    expect(screen.getByText("Maksimum 20 provinsi tersimpan")).toHaveAttribute(
+      "id",
+      describedBy!
+    );
+
+    fireEvent.click(button);
+    expect(useBookmarkStore.getState().bookmarks).toHaveLength(20);
+    expect(useBookmarkStore.getState().bookmarks).not.toContain("aceh");
+  });
+
   it("has minimum 44x44px touch target", () => {
     renderWithI18n(<BookmarkButton slug="aceh" />);
     const button = screen.getByRole("button");

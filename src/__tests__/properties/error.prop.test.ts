@@ -15,18 +15,12 @@ import { ApiError } from "@/api/client";
 describe("Property 3: Error State Invariant — Message and Retry Always Paired", () => {
   const MAX_RETRY_COUNT = 3;
 
-  const networkErr = fc.constant(
-    new ApiError("Gagal memuat data", "NETWORK_ERROR")
-  );
-  const timeoutErr = fc.constant(
-    new ApiError("Koneksi terlalu lama", "TIMEOUT")
-  );
+  const networkErr = fc.constant(new ApiError("NETWORK_ERROR"));
+  const timeoutErr = fc.constant(new ApiError("TIMEOUT"));
   const httpErr = fc
     .integer({ min: 400, max: 599 })
-    .map((status) => new ApiError(`HTTP ${status}`, "HTTP_ERROR", status));
-  const parseErr = fc.constant(
-    new ApiError("Gagal memuat data", "PARSE_ERROR")
-  );
+    .map((status) => new ApiError("HTTP_ERROR", { status }));
+  const parseErr = fc.constant(new ApiError("PARSE_ERROR"));
 
   const arbitraryApiError = fc.oneof(networkErr, timeoutErr, httpErr, parseErr);
 

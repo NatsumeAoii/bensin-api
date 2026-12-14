@@ -5,13 +5,19 @@ import type {
   SpbuCityResponse,
 } from "@/types/location";
 import {
+  addressPercent,
+  buildErrataMailto,
   buildLocationIndexItems,
   buildLocationShareUrl,
+  buildMapsMultiStopRouteUrl,
   buildMapsQuery,
   buildMapsRouteUrl,
   buildMapsSearchUrl,
+  dedupeByShareKey,
   filterLocationRecords,
   findRecordByShareKey,
+  formatLocationCount,
+  indexRecordsByShareKey,
   isUsableAddress,
   normalizeEvRecords,
   normalizeSpbuRecords,
@@ -146,6 +152,64 @@ describe("location normalization and share keys", () => {
     expect(url).toContain("record=");
     expect(new URL(url).searchParams.get("record")).toBe(record.shareKey);
   });
+
+  it("dedupes records by shareKey (UT-10)", () => {
+    const [record] = normalizeSpbuRecords(spbuPayload);
+    expect(dedupeByShareKey([record, record, { ...record }])).toHaveLength(1);
+    const duplicated = normalizeSpbuRecords({
+      ...spbuPayload,
+      outlets: [...spbuPayload.outlets, spbuPayload.outlets[0]],
+    });
+    expect(duplicated).toHaveLength(2);
+  });
+
+  it("indexes share keys for O(1) lookup (UT-10)", () => {
+    const records = normalizeSpbuRecords(spbuPayload);
+    const index = indexRecordsByShareKey(records);
+    expect(index.get(records[1].shareKey)).toBe(records[1]);
+    expect(findRecordByShareKey(records, records[1].shareKey)).toBe(records[1]);
+    expect(findRecordByShareKey(records, '["spbu","missing"]')).toBeNull();
+  });
+
+  it("formats counts with the active locale (UT-10)", () => {
+    expect(formatLocationCount(1234)).toBe("1.234");
+    expect(formatLocationCount(1234, "id")).toBe("1.234");
+    expect(formatLocationCount(1234, "en")).toBe("1,234");
+    expect(formatLocationCount(1234, "en-US")).toBe("1,234");
+  });
+
+  it("computes address percentages (UT-10)", () => {
+    expect(addressPercent(4, 1)).toBe(25);
+    expect(addressPercent(3, 2)).toBe(67);
+    expect(addressPercent(0, 0)).toBeNull();
+    expect(addressPercent(4, undefined)).toBeNull();
+    expect(addressPercent(4, 99)).toBe(100);
+  });
+
+  it("builds multi-stop route URLs from usable stops only (UT-10)", () => {
+    const records = normalizeSpbuRecords({
+      ...spbuPayload,
+      outlets: [
+        { id: "1", address: "Jl. Satu" },
+        { id: "2", address: null },
+        { id: "3", address: "Jl. Tiga" },
+      ],
+    });
+    const url = buildMapsMultiStopRouteUrl(records);
+    expect(url).toContain("google.com/maps/dir/");
+    expect(decodeURIComponent(url)).toContain("destination=SPBU 3");
+    expect(decodeURIComponent(url)).toContain("waypoints=SPBU 1");
+    expect(buildMapsMultiStopRouteUrl(records.slice(0, 1))).toBe("");
+    expect(buildMapsMultiStopRouteUrl([])).toBe("");
+  });
+
+  it("builds a prefilled errata mailto (CMPX-31)", () => {
+    const [record] = normalizeSpbuRecords(spbuPayload);
+    const mailto = buildErrataMailto(record);
+    expect(mailto.startsWith("mailto:?subject=")).toBe(true);
+    expect(decodeURIComponent(mailto)).toContain("14231450");
+    expect(decodeURIComponent(mailto)).toContain("Jl. T. Nyak Arief");
+  });
 });
 
 describe("location filtering and sorting", () => {
@@ -168,6 +232,25 @@ describe("location filtering and sorting", () => {
     expect(filterLocationRecords(records, "", "with")).toHaveLength(1);
     expect(filterLocationRecords(records, "", "without")).toHaveLength(1);
     expect(filterLocationRecords(records, "sudirman", "all")).toHaveLength(1);
+  });
+
+  it("matches tokens with AND semantics and aliases (UT-18)", () => {
+    const jogjaRecords: LocationRecord[] = [
+      {
+        ...normalizeSpbuRecords(spbuPayload)[0],
+        title: "SPBU 1",
+        city: "Yogyakarta",
+        province: "DI Yogyakarta",
+        address: "Jl. Malioboro",
+      },
+    ];
+    expect(
+      filterLocationRecords(jogjaRecords, "jogja malioboro", "all")
+    ).toHaveLength(1);
+    expect(
+      filterLocationRecords(jogjaRecords, "jogja sudirman", "all")
+    ).toHaveLength(0);
+    expect(filterLocationRecords(jogjaRecords, "   ", "all")).toHaveLength(1);
   });
 
   it("sorts empty addresses last", () => {

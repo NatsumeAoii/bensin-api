@@ -1,9 +1,12 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { apiClient, ApiError } from "../../api/client";
+import { apiClient, ApiError, clearApiCache } from "../../api/client";
 
 describe("API Client", () => {
   beforeEach(() => {
     vi.useFakeTimers();
+    // The transport caches per path (60 s prices / 5 min locations) and
+    // dedups in-flight requests; module state must not leak across tests.
+    clearApiCache();
   });
 
   afterEach(() => {
@@ -14,8 +17,8 @@ describe("API Client", () => {
 
   describe("ApiError class", () => {
     it("creates error with NETWORK_ERROR code", () => {
-      const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
-      expect(error.message).toBe("Gagal memuat data");
+      const error = new ApiError("NETWORK_ERROR");
+      expect(error.message).toBe("NETWORK_ERROR");
       expect(error.code).toBe("NETWORK_ERROR");
       expect(error.status).toBeUndefined();
       expect(error.name).toBe("ApiError");
@@ -23,19 +26,19 @@ describe("API Client", () => {
     });
 
     it("creates error with HTTP_ERROR code and status", () => {
-      const error = new ApiError("HTTP 404", "HTTP_ERROR", 404);
+      const error = new ApiError("HTTP_ERROR", { status: 404 });
       expect(error.message).toBe("HTTP 404");
       expect(error.code).toBe("HTTP_ERROR");
       expect(error.status).toBe(404);
     });
 
     it("creates error with TIMEOUT code", () => {
-      const error = new ApiError("Koneksi terlalu lama", "TIMEOUT");
+      const error = new ApiError("TIMEOUT");
       expect(error.code).toBe("TIMEOUT");
     });
 
     it("creates error with PARSE_ERROR code", () => {
-      const error = new ApiError("Gagal memuat data", "PARSE_ERROR");
+      const error = new ApiError("PARSE_ERROR");
       expect(error.code).toBe("PARSE_ERROR");
     });
   });
@@ -151,7 +154,6 @@ describe("API Client", () => {
 
       await expect(apiClient.getIndex()).rejects.toMatchObject({
         code: "VALIDATION_ERROR",
-        message: "Format data tidak valid",
       });
     });
 
@@ -194,7 +196,6 @@ describe("API Client", () => {
       await expect(apiClient.getIndex()).rejects.toThrow(ApiError);
       await expect(apiClient.getIndex()).rejects.toMatchObject({
         code: "PARSE_ERROR",
-        message: "Gagal memuat data",
       });
     });
 
@@ -220,7 +221,6 @@ describe("API Client", () => {
       await expect(apiClient.getIndex()).rejects.toThrow(ApiError);
       await expect(apiClient.getIndex()).rejects.toMatchObject({
         code: "NETWORK_ERROR",
-        message: "Gagal memuat data",
       });
     });
 
@@ -231,8 +231,53 @@ describe("API Client", () => {
 
       await expect(apiClient.getIndex()).rejects.toMatchObject({
         code: "TIMEOUT",
-        message: "Koneksi terlalu lama",
       });
+    });
+
+    it("rejects with CANCELLED (not TIMEOUT) when the caller signal is already aborted", async () => {
+      const fetchSpy = vi.spyOn(globalThis, "fetch");
+      const controller = new AbortController();
+      controller.abort();
+
+      await expect(
+        apiClient.getIndex({ signal: controller.signal })
+      ).rejects.toMatchObject({ code: "CANCELLED" });
+      expect(fetchSpy).not.toHaveBeenCalled();
+    });
+
+    it("rejects with CANCELLED when the caller aborts mid-flight", async () => {
+      const controller = new AbortController();
+      vi.spyOn(globalThis, "fetch").mockImplementation(
+        (_url, init) =>
+          new Promise((_resolve, reject) => {
+            init?.signal?.addEventListener("abort", () => {
+              reject(
+                new DOMException("The operation was aborted.", "AbortError")
+              );
+            });
+          })
+      );
+
+      const pending = apiClient.getProvince("dki-jakarta", {
+        signal: controller.signal,
+      });
+      controller.abort();
+
+      await expect(pending).rejects.toMatchObject({ code: "CANCELLED" });
+    });
+
+    it("threads the caller signal through location getters", async () => {
+      const controller = new AbortController();
+      controller.abort();
+
+      await expect(
+        apiClient.getLocationCatalog({ signal: controller.signal })
+      ).rejects.toMatchObject({ code: "CANCELLED" });
+      await expect(
+        apiClient.getSpbuCity("aceh", "banda-aceh", {
+          signal: controller.signal,
+        })
+      ).rejects.toMatchObject({ code: "CANCELLED" });
     });
 
     it("clears timeout after successful response", async () => {

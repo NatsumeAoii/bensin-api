@@ -9,26 +9,109 @@ import {
   type LpgProvinceResponse,
   type SpbuCityResponse,
 } from "@/types/location";
+import { Flame, Fuel, Store, Zap, type LucideIcon } from "lucide-react";
+import type { TranslationKey } from "@/i18n/translations";
+import { matchesSearchQuery } from "@/utils/search";
 
 export type AddressFilter = "all" | "with" | "without";
 export type LocationSort = "name" | "city" | "address";
 
+/** Family icons (UT-10 single source, alongside LOCATION_FAMILY_INFO). */
+export const LOCATION_FAMILY_ICONS: Record<LocationFamily, LucideIcon> = {
+  spbu: Fuel,
+  lpg: Flame,
+  ev: Zap,
+  bright: Store,
+};
+
+/**
+ * Record-list filter/pagination state, shared by LocationRecordList and
+ * LocationRecordsPage (URL-backed). Lives here, not in the component file,
+ * so the component file only exports the component.
+ */
+export interface LocationListState {
+  query: string;
+  addressFilter: AddressFilter;
+  sort: LocationSort;
+  page: number;
+  pageSize: number;
+}
+
+export const DEFAULT_LOCATION_LIST_STATE: LocationListState = {
+  query: "",
+  addressFilter: "all",
+  sort: "name",
+  page: 1,
+  pageSize: 20,
+};
+
+export const LOCATION_PAGE_SIZE_OPTIONS = [20, 50, 100] as const;
+
+/**
+ * Single source of family metadata (label + i18n blurb/unit keys). Pages
+ * consume this instead of duplicating icon/blurb/unit maps per page.
+ */
 export interface LocationFamilyInfo {
   label: string;
+  blurbKey: TranslationKey;
+  unitKey: TranslationKey;
 }
 
 export const LOCATION_FAMILY_INFO: Record<LocationFamily, LocationFamilyInfo> =
   {
-    spbu: { label: "SPBU" },
-    lpg: { label: "LPG" },
-    ev: { label: "EV Charging" },
-    bright: { label: "Bright Store & Cafe" },
+    spbu: {
+      label: "SPBU",
+      blurbKey: "location.family.spbu.blurb",
+      unitKey: "location.family.spbu.unit",
+    },
+    lpg: {
+      label: "LPG",
+      blurbKey: "location.family.lpg.blurb",
+      unitKey: "location.family.lpg.unit",
+    },
+    ev: {
+      label: "EV Charging",
+      blurbKey: "location.family.ev.blurb",
+      unitKey: "location.family.ev.unit",
+    },
+    bright: {
+      label: "Bright Store & Cafe",
+      blurbKey: "location.family.bright.blurb",
+      unitKey: "location.family.bright.unit",
+    },
   };
 
-const numberFormatter = new Intl.NumberFormat("id-ID");
+const numberFormatters = new Map<string, Intl.NumberFormat>();
 
-export function formatLocationCount(value: number): string {
-  return numberFormatter.format(value);
+function getNumberFormatter(locale: string): Intl.NumberFormat {
+  let formatter = numberFormatters.get(locale);
+  if (!formatter) {
+    formatter = new Intl.NumberFormat(locale);
+    numberFormatters.set(locale, formatter);
+  }
+  return formatter;
+}
+
+/**
+ * Formats a location count with the active locale's grouping. The locale
+ * param accepts "id"/"en" (i18n Locale) or any BCP 47 tag; the default
+ * preserves the historical id-ID behavior for existing call sites.
+ */
+export function formatLocationCount(
+  value: number,
+  locale: string = "id-ID"
+): string {
+  const tag = locale === "id" ? "id-ID" : locale === "en" ? "en-US" : locale;
+  return getNumberFormatter(tag).format(value);
+}
+
+/** Rounded percentage of records with a usable address, or null if unknown. */
+export function addressPercent(
+  count: number,
+  withAddress: number | undefined
+): number | null {
+  if (withAddress === undefined || count <= 0) return null;
+  return Math.round((Math.min(withAddress, count) / count) * 100);
 }
 
 export function isLocationFamily(
@@ -71,7 +154,9 @@ function mapsParts(
  * Builds a Google Maps search query from the address text and the record's
  * already-known subject/city/province. This is a text handoff, not a pin.
  */
-export function buildMapsQuery(record: LocationRecord): string {
+export function buildMapsQuery(
+  record: Pick<LocationRecord, "address" | "mapsParts">
+): string {
   if (!isUsableAddress(record.address)) return "";
   return [...record.mapsParts, record.address ?? ""]
     .map((part) => String(part ?? "").trim())
@@ -93,6 +178,70 @@ export function buildMapsRouteUrl(record: LocationRecord): string {
     : "";
 }
 
+/** Max stops in a multi-stop handoff: 1 destination + 8 waypoints. */
+export const MAX_ROUTE_STOPS = 9;
+
+/**
+ * Builds a Google Maps multi-stop route handoff (text destinations only, no
+ * origin/coordinate math): the last usable stop is the destination and the
+ * preceding stops become waypoints, in order. Records without an address
+ * are skipped. Returns "" when fewer than two usable stops remain.
+ */
+export function buildMapsMultiStopRouteUrl(
+  records: Array<Pick<LocationRecord, "address" | "mapsParts">>
+): string {
+  const stops = records
+    .map((record) => buildMapsQuery(record))
+    .filter(Boolean)
+    .slice(0, MAX_ROUTE_STOPS);
+  if (stops.length < 2) return "";
+  const destination = stops[stops.length - 1];
+  const waypoints = stops.slice(0, -1).map(encodeURIComponent).join("|");
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}&waypoints=${waypoints}`;
+}
+
+/** Prefilled mailto for reporting a wrong record (subject/body carry context). */
+export function buildErrataMailto(record: LocationRecord): string {
+  const subject = encodeURIComponent(
+    `Koreksi data lokasi: ${record.title} (${record.id})`
+  );
+  const body = encodeURIComponent(
+    [
+      `Rekaman: ${record.title}`,
+      `ID: ${record.id}`,
+      `Jenis: ${record.kind}`,
+      `Kota/Provinsi: ${[record.city, record.province].filter(Boolean).join(", ")}`,
+      `Alamat saat ini: ${record.address ?? "-"}`,
+      "",
+      "Koreksi yang seharusnya:",
+      "",
+    ].join("\n")
+  );
+  return `mailto:?subject=${subject}&body=${body}`;
+}
+
+/** Prefilled mailto for reporting a broken location link. */
+export function buildBrokenLinkMailto(url: string): string {
+  const subject = encodeURIComponent("Tautan lokasi rusak");
+  const body = encodeURIComponent(
+    `Tautan yang bermasalah:\n${url}\n\nKeterangan:\n`
+  );
+  return `mailto:?subject=${subject}&body=${body}`;
+}
+
+/** List-page path hosting a record (used for search-result deep links). */
+export function buildLocationRecordPath(args: {
+  family: LocationFamily;
+  provinceSlug?: string;
+  citySlug?: string;
+  slug?: string;
+}): string {
+  if (args.family === "spbu") {
+    return `/lokasi/spbu/${args.provinceSlug ?? ""}/${args.citySlug ?? ""}`;
+  }
+  return `/lokasi/${args.family}/${args.slug ?? ""}`;
+}
+
 export function buildLocationShareUrl(record: LocationRecord): string {
   if (typeof window === "undefined") return "";
   const url = new URL(window.location.href);
@@ -100,6 +249,26 @@ export function buildLocationShareUrl(record: LocationRecord): string {
   return url.toString();
 }
 
+/** Builds an O(1) shareKey → record index for a record list. */
+export function indexRecordsByShareKey(
+  records: LocationRecord[]
+): Map<string, LocationRecord> {
+  const map = new Map<string, LocationRecord>();
+  for (const record of records) {
+    if (!map.has(record.shareKey)) map.set(record.shareKey, record);
+  }
+  return map;
+}
+
+const shareKeyIndexCache = new WeakMap<
+  LocationRecord[],
+  Map<string, LocationRecord>
+>();
+
+/**
+ * Finds a record by share key through a cached Map index (keyed by the
+ * records array identity, so memoized lists stay O(1) per lookup).
+ */
 export function findRecordByShareKey(
   records: LocationRecord[],
   rawKey: string | null
@@ -109,38 +278,31 @@ export function findRecordByShareKey(
     const parsed: unknown = JSON.parse(rawKey);
     if (!Array.isArray(parsed) || parsed.length === 0) return null;
     const normalized = JSON.stringify(parsed);
-    return records.find((record) => record.shareKey === normalized) ?? null;
+    let index = shareKeyIndexCache.get(records);
+    if (!index) {
+      index = indexRecordsByShareKey(records);
+      shareKeyIndexCache.set(records, index);
+    }
+    return index.get(normalized) ?? null;
   } catch {
     return null;
   }
 }
 
-export async function copyText(text: string): Promise<boolean> {
-  try {
-    await navigator.clipboard.writeText(text);
+/** Drops duplicate records sharing a shareKey, keeping the first occurrence. */
+export function dedupeByShareKey(records: LocationRecord[]): LocationRecord[] {
+  const seen = new Set<string>();
+  return records.filter((record) => {
+    if (seen.has(record.shareKey)) return false;
+    seen.add(record.shareKey);
     return true;
-  } catch {
-    const area = document.createElement("textarea");
-    area.value = text;
-    area.style.position = "fixed";
-    area.style.opacity = "0";
-    document.body.appendChild(area);
-    area.select();
-    let ok = false;
-    try {
-      ok = document.execCommand("copy");
-    } catch {
-      // The textarea fallback is unavailable in this browser.
-    }
-    area.remove();
-    return ok;
-  }
+  });
 }
 
 export function normalizeSpbuRecords(
   payload: SpbuCityResponse
 ): LocationRecord[] {
-  return payload.outlets.map((outlet) => {
+  const records: LocationRecord[] = payload.outlets.map((outlet) => {
     const keyParts = [outlet.id];
     return {
       family: "spbu",
@@ -158,12 +320,13 @@ export function normalizeSpbuRecords(
       mapsParts: mapsParts(`SPBU ${outlet.id}`, payload.city, payload.province),
     };
   });
+  return dedupeByShareKey(records);
 }
 
 export function normalizeLpgRecords(
   payload: LpgProvinceResponse
 ): LocationRecord[] {
-  return payload.locations.map((location) => {
+  const records: LocationRecord[] = payload.locations.map((location) => {
     const keyParts = [
       location.name,
       location.city,
@@ -191,6 +354,7 @@ export function normalizeLpgRecords(
       mapsParts: mapsParts(location.name, location.city, payload.province),
     };
   });
+  return dedupeByShareKey(records);
 }
 
 function evFacilityLabel(outlet: {
@@ -208,8 +372,8 @@ function evFacilityLabel(outlet: {
 export function normalizeEvRecords(
   payload: EvProvinceResponse
 ): LocationRecord[] {
-  return payload.outlets.map((outlet) => {
-    const badges = [];
+  const records: LocationRecord[] = payload.outlets.map((outlet) => {
+    const badges: LocationRecord["badges"] = [];
     if (outlet.spklu) {
       badges.push({
         label: outlet.spklu_brand ? `SPKLU · ${outlet.spklu_brand}` : "SPKLU",
@@ -243,12 +407,13 @@ export function normalizeEvRecords(
       mapsParts: mapsParts(title, outlet.city, payload.province),
     };
   });
+  return dedupeByShareKey(records);
 }
 
 export function normalizeBrightRecords(
   payload: BrightCityResponse
 ): LocationRecord[] {
-  return payload.outlets.map((outlet) => {
+  const records: LocationRecord[] = payload.outlets.map((outlet) => {
     const kind = outlet.kind === "cafe" ? "Bright Cafe" : "Bright Store";
     const keyParts = [String(outlet.id)];
     return {
@@ -267,6 +432,7 @@ export function normalizeBrightRecords(
       mapsParts: mapsParts(outlet.name, outlet.city, null),
     };
   });
+  return dedupeByShareKey(records);
 }
 
 export function buildLocationIndexItems(
@@ -280,6 +446,7 @@ export function buildLocationIndexItems(
         name: entry.name,
         count: entry.count,
         cityCount: Object.keys(entry.cities).length,
+        addressCount: entry.address_count,
       }));
     case "lpg":
       return Object.entries(index.provinces).map(([slug, entry]) => ({
@@ -289,6 +456,7 @@ export function buildLocationIndexItems(
         count: entry.count,
         agentCount: entry.agent_count,
         outletCount: entry.outlet_count,
+        addressCount: entry.address_count,
       }));
     case "ev":
       return Object.entries(index.provinces).map(([slug, entry]) => ({
@@ -298,6 +466,7 @@ export function buildLocationIndexItems(
         count: entry.count,
         spkluCount: entry.spklu_count,
         spbkluCount: entry.spbklu_count,
+        addressCount: entry.address_count,
       }));
     case "bright":
       return Object.entries(index.cities).map(([slug, entry]) => ({
@@ -307,6 +476,7 @@ export function buildLocationIndexItems(
         count: entry.count,
         stores: entry.stores,
         cafes: entry.cafes,
+        addressCount: entry.address_count,
       }));
   }
 }
@@ -325,21 +495,17 @@ export function filterLocationRecords(
   query: string,
   addressFilter: AddressFilter
 ): LocationRecord[] {
-  const normalized = query.slice(0, 100).trim().toLowerCase();
   return records.filter((record) => {
     if (!matchesAddressFilter(record, addressFilter)) return false;
-    if (!normalized) return true;
-    return [
+    const haystack = [
       record.title,
       record.id,
       record.kind,
       record.address ?? "",
       record.city ?? "",
       record.province ?? "",
-    ]
-      .join(" ")
-      .toLowerCase()
-      .includes(normalized);
+    ].join(" ");
+    return matchesSearchQuery(haystack, query);
   });
 }
 

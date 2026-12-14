@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect, beforeEach, vi } from "vitest";
 import { screen, fireEvent, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { BarChart3, Map } from "lucide-react";
@@ -7,10 +7,12 @@ import type { NavItem } from "@/components/OverflowMenu";
 import { useLocaleStore } from "@/stores/locale-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
-const testItems: NavItem[] = [{ to: "/peta", label: "nav.map", icon: Map }];
+const testItems: NavItem[] = [
+  { to: "/lokasi", label: "nav.locations", icon: Map },
+];
 
 const multiItems: NavItem[] = [
-  { to: "/peta", label: "nav.map", icon: Map },
+  { to: "/lokasi", label: "nav.locations", icon: Map },
   { to: "/nasional", label: "nav.national", icon: BarChart3 },
 ];
 
@@ -58,7 +60,7 @@ describe("OverflowMenu (mobile)", () => {
 
     const menuItems = screen.getAllByRole("menuitem");
     expect(menuItems).toHaveLength(1);
-    expect(menuItems[0]).toHaveTextContent("Peta");
+    expect(menuItems[0]).toHaveTextContent("Lokasi");
   });
 
   it("closes on second trigger click", () => {
@@ -148,7 +150,7 @@ describe("DesktopOverflowMenu", () => {
 
     const menuItems = screen.getAllByRole("menuitem");
     expect(menuItems).toHaveLength(2);
-    expect(menuItems[0]).toHaveTextContent("Peta");
+    expect(menuItems[0]).toHaveTextContent("Lokasi");
     expect(menuItems[1]).toHaveTextContent("Nasional");
   });
 
@@ -203,5 +205,96 @@ describe("DesktopOverflowMenu", () => {
 
     fireEvent.click(screen.getByRole("menuitem"));
     expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+  });
+
+  it("jumps to first/last item with Home/End (CMPX-10)", () => {
+    renderDesktop(multiItems);
+    fireEvent.click(screen.getByRole("button", { name: /lainnya/i }));
+    const menuItems = screen.getAllByRole("menuitem");
+
+    fireEvent.keyDown(document, { key: "End" });
+    expect(document.activeElement).toBe(menuItems[1]);
+
+    fireEvent.keyDown(document, { key: "Home" });
+    expect(document.activeElement).toBe(menuItems[0]);
+  });
+
+  it("supports typeahead: typing a letter focuses the matching item", () => {
+    renderDesktop(multiItems);
+    fireEvent.click(screen.getByRole("button", { name: /lainnya/i }));
+    const menuItems = screen.getAllByRole("menuitem");
+
+    // "Nasional" starts with N; "Lokasi" does not.
+    fireEvent.keyDown(document, { key: "n" });
+    expect(document.activeElement).toBe(menuItems[1]);
+
+    // The buffer accumulates within 500 ms: "na" still matches "Nasional".
+    fireEvent.keyDown(document, { key: "a" });
+    expect(document.activeElement).toBe(menuItems[1]);
+  });
+
+  it("typeahead finds the first item when starting from the trigger", () => {
+    renderDesktop(multiItems);
+    fireEvent.click(screen.getByRole("button", { name: /lainnya/i }));
+    const menuItems = screen.getAllByRole("menuitem");
+
+    fireEvent.keyDown(document, { key: "l" });
+    expect(document.activeElement).toBe(menuItems[0]);
+  });
+
+  it("closes on Tab without returning focus to the trigger", () => {
+    renderDesktop(multiItems);
+    const trigger = screen.getByRole("button", { name: /lainnya/i });
+    fireEvent.click(trigger);
+    fireEvent.keyDown(document, { key: "ArrowDown" });
+    expect(screen.getByRole("menu")).toBeInTheDocument();
+
+    fireEvent.keyDown(document, { key: "Tab" });
+
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
+    expect(document.activeElement).not.toBe(trigger);
+  });
+
+  it("flips above the trigger when the panel would overflow the viewport", () => {
+    const rectSpy = vi
+      .spyOn(HTMLElement.prototype, "getBoundingClientRect")
+      .mockImplementation(function (this: HTMLElement) {
+        if (this.getAttribute?.("role") === "menu") {
+          return {
+            x: 0,
+            y: 700,
+            width: 160,
+            height: 120,
+            top: 700,
+            bottom: 820,
+            left: 0,
+            right: 160,
+            toJSON: () => ({}),
+          } as DOMRect;
+        }
+        return {
+          x: 0,
+          y: 0,
+          width: 0,
+          height: 0,
+          top: 0,
+          bottom: 0,
+          left: 0,
+          right: 0,
+          toJSON: () => ({}),
+        } as DOMRect;
+      });
+
+    try {
+      renderDesktop(multiItems);
+      fireEvent.click(screen.getByRole("button", { name: /lainnya/i }));
+
+      const menu = screen.getByRole("menu");
+      // Default anchor is below (top-full); flipped panels anchor above.
+      expect(menu.className).toContain("bottom-full");
+      expect(menu.className).not.toContain("top-full");
+    } finally {
+      rectSpy.mockRestore();
+    }
   });
 });

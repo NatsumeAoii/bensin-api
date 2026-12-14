@@ -3,13 +3,19 @@ import { Link, useParams, useNavigate } from "react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useFuelStore } from "@/stores/fuel-store";
 import { formatSyncTime } from "@/utils/date";
-import { isInteractiveTarget } from "@/utils/keyboard";
+import {
+  isInteractiveTarget,
+  shouldHandleGlobalShortcut,
+} from "@/utils/keyboard";
 import { isValidSlug } from "@/utils/slug";
-import { getAdjacentSlugs } from "@/utils/province-nav";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
+import { getAdjacentSlugs, PROVINCE_NAV_HINT } from "@/utils/province-nav";
 import { useMetaTags } from "@/utils/meta-tags";
-import { useJsonLd, datasetSchema } from "@/utils/structured-data";
-import { useVisibilityRefresh } from "@/utils/use-visibility-refresh";
+import {
+  breadcrumbListSchema,
+  useJsonLd,
+  datasetSchema,
+} from "@/utils/structured-data";
+import { useVisibilityRefresh } from "@/hooks/use-visibility-refresh";
 import { useDataChangeAnnouncer } from "@/utils/use-data-change-announcer";
 import { PriceGrid } from "@/components/PriceGrid";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
@@ -17,12 +23,14 @@ import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
 import { StaleDataBanner } from "@/components/StaleDataBanner";
 import { StaleTimeBanner } from "@/components/StaleTimeBanner";
+import { SourceStatusBanner } from "@/components/SourceStatusBanner";
 import { ProvinceNotFound } from "@/components/ProvinceNotFound";
 import { ShareButton } from "@/components/ShareButton";
 import { RefreshButton } from "@/components/RefreshButton";
 import { BookmarkButton } from "@/components/BookmarkButton";
 import { NotePanel } from "@/components/NotePanel";
 import { PageHeader } from "@/components/PageHeader";
+import { CopyButton } from "@/components/ui";
 import { useTranslation } from "@/i18n";
 
 // Lazy-loaded so the SVG chart code stays out of the initial bundle and only
@@ -40,17 +48,19 @@ const PriceHistoryChart = lazy(() =>
 export default function ProvinceDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
-  const { t } = useTranslation();
-  const {
-    index,
-    provinces,
-    provinceLoading,
-    provinceError,
-    retryCount,
-    fetchProvince,
-    fetchIndex,
-    retry,
-  } = useFuelStore();
+  const { t, locale } = useTranslation();
+  const index = useFuelStore((state) => state.index);
+  const provinces = useFuelStore((state) => state.provinces);
+  const provinceLoading = useFuelStore((state) => state.provinceLoading);
+  const provinceError = useFuelStore((state) => state.provinceError);
+  const retryCount = useFuelStore((state) => state.retryCount);
+  const national = useFuelStore((state) => state.national);
+  const historyFeed = useFuelStore((state) => state.historyFeed);
+  const fetchProvince = useFuelStore((state) => state.fetchProvince);
+  const fetchIndex = useFuelStore((state) => state.fetchIndex);
+  const fetchNational = useFuelStore((state) => state.fetchNational);
+  const fetchHistoryFeed = useFuelStore((state) => state.fetchHistoryFeed);
+  const retry = useFuelStore((state) => state.retry);
 
   const announceRef = useRef<HTMLDivElement>(null);
 
@@ -73,16 +83,67 @@ export default function ProvinceDetailPage() {
     [provinceList, slug]
   );
 
-  // Keyboard navigation: ArrowLeft/ArrowRight cycle provinces. Ignore
-  // interactive targets so controls and chart points keep their own keys.
+  // National averages per product (available prices only) power the
+  // per-card "vs national average" line. Null when national has not loaded.
+  const nationalAverages = useMemo(() => {
+    const map = new Map<string, number | null>();
+    if (!national) return map;
+    const sums = new Map<string, { sum: number; count: number }>();
+    for (const province of national.provinces) {
+      for (const item of province.products) {
+        if (item.availability !== "available" || item.price_rupiah == null) {
+          continue;
+        }
+        const entry = sums.get(item.product) ?? { sum: 0, count: 0 };
+        entry.sum += item.price_rupiah;
+        entry.count += 1;
+        sums.set(item.product, entry);
+      }
+    }
+    for (const [product, { sum, count }] of sums) {
+      map.set(product, Math.round(sum / count));
+    }
+    return map;
+  }, [national]);
+
+  // Previous-event price per product for this province: the old_price of the
+  // most recent change-feed event dated latest for each product.
+  const previousPrices = useMemo(() => {
+    const map = new Map<string, number | null>();
+    if (!historyFeed || !slug) return map;
+    const latestByProduct = new Map<
+      string,
+      { date: string; oldPrice: number }
+    >();
+    for (const event of historyFeed) {
+      if (event.province_slug !== slug) continue;
+      const current = latestByProduct.get(event.product);
+      if (!current || event.date > current.date) {
+        latestByProduct.set(event.product, {
+          date: event.date,
+          oldPrice: event.old_price,
+        });
+      }
+    }
+    for (const [product, entry] of latestByProduct) {
+      map.set(product, entry.oldPrice);
+    }
+    return map;
+  }, [historyFeed, slug]);
+
+  // Keyboard navigation: ArrowLeft/ArrowRight move between provinces.
+  // Ignored while typing/composing, on interactive targets (controls and
+  // chart points keep their own keys), with any modifier held (so browser
+  // shortcuts like Cmd+Arrow still work), and while a modal dialog is open.
   useEffect(() => {
     if (!adjacent) return;
     function handleKeyDown(e: KeyboardEvent) {
-      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.shiftKey || !shouldHandleGlobalShortcut(e)) return;
+      if (document.querySelector('dialog[open], [aria-modal="true"]')) return;
       if (isInteractiveTarget(e.target)) return;
-      if (e.key === "ArrowLeft" && adjacent?.prev) {
+      if (e.key === PROVINCE_NAV_HINT.prevKey && adjacent?.prev) {
         navigate(`/provinsi/${adjacent.prev.slug}`);
-      } else if (e.key === "ArrowRight" && adjacent?.next) {
+      } else if (e.key === PROVINCE_NAV_HINT.nextKey && adjacent?.next) {
         navigate(`/provinsi/${adjacent.next.slug}`);
       }
     }
@@ -90,15 +151,39 @@ export default function ProvinceDetailPage() {
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [adjacent, navigate]);
 
-  useDocumentTitle(data ? data.province : null);
-  useCanonicalUrl(slugValid && slug ? `/provinsi/${slug}` : null);
+  // Warm the neighbouring province payloads so arrow-key travel is instant.
+  // The store dedupes in-flight requests and hydrates from national data.
+  const prevSlug = adjacent?.prev?.slug ?? null;
+  const nextSlug = adjacent?.next?.slug ?? null;
+  useEffect(() => {
+    if (prevSlug && !provinces[prevSlug]) fetchProvince(prevSlug);
+    if (nextSlug && !provinces[nextSlug]) fetchProvince(nextSlug);
+  }, [prevSlug, nextSlug, provinces, fetchProvince]);
+
   useMetaTags({
     title: data?.province ?? undefined,
     description: data
       ? `Harga BBM di ${data.province} dari Pertamina`
       : undefined,
+    path: slugValid && slug ? `/provinsi/${slug}` : undefined,
   });
-  useJsonLd(data ? datasetSchema(data.province) : null);
+  useJsonLd(
+    data
+      ? datasetSchema(data.province, slug ?? undefined, {
+          locale,
+          temporalCoverage: data.pertamina_updated_at ?? undefined,
+        })
+      : null
+  );
+  useJsonLd(
+    data
+      ? breadcrumbListSchema([
+          { name: t("nav.overview"), path: "/" },
+          { name: t("nav.prices"), path: "/harga" },
+          { name: data.province },
+        ])
+      : null
+  );
 
   const handleVisibilityRefresh = useCallback(() => {
     if (slugValid && slug) {
@@ -115,12 +200,18 @@ export default function ProvinceDetailPage() {
   }, [slug, slugValid, fetchProvince]);
 
   // Deep links land here without visiting /provinsi first. Load the index so
-  // the pager and arrow navigation have a province list (M6).
+  // the pager and arrow navigation have a province list (M6). National and
+  // the change feed power the card deltas; both are cache-first in the store.
   useEffect(() => {
     if (!index) {
       fetchIndex();
     }
   }, [index, fetchIndex]);
+
+  useEffect(() => {
+    fetchNational();
+    fetchHistoryFeed();
+  }, [fetchNational, fetchHistoryFeed]);
 
   useDataChangeAnnouncer(
     data ? `${data.province}-${data.synced_at}-${data.products.length}` : null,
@@ -192,7 +283,7 @@ export default function ProvinceDetailPage() {
           badges={[
             {
               label: t("detail.updated", {
-                time: formatSyncTime(data.synced_at),
+                time: formatSyncTime(data.synced_at, undefined, locale),
               }),
               tone: "neutral",
             },
@@ -217,10 +308,15 @@ export default function ProvinceDetailPage() {
       }
     }
 
+    const apiUrl =
+      typeof window !== "undefined"
+        ? `${window.location.origin}${import.meta.env.BASE_URL}v1/provinsi/${slug}.json`
+        : `/v1/provinsi/${slug}.json`;
+
     const badges = [
       {
         label: t("detail.updated", {
-          time: formatSyncTime(data.synced_at),
+          time: formatSyncTime(data.synced_at, undefined, locale),
         }),
         tone: "neutral" as const,
       },
@@ -238,6 +334,16 @@ export default function ProvinceDetailPage() {
                 data.source_status === "fresh"
                   ? ("success" as const)
                   : ("warn" as const),
+              tooltip:
+                data.source_status === "fresh"
+                  ? t("freshness.fresh")
+                  : t("freshness.fallback", {
+                      time: formatSyncTime(
+                        data.source_snapshot_at ?? data.synced_at,
+                        undefined,
+                        locale
+                      ),
+                    }),
             },
           ]
         : []),
@@ -248,8 +354,23 @@ export default function ProvinceDetailPage() {
       },
     ];
 
+    const actions = (
+      <>
+        <ShareButton
+          title={t("share.title", { province: data.province })}
+          text={t("share.text", { province: data.province })}
+        />
+        <RefreshButton
+          onRefresh={handleRefresh}
+          loading={loading}
+          lastRefreshedAt={data.synced_at}
+        />
+        {slug && <BookmarkButton slug={slug} provinceName={data.province} />}
+      </>
+    );
+
     return (
-      <div>
+      <div className="pb-24 sm:pb-2">
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
           crumbs={[
@@ -268,21 +389,39 @@ export default function ProvinceDetailPage() {
           }
         />
 
-        {/* Action bar: Share + Refresh + Bookmark */}
+        {/* Action bar: Share + Refresh + Bookmark + copy the raw API URL */}
         <div className="mb-5 flex flex-wrap items-center gap-2">
-          <ShareButton
-            title={t("share.title", { province: data.province })}
-            text={t("share.text", { province: data.province })}
-          />
-          <RefreshButton onRefresh={handleRefresh} loading={loading} />
-          {slug && <BookmarkButton slug={slug} />}
+          {actions}
+          <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
         </div>
+
+        {data.source_status && (
+          <div className="mb-5">
+            <SourceStatusBanner
+              status={data.source_status}
+              sourceSnapshotAt={data.source_snapshot_at ?? data.synced_at}
+            />
+          </div>
+        )}
+
+        {adjacent && (adjacent.prev || adjacent.next) && (
+          <p className="mb-5 flex flex-wrap items-center gap-2 text-[12.5px] text-stone-500 dark:text-stone-400">
+            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1.5 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+              {PROVINCE_NAV_HINT.prevLabel}
+            </kbd>
+            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1.5 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+              {PROVINCE_NAV_HINT.nextLabel}
+            </kbd>
+            {t("detail.navHint")}
+          </p>
+        )}
 
         {hasStaleData && (
           <div className="mb-5">
             <StaleDataBanner
               visible={hasStaleData}
               onRetry={retryDisabled ? undefined : () => retry(requestKey)}
+              syncedAt={data.synced_at}
             />
           </div>
         )}
@@ -293,9 +432,14 @@ export default function ProvinceDetailPage() {
           </div>
         )}
 
-        <PriceGrid products={data.products} />
+        <PriceGrid
+          products={data.products}
+          previousPrices={previousPrices}
+          nationalAverages={nationalAverages}
+          chartHref="#price-history"
+        />
 
-        <div className="mt-7">
+        <div id="price-history" className="mt-7 scroll-mt-24">
           <Suspense
             fallback={
               <div
@@ -308,9 +452,22 @@ export default function ProvinceDetailPage() {
           </Suspense>
         </div>
 
-        <NotePanel title={t("detail.noteTitle")}>
+        <NotePanel title={t("detail.noteTitle")} collapsible>
           <p>{t("detail.noteBody")}</p>
         </NotePanel>
+
+        {/* Sticky mobile action bar: primary actions stay reachable with a
+            thumb while the price list scrolls past. */}
+        <div
+          role="group"
+          aria-label={t("detail.stickyActions")}
+          className="sticky bottom-20 z-40 mt-6 sm:hidden"
+        >
+          <div className="flex items-center justify-center gap-2 rounded-full border border-stone-200 bg-stone-50/95 px-3 py-2 shadow-[0_8px_24px_-8px_rgba(28,25,23,0.35)] backdrop-blur dark:border-stone-800 dark:bg-stone-900/95">
+            {actions}
+            <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
+          </div>
+        </div>
 
         <div ref={announceRef} aria-live="polite" className="sr-only" />
       </div>
@@ -353,7 +510,7 @@ function ProvincePager({ adjacent, total }: ProvincePagerProps) {
           </span>
         </Link>
       )}
-      <span className="px-0.5 text-[11px] font-semibold tabular-nums text-stone-400 dark:text-stone-500">
+      <span className="px-0.5 text-[11px] font-semibold tabular-nums text-stone-600 dark:text-stone-400">
         {t("nav.provinceCounter", {
           current: adjacent.index + 1,
           total,

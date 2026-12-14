@@ -23,7 +23,8 @@
       "total": 3750,
       "unit": "station",
       "partition": "city",
-      "provinces": 34
+      "provinces": 34,
+      "address_count": 3715
     },
     {
       "id": "lpg",
@@ -31,7 +32,8 @@
       "total": 2408,
       "unit": "outlet",
       "partition": "province",
-      "provinces": 38
+      "provinces": 38,
+      "address_count": 2408
     },
     {
       "id": "ev",
@@ -39,7 +41,8 @@
       "total": 54,
       "unit": "station",
       "partition": "province",
-      "provinces": 4
+      "provinces": 4,
+      "address_count": 46
     },
     {
       "id": "bright",
@@ -48,7 +51,9 @@
       "unit": "outlet",
       "partition": "city",
       "cities": true,
-      "provinces": 40
+      "provinces": 40,
+      "address_count": 144
     }
-  ]
+  ],
+  "generated_at": "2026-12-05T09:34:14.607575Z"
 }

@@ -6,7 +6,7 @@ describe("Theme Store", () => {
 
   beforeEach(() => {
     // Reset store state
-    useThemeStore.setState({ theme: "light" });
+    useThemeStore.setState({ theme: "light", mode: "light" });
     // Clear localStorage
     localStorage.clear();
     // Reset document class list
@@ -100,15 +100,83 @@ describe("Theme Store", () => {
       // so later OS dark-mode changes keep being honored on subsequent visits.
       useThemeStore.getState().initTheme();
 
+      expect(localStorage.getItem("bbm-theme")).toBeNull();
       expect(localStorage.getItem("theme")).toBeNull();
+      expect(useThemeStore.getState().mode).toBe("system");
     });
 
     it("persists the stored value when one already exists", () => {
+      localStorage.setItem("bbm-theme", "dark");
+
+      useThemeStore.getState().initTheme();
+
+      expect(localStorage.getItem("bbm-theme")).toBe("dark");
+    });
+
+    it("migrates the legacy 'theme' key to 'bbm-theme' once (ST-05)", () => {
       localStorage.setItem("theme", "dark");
 
       useThemeStore.getState().initTheme();
 
-      expect(localStorage.getItem("theme")).toBe("dark");
+      expect(useThemeStore.getState().mode).toBe("dark");
+      expect(useThemeStore.getState().theme).toBe("dark");
+      expect(localStorage.getItem("bbm-theme")).toBe("dark");
+      expect(localStorage.getItem("theme")).toBeNull();
+    });
+  });
+
+  describe("system mode (ST-05)", () => {
+    it("resolves system against the OS preference and persists the mode", () => {
+      window.matchMedia = vi.fn().mockImplementation((query: string) => ({
+        matches: query === "(prefers-color-scheme: dark)",
+        media: query,
+        onchange: null,
+        addListener: vi.fn(),
+        removeListener: vi.fn(),
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+        dispatchEvent: vi.fn(),
+      }));
+
+      useThemeStore.getState().setMode("system");
+
+      expect(useThemeStore.getState().mode).toBe("system");
+      expect(useThemeStore.getState().theme).toBe("dark");
+      expect(document.documentElement.classList.contains("dark")).toBe(true);
+      expect(localStorage.getItem("bbm-theme")).toBe("system");
+    });
+
+    it("applies OS changes live while on system, and ignores them otherwise", () => {
+      let osDark = false;
+      let changeHandler: (() => void) | null = null;
+      window.matchMedia = vi.fn().mockImplementation((query: string) => ({
+        matches: query.includes("dark") ? osDark : false,
+        media: query,
+        onchange: null,
+        addListener: vi.fn(),
+        removeListener: vi.fn(),
+        addEventListener: vi.fn((_event: string, cb: () => void) => {
+          changeHandler = cb;
+        }),
+        removeEventListener: vi.fn(),
+        dispatchEvent: vi.fn(),
+      }));
+
+      useThemeStore.getState().initTheme();
+      expect(useThemeStore.getState().mode).toBe("system");
+      expect(useThemeStore.getState().theme).toBe("light");
+
+      osDark = true;
+      (changeHandler as (() => void) | null)?.();
+      expect(useThemeStore.getState().theme).toBe("dark");
+      expect(document.documentElement.classList.contains("dark")).toBe(true);
+
+      useThemeStore.getState().setMode("light");
+      osDark = false;
+      (changeHandler as (() => void) | null)?.();
+      // Explicit mode: OS flips no longer apply.
+      expect(useThemeStore.getState().theme).toBe("light");
+      expect(document.documentElement.classList.contains("dark")).toBe(false);
     });
   });
 
@@ -118,7 +186,7 @@ describe("Theme Store", () => {
 
       expect(useThemeStore.getState().theme).toBe("dark");
       expect(document.documentElement.classList.contains("dark")).toBe(true);
-      expect(localStorage.getItem("theme")).toBe("dark");
+      expect(localStorage.getItem("bbm-theme")).toBe("dark");
     });
 
     it("sets light theme and removes dark class", () => {
@@ -128,7 +196,7 @@ describe("Theme Store", () => {
 
       expect(useThemeStore.getState().theme).toBe("light");
       expect(document.documentElement.classList.contains("dark")).toBe(false);
-      expect(localStorage.getItem("theme")).toBe("light");
+      expect(localStorage.getItem("bbm-theme")).toBe("light");
     });
 
     it("keeps the browser chrome in sync with the theme", () => {
@@ -182,11 +250,11 @@ describe("Theme Store", () => {
     });
 
     it("persists toggled theme to localStorage", () => {
-      useThemeStore.setState({ theme: "light" });
+      useThemeStore.setState({ theme: "light", mode: "light" });
 
       useThemeStore.getState().toggleTheme();
 
-      expect(localStorage.getItem("theme")).toBe("dark");
+      expect(localStorage.getItem("bbm-theme")).toBe("dark");
     });
   });
 });

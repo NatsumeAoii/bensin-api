@@ -3,8 +3,11 @@ import { createPortal } from "react-dom";
 import {
   AlertCircle,
   Check,
+  ChevronLeft,
+  ChevronRight,
   Copy,
   ExternalLink,
+  Flag,
   MapPin,
   Navigation,
   Share2,
@@ -12,19 +15,30 @@ import {
 } from "lucide-react";
 import type { LocationRecord } from "@/types/location";
 import {
+  buildErrataMailto,
   buildLocationShareUrl,
   buildMapsRouteUrl,
   buildMapsSearchUrl,
-  copyText,
   isUsableAddress,
 } from "@/utils/location";
+import { copyText } from "@/components/ui/copy-text";
+import { getDateFormatter } from "@/i18n/formatters";
 import { LocationBadges } from "@/components/LocationBadges";
+import { ShortlistButton } from "@/features/shortlist/ShortlistButton";
 import { useTranslation } from "@/i18n";
 
 interface LocationSheetProps {
   record: LocationRecord | null;
   onClose: () => void;
+  /** Step to the neighbouring record (buttons omitted when undefined). */
+  onPrevious?: () => void;
+  onNext?: () => void;
+  positionLabel?: string;
+  /** ISO timestamp of the location snapshot, shown as a meta row. */
+  refreshedAt?: string | null;
 }
+
+const SWIPE_CLOSE_THRESHOLD_PX = 80;
 
 type ActionStatus = "idle" | "copied" | "error";
 
@@ -32,10 +46,19 @@ type ActionStatus = "idle" | "copied" | "error";
  * Local location detail overlay. It is intentionally not stored in the URL
  * until the user shares it, and it never fetches a map or a route itself.
  */
-export function LocationSheet({ record, onClose }: LocationSheetProps) {
-  const { t } = useTranslation();
+export function LocationSheet({
+  record,
+  onClose,
+  onPrevious,
+  onNext,
+  positionLabel,
+  refreshedAt,
+}: LocationSheetProps) {
+  const { t, locale } = useTranslation();
   const closeRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const touchStartY = useRef<number | null>(null);
+  const [dragOffset, setDragOffset] = useState(0);
   const [addressStatus, setAddressStatus] = useState<ActionStatus>("idle");
   const [shareStatus, setShareStatus] = useState<ActionStatus>("idle");
 
@@ -64,6 +87,21 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
         onClose();
         return;
       }
+      const target = event.target as HTMLElement | null;
+      const typing =
+        target?.tagName === "INPUT" ||
+        target?.tagName === "TEXTAREA" ||
+        target?.tagName === "SELECT";
+      if (!typing && event.key === "ArrowLeft" && onPrevious) {
+        event.preventDefault();
+        onPrevious();
+        return;
+      }
+      if (!typing && event.key === "ArrowRight" && onNext) {
+        event.preventDefault();
+        onNext();
+        return;
+      }
       if (event.key !== "Tab") return;
 
       const focusable = getFocusable();
@@ -89,7 +127,7 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
       appRoot?.removeAttribute("inert");
       previousFocus?.focus({ preventScroll: true });
     };
-  }, [record, onClose]);
+  }, [record, onClose, onPrevious, onNext]);
 
   if (!record) return null;
 
@@ -110,6 +148,20 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
     meta.push({ label: t("location.status"), value: record.status });
   }
   meta.push({ label: t("location.id"), value: record.id, full: true });
+  if (refreshedAt) {
+    const refreshedDate = new Date(refreshedAt);
+    if (!Number.isNaN(refreshedDate.getTime())) {
+      meta.push({
+        label: t("location.lastRefreshedLabel"),
+        value: getDateFormatter(locale, {
+          day: "numeric",
+          month: "short",
+          year: "numeric",
+        }).format(refreshedDate),
+        full: true,
+      });
+    }
+  }
 
   // Keep the two-column grid balanced when the inline fields are odd.
   if (meta.filter((item) => !item.full).length % 2 === 1) {
@@ -134,6 +186,25 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
     setAddressStatus(ok ? "copied" : "error");
   }
 
+  function handleTouchStart(event: React.TouchEvent) {
+    touchStartY.current = event.touches[0]?.clientY ?? null;
+  }
+
+  function handleTouchMove(event: React.TouchEvent) {
+    if (touchStartY.current === null) return;
+    const dy =
+      (event.touches[0]?.clientY ?? touchStartY.current) - touchStartY.current;
+    setDragOffset(Math.max(0, dy));
+  }
+
+  function handleTouchEnd() {
+    if (dragOffset > SWIPE_CLOSE_THRESHOLD_PX) {
+      onClose();
+    }
+    touchStartY.current = null;
+    setDragOffset(0);
+  }
+
   async function handleShare() {
     if (!record) return;
     const ok = await copyText(buildLocationShareUrl(record));
@@ -154,31 +225,77 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
         aria-modal="true"
         aria-labelledby="location-sheet-title"
         aria-describedby="location-sheet-desc"
+        style={
+          dragOffset > 0
+            ? { transform: `translateY(${dragOffset}px)` }
+            : undefined
+        }
         className="location-sheet-panel absolute inset-y-0 right-0 flex w-full max-w-md flex-col overflow-y-auto border-l border-stone-200 bg-stone-50 text-stone-900 shadow-2xl dark:border-stone-800 dark:bg-stone-950 dark:text-stone-100 max-sm:inset-y-auto max-sm:bottom-0 max-sm:max-h-[88vh] max-sm:rounded-t-[14px] max-sm:border-l-0 max-sm:border-t"
       >
-        <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-stone-200 bg-stone-50/95 px-5 py-4 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/95">
-          <div className="min-w-0">
-            <p className="mb-1 flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-700 dark:text-orange-400">
-              <MapPin size={11} aria-hidden="true" />
-              {t("location.sheetKicker", { kind: record.kind })}
-            </p>
-            <h2
-              id="location-sheet-title"
-              className="text-[19px] font-extrabold leading-tight tracking-tight text-stone-900 dark:text-white"
+        <div
+          className="sticky top-0 z-10 border-b border-stone-200 bg-stone-50/95 px-5 py-4 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/95"
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
+        >
+          <div
+            className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-stone-300 dark:bg-stone-600 sm:hidden"
+            aria-hidden="true"
+          />
+          <div className="flex items-start justify-between gap-4">
+            <div className="min-w-0">
+              <p className="mb-1 flex items-center gap-1.5 text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-700 dark:text-orange-400">
+                <MapPin size={11} aria-hidden="true" />
+                {t("location.sheetKicker", { kind: record.kind })}
+              </p>
+              <h2
+                id="location-sheet-title"
+                className="text-[19px] font-extrabold leading-tight tracking-tight text-stone-900 dark:text-white"
+              >
+                {record.title}
+              </h2>
+            </div>
+            <button
+              ref={closeRef}
+              type="button"
+              onClick={onClose}
+              aria-label={t("location.closeSheet")}
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[9px] border border-stone-200 bg-stone-50 text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
             >
-              {record.title}
-            </h2>
+              <X size={18} aria-hidden="true" />
+            </button>
           </div>
-          <button
-            ref={closeRef}
-            type="button"
-            onClick={onClose}
-            aria-label={t("location.closeSheet")}
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[9px] border border-stone-200 bg-stone-50 text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
-          >
-            <X size={18} aria-hidden="true" />
-          </button>
         </div>
+
+        {(onPrevious || onNext) && (
+          <div className="flex items-center justify-between gap-2 border-b border-stone-200 px-5 py-2.5 dark:border-stone-800">
+            <button
+              type="button"
+              onClick={onPrevious}
+              disabled={!onPrevious}
+              aria-label={t("location.prevRecord")}
+              className="inline-flex min-h-[40px] items-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+            >
+              <ChevronLeft size={15} aria-hidden="true" />
+              {t("location.prev")}
+            </button>
+            {positionLabel && (
+              <span className="text-xs font-semibold tabular-nums text-stone-500 dark:text-stone-400">
+                {positionLabel}
+              </span>
+            )}
+            <button
+              type="button"
+              onClick={onNext}
+              disabled={!onNext}
+              aria-label={t("location.nextRecord")}
+              className="inline-flex min-h-[40px] items-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-700 dark:hover:text-white"
+            >
+              {t("location.next")}
+              <ChevronRight size={15} aria-hidden="true" />
+            </button>
+          </div>
+        )}
 
         <div className="px-5 py-5">
           <p
@@ -274,6 +391,14 @@ export function LocationSheet({ record, onClose }: LocationSheetProps) {
               )}
               {t("location.share")}
             </button>
+            <ShortlistButton record={record} />
+            <a
+              href={buildErrataMailto(record)}
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+            >
+              <Flag size={13} aria-hidden="true" />
+              {t("location.reportErrata")}
+            </a>
           </div>
 
           <div aria-live="polite" className="sr-only">

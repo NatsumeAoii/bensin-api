@@ -2,69 +2,108 @@ import { useId, useMemo, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Search, X } from "lucide-react";
 import type { LocationRecord } from "@/types/location";
 import {
+  DEFAULT_LOCATION_LIST_STATE,
+  LOCATION_PAGE_SIZE_OPTIONS,
   filterLocationRecords,
   formatLocationCount,
   sortLocationRecords,
   type AddressFilter,
+  type LocationListState,
   type LocationSort,
 } from "@/utils/location";
+import { useDebouncedCallback } from "@/hooks/use-debounce";
 import { LocationAddressCell } from "@/components/LocationAddressCell";
 import { LocationBadges } from "@/components/LocationBadges";
 import { EmptyState } from "@/components/EmptyState";
 import { useTranslation } from "@/i18n";
 
+/**
+ * Controlled (URL-backed, see LocationRecordsPage) or uncontrolled list.
+ * The query input updates immediately; the committed query (which drives
+ * filtering and the URL) follows after a 250 ms debounce.
+ */
+
 interface LocationRecordListProps {
   records: LocationRecord[];
   onOpen: (record: LocationRecord) => void;
   emptyMessage?: string;
+  state?: LocationListState;
+  onStateChange?: (updates: Partial<LocationListState>) => void;
 }
-
-const PAGE_SIZE = 20;
 
 export function LocationRecordList({
   records,
   onOpen,
   emptyMessage,
+  state,
+  onStateChange,
 }: LocationRecordListProps) {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const searchId = useId();
+  const jumpId = useId();
   const listRef = useRef<HTMLDivElement>(null);
-  const [query, setQuery] = useState("");
-  const [addressFilter, setAddressFilter] = useState<AddressFilter>("all");
-  const [sort, setSort] = useState<LocationSort>("name");
-  const [page, setPage] = useState(1);
+  const [internal, setInternal] = useState<LocationListState>(
+    DEFAULT_LOCATION_LIST_STATE
+  );
+  const current = state ?? internal;
+  const update = (updates: Partial<LocationListState>) => {
+    if (onStateChange) {
+      onStateChange(updates);
+    } else {
+      setInternal((prev) => ({ ...prev, ...updates }));
+    }
+  };
 
+  const [queryInput, setQueryInput] = useState(current.query);
+  const [jumpValue, setJumpValue] = useState("");
+  const [commitQuery, cancelCommitQuery] = useDebouncedCallback(
+    (value: string) => update({ query: value, page: 1 }),
+    250
+  );
+
+  // External changes (Back/Forward) adjust the input during render.
+  const [prevQuery, setPrevQuery] = useState(current.query);
+  if (current.query !== prevQuery) {
+    setPrevQuery(current.query);
+    if (current.query !== queryInput) setQueryInput(current.query);
+  }
+
+  function handleQueryChange(value: string) {
+    setQueryInput(value);
+    commitQuery(value);
+  }
+
+  const { addressFilter, sort, pageSize } = current;
   const filtered = useMemo(
     () =>
       sortLocationRecords(
-        filterLocationRecords(records, query, addressFilter),
+        filterLocationRecords(records, current.query, addressFilter),
         sort
       ),
-    [records, query, addressFilter, sort]
+    [records, current.query, addressFilter, sort]
   );
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  const safePage = Math.min(page, totalPages);
-  const start = (safePage - 1) * PAGE_SIZE;
-  const visible = filtered.slice(start, start + PAGE_SIZE);
-  const hasFilters = query.trim().length > 0 || addressFilter !== "all";
-
-  function resetPage() {
-    setPage(1);
-  }
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const safePage = Math.min(Math.max(1, current.page), totalPages);
+  const start = (safePage - 1) * pageSize;
+  const visible = filtered.slice(start, start + pageSize);
+  const hasFilters = current.query.trim().length > 0 || addressFilter !== "all";
 
   function clearFilters() {
-    setQuery("");
-    setAddressFilter("all");
-    setPage(1);
+    cancelCommitQuery();
+    setQueryInput("");
+    update({ query: "", addressFilter: "all", page: 1 });
   }
 
   function goToPage(next: number) {
-    setPage(next);
+    const clamped = Math.min(totalPages, Math.max(1, Math.floor(next) || 1));
+    update({ page: clamped });
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
+    // Focus + scroll reset: land keyboard users at the top of the list.
     requestAnimationFrame(() => {
+      listRef.current?.focus({ preventScroll: true });
       listRef.current?.scrollIntoView({
         behavior: reduceMotion ? "auto" : "smooth",
         block: "start",
@@ -72,7 +111,14 @@ export function LocationRecordList({
     });
   }
 
-  const end = Math.min(start + PAGE_SIZE, filtered.length);
+  function handleJump(event: React.FormEvent) {
+    event.preventDefault();
+    const target = Number.parseInt(jumpValue, 10);
+    if (Number.isFinite(target)) goToPage(target);
+    setJumpValue("");
+  }
+
+  const end = Math.min(start + pageSize, filtered.length);
   const pageStatus = `${t("location.showing", {
     from: filtered.length ? start + 1 : 0,
     to: end,
@@ -80,11 +126,11 @@ export function LocationRecordList({
   })}. ${t("location.page", { page: safePage, total: totalPages })}`;
 
   return (
-    <div ref={listRef} className="scroll-mt-24">
+    <div ref={listRef} tabIndex={-1} className="scroll-mt-32 outline-none">
       <p className="sr-only" role="status" aria-live="polite">
         {pageStatus}
       </p>
-      <div className="mb-4 grid gap-3 rounded-xl border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[minmax(0,1fr)_auto_auto] sm:items-end">
+      <div className="mb-4 grid gap-3 rounded-xl border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[minmax(0,1fr)_auto_auto_auto] sm:items-end">
         <div>
           <label
             htmlFor={searchId}
@@ -101,21 +147,19 @@ export function LocationRecordList({
             <input
               id={searchId}
               type="search"
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value);
-                resetPage();
-              }}
+              value={queryInput}
+              onChange={(event) => handleQueryChange(event.target.value)}
               placeholder={t("location.searchRecordsPlaceholder")}
               maxLength={100}
               className="w-full rounded-lg border border-stone-200 bg-white py-2 pl-9 pr-9 text-sm text-stone-900 placeholder-stone-400 transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100 dark:placeholder-stone-500"
             />
-            {query && (
+            {queryInput && (
               <button
                 type="button"
                 onClick={() => {
-                  setQuery("");
-                  resetPage();
+                  cancelCommitQuery();
+                  setQueryInput("");
+                  update({ query: "", page: 1 });
                 }}
                 aria-label={t("location.clearSearch")}
                 className="absolute right-2 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-md text-stone-400 hover:bg-stone-100 hover:text-stone-700 dark:hover:bg-stone-800 dark:hover:text-stone-200"
@@ -132,10 +176,12 @@ export function LocationRecordList({
           </span>
           <select
             value={addressFilter}
-            onChange={(event) => {
-              setAddressFilter(event.target.value as AddressFilter);
-              resetPage();
-            }}
+            onChange={(event) =>
+              update({
+                addressFilter: event.target.value as AddressFilter,
+                page: 1,
+              })
+            }
             className="min-h-[40px] w-full rounded-lg border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
           >
             <option value="all">{t("location.addressAll")}</option>
@@ -150,10 +196,9 @@ export function LocationRecordList({
           </span>
           <select
             value={sort}
-            onChange={(event) => {
-              setSort(event.target.value as LocationSort);
-              resetPage();
-            }}
+            onChange={(event) =>
+              update({ sort: event.target.value as LocationSort, page: 1 })
+            }
             className="min-h-[40px] w-full rounded-lg border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
           >
             <option value="name">{t("location.sortName")}</option>
@@ -161,19 +206,39 @@ export function LocationRecordList({
             <option value="address">{t("location.sortAddress")}</option>
           </select>
         </label>
+
+        <label className="block">
+          <span className="mb-1.5 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
+            {t("location.pageSize")}
+          </span>
+          <select
+            value={pageSize}
+            onChange={(event) =>
+              update({ pageSize: Number(event.target.value), page: 1 })
+            }
+            className="min-h-[40px] w-full rounded-lg border border-stone-200 bg-white px-3 text-sm font-medium text-stone-700 focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
+          >
+            {LOCATION_PAGE_SIZE_OPTIONS.map((size) => (
+              <option key={size} value={size}>
+                {formatLocationCount(size, locale)}
+              </option>
+            ))}
+          </select>
+        </label>
       </div>
 
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-stone-500 dark:text-stone-400">
         <span>
           {t("location.showing", {
-            from: formatLocationCount(filtered.length === 0 ? 0 : start + 1),
-            to: formatLocationCount(
-              Math.min(start + PAGE_SIZE, filtered.length)
+            from: formatLocationCount(
+              filtered.length === 0 ? 0 : start + 1,
+              locale
             ),
-            total: formatLocationCount(filtered.length),
+            to: formatLocationCount(end, locale),
+            total: formatLocationCount(filtered.length, locale),
           })}
         </span>
-        {filtered.length > PAGE_SIZE && (
+        {filtered.length > pageSize && (
           <span>
             {t("location.page", { page: safePage, total: totalPages })}
           </span>
@@ -247,23 +312,47 @@ export function LocationRecordList({
         </ul>
       )}
 
-      {filtered.length > PAGE_SIZE && (
-        <div className="mt-4 flex items-center justify-between gap-3">
+      {filtered.length > pageSize && (
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           <button
             type="button"
-            onClick={() => goToPage(Math.max(1, safePage - 1))}
+            onClick={() => goToPage(safePage - 1)}
             disabled={safePage <= 1}
             className="inline-flex min-h-[40px] items-center gap-1.5 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
           >
             <ChevronLeft size={15} aria-hidden="true" />
             {t("location.prev")}
           </button>
-          <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
-            {safePage} / {totalPages}
-          </span>
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-semibold tabular-nums text-stone-500 dark:text-stone-400">
+              {safePage} / {totalPages}
+            </span>
+            <form onSubmit={handleJump} className="flex items-center gap-1.5">
+              <label htmlFor={jumpId} className="sr-only">
+                {t("location.goToPage")}
+              </label>
+              <input
+                id={jumpId}
+                type="number"
+                inputMode="numeric"
+                min={1}
+                max={totalPages}
+                value={jumpValue}
+                onChange={(event) => setJumpValue(event.target.value)}
+                placeholder={t("location.goToPage")}
+                className="min-h-[40px] w-20 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 text-center text-xs font-semibold tabular-nums text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
+              />
+              <button
+                type="submit"
+                className="inline-flex min-h-[40px] items-center rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
+              >
+                {t("location.jump")}
+              </button>
+            </form>
+          </div>
           <button
             type="button"
-            onClick={() => goToPage(Math.min(totalPages, safePage + 1))}
+            onClick={() => goToPage(safePage + 1)}
             disabled={safePage >= totalPages}
             className="inline-flex min-h-[40px] items-center gap-1.5 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
           >

@@ -1,6 +1,10 @@
-import { Clock } from "lucide-react";
+import { StatusBanner } from "@/components/ui/StatusBanner";
 import { formatSyncTime } from "@/utils/date";
-import { WarningBanner } from "@/components/WarningBanner";
+import {
+  isSyncStale,
+  STALE_THRESHOLD_HOURS,
+  SYNC_INTERVAL_HOURS,
+} from "@/utils/stale-threshold";
 import { useTranslation } from "@/i18n";
 
 interface StaleTimeBannerProps {
@@ -12,11 +16,10 @@ interface StaleTimeBannerProps {
 
 /**
  * The sync pipeline runs every 6 hours. We only warn once the data is clearly
- * behind schedule — older than two full sync cycles plus a buffer — so a single
- * missed run does not trigger a false alarm.
+ * behind schedule — older than two full sync cycles plus a one-hour buffer —
+ * so a single missed run does not trigger a false alarm (CMPX-14). The
+ * threshold itself lives in `@/utils/stale-threshold`.
  */
-const SYNC_INTERVAL_HOURS = 6;
-const STALE_THRESHOLD_MS = (SYNC_INTERVAL_HOURS * 2 + 1) * 60 * 60 * 1000;
 
 /**
  * Displays a warning banner when the pipeline sync is overdue.
@@ -24,10 +27,8 @@ const STALE_THRESHOLD_MS = (SYNC_INTERVAL_HOURS * 2 + 1) * 60 * 60 * 1000;
  * Tracks `synced_at` (when our pipeline last fetched upstream), NOT
  * `pertamina_updated_at` (when Pertamina last changed prices). Prices change
  * infrequently, so keying off the price-change date would warn constantly even
- * when the data is freshly synced.
- *
- * Reuses the shared `formatSyncTime` utility so the relative-time wording stays
- * consistent with the rest of the app.
+ * when the data is freshly synced. The copy names the threshold so the
+ * warning explains itself.
  *
  * Distinct from StaleDataBanner, which shows on error-with-stale-data.
  */
@@ -35,17 +36,18 @@ export function StaleTimeBanner({
   syncedAt,
   now = new Date(),
 }: StaleTimeBannerProps) {
-  const syncedDate = new Date(syncedAt);
-  const diffMs = now.getTime() - syncedDate.getTime();
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
 
-  // Hide for fresh data or unparseable timestamps
-  if (Number.isNaN(diffMs) || diffMs < STALE_THRESHOLD_MS) return null;
+  if (!isSyncStale(syncedAt, now)) return null;
 
   return (
-    <WarningBanner
-      icon={Clock}
-      message={t("stale.lastUpdated", { time: formatSyncTime(syncedAt, now) })}
+    <StatusBanner
+      variant="stale"
+      message={t("stale.lastUpdatedWithThreshold", {
+        time: formatSyncTime(syncedAt, now, locale),
+        interval: SYNC_INTERVAL_HOURS,
+        threshold: STALE_THRESHOLD_HOURS,
+      })}
     />
   );
 }

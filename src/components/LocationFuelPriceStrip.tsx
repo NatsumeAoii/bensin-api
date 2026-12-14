@@ -1,13 +1,33 @@
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Info } from "lucide-react";
 import type { Product } from "@/types/api";
 import { formatPrice } from "@/utils/format";
+import { getDateFormatter } from "@/i18n/formatters";
 import { useTranslation } from "@/i18n";
 
 interface LocationFuelPriceStripProps {
   provinceSlug: string;
   provinceName: string;
   products: Product[];
+  /** Provincial effective date (pertamina_updated_at); shown as visible text. */
+  effectiveAt?: string | null;
+}
+
+function formatEffectiveDate(iso: string, locale: string): string | null {
+  const dateOnly = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso.trim());
+  const date = dateOnly
+    ? new Date(
+        Number(dateOnly[1]),
+        Number(dateOnly[2]) - 1,
+        Number(dateOnly[3])
+      )
+    : new Date(iso);
+  if (Number.isNaN(date.getTime())) return null;
+  return getDateFormatter(locale, {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  }).format(date);
 }
 
 /**
@@ -19,8 +39,17 @@ export function LocationFuelPriceStrip({
   provinceSlug,
   provinceName,
   products,
+  effectiveAt,
 }: LocationFuelPriceStripProps) {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
+  const effectiveIso =
+    effectiveAt ??
+    products.find((product) => product.pertamina_updated_at)
+      ?.pertamina_updated_at ??
+    null;
+  const effectiveLabel = effectiveIso
+    ? formatEffectiveDate(effectiveIso, locale)
+    : null;
 
   return (
     <section>
@@ -36,12 +65,33 @@ export function LocationFuelPriceStrip({
           <ArrowRight size={13} aria-hidden="true" />
         </Link>
       </div>
+      {/* CMPX-26: the disclaimer is always-visible text, not a hover-only
+          tooltip; the effective date is text with the ISO value as title. */}
+      <p className="mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-300">
+        <Info
+          size={13}
+          aria-hidden="true"
+          className="shrink-0 text-orange-600 dark:text-orange-400"
+        />
+        <span>{t("location.priceDisclaimer", { province: provinceName })}</span>
+        {effectiveIso && effectiveLabel ? (
+          <time dateTime={effectiveIso} title={effectiveIso}>
+            {t("location.priceEffective", { date: effectiveLabel })}
+          </time>
+        ) : (
+          <span>{t("location.priceEffectiveUnknown")}</span>
+        )}
+      </p>
+      {/* Scrollable region is intentionally keyboard-focusable (WCAG 2.1.1):
+          the strip scrolls horizontally and hides its scrollbar. */}
+      {/* eslint-disable jsx-a11y/no-noninteractive-tabindex */}
       <div
         className="flex gap-2 overflow-x-auto rounded-[10px] pb-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         tabIndex={0}
         role="group"
         aria-label={t("location.priceTitle", { province: provinceName })}
       >
+        {/* eslint-enable jsx-a11y/no-noninteractive-tabindex */}
         {products.map((product) => {
           const available =
             product.availability === "available" &&
@@ -64,7 +114,8 @@ export function LocationFuelPriceStrip({
                 {available
                   ? formatPrice(
                       product.price_rupiah,
-                      t("price.unavailableLabel")
+                      t("price.unavailableLabel"),
+                      locale
                     )
                   : t("price.unavailableLabel")}
               </p>

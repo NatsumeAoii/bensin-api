@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router";
+import { Tooltip } from "@/components/ui/Tooltip";
 
 export interface PageCrumb {
   label: string;
@@ -10,6 +11,8 @@ export interface PageBadge {
   label: string;
   tone?: "brand" | "neutral" | "success" | "warn";
   to?: string;
+  /** Optional explanation shown via ui/Tooltip on hover/focus (CMP-05). */
+  tooltip?: string;
 }
 
 interface PageHeaderProps {
@@ -20,6 +23,8 @@ interface PageHeaderProps {
   lede?: string;
   badges?: PageBadge[];
   action?: ReactNode;
+  /** Updated/stale meta row under the lede (CMPX-18). */
+  meta?: ReactNode;
 }
 
 const badgeToneClass: Record<NonNullable<PageBadge["tone"]>, string> = {
@@ -36,9 +41,9 @@ const badgeBaseClass =
   "inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-semibold";
 
 /**
- * Shared editorial header used across the fuel and location screens. It is
- * deliberately flat and unboxed, mirroring the prototype: breadcrumb, title,
- * lede, and pills sit directly on the page instead of inside a gradient hero.
+ * Shared editorial header (CMPX-18): one h1 per page, breadcrumb slot with
+ * aria-current on the current crumb, lede, updated/stale meta row, badges,
+ * and an action slot. SectionHead provides the h2 level below it.
  */
 export function PageHeader({
   crumbs,
@@ -48,6 +53,7 @@ export function PageHeader({
   lede,
   badges,
   action,
+  meta,
 }: PageHeaderProps) {
   return (
     <div className="pb-7">
@@ -74,7 +80,12 @@ export function PageHeader({
                   {crumb.label}
                 </Link>
               ) : (
-                <span className="font-semibold text-stone-700 dark:text-stone-200">
+                <span
+                  aria-current={
+                    index === crumbs.length - 1 ? "page" : undefined
+                  }
+                  className="font-semibold text-stone-700 dark:text-stone-200"
+                >
                   {crumb.label}
                 </span>
               )}
@@ -98,10 +109,15 @@ export function PageHeader({
               {lede}
             </p>
           )}
+          {meta && (
+            <div className="mt-3 text-[13px] text-stone-500 dark:text-stone-400">
+              {meta}
+            </div>
+          )}
           {badges && badges.length > 0 && (
             <div className="mt-4 flex flex-wrap gap-2">
-              {badges.map((badge) =>
-                badge.to ? (
+              {badges.map((badge) => {
+                const badgeEl = badge.to ? (
                   <Link
                     key={badge.label}
                     to={badge.to}
@@ -116,8 +132,15 @@ export function PageHeader({
                   >
                     {badge.label}
                   </span>
-                )
-              )}
+                );
+                return badge.tooltip ? (
+                  <Tooltip key={badge.label} label={badge.tooltip}>
+                    {badgeEl}
+                  </Tooltip>
+                ) : (
+                  badgeEl
+                );
+              })}
             </div>
           )}
         </div>

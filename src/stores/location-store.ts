@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { apiClient, ApiError } from "@/api/client";
+import { apiClient, ApiError, toApiError } from "@/api/client";
 import type {
   BrightCityResponse,
   BrightIndexResponse,
@@ -14,11 +14,17 @@ import type {
   SpbuIndexResponse,
 } from "@/types/location";
 
-function toApiError(error: unknown): ApiError {
-  return error instanceof ApiError
-    ? error
-    : new ApiError("Gagal memuat data", "NETWORK_ERROR");
-}
+const MAX_RETRY_COUNT = 3;
+const RETRY_RESET_MS = 30_000;
+
+/** Per-family cap for payload caches; least-recently-used entries evict first. */
+export const MAX_LOCATION_CACHE_ENTRIES = 20;
+
+/** Module-level timers for retry count reset — not part of Zustand state. */
+const retryResetTimers: Record<string, ReturnType<typeof setTimeout>> = {};
+
+/** In-flight requests keyed by fetch key, so concurrent callers share one fetch. */
+const inFlightRequests = new Map<string, Promise<void>>();
 
 const emptyIndexLoading: Record<LocationFamily, boolean> = {
   spbu: false,
@@ -38,9 +44,59 @@ type LocationStoreGet = () => LocationState;
 type LocationStoreSet = (partial: Partial<LocationState>) => void;
 
 /**
- * Shared payload fetch orchestration for the four location families: cache
- * short-circuit, in-flight guard, loading/error bookkeeping, and success
- * application. Keeps the family fetchers identical in behavior (L11).
+ * Inserts `key` as the most-recently-used entry, evicting oldest entries
+ * beyond the cap. Object key order is insertion order, so the first keys
+ * are the least recently used.
+ */
+function touchLru<T>(
+  record: Record<string, T>,
+  key: string,
+  value: T,
+  cap: number = MAX_LOCATION_CACHE_ENTRIES
+): Record<string, T> {
+  const next = { ...record };
+  delete next[key];
+  next[key] = value;
+  const keys = Object.keys(next);
+  if (keys.length > cap) {
+    for (const staleKey of keys.slice(0, keys.length - cap)) {
+      delete next[staleKey];
+    }
+  }
+  return next;
+}
+
+/**
+ * Mirrors the fuel store: once a key exhausts its retry budget, a timer
+ * resets the count after the window (or the server's Retry-After hint) so
+ * the user is not stranded by a transient outage.
+ */
+function scheduleRetryReset(
+  key: string,
+  get: LocationStoreGet,
+  set: LocationStoreSet,
+  delayMs: number = RETRY_RESET_MS
+): void {
+  clearTimeout(retryResetTimers[key]);
+  retryResetTimers[key] = setTimeout(() => {
+    set({ retryCount: { ...get().retryCount, [key]: 0 } });
+  }, delayMs);
+}
+
+interface LocationFetchHandlers<T> {
+  onStart: () => void;
+  onSuccess: (data: T) => void;
+  onError: (error: ApiError) => void;
+  onCancelled: () => void;
+  /** Runs on a cache hit so payload caches can refresh LRU recency. */
+  onCacheHit?: () => void;
+}
+
+/**
+ * Shared fetch orchestration for every location resource (catalog, summary,
+ * family indexes, payloads): cache short-circuit, retry-limit gate mirroring
+ * the fuel store, in-flight dedup, loading/error bookkeeping via handlers,
+ * silent cancellation, and `lastFetchedAt` stamping on success (ST-03/S11).
  */
 async function runLocationFetch<T>(
   key: string,
@@ -48,29 +104,54 @@ async function runLocationFetch<T>(
   bypassCache: boolean,
   get: LocationStoreGet,
   set: LocationStoreSet,
-  fetcher: () => Promise<T>,
-  onSuccess: (data: T) => void
+  fetcher: (signal?: AbortSignal) => Promise<T>,
+  handlers: LocationFetchHandlers<T>,
+  signal?: AbortSignal
 ): Promise<void> {
-  if (!bypassCache && hasCache) return;
-  if (get().loading[key]) return;
+  if (!bypassCache && hasCache) {
+    handlers.onCacheHit?.();
+    return;
+  }
+  if ((get().retryCount[key] ?? 0) >= MAX_RETRY_COUNT) return;
 
-  set({
-    loading: { ...get().loading, [key]: true },
-    errors: { ...get().errors, [key]: null },
-  });
+  const existing = inFlightRequests.get(key);
+  if (existing) return existing;
 
+  const task = (async () => {
+    handlers.onStart();
+
+    try {
+      const data = await fetcher(signal);
+      handlers.onSuccess(data);
+      set({
+        retryCount: { ...get().retryCount, [key]: 0 },
+        lastFetchedAt: { ...get().lastFetchedAt, [key]: Date.now() },
+      });
+    } catch (error) {
+      const apiError = toApiError(error);
+      if (apiError.code === "CANCELLED") {
+        handlers.onCancelled();
+        return;
+      }
+      const newRetryCount = (get().retryCount[key] ?? 0) + 1;
+      handlers.onError(apiError);
+      set({ retryCount: { ...get().retryCount, [key]: newRetryCount } });
+      if (newRetryCount >= MAX_RETRY_COUNT) {
+        scheduleRetryReset(
+          key,
+          get,
+          set,
+          apiError.retryAfterMs ?? RETRY_RESET_MS
+        );
+      }
+    }
+  })();
+
+  inFlightRequests.set(key, task);
   try {
-    const data = await fetcher();
-    set({
-      loading: { ...get().loading, [key]: false },
-      errors: { ...get().errors, [key]: null },
-    });
-    onSuccess(data);
-  } catch (error) {
-    set({
-      loading: { ...get().loading, [key]: false },
-      errors: { ...get().errors, [key]: toApiError(error) },
-    });
+    await task;
+  } finally {
+    inFlightRequests.delete(key);
   }
 }
 
@@ -98,17 +179,39 @@ interface LocationState {
   loading: Record<string, boolean>;
   errors: Record<string, ApiError | null>;
 
-  fetchCatalog: (bypassCache?: boolean) => Promise<void>;
-  fetchSummary: (bypassCache?: boolean) => Promise<void>;
-  fetchIndex: (family: LocationFamily, bypassCache?: boolean) => Promise<void>;
+  // Retry tracking and freshness per fetch key
+  // ("catalog", "summary", "index:{family}", "{family}:{slug}").
+  retryCount: Record<string, number>;
+  lastFetchedAt: Record<string, number>;
+
+  fetchCatalog: (bypassCache?: boolean, signal?: AbortSignal) => Promise<void>;
+  fetchSummary: (bypassCache?: boolean, signal?: AbortSignal) => Promise<void>;
+  fetchIndex: (
+    family: LocationFamily,
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
   fetchSpbuCity: (
     province: string,
     city: string,
-    bypassCache?: boolean
+    bypassCache?: boolean,
+    signal?: AbortSignal
   ) => Promise<void>;
-  fetchLpgProvince: (slug: string, bypassCache?: boolean) => Promise<void>;
-  fetchEvProvince: (slug: string, bypassCache?: boolean) => Promise<void>;
-  fetchBrightCity: (slug: string, bypassCache?: boolean) => Promise<void>;
+  fetchLpgProvince: (
+    slug: string,
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
+  fetchEvProvince: (
+    slug: string,
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
+  fetchBrightCity: (
+    slug: string,
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
 }
 
 export const useLocationStore = create<LocationState>((set, get) => ({
@@ -135,33 +238,55 @@ export const useLocationStore = create<LocationState>((set, get) => ({
   loading: {},
   errors: {},
 
-  fetchCatalog: async (bypassCache = false) => {
-    if (!bypassCache && get().catalog) return;
-    if (get().catalogLoading) return;
+  retryCount: {},
+  lastFetchedAt: {},
 
-    set({ catalogLoading: true, catalogError: null });
-    try {
-      const data = await apiClient.getLocationCatalog();
-      set({ catalog: data, catalogLoading: false, catalogError: null });
-    } catch (error) {
-      set({ catalogLoading: false, catalogError: toApiError(error) });
-    }
-  },
+  fetchCatalog: (bypassCache = false, signal?: AbortSignal) =>
+    runLocationFetch(
+      "catalog",
+      get().catalog !== null,
+      bypassCache,
+      get,
+      set,
+      (sig) =>
+        apiClient.getLocationCatalog({
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () => set({ catalogLoading: true, catalogError: null }),
+        onSuccess: (data) =>
+          set({ catalog: data, catalogLoading: false, catalogError: null }),
+        onError: (error) => set({ catalogLoading: false, catalogError: error }),
+        onCancelled: () => set({ catalogLoading: false }),
+      },
+      signal
+    ),
 
-  fetchSummary: async (bypassCache = false) => {
-    if (!bypassCache && get().summary) return;
-    if (get().summaryLoading) return;
+  fetchSummary: (bypassCache = false, signal?: AbortSignal) =>
+    runLocationFetch(
+      "summary",
+      get().summary !== null,
+      bypassCache,
+      get,
+      set,
+      (sig) =>
+        apiClient.getLocationSummary({
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () => set({ summaryLoading: true, summaryError: null }),
+        onSuccess: (data) =>
+          set({ summary: data, summaryLoading: false, summaryError: null }),
+        onError: (error) => set({ summaryLoading: false, summaryError: error }),
+        onCancelled: () => set({ summaryLoading: false }),
+      },
+      signal
+    ),
 
-    set({ summaryLoading: true, summaryError: null });
-    try {
-      const data = await apiClient.getLocationSummary();
-      set({ summary: data, summaryLoading: false, summaryError: null });
-    } catch (error) {
-      set({ summaryLoading: false, summaryError: toApiError(error) });
-    }
-  },
-
-  fetchIndex: async (family, bypassCache = false) => {
+  fetchIndex: (family, bypassCache = false, signal?: AbortSignal) => {
+    const key = `index:${family}`;
     const existing =
       family === "spbu"
         ? get().spbuIndex
@@ -171,62 +296,116 @@ export const useLocationStore = create<LocationState>((set, get) => ({
             ? get().evIndex
             : get().brightIndex;
 
-    if (!bypassCache && existing) return;
-    if (get().indexLoading[family]) return;
+    const handlers = {
+      onStart: () =>
+        set({
+          indexLoading: { ...get().indexLoading, [family]: true },
+          indexError: { ...get().indexError, [family]: null },
+        }),
+      onError: (error: ApiError) =>
+        set({
+          indexLoading: { ...get().indexLoading, [family]: false },
+          indexError: { ...get().indexError, [family]: error },
+        }),
+      onCancelled: () =>
+        set({
+          indexLoading: { ...get().indexLoading, [family]: false },
+        }),
+    };
 
-    set({
-      indexLoading: { ...get().indexLoading, [family]: true },
-      indexError: { ...get().indexError, [family]: null },
-    });
-
-    try {
-      switch (family) {
-        case "spbu": {
-          const data = await apiClient.getSpbuIndex();
-          set({
-            spbuIndex: data,
-            indexLoading: { ...get().indexLoading, spbu: false },
-            indexError: { ...get().indexError, spbu: null },
-          });
-          break;
-        }
-        case "lpg": {
-          const data = await apiClient.getLpgIndex();
-          set({
-            lpgIndex: data,
-            indexLoading: { ...get().indexLoading, lpg: false },
-            indexError: { ...get().indexError, lpg: null },
-          });
-          break;
-        }
-        case "ev": {
-          const data = await apiClient.getEvIndex();
-          set({
-            evIndex: data,
-            indexLoading: { ...get().indexLoading, ev: false },
-            indexError: { ...get().indexError, ev: null },
-          });
-          break;
-        }
-        case "bright": {
-          const data = await apiClient.getBrightIndex();
-          set({
-            brightIndex: data,
-            indexLoading: { ...get().indexLoading, bright: false },
-            indexError: { ...get().indexError, bright: null },
-          });
-          break;
-        }
-      }
-    } catch (error) {
-      set({
-        indexLoading: { ...get().indexLoading, [family]: false },
-        indexError: { ...get().indexError, [family]: toApiError(error) },
-      });
+    switch (family) {
+      case "spbu":
+        return runLocationFetch(
+          key,
+          existing !== null,
+          bypassCache,
+          get,
+          set,
+          (sig) =>
+            apiClient.getSpbuIndex({ signal: sig, forceRefresh: bypassCache }),
+          {
+            ...handlers,
+            onSuccess: (data) =>
+              set({
+                spbuIndex: data,
+                indexLoading: { ...get().indexLoading, spbu: false },
+                indexError: { ...get().indexError, spbu: null },
+              }),
+          },
+          signal
+        );
+      case "lpg":
+        return runLocationFetch(
+          key,
+          existing !== null,
+          bypassCache,
+          get,
+          set,
+          (sig) =>
+            apiClient.getLpgIndex({ signal: sig, forceRefresh: bypassCache }),
+          {
+            ...handlers,
+            onSuccess: (data) =>
+              set({
+                lpgIndex: data,
+                indexLoading: { ...get().indexLoading, lpg: false },
+                indexError: { ...get().indexError, lpg: null },
+              }),
+          },
+          signal
+        );
+      case "ev":
+        return runLocationFetch(
+          key,
+          existing !== null,
+          bypassCache,
+          get,
+          set,
+          (sig) =>
+            apiClient.getEvIndex({ signal: sig, forceRefresh: bypassCache }),
+          {
+            ...handlers,
+            onSuccess: (data) =>
+              set({
+                evIndex: data,
+                indexLoading: { ...get().indexLoading, ev: false },
+                indexError: { ...get().indexError, ev: null },
+              }),
+          },
+          signal
+        );
+      case "bright":
+        return runLocationFetch(
+          key,
+          existing !== null,
+          bypassCache,
+          get,
+          set,
+          (sig) =>
+            apiClient.getBrightIndex({
+              signal: sig,
+              forceRefresh: bypassCache,
+            }),
+          {
+            ...handlers,
+            onSuccess: (data) =>
+              set({
+                brightIndex: data,
+                indexLoading: { ...get().indexLoading, bright: false },
+                indexError: { ...get().indexError, bright: null },
+              }),
+          },
+          signal
+        );
     }
   },
 
-  fetchSpbuCity: (province, city, bypassCache = false) => {
+  fetchSpbuCity: (
+    province,
+    city,
+    bypassCache = false,
+    signal?: AbortSignal
+  ) => {
     const key = `spbu:${province}/${city}`;
     return runLocationFetch(
       key,
@@ -234,12 +413,42 @@ export const useLocationStore = create<LocationState>((set, get) => ({
       bypassCache,
       get,
       set,
-      () => apiClient.getSpbuCity(province, city),
-      (data) => set({ spbuCities: { ...get().spbuCities, [key]: data } })
+      (sig) =>
+        apiClient.getSpbuCity(province, city, {
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () =>
+          set({
+            loading: { ...get().loading, [key]: true },
+            errors: { ...get().errors, [key]: null },
+          }),
+        onSuccess: (data) => {
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: null },
+            spbuCities: touchLru(get().spbuCities, key, data),
+          });
+        },
+        onError: (error) =>
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: error },
+          }),
+        onCancelled: () => set({ loading: { ...get().loading, [key]: false } }),
+        onCacheHit: () => {
+          const cached = get().spbuCities[key];
+          if (cached !== undefined) {
+            set({ spbuCities: touchLru(get().spbuCities, key, cached) });
+          }
+        },
+      },
+      signal
     );
   },
 
-  fetchLpgProvince: (slug, bypassCache = false) => {
+  fetchLpgProvince: (slug, bypassCache = false, signal?: AbortSignal) => {
     const key = `lpg:${slug}`;
     return runLocationFetch(
       key,
@@ -247,12 +456,42 @@ export const useLocationStore = create<LocationState>((set, get) => ({
       bypassCache,
       get,
       set,
-      () => apiClient.getLpgProvince(slug),
-      (data) => set({ lpgProvinces: { ...get().lpgProvinces, [key]: data } })
+      (sig) =>
+        apiClient.getLpgProvince(slug, {
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () =>
+          set({
+            loading: { ...get().loading, [key]: true },
+            errors: { ...get().errors, [key]: null },
+          }),
+        onSuccess: (data) => {
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: null },
+            lpgProvinces: touchLru(get().lpgProvinces, key, data),
+          });
+        },
+        onError: (error) =>
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: error },
+          }),
+        onCancelled: () => set({ loading: { ...get().loading, [key]: false } }),
+        onCacheHit: () => {
+          const cached = get().lpgProvinces[key];
+          if (cached !== undefined) {
+            set({ lpgProvinces: touchLru(get().lpgProvinces, key, cached) });
+          }
+        },
+      },
+      signal
     );
   },
 
-  fetchEvProvince: (slug, bypassCache = false) => {
+  fetchEvProvince: (slug, bypassCache = false, signal?: AbortSignal) => {
     const key = `ev:${slug}`;
     return runLocationFetch(
       key,
@@ -260,12 +499,42 @@ export const useLocationStore = create<LocationState>((set, get) => ({
       bypassCache,
       get,
       set,
-      () => apiClient.getEvProvince(slug),
-      (data) => set({ evProvinces: { ...get().evProvinces, [key]: data } })
+      (sig) =>
+        apiClient.getEvProvince(slug, {
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () =>
+          set({
+            loading: { ...get().loading, [key]: true },
+            errors: { ...get().errors, [key]: null },
+          }),
+        onSuccess: (data) => {
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: null },
+            evProvinces: touchLru(get().evProvinces, key, data),
+          });
+        },
+        onError: (error) =>
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: error },
+          }),
+        onCancelled: () => set({ loading: { ...get().loading, [key]: false } }),
+        onCacheHit: () => {
+          const cached = get().evProvinces[key];
+          if (cached !== undefined) {
+            set({ evProvinces: touchLru(get().evProvinces, key, cached) });
+          }
+        },
+      },
+      signal
     );
   },
 
-  fetchBrightCity: (slug, bypassCache = false) => {
+  fetchBrightCity: (slug, bypassCache = false, signal?: AbortSignal) => {
     const key = `bright:${slug}`;
     return runLocationFetch(
       key,
@@ -273,8 +542,38 @@ export const useLocationStore = create<LocationState>((set, get) => ({
       bypassCache,
       get,
       set,
-      () => apiClient.getBrightCity(slug),
-      (data) => set({ brightCities: { ...get().brightCities, [key]: data } })
+      (sig) =>
+        apiClient.getBrightCity(slug, {
+          signal: sig,
+          forceRefresh: bypassCache,
+        }),
+      {
+        onStart: () =>
+          set({
+            loading: { ...get().loading, [key]: true },
+            errors: { ...get().errors, [key]: null },
+          }),
+        onSuccess: (data) => {
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: null },
+            brightCities: touchLru(get().brightCities, key, data),
+          });
+        },
+        onError: (error) =>
+          set({
+            loading: { ...get().loading, [key]: false },
+            errors: { ...get().errors, [key]: error },
+          }),
+        onCancelled: () => set({ loading: { ...get().loading, [key]: false } }),
+        onCacheHit: () => {
+          const cached = get().brightCities[key];
+          if (cached !== undefined) {
+            set({ brightCities: touchLru(get().brightCities, key, cached) });
+          }
+        },
+      },
+      signal
     );
   },
 }));

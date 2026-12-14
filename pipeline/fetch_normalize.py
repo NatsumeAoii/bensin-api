@@ -279,31 +279,38 @@ def build_province_file(prov_obj: Dict[str, Any]) -> Dict[str, Any]:
     ]
     pertamina_updated_at = max(update_dates) if update_dates else None
 
+    # One observation timestamp for the whole province snapshot (TY-05):
+    # products carry it as `observed_at`, the payload as `synced_at`.
+    observed_at = iso_now()
+
     for p in list_price:
         prod_name = p.get('product') or ''
         raw_price = p.get('price')
         updated = p.get('updatedDate')
         price_rupiah, availability = parse_price(raw_price)
-        
+
         prod_clean = prod_name.strip().upper() if isinstance(prod_name, str) else None
         prod_canonical = PRODUCT_CANONICAL_MAP.get(prod_clean, prod_clean) if prod_clean else 'UNKNOWN'
-        
+
         prod_item = {
             'product': prod_canonical,
             'price_rupiah': price_rupiah,
             'availability': availability,
+            'observed_at': observed_at,
         }
-        
+
         if updated:
             prod_item['pertamina_updated_at'] = updated
-            
+            # The upstream per-product date is when this price took effect.
+            prod_item['effective_from'] = updated
+
         products.append(prod_item)
 
     payload = {
         'province': province_name,
         'province_slug': slug,
         'pertamina_updated_at': pertamina_updated_at,
-        'synced_at': iso_now(),
+        'synced_at': observed_at,
         'products': products,
     }
     return payload

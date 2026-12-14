@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
-import { MapPin, Search } from "lucide-react";
+import { ArrowRight, MapPin, Search } from "lucide-react";
 import { useLocationStore } from "@/stores/location-store";
 import { useFuelStore } from "@/stores/fuel-store";
-import { formatLocationCount } from "@/utils/location";
+import { addressPercent, formatLocationCount } from "@/utils/location";
+import { stringField, useUrlState } from "@/hooks/use-url-state";
+import { useDebouncedCallback } from "@/hooks/use-debounce";
 import { isValidSlug } from "@/utils/slug";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
@@ -15,10 +16,36 @@ import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { LocationNotFound } from "@/components/LocationNotFound";
 import { useTranslation } from "@/i18n";
 
+const CITY_SPEC = { q: stringField("") };
+
 export default function LocationSpbuProvincePage() {
   const { province } = useParams<{ province: string }>();
-  const { t } = useTranslation();
-  const [query, setQuery] = useState("");
+  const { t, locale } = useTranslation();
+  const fmt = (value: number) => formatLocationCount(value, locale);
+  const [urlState, setUrlState] = useUrlState(CITY_SPEC);
+  const query = urlState.q;
+  const [queryInput, setQueryInput] = useState(query);
+  const [commitQuery, cancelCommitQuery] = useDebouncedCallback(
+    (value: string) => setUrlState({ q: value }),
+    250
+  );
+
+  const [prevQuery, setPrevQuery] = useState(query);
+  if (query !== prevQuery) {
+    setPrevQuery(query);
+    if (query !== queryInput) setQueryInput(query);
+  }
+
+  function handleQueryChange(value: string) {
+    setQueryInput(value);
+    commitQuery(value);
+  }
+
+  function clearCityQuery() {
+    cancelCommitQuery();
+    setQueryInput("");
+    setUrlState({ q: "" });
+  }
 
   const spbuIndex = useLocationStore((state) => state.spbuIndex);
   const indexLoading = useLocationStore((state) => state.indexLoading.spbu);
@@ -34,15 +61,12 @@ export default function LocationSpbuProvincePage() {
   const fuelProvince =
     provinceValid && province ? fuelProvinces[province] : undefined;
 
-  useDocumentTitle(entry?.name ?? t("location.title"));
-  useCanonicalUrl(
-    provinceValid && province ? `/lokasi/spbu/${province}` : null
-  );
   useMetaTags({
     title: entry ? `SPBU ${entry.name}` : undefined,
     description: entry
       ? t("location.spbuMetaDescription", { province: entry.name })
       : undefined,
+    path: provinceValid && province ? `/lokasi/spbu/${province}` : undefined,
   });
 
   useEffect(() => {
@@ -58,6 +82,7 @@ export default function LocationSpbuProvincePage() {
       slug,
       name: city.name,
       count: city.count,
+      addressCount: city.address_count,
     }));
     const normalized = query.slice(0, 100).trim().toLowerCase();
     const filtered = normalized
@@ -111,32 +136,54 @@ export default function LocationSpbuProvincePage() {
         ]}
         title={entry.name}
         lede={t("location.spbuProvinceLede", {
-          count: formatLocationCount(entry.count),
-          cities: formatLocationCount(Object.keys(entry.cities).length),
+          count: fmt(entry.count),
+          cities: fmt(Object.keys(entry.cities).length),
         })}
         badges={[
           {
             label: t("location.itemCount", {
-              count: formatLocationCount(entry.count),
+              count: fmt(entry.count),
               unit: "SPBU",
             }),
             tone: "brand" as const,
           },
           {
             label: t("location.cityCount", {
-              count: formatLocationCount(Object.keys(entry.cities).length),
+              count: fmt(Object.keys(entry.cities).length),
             }),
             tone: "neutral" as const,
           },
+          ...(() => {
+            const pct = addressPercent(entry.count, entry.address_count);
+            return pct !== null
+              ? [
+                  {
+                    label: t("location.addressPercent", { percent: pct }),
+                    tone: "neutral" as const,
+                  },
+                ]
+              : [];
+          })(),
         ]}
       />
 
-      {fuelProvince && (
+      {fuelProvince ? (
         <LocationFuelPriceStrip
           provinceSlug={province ?? ""}
           provinceName={entry.name}
           products={fuelProvince.products}
+          effectiveAt={fuelProvince.pertamina_updated_at}
         />
+      ) : (
+        <p className="mt-2">
+          <Link
+            to={`/provinsi/${province ?? ""}`}
+            className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
+          >
+            {t("location.viewFuelPrices")} — {entry.name}
+            <ArrowRight size={13} aria-hidden="true" />
+          </Link>
+        </p>
       )}
 
       <section className="mt-7">
@@ -161,8 +208,8 @@ export default function LocationSpbuProvincePage() {
             <input
               id="spbu-city-search"
               type="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
+              value={queryInput}
+              onChange={(event) => handleQueryChange(event.target.value)}
               placeholder={t("location.searchCities")}
               maxLength={100}
               className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-3 text-sm text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
@@ -173,14 +220,10 @@ export default function LocationSpbuProvincePage() {
         {cities.length === 0 ? (
           <EmptyState
             message={t("location.noResults")}
-            action={
-              query
-                ? {
-                    label: t("location.clearFilters"),
-                    onClick: () => setQuery(""),
-                  }
-                : undefined
-            }
+            action={{
+              label: t("location.clearFilters"),
+              onClick: clearCityQuery,
+            }}
           />
         ) : (
           <ul className="grid gap-2.5">
@@ -196,9 +239,18 @@ export default function LocationSpbuProvincePage() {
                     </p>
                     <p className="mt-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
                       {t("location.itemCount", {
-                        count: formatLocationCount(city.count),
+                        count: fmt(city.count),
                         unit: "SPBU",
                       })}
+                      {(() => {
+                        const pct = addressPercent(
+                          city.count,
+                          city.addressCount
+                        );
+                        return pct !== null
+                          ? ` · ${t("location.addressPercent", { percent: pct })}`
+                          : "";
+                      })()}
                     </p>
                   </div>
                   <div
@@ -211,7 +263,7 @@ export default function LocationSpbuProvincePage() {
                     />
                   </div>
                   <span className="w-12 shrink-0 text-right text-[15px] font-bold tabular-nums text-orange-700 dark:text-orange-400">
-                    {formatLocationCount(city.count)}
+                    {fmt(city.count)}
                   </span>
                 </Link>
               </li>

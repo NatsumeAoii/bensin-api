@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import * as fc from "fast-check";
-import { apiClient } from "@/api/client";
+import { apiClient, clearApiCache } from "@/api/client";
 
 /**
  * Feature: fuel-price-dashboard, Property 1: Province URL Construction
@@ -13,6 +13,8 @@ import { apiClient } from "@/api/client";
  */
 describe("Property 1: Province URL Construction", () => {
   afterEach(() => {
+    // A repeated slug must still hit fetch: bypass the transport cache.
+    clearApiCache();
     vi.restoreAllMocks();
   });
 

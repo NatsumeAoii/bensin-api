@@ -4,6 +4,7 @@ import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 import tseslint from "typescript-eslint";
 import prettier from "eslint-config-prettier";
+import jsxA11y from "eslint-plugin-jsx-a11y";
 import { defineConfig, globalIgnores } from "eslint/config";
 
 export default defineConfig([
@@ -27,6 +28,27 @@ export default defineConfig([
     ],
     languageOptions: {
       globals: globals.browser,
+    },
+  },
+  {
+    // Accessibility rules for JSX (TST-03): the recommended set runs in CI,
+    // so a missing alt text or an interactive element without a keyboard
+    // handler fails lint instead of reaching users.
+    files: ["**/*.{ts,tsx}"],
+    extends: [jsxA11y.flatConfigs.recommended],
+    languageOptions: {
+      globals: globals.browser,
+      parserOptions: {
+        ecmaFeatures: { jsx: true },
+      },
+    },
+  },
+  {
+    // Service worker (public/sw.js) runs in a worker scope, not a page.
+    files: ["public/sw.js"],
+    extends: [js.configs.recommended, prettier],
+    languageOptions: {
+      globals: globals.serviceworker,
     },
   },
   {

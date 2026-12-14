@@ -1,5 +1,4 @@
-import { AlertTriangle, CheckCircle2 } from "lucide-react";
-import { WarningBanner } from "@/components/WarningBanner";
+import { StatusBanner } from "@/components/ui/StatusBanner";
 import { useTranslation } from "@/i18n";
 import { formatSyncTime } from "@/utils/date";
 
@@ -8,38 +7,45 @@ interface SourceStatusBannerProps {
   sourceSnapshotAt?: string | null;
 }
 
+/**
+ * Renders the upstream source state (CMPX-12): a success banner when the
+ * snapshot is fresh from source, a warning naming the snapshot time when
+ * the pipeline fell back to a previous snapshot. Wired into the province
+ * detail and national surfaces, which carry `source_status`.
+ */
 export function SourceStatusBanner({
   status,
   sourceSnapshotAt,
 }: SourceStatusBannerProps) {
   const { t, locale } = useTranslation();
-  if (status === "fallback") {
-    const snapshotDate = sourceSnapshotAt ? new Date(sourceSnapshotAt) : null;
-    const hasValidSnapshotDate =
-      snapshotDate !== null && !Number.isNaN(snapshotDate.getTime());
-    const readableSnapshotTime = hasValidSnapshotDate
-      ? formatSyncTime(sourceSnapshotAt as string, new Date(), locale)
-      : t("freshness.unknownTime");
 
+  const snapshotDate = sourceSnapshotAt ? new Date(sourceSnapshotAt) : null;
+  const hasValidSnapshotDate =
+    snapshotDate !== null && !Number.isNaN(snapshotDate.getTime());
+  const readableSnapshotTime = hasValidSnapshotDate
+    ? formatSyncTime(sourceSnapshotAt as string, new Date(), locale)
+    : null;
+
+  if (status === "fallback") {
     return (
-      <WarningBanner
-        icon={AlertTriangle}
+      <StatusBanner
+        variant="warning"
         message={t("freshness.fallback", {
-          time: readableSnapshotTime,
+          time: readableSnapshotTime ?? t("freshness.unknownTime"),
         })}
       />
     );
   }
   if (status === "fresh") {
     return (
-      <div
-        role="status"
-        aria-live="polite"
-        className="flex items-center gap-2 rounded-[14px] border border-emerald-200 bg-emerald-50 px-4 py-3 text-[13px] font-medium text-emerald-800 dark:border-emerald-900/50 dark:bg-emerald-950/20 dark:text-emerald-200"
-      >
-        <CheckCircle2 size={16} aria-hidden="true" />
-        {t("freshness.fresh")}
-      </div>
+      <StatusBanner
+        variant="success"
+        message={
+          readableSnapshotTime
+            ? t("freshness.freshAt", { time: readableSnapshotTime })
+            : t("freshness.fresh")
+        }
+      />
     );
   }
   return null;

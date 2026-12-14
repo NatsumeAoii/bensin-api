@@ -4,45 +4,45 @@ import {
   AlertTriangle,
   ArrowRight,
   CheckCircle2,
-  Flame,
-  Fuel,
-  Store,
-  Zap,
+  Clock,
+  Search,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { useLocationStore } from "@/stores/location-store";
 import type { LocationFamily } from "@/types/location";
-import { formatLocationCount } from "@/utils/location";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
+import {
+  LOCATION_FAMILY_INFO,
+  addressPercent,
+  formatLocationCount,
+} from "@/utils/location";
+import { LocationFamilyIcon } from "@/components/location-family-meta";
+import { getDateFormatter } from "@/i18n/formatters";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { LocationPageHeader } from "@/components/LocationPageHeader";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
-import { useTranslation, type TranslationKey } from "@/i18n";
+import { useTranslation } from "@/i18n";
 
-const familyIcons: Record<LocationFamily, LucideIcon> = {
-  spbu: Fuel,
-  lpg: Flame,
-  ev: Zap,
-  bright: Store,
+/** Validation-check name prefixes per family (summary check names). */
+const FAMILY_CHECK_PREFIXES: Record<LocationFamily, string[]> = {
+  spbu: ["SPBU"],
+  lpg: ["LPG"],
+  ev: ["EV charging", "Battery swap"],
+  bright: ["Bright"],
 };
 
-const familyBlurbKey: Record<LocationFamily, TranslationKey> = {
-  spbu: "location.family.spbu.blurb",
-  lpg: "location.family.lpg.blurb",
-  ev: "location.family.ev.blurb",
-  bright: "location.family.bright.blurb",
-};
-
-const familyUnitKey: Record<LocationFamily, TranslationKey> = {
-  spbu: "location.family.spbu.unit",
-  lpg: "location.family.lpg.unit",
-  ev: "location.family.ev.unit",
-  bright: "location.family.bright.unit",
-};
+function formatRefreshed(iso: string, locale: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return getDateFormatter(locale, {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  }).format(date);
+}
 
 export default function LocationOverviewPage() {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
+  const fmt = (value: number) => formatLocationCount(value, locale);
   const catalog = useLocationStore((state) => state.catalog);
   const summary = useLocationStore((state) => state.summary);
   const catalogLoading = useLocationStore((state) => state.catalogLoading);
@@ -52,11 +52,10 @@ export default function LocationOverviewPage() {
   const fetchCatalog = useLocationStore((state) => state.fetchCatalog);
   const fetchSummary = useLocationStore((state) => state.fetchSummary);
 
-  useDocumentTitle(t("location.title"));
-  useCanonicalUrl("/lokasi");
   useMetaTags({
     title: t("location.title"),
     description: t("location.subtitle"),
+    path: "/lokasi",
   });
 
   useEffect(() => {
@@ -82,7 +81,7 @@ export default function LocationOverviewPage() {
             ? [
                 {
                   label: t("location.totalLocations", {
-                    count: formatLocationCount(summary.totals.outlets),
+                    count: fmt(summary.totals.outlets),
                   }),
                   tone: "brand" as const,
                 },
@@ -113,7 +112,29 @@ export default function LocationOverviewPage() {
 
       {!loading && !error && catalog && summary && (
         <>
-          <section className="mt-2">
+          <Link
+            to="/lokasi/cari"
+            className="group mt-2 flex items-center gap-3 rounded-[14px] border border-orange-200 bg-orange-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-orange-900/50 dark:bg-orange-950/20 dark:hover:border-orange-700"
+          >
+            <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-white text-orange-600 dark:bg-stone-900 dark:text-orange-400">
+              <Search size={18} aria-hidden="true" />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[15px] font-bold text-stone-900 dark:text-white">
+                {t("location.searchAllTitle")}
+              </span>
+              <span className="block text-[12.5px] leading-snug text-stone-600 dark:text-stone-400">
+                {t("location.searchAllHint")}
+              </span>
+            </span>
+            <ArrowRight
+              size={16}
+              className="shrink-0 text-orange-500 transition-transform group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
+          </Link>
+
+          <section className="mt-7">
             <div className="mb-3.5 flex flex-wrap items-baseline gap-2">
               <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
                 {t("location.exploreTitle")}
@@ -125,7 +146,26 @@ export default function LocationOverviewPage() {
 
             <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
               {catalog.families.map((family) => {
-                const Icon = familyIcons[family.id];
+                const info = LOCATION_FAMILY_INFO[family.id];
+                const refreshedIso =
+                  summary.families?.[family.id]?.generated_at ??
+                  catalog.generated_at ??
+                  summary.generated_at ??
+                  summary.prices.synced_at;
+                const matchedChecks = summary.validation.checks.filter(
+                  (check) =>
+                    FAMILY_CHECK_PREFIXES[family.id].some((prefix) =>
+                      check.name.startsWith(prefix)
+                    )
+                );
+                const familyOk =
+                  matchedChecks.length > 0
+                    ? matchedChecks.every((check) => check.ok)
+                    : null;
+                const familyAddressPct = addressPercent(
+                  family.total,
+                  family.address_count
+                );
                 return (
                   <Link
                     key={family.id}
@@ -135,14 +175,14 @@ export default function LocationOverviewPage() {
                     <div className="flex items-start justify-between gap-2">
                       <div className="flex min-w-0 items-center gap-2.5">
                         <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
-                          <Icon size={18} aria-hidden="true" />
+                          <LocationFamilyIcon family={family.id} size={18} />
                         </div>
                         <div className="min-w-0">
                           <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
                             {family.label}
                           </h3>
                           <p className="mt-0.5 text-xs leading-snug text-stone-500 dark:text-stone-400">
-                            {t(familyBlurbKey[family.id])}
+                            {t(info.blurbKey)}
                           </p>
                         </div>
                       </div>
@@ -155,7 +195,7 @@ export default function LocationOverviewPage() {
 
                     <div className="mt-4 flex items-end justify-between gap-2">
                       <span className="text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
-                        {formatLocationCount(family.total)}
+                        {fmt(family.total)}
                       </span>
                       <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                         {family.partition === "city"
@@ -165,20 +205,60 @@ export default function LocationOverviewPage() {
                     </div>
 
                     <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
-                      <span>{t(familyUnitKey[family.id])}</span>
+                      <span>{t(info.unitKey)}</span>
+                      {familyAddressPct !== null && (
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span>
+                            {t("location.addressPercent", {
+                              percent: familyAddressPct,
+                            })}
+                          </span>
+                        </>
+                      )}
                       {family.provinces !== undefined && (
                         <>
                           <span aria-hidden="true">·</span>
                           <span>
                             {family.id === "bright"
                               ? t("location.cityCount", {
-                                  count: family.provinces,
+                                  count: fmt(family.provinces),
                                 })
                               : t("location.provinceCount", {
-                                  count: family.provinces,
+                                  count: fmt(family.provinces),
                                 })}
                           </span>
                         </>
+                      )}
+                    </div>
+                    <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-stone-200 pt-2.5 text-[11.5px] text-stone-500 dark:border-stone-800 dark:text-stone-400">
+                      {refreshedIso ? (
+                        <span className="inline-flex items-center gap-1">
+                          <Clock size={12} aria-hidden="true" />
+                          {t("location.lastRefreshed", {
+                            date: formatRefreshed(refreshedIso, locale),
+                          })}
+                        </span>
+                      ) : (
+                        <span>{t("location.refreshedUnknown")}</span>
+                      )}
+                      {familyOk !== null && (
+                        <span
+                          className={`inline-flex items-center gap-1 font-semibold ${
+                            familyOk
+                              ? "text-emerald-700 dark:text-emerald-300"
+                              : "text-amber-700 dark:text-amber-300"
+                          }`}
+                        >
+                          {familyOk ? (
+                            <CheckCircle2 size={12} aria-hidden="true" />
+                          ) : (
+                            <AlertTriangle size={12} aria-hidden="true" />
+                          )}
+                          {familyOk
+                            ? t("location.validationOk")
+                            : t("location.validationCheck")}
+                        </span>
                       )}
                     </div>
                   </Link>
@@ -238,14 +318,13 @@ export default function LocationOverviewPage() {
                     <span className="min-w-0 flex-1 text-stone-600 dark:text-stone-300">
                       {check.name}
                       {check.excluded ? (
-                        <span className="ml-1.5 rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+                        <span className="ml-1.5 rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-400">
                           {t("location.excluded", { count: check.excluded })}
                         </span>
                       ) : null}
                     </span>
                     <span className="shrink-0 font-mono text-[12.5px] font-semibold tabular-nums text-stone-700 dark:text-stone-200">
-                      {formatLocationCount(check.actual)} /{" "}
-                      {formatLocationCount(check.expected)}
+                      {fmt(check.actual)} / {fmt(check.expected)}
                     </span>
                   </div>
                 ))}
@@ -279,8 +358,49 @@ export default function LocationOverviewPage() {
               </Link>
             </div>
           </section>
+
+          <CoveragePanel
+            total={summary.totals.outlets}
+            withAddress={catalog.families.reduce(
+              (sum, family) => sum + (family.address_count ?? 0),
+              0
+            )}
+            hasAddressData={catalog.families.some(
+              (family) => family.address_count !== undefined
+            )}
+          />
         </>
       )}
     </div>
+  );
+}
+
+function CoveragePanel({
+  total,
+  withAddress,
+  hasAddressData,
+}: {
+  total: number;
+  withAddress: number;
+  hasAddressData: boolean;
+}) {
+  const { t, locale } = useTranslation();
+  const fmt = (value: number) => formatLocationCount(value, locale);
+  const pct = hasAddressData ? addressPercent(total, withAddress) : null;
+  return (
+    <section className="mt-4 rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+      <h2 className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">
+        {t("location.coverageTitle")}
+      </h2>
+      <p className="mt-1.5 max-w-3xl text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
+        {t("location.coverageNote")}
+      </p>
+      {pct !== null && (
+        <p className="mt-2 text-[13px] font-semibold text-stone-700 dark:text-stone-200">
+          {t("location.addressPercent", { percent: pct })} — {fmt(withAddress)}{" "}
+          / {fmt(total)}
+        </p>
+      )}
+    </section>
   );
 }

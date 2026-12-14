@@ -17,16 +17,25 @@ vi.mock("@/api/client", () => {
   const ApiError = class ApiError extends Error {
     code: string;
     status?: number;
-    constructor(message: string, code: string, status?: number) {
-      super(message);
+    retryAfterMs?: number;
+    constructor(
+      code: string,
+      options: { status?: number; retryAfterMs?: number } = {}
+    ) {
+      super(code);
       this.name = "ApiError";
       this.code = code;
-      this.status = status;
+      this.status = options.status;
+      this.retryAfterMs = options.retryAfterMs;
     }
   };
 
+  const toApiError = (error: unknown): InstanceType<typeof ApiError> =>
+    error instanceof ApiError ? error : new ApiError("NETWORK_ERROR");
+
   return {
     ApiError,
+    toApiError,
     apiClient: {
       getIndex: vi.fn(),
       getProvince: vi.fn(),
@@ -110,7 +119,9 @@ describe("Property 4: Cache Invariant", () => {
         mockedGetProvince.mockResolvedValueOnce(updatedData);
 
         await useFuelStore.getState().fetchProvince(slug, true);
-        expect(mockedGetProvince).toHaveBeenCalledWith(slug);
+        expect(mockedGetProvince).toHaveBeenCalledWith(slug, {
+          forceRefresh: true,
+        });
         expect(mockedGetProvince).toHaveBeenCalledTimes(1);
 
         // Clean up for next iteration

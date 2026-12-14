@@ -1,10 +1,35 @@
-import { describe, it, expect, beforeEach, vi } from "vitest";
-import { useLocaleStore } from "@/stores/locale-store";
+import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
+import {
+  useLocaleStore,
+  resolveLocaleFromLanguages,
+} from "@/stores/locale-store";
+
+function setNavigatorLanguages(languages: string[], language?: string) {
+  Object.defineProperty(navigator, "languages", {
+    value: languages,
+    configurable: true,
+  });
+  Object.defineProperty(navigator, "language", {
+    value: language ?? languages[0] ?? "id-ID",
+    configurable: true,
+  });
+}
 
 describe("Locale Store", () => {
   beforeEach(() => {
-    useLocaleStore.setState({ locale: "id" });
+    useLocaleStore.setState({
+      locale: "id",
+      explicit: false,
+      persistError: false,
+    });
     localStorage.clear();
+    // Deterministic browser-language baseline; individual tests override.
+    setNavigatorLanguages(["id-ID"]);
+    window.history.replaceState(null, "", "/");
+  });
+
+  afterEach(() => {
+    window.history.replaceState(null, "", "/");
   });
 
   describe("initLocale", () => {
@@ -20,10 +45,7 @@ describe("Locale Store", () => {
     });
 
     it("detects English from navigator.language", () => {
-      Object.defineProperty(navigator, "language", {
-        value: "en-US",
-        configurable: true,
-      });
+      setNavigatorLanguages(["en-US"]);
 
       useLocaleStore.getState().initLocale();
 
@@ -62,22 +84,26 @@ describe("Locale Store", () => {
       expect(useLocaleStore.getState().locale).toBe("id");
     });
 
-    it("persists stored value back to localStorage on init", () => {
+    it("migrates a legacy bare value to the v1 envelope on init", () => {
       localStorage.setItem("bbm-locale", "en");
 
       useLocaleStore.getState().initLocale();
 
-      expect(localStorage.getItem("bbm-locale")).toBe("en");
+      const stored = JSON.parse(localStorage.getItem("bbm-locale")!);
+      expect(stored.version).toBe(1);
+      expect(stored.state).toEqual({ locale: "en", explicit: true });
     });
 
-    it("does not persist when falling back to navigator detection", () => {
+    it("does not pin the navigator-detected locale as explicit", () => {
       Object.defineProperty(navigator, "language", {
         value: "id-ID",
         configurable: true,
       });
       useLocaleStore.getState().initLocale();
 
-      expect(localStorage.getItem("bbm-locale")).toBeNull();
+      const stored = JSON.parse(localStorage.getItem("bbm-locale")!);
+      expect(stored.state.locale).toBeUndefined();
+      expect(stored.state.explicit).toBe(false);
     });
   });
 
@@ -86,7 +112,8 @@ describe("Locale Store", () => {
       useLocaleStore.getState().setLocale("en");
 
       expect(useLocaleStore.getState().locale).toBe("en");
-      expect(localStorage.getItem("bbm-locale")).toBe("en");
+      const stored = JSON.parse(localStorage.getItem("bbm-locale")!);
+      expect(stored.state).toEqual({ locale: "en", explicit: true });
     });
 
     it("toggles from id to en", () => {
@@ -136,6 +163,58 @@ describe("Locale Store", () => {
         value: "id-ID",
         configurable: true,
       });
+
+      useLocaleStore.getState().initLocale();
+
+      expect(useLocaleStore.getState().locale).toBe("id");
+    });
+  });
+
+  describe("detection chain (ST-04)", () => {
+    it("explicit id anywhere in languages beats an earlier en entry", () => {
+      expect(resolveLocaleFromLanguages(["en-US", "id-ID"])).toBe("id");
+      expect(resolveLocaleFromLanguages(["en-GB", "fr-FR", "id"])).toBe("id");
+    });
+
+    it("falls to English when no Indonesian entry exists", () => {
+      expect(resolveLocaleFromLanguages(["fr-FR", "en-GB"])).toBe("en");
+      expect(resolveLocaleFromLanguages(["EN-us"])).toBe("en");
+    });
+
+    it("defaults to Indonesian for unrelated languages and empty lists", () => {
+      expect(resolveLocaleFromLanguages(["fr-FR", "de-DE"])).toBe("id");
+      expect(resolveLocaleFromLanguages([])).toBe("id");
+    });
+
+    it("initLocale applies the languages chain end-to-end", () => {
+      setNavigatorLanguages(["en-US", "id-ID"], "en-US");
+
+      useLocaleStore.getState().initLocale();
+
+      expect(useLocaleStore.getState().locale).toBe("id");
+    });
+
+    it("?lang=en wins over a stored Indonesian choice and pins it", () => {
+      localStorage.setItem("bbm-locale", "id");
+      window.history.replaceState(null, "", "/?lang=en");
+
+      useLocaleStore.getState().initLocale();
+
+      expect(useLocaleStore.getState().locale).toBe("en");
+      expect(useLocaleStore.getState().explicit).toBe(true);
+    });
+
+    it("?lang=id wins over a stored English choice", () => {
+      localStorage.setItem("bbm-locale", "en");
+      window.history.replaceState(null, "", "/?lang=id");
+
+      useLocaleStore.getState().initLocale();
+
+      expect(useLocaleStore.getState().locale).toBe("id");
+    });
+
+    it("ignores an invalid ?lang= value", () => {
+      window.history.replaceState(null, "", "/?lang=fr");
 
       useLocaleStore.getState().initLocale();
 

@@ -226,7 +226,14 @@ def build_history_feed(
         ),
         reverse=True,
     )
-    return {'synced_at': iso_now(), 'count': len(events), 'events': events}
+    now = iso_now()
+    return {
+        'version': 'v1',
+        'synced_at': now,
+        'generated_at': now,
+        'count': len(events),
+        'events': events,
+    }
 
 
 def write_history_feed(
@@ -333,6 +340,10 @@ def update_history(
             merged = merge_history(
                 existing, province, slug, payload.get('products', []), date
             )
+            # Lifecycle stamps (TY-05): when this snapshot was observed and
+            # when this history file was generated.
+            merged['synced_at'] = synced_at
+            merged['generated_at'] = iso_now()
             write_history(prov_path, merged)
             written += 1
             point_count = sum(len(v) for v in merged['products'].values())

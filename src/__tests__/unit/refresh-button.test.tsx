@@ -40,4 +40,40 @@ describe("RefreshButton", () => {
     expect(button.className).toContain("min-h-[44px]");
     expect(button.className).toContain("min-w-[44px]");
   });
+
+  it("shows the last-refreshed time in its tooltip (CMPX-16)", () => {
+    renderWithI18n(
+      <RefreshButton
+        onRefresh={vi.fn()}
+        loading={false}
+        lastRefreshedAt={new Date().toISOString()}
+      />
+    );
+    const button = screen.getByRole("button", { name: "Perbarui data" });
+
+    fireEvent.focus(button);
+
+    expect(screen.getByRole("tooltip")).toHaveTextContent(
+      /Terakhir diperbarui/
+    );
+    expect(button.getAttribute("aria-describedby")).toContain(
+      screen.getByRole("tooltip").id
+    );
+  });
+
+  it("explains why it is disabled while loading", () => {
+    renderWithI18n(<RefreshButton onRefresh={vi.fn()} loading={true} />);
+    const button = screen.getByRole("button", { name: "Perbarui data" });
+
+    expect(button).toBeDisabled();
+    expect(screen.getByText("Penyegaran sedang berlangsung")).toBeTruthy();
+  });
+
+  it("uses a reduced-motion-safe spinner", () => {
+    renderWithI18n(<RefreshButton onRefresh={vi.fn()} loading={true} />);
+    const svg = screen
+      .getByRole("button", { name: "Perbarui data" })
+      .querySelector("svg");
+    expect(svg?.getAttribute("class")).toContain("motion-safe:animate-spin");
+  });
 });
