@@ -72,6 +72,11 @@ Thumbs.db
 # Raw upstream payloads
 raw/
 
+# Local-only design/prototype experiments
+design-lab/
+prototype/
+data-baru/
+
 # Logs
 *.log
 npm-debug.log*

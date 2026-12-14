@@ -27,6 +27,9 @@ describe("Property 1: Province URL Construction", () => {
           .stringMatching(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
           .filter((s) => s.length <= 50),
         async (slug) => {
+          // The transport cache outlives one fast-check iteration; a repeated
+          // generated slug would otherwise hit it and skip fetch.
+          clearApiCache();
           const validProvince = {
             province: `Prov. ${slug}`,
             province_slug: slug,

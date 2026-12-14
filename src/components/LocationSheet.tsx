@@ -280,7 +280,7 @@ export function LocationSheet({
               {t("location.prev")}
             </button>
             {positionLabel && (
-              <span className="text-xs font-semibold tabular-nums text-stone-500 dark:text-stone-400">
+              <span className="text-xs font-semibold tabular-nums text-stone-600 dark:text-stone-400">
                 {positionLabel}
               </span>
             )}
@@ -300,7 +300,7 @@ export function LocationSheet({
         <div className="px-5 py-5">
           <p
             id="location-sheet-desc"
-            className="mb-4 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400"
+            className="mb-4 text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-400"
           >
             {t("location.sheetLede")}
           </p>
@@ -315,7 +315,7 @@ export function LocationSheet({
               {record.address}
             </a>
           ) : (
-            <p className="text-sm font-semibold text-stone-500 dark:text-stone-400">
+            <p className="text-sm font-semibold text-stone-600 dark:text-stone-400">
               {t("location.sheetAddressMissing")}
             </p>
           )}
