@@ -37,7 +37,7 @@ export function PriceGrid({
   if (loading) {
     return (
       <ul
-        className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(min(196px,100%),1fr))]"
+        className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fill,minmax(min(196px,100%),1fr))]"
         aria-busy="true"
       >
         {Array.from({ length: 6 }, (_, index) => (
@@ -57,14 +57,14 @@ export function PriceGrid({
   if (ordered.length === 0) {
     if (!emptyLabel) return null;
     return (
-      <p className="rounded-[14px] border border-dashed border-stone-300 p-8 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
+      <p className="rounded-[14px] border border-dashed border-stone-300 p-5 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
         {emptyLabel}
       </p>
     );
   }
 
   return (
-    <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(min(196px,100%),1fr))]">
+    <ul className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fill,minmax(min(196px,100%),1fr))]">
       {ordered.map((product) => (
         <li key={product.product} className="h-full">
           <PriceCard

@@ -21,6 +21,7 @@ import {
 import { LocationBadges } from "@/components/LocationBadges";
 import { LocationFamilyIcon } from "@/components/location-family-meta";
 import { LocationPageHeader } from "@/components/LocationPageHeader";
+import { stationsCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
@@ -189,10 +190,7 @@ export default function LocationSearchPage() {
   return (
     <div>
       <LocationPageHeader
-        crumbs={[
-          { label: t("location.title"), to: "/lokasi" },
-          { label: t("location.globalSearchTitle") },
-        ]}
+        crumbs={stationsCrumbs(t, { label: t("location.globalSearchTitle") })}
         title={t("location.globalSearchTitle")}
         lede={t("location.globalSearchLede")}
         badges={
@@ -210,14 +208,14 @@ export default function LocationSearchPage() {
       />
 
       <section>
-        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-[6px] sm:flex-row sm:items-center">
           <div className="relative flex-1">
             <label htmlFor="global-location-search" className="sr-only">
               {t("location.searchRecords")}
             </label>
             <Search
               size={16}
-              className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400"
+              className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-500"
               aria-hidden="true"
             />
             <input
@@ -239,7 +237,7 @@ export default function LocationSearchPage() {
               placeholder={t("location.globalSearchPlaceholder")}
               maxLength={100}
               autoComplete="off"
-              className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
+              className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
             />
           </div>
           <select
@@ -277,12 +275,12 @@ export default function LocationSearchPage() {
         )}
 
         {index && !hasQuery && (
-          <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
+          <ul className="mt-6 grid gap-[6px] sm:grid-cols-2">
             {LOCATION_FAMILIES.map((family) => (
               <li key={family}>
                 <Link
                   to={`/lokasi/${family}`}
-                  className="group flex items-center gap-3 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
+                  className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
                 >
                   <span className="flex h-[34px] w-[34px] shrink-0 items-center justify-center rounded-[9px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
                     <LocationFamilyIcon family={family} size={16} />
@@ -297,7 +295,7 @@ export default function LocationSearchPage() {
                   </span>
                   <ArrowRight
                     size={15}
-                    className="shrink-0 text-stone-400 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500"
+                    className="shrink-0 text-stone-500 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500"
                     aria-hidden="true"
                   />
                 </Link>
@@ -337,7 +335,7 @@ export default function LocationSearchPage() {
               id="global-search-listbox"
               role="listbox"
               aria-label={t("location.searchRecords")}
-              className="mt-2 grid gap-2"
+              className="mt-2 grid gap-1"
               onMouseLeave={() => setActiveIndex(0)}
             >
               {results.map((result, position) => {
@@ -357,7 +355,7 @@ export default function LocationSearchPage() {
                     <Link
                       to={`${entry.path}?record=${encodeURIComponent(entry.shareKey)}`}
                       tabIndex={-1}
-                      className={`flex items-start gap-3 rounded-[9px] border px-3.5 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors ${
+                      className={`flex items-start gap-[7.5px] rounded-[9px] border px-3.5 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors ${
                         isActive
                           ? "border-orange-400 bg-orange-50 dark:border-orange-700 dark:bg-stone-900"
                           : "border-stone-200 bg-stone-50 dark:border-stone-800 dark:bg-stone-900"
@@ -367,7 +365,7 @@ export default function LocationSearchPage() {
                         <LocationFamilyIcon family={entry.family} size={15} />
                       </span>
                       <span className="min-w-0 flex-1">
-                        <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                        <span className="flex flex-wrap items-center gap-x-1 gap-y-[3px]">
                           <span className="text-sm font-semibold leading-6 text-stone-900 dark:text-stone-100">
                             <Highlighted
                               text={entry.title}
@@ -404,7 +402,7 @@ export default function LocationSearchPage() {
                       <ArrowRight
                         size={15}
                         aria-hidden="true"
-                        className="mt-1 shrink-0 text-stone-400"
+                        className="mt-1 shrink-0 text-stone-500"
                       />
                     </Link>
                   </li>
@@ -417,7 +415,7 @@ export default function LocationSearchPage() {
                   href={multiStopUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[40px] items-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-bold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
+                  className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-bold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
                 >
                   <Navigation size={13} aria-hidden="true" />
                   {t("location.routeStops")}

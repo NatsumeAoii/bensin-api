@@ -30,6 +30,8 @@ import { RefreshButton } from "@/components/RefreshButton";
 import { BookmarkButton } from "@/components/BookmarkButton";
 import { NotePanel } from "@/components/NotePanel";
 import { PageHeader } from "@/components/PageHeader";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
+import { FUELS_OVERVIEW_PATH } from "@/utils/sections";
 import { CopyButton } from "@/components/ui";
 import { useTranslation } from "@/i18n";
 
@@ -178,8 +180,8 @@ export default function ProvinceDetailPage() {
   useJsonLd(
     data
       ? breadcrumbListSchema([
-          { name: t("nav.overview"), path: "/" },
-          { name: t("nav.prices"), path: "/harga" },
+          { name: t("nav.prices"), path: FUELS_OVERVIEW_PATH },
+          { name: t("provinceList.crumb"), path: "/provinsi" },
           { name: data.province },
         ])
       : null
@@ -233,7 +235,7 @@ export default function ProvinceDetailPage() {
   if (loading && !data) {
     return (
       <div>
-        <div className="mb-6 space-y-3">
+        <div className="mb-6 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -249,11 +251,11 @@ export default function ProvinceDetailPage() {
       <div>
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
-          crumbs={[
-            { label: t("nav.overview"), to: "/" },
-            { label: t("nav.prices"), to: "/harga" },
-            { label: slug ?? "" },
-          ]}
+          crumbs={fuelsCrumbs(
+            t,
+            { label: t("provinceList.crumb"), to: "/provinsi" },
+            { label: slug ?? "" }
+          )}
           title={slug ?? ""}
           action={
             <ProvincePager adjacent={adjacent} total={provinceList.length} />
@@ -274,11 +276,11 @@ export default function ProvinceDetailPage() {
       <div>
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
-          crumbs={[
-            { label: t("nav.overview"), to: "/" },
-            { label: t("nav.prices"), to: "/harga" },
-            { label: data.province },
-          ]}
+          crumbs={fuelsCrumbs(
+            t,
+            { label: t("provinceList.crumb"), to: "/provinsi" },
+            { label: data.province }
+          )}
           title={data.province}
           badges={[
             {
@@ -373,11 +375,11 @@ export default function ProvinceDetailPage() {
       <div className="pb-24 sm:pb-2">
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
-          crumbs={[
-            { label: t("nav.overview"), to: "/" },
-            { label: t("nav.prices"), to: "/harga" },
-            { label: data.province },
-          ]}
+          crumbs={fuelsCrumbs(
+            t,
+            { label: t("provinceList.crumb"), to: "/provinsi" },
+            { label: data.province }
+          )}
           title={data.province}
           lede={t("detail.lede", {
             count: data.products.length,
@@ -390,7 +392,7 @@ export default function ProvinceDetailPage() {
         />
 
         {/* Action bar: Share + Refresh + Bookmark + copy the raw API URL */}
-        <div className="mb-5 flex flex-wrap items-center gap-2">
+        <div className="mb-5 flex flex-wrap items-center gap-1">
           {actions}
           <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
         </div>
@@ -405,7 +407,7 @@ export default function ProvinceDetailPage() {
         )}
 
         {adjacent && (adjacent.prev || adjacent.next) && (
-          <p className="mb-5 flex flex-wrap items-center gap-2 text-[12.5px] text-stone-500 dark:text-stone-400">
+          <p className="mb-5 flex flex-wrap items-center gap-1 text-[12.5px] text-stone-500 dark:text-stone-400">
             <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1.5 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
               {PROVINCE_NAV_HINT.prevLabel}
             </kbd>
@@ -439,7 +441,7 @@ export default function ProvinceDetailPage() {
           chartHref="#price-history"
         />
 
-        <div id="price-history" className="mt-7 scroll-mt-24">
+        <div id="price-history" className="mt-5 scroll-mt-24">
           <Suspense
             fallback={
               <div
@@ -463,7 +465,7 @@ export default function ProvinceDetailPage() {
           aria-label={t("detail.stickyActions")}
           className="sticky bottom-20 z-40 mt-6 sm:hidden"
         >
-          <div className="flex items-center justify-center gap-2 rounded-full border border-stone-200 bg-stone-50/95 px-3 py-2 shadow-[0_8px_24px_-8px_rgba(28,25,23,0.35)] backdrop-blur dark:border-stone-800 dark:bg-stone-900/95">
+          <div className="flex items-center justify-center gap-1 rounded-full border border-stone-200 bg-stone-50/95 px-3 py-2 shadow-[0_8px_24px_-8px_rgba(28,25,23,0.35)] backdrop-blur dark:border-stone-800 dark:bg-stone-900/95">
             {actions}
             <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
           </div>
@@ -491,11 +493,11 @@ function ProvincePager({ adjacent, total }: ProvincePagerProps) {
   if (!adjacent || !total || total <= 0) return null;
 
   const buttonClass =
-    "inline-flex min-h-[36px] items-center gap-1 rounded-full border border-stone-200 px-2.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+    "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 px-2.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
   return (
     <nav
-      className="flex items-center gap-1.5"
+      className="flex items-center gap-[3px]"
       aria-label={t("detail.breadcrumb")}
     >
       {adjacent.prev && (

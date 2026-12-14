@@ -18,6 +18,7 @@ import { ChunkErrorBoundary } from "@/components/ChunkErrorBoundary";
 import { RouteErrorPage } from "@/components/RouteErrorPage";
 import { Layout } from "@/components/Layout";
 import { LocationLayout } from "@/components/LocationLayout";
+import { FuelsLayout } from "@/components/FuelsLayout";
 import { retryDynamicImport } from "@/utils/retry-import";
 import { CommandPalette } from "@/features/palette/CommandPalette";
 
@@ -33,6 +34,7 @@ const routerBasename =
  */
 const pageLoaders = {
   overview: () => import("@/pages/OverviewPage"),
+  fuelsOverview: () => import("@/pages/FuelsOverviewPage"),
   priceMatrix: () => import("@/pages/PriceMatrixPage"),
   provinceList: () => import("@/pages/ProvinceListPage"),
   provinceDetail: () => import("@/pages/ProvinceDetailPage"),
@@ -90,6 +92,8 @@ export function resolvePrefetchKey(pathname: string): RouteLoaderKey | null {
   if (seg.length === 0) return "overview";
   if (seg.length === 1) {
     switch (seg[0]) {
+      case "bahan-bakar":
+        return "fuelsOverview";
       case "harga":
         return "priceMatrix";
       case "provinsi":
@@ -150,6 +154,7 @@ function lazyWithRetry(
 
 const ProvinceListPage = lazyWithRetry(pageLoaders.provinceList);
 const OverviewPage = lazyWithRetry(pageLoaders.overview);
+const FuelsOverviewPage = lazyWithRetry(pageLoaders.fuelsOverview);
 const PriceMatrixPage = lazyWithRetry(pageLoaders.priceMatrix);
 const ProvinceDetailPage = lazyWithRetry(pageLoaders.provinceDetail);
 const NationalPage = lazyWithRetry(pageLoaders.national);
@@ -350,32 +355,41 @@ export const router = createBrowserRouter(
               element: <LazyRoute element={<OverviewPage />} />,
             },
             {
-              path: "/harga",
-              element: <LazyRoute element={<PriceMatrixPage />} />,
-            },
-            {
-              path: "/provinsi",
-              element: <LazyRoute element={<ProvinceListPage />} />,
-            },
-            {
-              path: "/provinsi/:slug",
-              element: <LazyRoute element={<ProvinceDetailPage />} />,
-            },
-            {
-              path: "/nasional",
-              element: <LazyRoute element={<NationalPage />} />,
-            },
-            {
-              path: "/peringkat",
-              element: <LazyRoute element={<RankingPage />} />,
-            },
-            {
-              path: "/produk/:slug",
-              element: <LazyRoute element={<ProductPage />} />,
-            },
-            {
-              path: "/perubahan",
-              element: <LazyRoute element={<PriceChangePage />} />,
+              element: <FuelsLayout />,
+              children: [
+                {
+                  path: "/bahan-bakar",
+                  element: <LazyRoute element={<FuelsOverviewPage />} />,
+                },
+                {
+                  path: "/harga",
+                  element: <LazyRoute element={<PriceMatrixPage />} />,
+                },
+                {
+                  path: "/provinsi",
+                  element: <LazyRoute element={<ProvinceListPage />} />,
+                },
+                {
+                  path: "/provinsi/:slug",
+                  element: <LazyRoute element={<ProvinceDetailPage />} />,
+                },
+                {
+                  path: "/nasional",
+                  element: <LazyRoute element={<NationalPage />} />,
+                },
+                {
+                  path: "/peringkat",
+                  element: <LazyRoute element={<RankingPage />} />,
+                },
+                {
+                  path: "/produk/:slug",
+                  element: <LazyRoute element={<ProductPage />} />,
+                },
+                {
+                  path: "/perubahan",
+                  element: <LazyRoute element={<PriceChangePage />} />,
+                },
+              ],
             },
             {
               element: <LocationLayout />,

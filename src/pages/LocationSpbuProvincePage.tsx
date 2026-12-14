@@ -12,6 +12,7 @@ import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
 import { LocationFuelPriceStrip } from "@/components/LocationFuelPriceStrip";
 import { LocationPageHeader } from "@/components/LocationPageHeader";
+import { stationsCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { LocationNotFound } from "@/components/LocationNotFound";
 import { useTranslation } from "@/i18n";
@@ -129,11 +130,11 @@ export default function LocationSpbuProvincePage() {
   return (
     <div>
       <LocationPageHeader
-        crumbs={[
-          { label: t("location.title"), to: "/lokasi" },
+        crumbs={stationsCrumbs(
+          t,
           { label: "SPBU", to: "/lokasi/spbu" },
-          { label: entry.name },
-        ]}
+          { label: entry.name }
+        )}
         title={entry.name}
         lede={t("location.spbuProvinceLede", {
           count: fmt(entry.count),
@@ -178,7 +179,7 @@ export default function LocationSpbuProvincePage() {
         <p className="mt-2">
           <Link
             to={`/provinsi/${province ?? ""}`}
-            className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
+            className="inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
           >
             {t("location.viewFuelPrices")} — {entry.name}
             <ArrowRight size={13} aria-hidden="true" />
@@ -186,8 +187,8 @@ export default function LocationSpbuProvincePage() {
         </p>
       )}
 
-      <section className="mt-7">
-        <div className="mb-3.5 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+      <section className="mt-5">
+        <div className="mb-3.5 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
               {t("location.cityTitle")}
@@ -202,7 +203,7 @@ export default function LocationSpbuProvincePage() {
             </label>
             <Search
               size={15}
-              className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400"
+              className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-500"
               aria-hidden="true"
             />
             <input
@@ -212,7 +213,7 @@ export default function LocationSpbuProvincePage() {
               onChange={(event) => handleQueryChange(event.target.value)}
               placeholder={t("location.searchCities")}
               maxLength={100}
-              className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-3 text-sm text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
+              className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-3 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
             />
           </div>
         </div>
@@ -226,12 +227,12 @@ export default function LocationSpbuProvincePage() {
             }}
           />
         ) : (
-          <ul className="grid gap-2.5">
+          <ul className="grid gap-[6px]">
             {cities.map((city) => (
               <li key={city.slug}>
                 <Link
                   to={`/lokasi/spbu/${province}/${city.slug}`}
-                  className="group flex items-center gap-3.5 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
+                  className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
                 >
                   <div className="min-w-0 flex-1">
                     <p className="text-sm font-semibold text-stone-800 dark:text-stone-200">
@@ -272,7 +273,7 @@ export default function LocationSpbuProvincePage() {
         )}
       </section>
 
-      <p className="mt-6 flex items-start gap-2 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-6 flex items-start gap-1 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
         <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
         {t("location.spbuProvinceNote")}
       </p>

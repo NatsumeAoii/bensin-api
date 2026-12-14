@@ -28,6 +28,7 @@ import type {
   SpbuIndexResponse,
 } from "@/types/location";
 import OverviewPage from "@/pages/OverviewPage";
+import FuelsOverviewPage from "@/pages/FuelsOverviewPage";
 import PriceMatrixPage from "@/pages/PriceMatrixPage";
 import ProvinceListPage from "@/pages/ProvinceListPage";
 import ProvinceDetailPage from "@/pages/ProvinceDetailPage";
@@ -158,6 +159,18 @@ describe("page smoke coverage", () => {
     await expectHeading(container);
     await waitFor(() => {
       expect(container.textContent).toContain("SPBU");
+    });
+  });
+
+  it("renders the fuels overview page", async () => {
+    const { container } = renderRoute(
+      "/bahan-bakar",
+      "/bahan-bakar",
+      <FuelsOverviewPage />
+    );
+    await expectHeading(container);
+    await waitFor(() => {
+      expect(container.textContent).toContain("Jelajahi BBM");
     });
   });
 

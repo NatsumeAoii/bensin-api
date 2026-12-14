@@ -3,6 +3,7 @@ import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { TrustExternalLink, TrustSection } from "@/components/TrustSection";
 
 const REPO = "https://github.com/NatsumeAoii/bensin-api";
@@ -27,10 +28,7 @@ export default function AboutDataPage() {
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("aboutData.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("aboutData.title") })}
         title={t("aboutData.title")}
         lede={t("aboutData.lede")}
       />
@@ -78,7 +76,7 @@ export default function AboutDataPage() {
       </TrustSection>
 
       <TrustSection title={t("aboutData.sourcesTitle")}>
-        <ul className="list-disc space-y-2 pl-5">
+        <ul className="list-disc space-y-1 pl-5">
           <li>
             <TrustExternalLink href={`${REPO}/blob/main/README.md#data-shape`}>
               {t("aboutData.readmeDataShape")}

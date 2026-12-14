@@ -25,10 +25,12 @@ const PAGE_ITEMS: Array<{
   path: string;
 }> = [
   { id: "page:/", labelKey: "nav.overview", path: "/" },
-  { id: "page:/harga", labelKey: "nav.prices", path: "/harga" },
+  { id: "page:/bahan-bakar", labelKey: "nav.prices", path: "/bahan-bakar" },
+  { id: "page:/harga", labelKey: "nav.fuelPrices", path: "/harga" },
   { id: "page:/provinsi", labelKey: "nav.provinces", path: "/provinsi" },
   { id: "page:/nasional", labelKey: "nav.national", path: "/nasional" },
   { id: "page:/perubahan", labelKey: "nav.changes", path: "/perubahan" },
+  { id: "page:/peringkat", labelKey: "ranking.title", path: "/peringkat" },
   { id: "page:/lokasi", labelKey: "nav.locations", path: "/lokasi" },
   { id: "page:/perjalanan", labelKey: "nav.trip", path: "/perjalanan" },
   { id: "page:/pantauan", labelKey: "nav.watchlist", path: "/pantauan" },
@@ -101,8 +103,15 @@ export function CommandPalette() {
   }, [openPalette]);
 
   useEffect(() => {
-    if (open) inputRef.current?.focus({ preventScroll: true });
-  }, [open]);
+    if (!open) return;
+    inputRef.current?.focus({ preventScroll: true });
+    // Escape closes from anywhere in the palette, not only in the input.
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") closePalette(true);
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [open, closePalette]);
 
   const items = useMemo<PaletteItem[]>(() => {
     const pageItems: PaletteItem[] = PAGE_ITEMS.map((page) => ({
@@ -220,7 +229,7 @@ export function CommandPalette() {
           id={`${listboxId}-option-${item.id}`}
           role="option"
           aria-selected={isActive}
-          className={`flex min-h-[44px] cursor-pointer items-center gap-2 px-3.5 py-2.5 text-sm ${
+          className={`flex min-h-[44px] cursor-pointer items-center gap-1 px-3.5 py-2.5 text-sm ${
             isActive
               ? "bg-orange-50 text-stone-900 dark:bg-orange-950/40 dark:text-white"
               : "text-stone-700 dark:text-stone-300"
@@ -255,12 +264,15 @@ export function CommandPalette() {
         onClick={openPalette}
         aria-label={`Ctrl K: ${t("palette.open")}`}
         aria-haspopup="dialog"
-        className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-full text-stone-600 transition-colors hover:bg-stone-100 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-orange-300"
+        className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full border border-stone-200 bg-white text-stone-500 transition-colors hover:border-stone-300 hover:text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 lg:w-44 lg:justify-start lg:px-3.5 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-stone-200"
       >
-        <Search size={18} aria-hidden="true" />
+        <Search size={16} aria-hidden="true" className="shrink-0" />
+        <span className="hidden flex-1 text-left text-[13px] font-medium lg:inline">
+          {t("palette.searchLabel")}
+        </span>
         <kbd
           aria-hidden="true"
-          className="hidden rounded border border-stone-300 px-1.5 py-0.5 font-sans text-[10px] font-bold text-stone-500 lg:inline dark:border-stone-700 dark:text-stone-400"
+          className="hidden rounded border border-stone-300 bg-stone-50 px-1.5 py-0.5 font-sans text-[10px] font-bold text-stone-500 xl:inline dark:border-stone-600 dark:bg-stone-800 dark:text-stone-400"
         >
           Ctrl K
         </kbd>
@@ -280,13 +292,13 @@ export function CommandPalette() {
               role="dialog"
               aria-modal="true"
               aria-label={t("palette.label")}
-              className="relative w-full max-w-lg rounded-[14px] border border-stone-200 bg-white shadow-xl dark:border-stone-700 dark:bg-stone-900"
+              className="animate-enter-fade-scale relative w-full max-w-lg rounded-[14px] border border-stone-200 bg-white shadow-xl dark:border-stone-700 dark:bg-stone-900"
             >
-              <div className="flex items-center gap-2 border-b border-stone-200 px-4 dark:border-stone-800">
+              <div className="flex items-center gap-1 border-b border-stone-200 px-4 dark:border-stone-800">
                 <Search
                   size={18}
                   aria-hidden="true"
-                  className="shrink-0 text-stone-400"
+                  className="shrink-0 text-stone-500"
                 />
                 <input
                   ref={inputRef}
@@ -299,7 +311,7 @@ export function CommandPalette() {
                   aria-describedby={hintId}
                   aria-label={t("palette.label")}
                   autoComplete="off"
-                  className="min-h-[52px] flex-1 bg-transparent text-[15px] text-stone-900 outline-none placeholder:text-stone-400 dark:text-stone-100"
+                  className="min-h-[52px] flex-1 bg-transparent text-base text-stone-900 outline-none placeholder:text-stone-400 sm:text-[15px] dark:text-stone-100"
                   placeholder={t("palette.placeholder")}
                   value={query}
                   onChange={(e) => {
@@ -334,7 +346,7 @@ export function CommandPalette() {
                 >
                   {visible.recentItems.length > 0 && (
                     <li role="group" aria-label={t("palette.groupRecents")}>
-                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-400">
+                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
                         {t("palette.groupRecents")}
                       </span>
                       <ul role="none" className="contents">
@@ -347,7 +359,7 @@ export function CommandPalette() {
                     (item) => item.group
                   ).map(([group, groupItems]) => (
                     <li key={group} role="group" aria-label={group}>
-                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-400">
+                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
                         {group}
                       </span>
                       <ul role="none" className="contents">
@@ -360,12 +372,12 @@ export function CommandPalette() {
 
               {recents.length > 0 && (
                 <div className="flex items-center justify-between border-t border-stone-200 px-4 py-2 dark:border-stone-800">
-                  <span className="text-xs text-stone-400">
+                  <span className="text-xs text-stone-500 dark:text-stone-400">
                     {t("palette.groupRecents")}
                   </span>
                   <button
                     type="button"
-                    className="inline-flex min-h-[36px] items-center rounded-[9px] px-2 text-xs font-semibold text-stone-500 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400"
+                    className="inline-flex min-h-[44px] items-center rounded-[9px] px-2 text-xs font-semibold text-stone-500 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400"
                     onClick={clearRecents}
                   >
                     {t("palette.clearRecents")}

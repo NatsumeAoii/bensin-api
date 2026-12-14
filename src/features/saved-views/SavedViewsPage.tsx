@@ -8,6 +8,7 @@ import {
   type SavedView,
 } from "@/stores/saved-views-store";
 import { PageHeader } from "@/components/PageHeader";
+import { exploreCrumbs } from "@/utils/breadcrumbs";
 import { EmptyState } from "@/components/EmptyState";
 import { copyText, useToast } from "@/components/ui";
 import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
@@ -16,13 +17,13 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation, type TranslationKey } from "@/i18n";
 
 const inputClass =
-  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-[15px] text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
 const labelClass =
   "mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
 const primaryButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  "inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 const ghostButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 const iconButtonClass =
   "inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[9px] text-stone-500 transition-colors hover:bg-stone-100 hover:text-stone-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
 
@@ -117,10 +118,7 @@ export default function SavedViewsPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("views.title") },
-        ]}
+        crumbs={exploreCrumbs(t, { label: t("views.title") })}
         title={t("views.title")}
         lede={t("views.lede")}
       />
@@ -134,13 +132,13 @@ export default function SavedViewsPage() {
         </p>
       )}
 
-      <section aria-label={t("views.create")} className="mb-8">
+      <section aria-label={t("views.create")} className="mb-5">
         <h2 className="mb-3 text-[15px] font-bold text-stone-900 dark:text-white">
           {t("views.create")}
         </h2>
         <form
           onSubmit={handleCreate}
-          className="grid gap-3 rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900"
+          className="grid gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900"
         >
           <div>
             <label htmlFor="view-name" className={labelClass}>
@@ -157,7 +155,7 @@ export default function SavedViewsPage() {
               onChange={(e) => setName(e.target.value)}
             />
           </div>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid gap-[7.5px] sm:grid-cols-2">
             <div>
               <label htmlFor="view-screen" className={labelClass}>
                 {t("views.screenLabel")}
@@ -215,7 +213,7 @@ export default function SavedViewsPage() {
       {views.length === 0 ? (
         <EmptyState message={t("views.empty")} />
       ) : (
-        <ul className="grid gap-3">
+        <ul className="grid gap-[7.5px]">
           {views.map((view) => (
             <li
               key={view.id}
@@ -224,7 +222,7 @@ export default function SavedViewsPage() {
               {renamingId === view.id ? (
                 <form
                   onSubmit={(event) => handleRename(view, event)}
-                  className="flex flex-wrap items-end gap-2"
+                  className="flex flex-wrap items-end gap-1"
                 >
                   <div className="min-w-[220px] flex-1">
                     <label htmlFor={`rename-${view.id}`} className={labelClass}>
@@ -253,7 +251,7 @@ export default function SavedViewsPage() {
                 </form>
               ) : (
                 <>
-                  <div className="flex flex-wrap items-start gap-2">
+                  <div className="flex flex-wrap items-start gap-1">
                     <div className="min-w-0 flex-1">
                       <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
                         {view.name}
@@ -262,7 +260,7 @@ export default function SavedViewsPage() {
                         {savedViewUrl(view)}
                       </p>
                     </div>
-                    <div className="flex shrink-0 items-center gap-1">
+                    <div className="flex shrink-0 items-center gap-[3px]">
                       <button
                         type="button"
                         className={iconButtonClass}

@@ -81,8 +81,8 @@ function RunningLinkCard({
 }) {
   return (
     <Link to={to} className={cardClass}>
-      <div className="flex items-start justify-between gap-2">
-        <div className="flex min-w-0 items-center gap-2.5">
+      <div className="flex items-start justify-between gap-1">
+        <div className="flex min-w-0 items-center gap-[6px]">
           <IconBadge Icon={Icon} />
           <div className="min-w-0">
             <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
@@ -99,7 +99,7 @@ function RunningLinkCard({
         {value}
       </div>
       {children && (
-        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
+        <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
           {children}
         </div>
       )}
@@ -198,7 +198,9 @@ export default function OverviewPage() {
 
       {!loading && !error && catalog && summary && (
         <>
-          <div className="mb-9 grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+          <CheapestVsNationalHero national={national} />
+
+          <div className="mb-6 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
             <StatCard
               label={t("overview.fuelCardTitle")}
               value={formatLocationCount(summary.prices.products, locale)}
@@ -226,8 +228,6 @@ export default function OverviewPage() {
             />
           </div>
 
-          <CheapestVsNationalHero national={national} />
-
           <section>
             <SectionHead
               title={t("overview.runningTitle")}
@@ -235,14 +235,14 @@ export default function OverviewPage() {
               action={
                 <Link
                   to="/provinsi"
-                  className="inline-flex items-center gap-1 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 dark:text-orange-400 dark:hover:text-orange-300"
+                  className="inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 dark:text-orange-400 dark:hover:text-orange-300"
                 >
                   {t("overview.provinceLink")}
                   <ArrowRight size={13} aria-hidden="true" />
                 </Link>
               }
             />
-            <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
+            <div className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
               <RunningLinkCard
                 to="/harga"
                 icon={Fuel}
@@ -285,7 +285,7 @@ export default function OverviewPage() {
 
           <RecentChangesStrip events={historyFeed} />
 
-          <div className="mt-9 grid items-start gap-3.5 lg:grid-cols-2">
+          <div className="mt-6 grid items-start gap-[7.5px] lg:grid-cols-2">
             <FreshnessRows
               summary={summary}
               catalogVersion={catalog.version}
@@ -294,12 +294,12 @@ export default function OverviewPage() {
             <SinceLastVisitCard events={historyFeed} />
           </div>
 
-          <section className="mt-9">
+          <section className="mt-6">
             <SectionHead
               title={t("overview.expansionTitle")}
               hint={t("overview.expansionHint")}
             />
-            <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
+            <div className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
               {catalog.families.map((family) => {
                 const Icon = familyIcons[family.id];
                 return (
@@ -308,8 +308,8 @@ export default function OverviewPage() {
                     to={`/lokasi/${family.id}`}
                     className={cardClass}
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="flex min-w-0 items-center gap-2.5">
+                    <div className="flex items-start justify-between gap-1">
+                      <div className="flex min-w-0 items-center gap-[6px]">
                         <IconBadge Icon={Icon} />
                         <div className="min-w-0">
                           <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
@@ -323,7 +323,7 @@ export default function OverviewPage() {
                       <CardArrow />
                     </div>
 
-                    <div className="mt-4 flex items-end justify-between gap-2">
+                    <div className="mt-4 flex items-end justify-between gap-1">
                       <span className="text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
                         {formatLocationCount(family.total, locale)}
                       </span>
@@ -334,7 +334,7 @@ export default function OverviewPage() {
                       </span>
                     </div>
 
-                    <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
+                    <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
                       <span>{t(familyUnitKey[family.id])}</span>
                       {family.provinces !== undefined && (
                         <>
@@ -357,7 +357,7 @@ export default function OverviewPage() {
             </div>
           </section>
 
-          <section className="mt-9">
+          <section className="mt-6">
             <SectionHead
               title={t("overview.validationTitle")}
               hint={t("overview.validationHint")}
@@ -366,14 +366,14 @@ export default function OverviewPage() {
           </section>
 
           <NotePanel title={t("overview.noteTitle")} collapsible>
-            <ul className="space-y-1.5">
+            <ul className="space-y-[3px]">
               {[
                 t("overview.noteFuel"),
                 t("overview.notePartition"),
                 t("overview.noteProvince"),
                 t("overview.noteNoMap"),
               ].map((note) => (
-                <li key={note} className="flex gap-2">
+                <li key={note} className="flex gap-1">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
                   {note}
                 </li>

@@ -7,6 +7,7 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { copyText } from "@/components/ui/copy-text";
 import { useTranslation, type TranslationKey } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { TrustSection } from "@/components/TrustSection";
 
 type EndpointGroup = "prices" | "history" | "locations";
@@ -208,7 +209,7 @@ export default function ApiReferencePage() {
   const groups: EndpointGroup[] = ["prices", "history", "locations"];
 
   const endpointButtonClass = (active: boolean) =>
-    `inline-flex min-h-[36px] items-center rounded-full border px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+    `inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
       active
         ? "border-orange-700 bg-orange-700 text-white hover:bg-orange-800"
         : "border-stone-200 bg-white text-stone-700 hover:border-orange-300 hover:text-orange-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
@@ -218,10 +219,7 @@ export default function ApiReferencePage() {
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("apiRef.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("apiRef.title") })}
         title={t("apiRef.title")}
         lede={t("apiRef.lede")}
       />
@@ -232,12 +230,12 @@ export default function ApiReferencePage() {
             <h3 className="text-[13px] font-bold text-stone-800 dark:text-stone-200">
               {t(groupLabel[group])}
             </h3>
-            <ul className="mt-2 space-y-2">
+            <ul className="mt-2 space-y-1">
               {API_ENDPOINTS.filter((endpoint) => endpoint.group === group).map(
                 (endpoint) => (
                   <li
                     key={endpoint.id}
-                    className="flex flex-wrap items-center gap-2"
+                    className="flex flex-wrap items-center gap-1"
                   >
                     <button
                       type="button"
@@ -259,7 +257,7 @@ export default function ApiReferencePage() {
                       href={`${getApiBaseUrl()}${endpoint.example}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-[32px] items-center gap-1 text-[12.5px] font-semibold text-orange-700 hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400"
+                      className="inline-flex min-h-[44px] items-center gap-[3px] text-[12.5px] font-semibold text-orange-700 hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400"
                     >
                       <ExternalLink size={13} aria-hidden="true" />
                       {t("apiRef.openJson")}
@@ -274,8 +272,8 @@ export default function ApiReferencePage() {
 
       <TrustSection title={t("apiRef.tryIt")}>
         <p>{t("apiRef.contractNote")}</p>
-        <form onSubmit={handleTry} className="space-y-3">
-          <div className="flex flex-wrap items-end gap-2">
+        <form onSubmit={handleTry} className="space-y-[7.5px]">
+          <div className="flex flex-wrap items-end gap-1">
             <div>
               <label
                 htmlFor="api-param"
@@ -295,7 +293,7 @@ export default function ApiReferencePage() {
             <button
               type="submit"
               disabled={loading}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-60"
+              className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-60"
             >
               <Play size={15} aria-hidden="true" />
               {loading ? t("apiRef.loading") : t("apiRef.tryButton")}
@@ -303,7 +301,7 @@ export default function ApiReferencePage() {
             <button
               type="button"
               onClick={handleCopyCurl}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 bg-white px-4 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+              className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-300 bg-white px-4 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
             >
               <Copy size={15} aria-hidden="true" />
               {copied ? t("apiRef.copied") : t("apiRef.copyCurl")}

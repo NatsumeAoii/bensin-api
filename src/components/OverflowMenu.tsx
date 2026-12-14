@@ -7,7 +7,7 @@ import {
   type ReactNode,
 } from "react";
 import { NavLink, useLocation } from "react-router";
-import { MoreHorizontal } from "lucide-react";
+import { Check, ChevronDown, MoreHorizontal } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useTranslation } from "@/i18n";
 import type { TranslationKey } from "@/i18n";
@@ -27,7 +27,7 @@ interface OverflowMenuProps {
 }
 
 const PANEL_BASE =
-  "z-50 min-w-[160px] overflow-hidden rounded-[14px] border border-stone-200 bg-stone-50 shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] dark:border-stone-700 dark:bg-stone-900 dark:shadow-none";
+  "z-50 min-w-[224px] overflow-hidden rounded-xl border border-stone-200 bg-white p-1.5 shadow-[0_16px_40px_-12px_rgba(28,25,23,0.28)] dark:border-stone-700 dark:bg-stone-900";
 const TYPEAHEAD_RESET_MS = 500;
 const VIEWPORT_MARGIN_PX = 8;
 
@@ -288,18 +288,56 @@ function OverflowMenuCore({
     : flipped
       ? "absolute top-full left-1/2 mt-2 -translate-x-1/2"
       : "absolute bottom-full left-1/2 mb-2 -translate-x-1/2";
+  // Enter from the trigger side: drop when opening below it, rise when above.
+  const enterClass =
+    isDesktop !== flipped ? "animate-enter-drop" : "animate-enter-rise";
+
+  // The trigger must show when the current page lives inside this menu,
+  // otherwise users cannot tell where they are with the menu closed.
+  const { pathname } = useLocation();
+  const hasActiveItem = items.some((item) => matchesNavItem(item, pathname));
+  const mobileChipActive = hasActiveItem || open;
 
   const triggerContent: ReactNode = isDesktop ? (
-    <span className="inline-flex items-center gap-2">
-      <MoreHorizontal size={16} aria-hidden="true" />
+    <span className="inline-flex items-center gap-1">
       {t(triggerLabel)}
+      <ChevronDown
+        size={14}
+        aria-hidden="true"
+        className={`transition-transform ${open ? "rotate-180" : ""}`}
+      />
     </span>
   ) : (
-    <span className="flex flex-col items-center gap-0.5">
-      <MoreHorizontal size={20} aria-hidden="true" />
-      <span className="text-[10px] font-semibold">{t(triggerLabel)}</span>
+    <span className="flex flex-col items-center gap-[1.5px]">
+      <span
+        className={`flex h-7 items-center justify-center rounded-full px-3 transition-colors ${
+          mobileChipActive
+            ? "bg-orange-100 text-orange-700 dark:bg-orange-950/60 dark:text-orange-300"
+            : "text-stone-500 dark:text-stone-400"
+        }`}
+      >
+        <MoreHorizontal size={20} aria-hidden="true" />
+      </span>
+      <span
+        className={`text-[10px] ${
+          hasActiveItem
+            ? "font-bold text-orange-700 dark:text-orange-400"
+            : "font-medium text-stone-500 dark:text-stone-400"
+        }`}
+      >
+        {t(triggerLabel)}
+      </span>
     </span>
   );
+
+  const desktopTriggerTone = open
+    ? "bg-stone-100 font-semibold text-stone-900 dark:bg-stone-800 dark:text-white"
+    : hasActiveItem
+      ? "font-semibold text-orange-700 dark:text-orange-400"
+      : "font-medium text-stone-600 hover:text-stone-900 dark:text-stone-400 dark:hover:text-white";
+  const desktopTriggerBar = hasActiveItem
+    ? "after:absolute after:inset-x-3 after:bottom-[7px] after:h-[2px] after:rounded-full after:bg-orange-600"
+    : "";
 
   return (
     <div ref={containerRef} className="relative">
@@ -313,8 +351,8 @@ function OverflowMenuCore({
         aria-label={t(triggerLabel)}
         className={
           isDesktop
-            ? desktopNavClass({ isActive: false })
-            : mobileNavClass({ isActive: false })
+            ? `relative inline-flex min-h-[44px] items-center rounded-md px-3 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${desktopTriggerTone} ${desktopTriggerBar}`
+            : mobileTriggerClass()
         }
       >
         {triggerContent}
@@ -324,7 +362,7 @@ function OverflowMenuCore({
         <div
           ref={panelRef}
           role="menu"
-          className={`max-h-[calc(100dvh-6rem)] overflow-y-auto ${panelAnchor} ${PANEL_BASE}`}
+          className={`max-h-[calc(100dvh-6rem)] overflow-y-auto ${panelAnchor} ${enterClass} ${PANEL_BASE}`}
         >
           {items.map((item) => {
             const Icon = item.icon;
@@ -335,17 +373,30 @@ function OverflowMenuCore({
                   to={item.to}
                   role="menuitem"
                   end={item.end}
-                  className={({ isActive }) =>
-                    `flex min-h-[40px] items-center gap-2 px-4 py-2.5 text-[13px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
-                      isActive
-                        ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
-                        : "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white"
-                    }`
-                  }
+                  className={menuItemClass}
                   onClick={() => close(true)}
                 >
-                  <Icon size={16} aria-hidden="true" />
-                  {t(item.label)}
+                  {({ isActive }) => (
+                    <>
+                      <Icon
+                        size={16}
+                        aria-hidden="true"
+                        className={`shrink-0 ${
+                          isActive
+                            ? "text-orange-600 dark:text-orange-400"
+                            : "text-stone-500 dark:text-stone-400"
+                        }`}
+                      />
+                      <span className="flex-1 text-left">{t(item.label)}</span>
+                      {isActive && (
+                        <Check
+                          size={15}
+                          aria-hidden="true"
+                          className="shrink-0 text-orange-600 dark:text-orange-400"
+                        />
+                      )}
+                    </>
+                  )}
                 </NavLink>
               );
             }
@@ -355,17 +406,34 @@ function OverflowMenuCore({
                 to={item.to}
                 role="menuitem"
                 end={item.end}
-                className={desktopNavClass}
+                className={menuItemClass}
                 onClick={() => close(true)}
               >
                 {({ isActive }) => (
-                  <span
-                    className="inline-flex items-center gap-2"
-                    aria-current={isActive ? "page" : undefined}
-                  >
-                    <Icon size={16} aria-hidden="true" />
-                    {t(item.label)}
-                  </span>
+                  <>
+                    <Icon
+                      size={16}
+                      aria-hidden="true"
+                      className={`shrink-0 ${
+                        isActive
+                          ? "text-orange-600 dark:text-orange-400"
+                          : "text-stone-500 dark:text-stone-400"
+                      }`}
+                    />
+                    <span
+                      className="flex-1 text-left"
+                      aria-current={isActive ? "page" : undefined}
+                    >
+                      {t(item.label)}
+                    </span>
+                    {isActive && (
+                      <Check
+                        size={15}
+                        aria-hidden="true"
+                        className="shrink-0 text-orange-600 dark:text-orange-400"
+                      />
+                    )}
+                  </>
                 )}
               </NavLink>
             );
@@ -392,21 +460,22 @@ export function DesktopOverflowMenu(props: OverflowMenuProps) {
   return <OverflowMenuCore {...props} variant="desktop" />;
 }
 
-function desktopNavClass({ isActive }: { isActive: boolean }): string {
+/** Whether a nav item owns the current pathname (section highlighting). */
+function matchesNavItem(item: NavItem, pathname: string): boolean {
+  if (item.end || item.to === "/") return pathname === item.to;
+  return pathname === item.to || pathname.startsWith(`${item.to}/`);
+}
+
+function menuItemClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "inline-flex min-h-[36px] items-center gap-2 rounded-full px-3.5 py-1.5 text-[13.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+    "flex min-h-[44px] w-full items-center gap-2 rounded-lg px-3 py-2 text-[13.5px] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600";
   const active =
-    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
+    "bg-orange-50 font-semibold text-orange-800 dark:bg-orange-950/40 dark:text-orange-300";
   const inactive =
-    "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
+    "font-medium text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
   return `${base} ${isActive ? active : inactive}`;
 }
 
-function mobileNavClass({ isActive }: { isActive: boolean }): string {
-  const base =
-    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-4 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
-  const active =
-    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
-  const inactive = "text-stone-500 dark:text-stone-400";
-  return `${base} ${isActive ? active : inactive}`;
+function mobileTriggerClass(): string {
+  return "flex min-h-[44px] min-w-[52px] flex-col items-center justify-center rounded-xl px-2 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 }

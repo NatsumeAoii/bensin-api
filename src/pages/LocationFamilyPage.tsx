@@ -17,6 +17,7 @@ import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
 import { LocationPageHeader } from "@/components/LocationPageHeader";
+import { stationsCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { LocationNotFound } from "@/components/LocationNotFound";
 import { useTranslation } from "@/i18n";
@@ -115,10 +116,7 @@ export default function LocationFamilyPage() {
   return (
     <div>
       <LocationPageHeader
-        crumbs={[
-          { label: t("location.title"), to: "/lokasi" },
-          { label: familyInfo.label },
-        ]}
+        crumbs={stationsCrumbs(t, { label: familyInfo.label })}
         title={familyInfo.label}
         lede={t(LOCATION_FAMILY_INFO[family].blurbKey)}
         badges={
@@ -162,14 +160,14 @@ export default function LocationFamilyPage() {
 
       {index && (
         <section>
-          <div className="mb-5 flex flex-col gap-2.5 sm:flex-row sm:items-center">
+          <div className="mb-5 flex flex-col gap-[6px] sm:flex-row sm:items-center">
             <div className="relative flex-1">
               <label htmlFor="location-family-search" className="sr-only">
                 {t("location.searchFamily")}
               </label>
               <Search
                 size={16}
-                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400"
+                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-500"
                 aria-hidden="true"
               />
               <input
@@ -179,7 +177,7 @@ export default function LocationFamilyPage() {
                 onChange={(event) => handleQueryChange(event.target.value)}
                 placeholder={t("location.searchFamily")}
                 maxLength={100}
-                className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
+                className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
               />
             </div>
             <select
@@ -206,7 +204,7 @@ export default function LocationFamilyPage() {
               }}
             />
           ) : (
-            <ul className="grid gap-2.5">
+            <ul className="grid gap-[6px]">
               {items.map((item) => {
                 const to =
                   family === "spbu"
@@ -216,7 +214,7 @@ export default function LocationFamilyPage() {
                   <li key={item.slug}>
                     <Link
                       to={to}
-                      className="group flex items-center gap-3.5 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
+                      className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
                     >
                       <div className="min-w-0 flex-1">
                         <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
@@ -275,7 +273,7 @@ export default function LocationFamilyPage() {
         </section>
       )}
 
-      <p className="mt-6 flex items-start gap-2 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-6 flex items-start gap-1 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
         <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
         {t("location.directoryNote")}
       </p>

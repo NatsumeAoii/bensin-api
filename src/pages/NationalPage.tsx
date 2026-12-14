@@ -4,6 +4,7 @@ import { RefreshButton } from "@/components/RefreshButton";
 import { StaleTimeBanner } from "@/components/StaleTimeBanner";
 import { SourceStatusBanner } from "@/components/SourceStatusBanner";
 import { PageHeader } from "@/components/PageHeader";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { formatSyncTime } from "@/utils/date";
 import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
 import { useMetaTags } from "@/utils/meta-tags";
@@ -52,7 +53,7 @@ export default function NationalPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 space-y-3">
+        <div className="mb-6 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -173,10 +174,7 @@ function NationalHeader({
   return (
     <PageHeader
       breadcrumbLabel={t("layout.breadcrumb")}
-      crumbs={[
-        { label: t("nav.overview"), to: "/" },
-        { label: t("nav.national") },
-      ]}
+      crumbs={fuelsCrumbs(t, { label: t("nav.national") })}
       title={t("national.title")}
       lede={t("national.lede")}
       badges={

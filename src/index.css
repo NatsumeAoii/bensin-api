@@ -339,6 +339,19 @@
   @keyframes fade-in {
     from {
       opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.2s ease-out;
+  }
+
+  @keyframes enter-rise {
+    from {
+      opacity: 0;
       transform: translateY(8px);
     }
     to {
@@ -347,8 +360,38 @@
     }
   }
 
-  .animate-fade-in {
-    animation: fade-in 0.3s ease-out;
+  .animate-enter-rise {
+    animation: enter-rise 200ms ease-out;
+  }
+
+  @keyframes enter-drop {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-enter-drop {
+    animation: enter-drop 150ms ease-out;
+  }
+
+  @keyframes enter-fade-scale {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-enter-fade-scale {
+    animation: enter-fade-scale 180ms ease-out;
   }
 
   @keyframes location-sheet-in {
@@ -384,7 +427,10 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .animate-fade-in {
+    .animate-fade-in,
+    .animate-enter-rise,
+    .animate-enter-drop,
+    .animate-enter-fade-scale {
       animation: none;
     }
 

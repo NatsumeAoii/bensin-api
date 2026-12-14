@@ -118,12 +118,12 @@ export function PriceCard({
 
   const content = (
     <>
-      <div className="flex items-start justify-between gap-2">
+      <div className="flex items-start justify-between gap-1">
         <h2 className="truncate text-[10.5px] font-bold uppercase tracking-[0.045em] text-stone-500 dark:text-stone-400">
           {productName}
         </h2>
         {subsidised && (
-          <span className="inline-flex shrink-0 items-center gap-1">
+          <span className="inline-flex shrink-0 items-center gap-[3px]">
             <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300">
               {t("price.subsidised")}
             </span>
@@ -131,7 +131,7 @@ export function PriceCard({
               <button
                 type="button"
                 aria-label={t("price.subsidisedHint")}
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full text-stone-400 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
+                className="relative inline-flex h-7 w-7 items-center justify-center rounded-full after:absolute after:-inset-2 after:content-[''] text-stone-500 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
               >
                 <Info size={12} aria-hidden="true" />
               </button>
@@ -148,15 +148,15 @@ export function PriceCard({
       >
         {priceDisplay}
       </p>
-      <div className="mt-2.5 flex flex-wrap items-center gap-2">
-        <span className="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-300">
+      <div className="mt-2.5 flex flex-wrap items-center gap-1">
+        <span className="inline-flex items-center gap-[3px] rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-300">
           <AvailabilityIcon size={12} aria-hidden="true" className="shrink-0" />
           {availabilityLabel}
         </span>
       </div>
       {deltaText && (
         <p
-          className={`mt-1.5 flex items-center gap-1 text-[12px] font-semibold ${
+          className={`mt-1.5 flex items-center gap-[3px] text-[12px] font-semibold ${
             deltaDirection === "up"
               ? "text-red-600 dark:text-red-400"
               : deltaDirection === "down"
@@ -174,7 +174,7 @@ export function PriceCard({
         </p>
       )}
       {chartHref && (
-        <p className="mt-2.5 inline-flex items-center gap-1 text-[12px] font-semibold text-orange-700 dark:text-orange-400">
+        <p className="mt-2.5 inline-flex items-center gap-[3px] text-[12px] font-semibold text-orange-700 dark:text-orange-400">
           <TrendingUp size={13} aria-hidden="true" />
           {t("price.viewHistory")}
         </p>

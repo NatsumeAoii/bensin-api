@@ -158,7 +158,7 @@ export function HistoryDataTable({
               ? "history.sortAscending"
               : "history.sortDescending"
           )}`}
-          className="inline-flex min-h-[36px] items-center gap-1 rounded px-1 font-semibold text-stone-700 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-stone-100"
+          className="inline-flex min-h-[44px] items-center gap-[3px] rounded px-1 font-semibold text-stone-700 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-stone-100"
         >
           {label}
           {isSorted &&
@@ -179,7 +179,7 @@ export function HistoryDataTable({
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls={tableId}
-        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800"
+        className="inline-flex min-h-[44px] items-center gap-[3px] rounded-lg px-3 py-1.5 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800"
       >
         <Table2 size={14} aria-hidden="true" />
         {open ? t("history.hideTable") : t("history.showTable")}
@@ -259,7 +259,7 @@ export function HistoryDataTable({
                       className={
                         "px-2 py-2 font-medium tabular-nums " +
                         (row.deltaAbsolute === null || row.deltaAbsolute === 0
-                          ? "text-stone-400"
+                          ? "text-stone-500 dark:text-stone-400"
                           : row.deltaAbsolute > 0
                             ? "text-red-600 dark:text-red-400"
                             : "text-emerald-600 dark:text-emerald-400")

@@ -14,10 +14,20 @@
  * set KILL_SWITCH to true and deploy — the worker unregisters, clears
  * every cache, and reloads open clients. Bump CACHE_VERSION to purge
  * stale runtime data on the next activation.
+ *
+ * Cache lookups MUST stay scoped to this app's own caches
+ * (`matchOwnCaches`). The Cache Storage API is origin-wide: on shared
+ * origins (e.g. localhost during development, where several projects
+ * take turns on one port) another app's worker may have cached an HTML
+ * document under a URL this app later requests as a script. A global
+ * `caches.match()` would serve that HTML as JavaScript and white-screen
+ * the app before any React error boundary can run (v2 fix). Dev-server
+ * module URLs (`/src/`, `/@vite/`, `/node_modules/`) are never
+ * intercepted at all, so HMR always wins over any stale worker.
  */
 
 const KILL_SWITCH = false;
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const SHELL_CACHE = `pertamindex-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `pertamindex-runtime-${CACHE_VERSION}`;
 const DATA_CACHE = `pertamindex-data-${CACHE_VERSION}`;
@@ -101,6 +111,48 @@ async function offlineFallbackResponse() {
   });
 }
 
+/**
+ * Matches a request against THIS app's caches only, never the
+ * origin-wide `caches.match()` (see header). Returns the response plus
+ * the cache it came from so callers can evict poisoned entries.
+ */
+async function matchOwnCaches(key, options) {
+  for (const name of CURRENT_CACHES) {
+    const cache = await caches.open(name);
+    const response = await cache.match(key, options);
+    if (response) {
+      return { response, cacheName: name };
+    }
+  }
+  return null;
+}
+
+/**
+ * A cached entry whose Content-Type cannot be what the request asked
+ * for (classically: an HTML document cached by another app's worker
+ * under a script URL) must never be served — the browser would reject
+ * the module outright and the app would white-screen at boot.
+ */
+function isUsableCachedResponse(response, request) {
+  const type = (response.headers.get("content-type") || "").toLowerCase();
+  if (!type) {
+    return true;
+  }
+  switch (request.destination) {
+    case "script":
+      return !type.includes("text/html");
+    case "style":
+      return type.includes("text/css");
+    case "font":
+      return !type.includes("text/html");
+    case "image":
+      return type.startsWith("image/");
+    default:
+      // JSON data requests and anything else: HTML is never usable data.
+      return !(type.includes("text/html") && request.url.endsWith(".json"));
+  }
+}
+
 async function handleNavigation(request) {
   try {
     const response = await fetchWithTimeout(request, NAVIGATION_TIMEOUT_MS);
@@ -110,11 +162,14 @@ async function handleNavigation(request) {
     }
     return response;
   } catch {
-    const cachedPage = await caches.match(request, { ignoreSearch: true });
+    const cachedPage = (
+      await matchOwnCaches(request, { ignoreSearch: true })
+    )?.response;
     if (cachedPage) {
       return cachedPage;
     }
-    const shell = await caches.match(SCOPE, { ignoreSearch: true });
+    const shell = (await matchOwnCaches(SCOPE, { ignoreSearch: true }))
+      ?.response;
     if (shell) {
       return shell;
     }
@@ -123,9 +178,14 @@ async function handleNavigation(request) {
 }
 
 async function handleCacheFirst(request) {
-  const cached = await caches.match(request, { ignoreSearch: true });
-  if (cached) {
-    return cached;
+  const hit = await matchOwnCaches(request, { ignoreSearch: true });
+  if (hit && isUsableCachedResponse(hit.response, request)) {
+    return hit.response;
+  }
+  if (hit) {
+    // Poisoned entry (e.g. HTML under a script URL): evict, then refetch.
+    const cache = await caches.open(hit.cacheName);
+    await cache.delete(request, { ignoreSearch: true });
   }
   const response = await fetch(request);
   if (response.ok) {
@@ -145,7 +205,13 @@ async function stampResponse(response) {
 }
 
 async function handleStaleWhileRevalidate(request) {
-  const cached = await caches.match(request, { ignoreSearch: true });
+  const hit = await matchOwnCaches(request, { ignoreSearch: true });
+  let cached = hit?.response ?? null;
+  if (cached && !isUsableCachedResponse(cached, request)) {
+    const cache = await caches.open(hit.cacheName);
+    await cache.delete(request, { ignoreSearch: true });
+    cached = null;
+  }
   const network = fetch(request)
     .then(async (response) => {
       if (response.ok) {
@@ -176,6 +242,22 @@ function isStaticAsset(request, url) {
     return true;
   }
   return ["font", "image", "style", "script"].includes(request.destination);
+}
+
+/**
+ * Vite dev-server module URLs must never be intercepted: a stale worker
+ * left over on a dev origin would otherwise serve outdated (or, via
+ * timestamped `?t=` URLs, ever-accumulating) modules against HMR.
+ * Production builds never request these paths, so this is a no-op there.
+ */
+function isDevModuleRequest(url) {
+  const path = url.pathname;
+  return (
+    path.includes("/src/") ||
+    path.includes("/node_modules/") ||
+    path.includes("/@fs/") ||
+    path.startsWith(`${new URL(SCOPE).pathname}@`)
+  );
 }
 
 function isStaticJson(url) {
@@ -265,6 +347,9 @@ self.addEventListener("fetch", (event) => {
   }
   if (request.mode === "navigate") {
     event.respondWith(handleNavigation(request));
+    return;
+  }
+  if (isDevModuleRequest(url)) {
     return;
   }
   if (isStaticJson(url)) {

@@ -7,7 +7,7 @@ const GITHUB_REPO = "https://github.com/NatsumeAoii/bensin-api";
 const apiBase = import.meta.env.BASE_URL || "/";
 
 const trustLinkClass =
-  "inline-flex min-h-[32px] items-center gap-1 font-semibold text-stone-600 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:text-orange-400";
+  "inline-flex min-h-[44px] items-center gap-[3px] px-1 font-semibold text-stone-600 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:text-orange-400";
 
 /**
  * App footer (CMPX-04): trust cluster linking the in-app methodology,
@@ -34,8 +34,8 @@ export function Footer() {
 
   return (
     <footer className="border-t border-stone-200 dark:border-stone-800">
-      <div className="mx-auto flex max-w-[1180px] flex-col items-center gap-2 px-5 py-6 text-center">
-        <div className="flex items-center gap-2">
+      <div className="mx-auto flex max-w-[1180px] flex-col items-center gap-1 px-5 py-6 text-center">
+        <div className="flex items-center gap-1">
           <span className="flex h-6 w-6 items-center justify-center rounded-[7px] bg-gradient-to-br from-orange-500 to-orange-600">
             <Fuel size={13} className="text-white" aria-hidden="true" />
           </span>
@@ -48,10 +48,10 @@ export function Footer() {
         </p>
         <nav
           aria-label={t("footer.navLabel")}
-          className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-stone-500 dark:text-stone-400"
+          className="flex flex-wrap items-center justify-center gap-x-[7.5px] gap-y-[3px] text-xs text-stone-500 dark:text-stone-400"
         >
           {trustLinks.map((link, index) => (
-            <span key={link.label} className="flex items-center gap-3">
+            <span key={link.label} className="flex items-center gap-[7.5px]">
               {index > 0 && <span aria-hidden="true">·</span>}
               <a
                 href={link.href}
@@ -68,7 +68,7 @@ export function Footer() {
             </span>
           ))}
         </nav>
-        <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-stone-500 dark:text-stone-400">
+        <div className="flex flex-wrap items-center justify-center gap-x-[7.5px] gap-y-[3px] text-xs text-stone-500 dark:text-stone-400">
           <a
             href={GITHUB_REPO}
             target="_blank"

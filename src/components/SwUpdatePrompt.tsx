@@ -97,7 +97,7 @@ export function SwUpdatePrompt() {
   return (
     <div
       role="status"
-      className="fixed inset-x-4 bottom-20 z-[600] mx-auto flex max-w-md items-center gap-3 rounded-[12px] border border-stone-200 bg-white px-4 py-3 text-sm shadow-lg sm:bottom-4 dark:border-stone-700 dark:bg-stone-900"
+      className="animate-enter-rise fixed inset-x-4 bottom-20 z-[600] mx-auto flex max-w-md items-center gap-[7.5px] rounded-[12px] border border-stone-200 bg-white px-4 py-3 text-sm shadow-lg sm:bottom-4 dark:border-stone-700 dark:bg-stone-900"
     >
       <p className="flex-1 font-medium text-stone-800 dark:text-stone-100">
         {t("shell.newVersion")}
@@ -105,7 +105,7 @@ export function SwUpdatePrompt() {
       <button
         type="button"
         onClick={() => activateWaitingWorker(waitingWorker)}
-        className="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-[9px] bg-orange-700 px-4 py-2 font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+        className="inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2 font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
       >
         <RefreshCw size={16} aria-hidden="true" />
         {t("shell.reloadToUpdate")}

@@ -41,13 +41,13 @@ export function LocationBadges({
   if (badges.length === 0) return null;
 
   return (
-    <div className={`flex flex-wrap gap-1 ${className}`}>
+    <div className={`flex flex-wrap gap-[3px] ${className}`}>
       {badges.map((badge) => {
         const Icon = toneIcon[badge.tone];
         return (
           <span
             key={`${badge.label}-${badge.tone}`}
-            className={`inline-flex items-center gap-1 rounded-full px-2 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
+            className={`inline-flex items-center gap-[3px] rounded-full px-2 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
           >
             <Icon size={11} aria-hidden="true" className="shrink-0" />
             {badge.label}

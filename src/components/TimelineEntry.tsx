@@ -32,7 +32,7 @@ export function TimelineEntry({ event }: TimelineEntryProps) {
   );
 
   return (
-    <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3.5 py-2.5 sm:grid sm:grid-cols-[104px_minmax(0,1fr)_auto] sm:gap-3">
+    <div className="flex flex-wrap items-center gap-x-[6px] gap-y-[3px] px-3.5 py-2.5 sm:grid sm:grid-cols-[104px_minmax(0,1fr)_auto] sm:gap-[7.5px]">
       <span className="order-1 font-mono text-[11.5px] tabular-nums text-stone-500 dark:text-stone-400 sm:order-none">
         {formatDateOnly(event.date, locale, "short")}
       </span>
@@ -65,7 +65,7 @@ export function TimelineEntry({ event }: TimelineEntryProps) {
         </span>
       </span>
       <span
-        className={`order-2 ml-auto inline-flex shrink-0 items-center gap-1 text-right text-[12.5px] font-bold tabular-nums sm:order-none sm:ml-0 ${
+        className={`order-2 ml-auto inline-flex shrink-0 items-center gap-[3px] text-right text-[12.5px] font-bold tabular-nums sm:order-none sm:ml-0 ${
           isDecrease
             ? "text-emerald-700 dark:text-emerald-400"
             : isIncrease

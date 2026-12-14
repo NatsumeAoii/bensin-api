@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { render } from "@testing-library/react";
-import { MemoryRouter } from "react-router";
+import { render, screen, fireEvent } from "@testing-library/react";
+import { MemoryRouter, useNavigate } from "react-router";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import {
   readScrollPosition,
@@ -74,5 +74,72 @@ describe("ScrollToTop component", () => {
       </MemoryRouter>
     );
     expect(scrollTo).toHaveBeenCalledWith({ top: 0, left: 0 });
+  });
+
+  function NavProbe() {
+    const navigate = useNavigate();
+    return (
+      <div>
+        <button
+          type="button"
+          onClick={() => navigate("?distance=100", { replace: true })}
+        >
+          typing
+        </button>
+        <button type="button" onClick={() => navigate("/lainnya")}>
+          other page
+        </button>
+        <button type="button" onClick={() => navigate(-1)}>
+          back
+        </button>
+      </div>
+    );
+  }
+
+  it("does not scroll when only search params change (URL-synced typing)", () => {
+    render(
+      <MemoryRouter initialEntries={["/perjalanan"]}>
+        <ScrollToTop />
+        <NavProbe />
+      </MemoryRouter>
+    );
+    scrollTo.mockClear();
+
+    // Each keystroke in a URL-state input is a same-pathname REPLACE
+    // with a fresh location key — the page must stay where it is.
+    fireEvent.click(screen.getByText("typing"));
+    fireEvent.click(screen.getByText("typing"));
+    expect(scrollTo).not.toHaveBeenCalled();
+  });
+
+  it("scrolls to top when the pathname changes", () => {
+    render(
+      <MemoryRouter initialEntries={["/perjalanan"]}>
+        <ScrollToTop />
+        <NavProbe />
+      </MemoryRouter>
+    );
+    scrollTo.mockClear();
+
+    fireEvent.click(screen.getByText("other page"));
+    expect(scrollTo).toHaveBeenCalledWith({ top: 0, left: 0 });
+  });
+
+  it("restores the saved offset on Back between same-page search entries", () => {
+    render(
+      <MemoryRouter
+        initialEntries={["/perjalanan?distance=1", "/perjalanan?distance=2"]}
+        initialIndex={1}
+      >
+        <ScrollToTop />
+        <NavProbe />
+      </MemoryRouter>
+    );
+    scrollTo.mockClear();
+
+    fireEvent.click(screen.getByText("back"));
+    expect(scrollTo).toHaveBeenCalledTimes(1);
+    expect(scrollTo.mock.calls[0][0]).toMatchObject({ left: 0 });
+    expect(typeof scrollTo.mock.calls[0][0].top).toBe("number");
   });
 });

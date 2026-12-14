@@ -58,12 +58,12 @@ export function RegionGroup({
           aria-expanded={expanded}
           aria-controls={bodyId}
           onClick={() => setExpanded((value) => !value)}
-          className="flex w-full cursor-pointer items-center gap-2.5 px-3.5 py-2.5 text-left text-[13.5px] font-semibold text-stone-800 transition-colors hover:bg-stone-100/70 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800/50"
+          className="flex w-full cursor-pointer items-center gap-[6px] px-3.5 py-2.5 text-left text-[13.5px] font-semibold text-stone-800 transition-colors hover:bg-stone-100/70 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800/50"
         >
           <ChevronDown
             size={15}
             aria-hidden="true"
-            className={`shrink-0 text-stone-400 transition-transform dark:text-stone-500 ${expanded ? "rotate-180" : ""}`}
+            className={`shrink-0 text-stone-500 transition-transform dark:text-stone-500 ${expanded ? "rotate-180" : ""}`}
           />
           <span className="flex-1">{name}</span>
           <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
@@ -95,12 +95,12 @@ export function RegionGroup({
               <li key={province.province_slug}>
                 <Link
                   to={`/provinsi/${province.province_slug}`}
-                  className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
+                  className="flex items-center justify-between gap-[7.5px] px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
                 >
                   <span className="text-[13px] font-medium text-stone-700 dark:text-stone-300">
                     {province.province}
                   </span>
-                  <span className="flex items-center gap-2">
+                  <span className="flex items-center gap-1">
                     {isLowest && (
                       <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                         {t("national.cheapest")}
@@ -114,7 +114,7 @@ export function RegionGroup({
                     <span
                       className={`text-[13px] font-bold tabular-nums ${
                         price === null
-                          ? "text-stone-400 dark:text-stone-600"
+                          ? "text-stone-500 dark:text-stone-400"
                           : isLowest
                             ? "text-emerald-600 dark:text-emerald-400"
                             : isHighest

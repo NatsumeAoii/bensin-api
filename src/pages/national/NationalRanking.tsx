@@ -25,7 +25,7 @@ interface NationalRankingProps {
 }
 
 const exportButtonClass =
-  "inline-flex min-h-[36px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
+  "inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
 function markdownCell(value: string | number): string {
   return String(value).replace(/\|/g, "\\|").replace(/\n/g, " ");
@@ -175,9 +175,9 @@ export function NationalRanking({
       )}
 
       {(lowestPrice !== null || averagePrice !== null) && (
-        <div className="mb-4 flex flex-wrap items-center gap-1.5">
+        <div className="mb-4 flex flex-wrap items-center gap-[3px]">
           {lowestPrice !== null && (
-            <div className="flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1.5 dark:bg-emerald-950/30">
+            <div className="flex items-center gap-[3px] rounded-full bg-emerald-50 px-3 py-1.5 dark:bg-emerald-950/30">
               <TrendingDown
                 size={13}
                 className="text-emerald-700 dark:text-emerald-400"
@@ -195,7 +195,7 @@ export function NationalRanking({
             </div>
           )}
           {averagePrice !== null && (
-            <div className="flex items-center gap-1.5 rounded-full border border-dashed border-stone-300 px-3 py-1.5 dark:border-stone-600">
+            <div className="flex items-center gap-[3px] rounded-full border border-dashed border-stone-300 px-3 py-1.5 dark:border-stone-600">
               <span className="text-[12px] font-semibold text-stone-600 dark:text-stone-400">
                 {t("national.averagePrice", {
                   price: formatRupiah(averagePrice, locale),
@@ -204,7 +204,7 @@ export function NationalRanking({
             </div>
           )}
           {highestPrice !== null && (
-            <div className="flex items-center gap-1.5 rounded-full bg-red-50 px-3 py-1.5 dark:bg-red-950/30">
+            <div className="flex items-center gap-[3px] rounded-full bg-red-50 px-3 py-1.5 dark:bg-red-950/30">
               <TrendingUp
                 size={13}
                 className="text-red-600 dark:text-red-400"
@@ -224,7 +224,7 @@ export function NationalRanking({
         </div>
       )}
 
-      <div className="mb-3 flex flex-wrap items-center gap-2">
+      <div className="mb-3 flex flex-wrap items-center gap-1">
         <p
           aria-live="polite"
           className="text-[12.5px] text-stone-500 dark:text-stone-400"
@@ -234,7 +234,7 @@ export function NationalRanking({
             total: totalCount,
           })}
         </p>
-        <span className="ml-auto inline-flex flex-wrap items-center gap-2">
+        <span className="ml-auto inline-flex flex-wrap items-center gap-1">
           {effectiveProduct && (
             <Link
               to={`/produk/${productSlug(effectiveProduct)}`}
@@ -274,7 +274,7 @@ export function NationalRanking({
           }}
         />
       ) : grouped ? (
-        <div className="space-y-2.5">
+        <div className="space-y-[6px]">
           {regionEntries.map(({ key, region, provinces }) => (
             <div
               key={key}
@@ -303,9 +303,9 @@ export function NationalRanking({
                 <li key={province.province_slug}>
                   <Link
                     to={`/provinsi/${province.province_slug}`}
-                    className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:hover:bg-orange-950/20"
+                    className="flex items-center justify-between gap-[7.5px] px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:hover:bg-orange-950/20"
                   >
-                    <div className="flex min-w-0 items-center gap-2.5">
+                    <div className="flex min-w-0 items-center gap-[6px]">
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-[6px] bg-stone-100 text-[11px] font-bold tabular-nums text-stone-600 dark:bg-stone-800 dark:text-stone-400">
                         {index + 1}
                       </span>
@@ -313,8 +313,8 @@ export function NationalRanking({
                         {province.province}
                       </span>
                     </div>
-                    <span className="flex shrink-0 flex-col items-end gap-0.5">
-                      <span className="flex items-center gap-2">
+                    <span className="flex shrink-0 flex-col items-end gap-[1.5px]">
+                      <span className="flex items-center gap-1">
                         {isLowest && (
                           <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                             {t("national.cheapest")}
@@ -328,7 +328,7 @@ export function NationalRanking({
                         <span
                           className={`text-[13.5px] font-bold tabular-nums ${
                             price === null
-                              ? "text-stone-400 dark:text-stone-600"
+                              ? "text-stone-500 dark:text-stone-400"
                               : isLowest
                                 ? "text-emerald-700 dark:text-emerald-400"
                                 : isHighest

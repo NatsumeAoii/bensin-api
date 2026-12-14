@@ -36,7 +36,7 @@ export function SectionHead({
     );
 
   return (
-    <div className="mb-3.5 flex flex-wrap items-baseline gap-2">
+    <div className="mb-3.5 flex flex-wrap items-baseline gap-1">
       {heading}
       {hint && (
         <span className="text-[13px] text-stone-500 dark:text-stone-400">

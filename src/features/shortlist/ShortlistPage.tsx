@@ -13,6 +13,7 @@ import {
   type ShortlistEntry,
 } from "@/stores/shortlist-store";
 import { PageHeader } from "@/components/PageHeader";
+import { exploreCrumbs } from "@/utils/breadcrumbs";
 import { EmptyState } from "@/components/EmptyState";
 import { copyText, useToast } from "@/components/ui";
 import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
@@ -24,7 +25,7 @@ import { buildRouteText, downloadRouteText } from "./export";
 const iconButtonClass =
   "inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[9px] text-stone-500 transition-colors hover:bg-stone-100 hover:text-stone-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white disabled:cursor-not-allowed disabled:opacity-40";
 const actionButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-300 px-4 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+  "inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-300 px-4 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
 /**
  * Station shortlist (NEW-05): saved location records in the user's order,
@@ -75,11 +76,7 @@ export default function ShortlistPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("location.title"), to: "/lokasi" },
-          { label: t("shortlist.title") },
-        ]}
+        crumbs={exploreCrumbs(t, { label: t("shortlist.title") })}
         title={t("shortlist.title")}
         lede={t("shortlist.lede")}
       />
@@ -103,7 +100,7 @@ export default function ShortlistPage() {
         />
       ) : (
         <>
-          <div className="mb-4 flex flex-wrap gap-2">
+          <div className="mb-4 flex flex-wrap gap-1">
             <button
               type="button"
               className={actionButtonClass}
@@ -122,13 +119,13 @@ export default function ShortlistPage() {
             </button>
           </div>
 
-          <ol className="grid gap-3">
+          <ol className="grid gap-[7.5px]">
             {entries.map((entry, index) => (
               <li
                 key={entry.id}
                 className="rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900"
               >
-                <div className="flex flex-wrap items-start gap-2">
+                <div className="flex flex-wrap items-start gap-1">
                   <div className="min-w-0 flex-1">
                     <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
                       {index + 1}. {entry.title}
@@ -147,7 +144,7 @@ export default function ShortlistPage() {
                         : ""}
                     </p>
                   </div>
-                  <div className="flex shrink-0 items-center gap-1">
+                  <div className="flex shrink-0 items-center gap-[3px]">
                     <button
                       type="button"
                       className={iconButtonClass}
@@ -186,7 +183,7 @@ export default function ShortlistPage() {
                 <p className="mt-3">
                   <Link
                     to={entry.pagePath}
-                    className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-orange-700 underline-offset-4 transition-colors hover:text-orange-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-300"
+                    className="inline-flex min-h-[44px] items-center gap-[3px] text-sm font-semibold text-orange-700 underline-offset-4 transition-colors hover:text-orange-800 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-300"
                   >
                     {t("shortlist.openLocation")}
                     <ExternalLink size={13} aria-hidden="true" />
@@ -217,7 +214,7 @@ function NoteEditor({ entry }: { entry: ShortlistEntry }) {
       </label>
       <textarea
         id={`note-${entry.id}`}
-        className="w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-sm text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
+        className="w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-sm dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
         rows={2}
         maxLength={500}
         placeholder={t("shortlist.notePlaceholder")}
@@ -225,13 +222,22 @@ function NoteEditor({ entry }: { entry: ShortlistEntry }) {
         onChange={(e) => setDraft(e.target.value)}
       />
       {dirty && (
-        <button
-          type="button"
-          className="mt-2 inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
-          onClick={() => setNote(entry.id, draft)}
-        >
-          {t("common.save")}
-        </button>
+        <div className="mt-2 flex flex-wrap gap-1">
+          <button
+            type="button"
+            className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            onClick={() => setNote(entry.id, draft)}
+          >
+            {t("common.save")}
+          </button>
+          <button
+            type="button"
+            className={actionButtonClass}
+            onClick={() => setDraft(entry.note)}
+          >
+            {t("common.cancel")}
+          </button>
+        </div>
       )}
     </div>
   );

@@ -10,6 +10,7 @@ import { useUrlState, stringField } from "@/hooks/use-url-state";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { PageHeader } from "@/components/PageHeader";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { SectionHead } from "@/components/SectionHead";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { StatCard } from "@/components/StatCard";
@@ -151,7 +152,12 @@ export default function RankingPage() {
   if (nationalError && !national) {
     return (
       <div>
-        <PageHeader title={t("ranking.title")} lede={t("ranking.lede")} />
+        <PageHeader
+          breadcrumbLabel={t("layout.breadcrumb")}
+          crumbs={fuelsCrumbs(t, { label: t("ranking.title") })}
+          title={t("ranking.title")}
+          lede={t("ranking.lede")}
+        />
         <ErrorState
           message={nationalError}
           onRetry={() => retry("national")}
@@ -169,11 +175,7 @@ export default function RankingPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("nav.prices"), to: "/harga" },
-          { label: t("ranking.title") },
-        ]}
+        crumbs={fuelsCrumbs(t, { label: t("ranking.title") })}
         title={t("ranking.title")}
         lede={t("ranking.lede")}
         badges={[
@@ -209,7 +211,7 @@ export default function RankingPage() {
         onSelect={(product) => setUrlState({ product })}
       />
 
-      <div className="mb-4 grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+      <div className="mb-4 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
         <StatCard
           label={t("national.cheapest")}
           value={
@@ -250,7 +252,7 @@ export default function RankingPage() {
 
       <section
         aria-labelledby="ranking-change-title"
-        className="mb-9 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+        className="mb-6 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       >
         <h2
           id="ranking-change-title"

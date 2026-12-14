@@ -8,11 +8,11 @@ interface TrustSectionProps {
 /** Editorial section used by the trust/content pages (A8). */
 export function TrustSection({ title, children }: TrustSectionProps) {
   return (
-    <section className="mt-7">
+    <section className="mt-5">
       <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
         {title}
       </h2>
-      <div className="mt-2 max-w-[72ch] space-y-3 text-sm leading-7 text-stone-600 dark:text-stone-400">
+      <div className="mt-2 max-w-[72ch] space-y-[7.5px] text-sm leading-7 text-stone-600 dark:text-stone-400">
         {children}
       </div>
     </section>

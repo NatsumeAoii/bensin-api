@@ -9,6 +9,7 @@ import { LocationNotFound } from "@/components/LocationNotFound";
 import { LocationRecordList } from "@/components/LocationRecordList";
 import { LocationSheet } from "@/components/LocationSheet";
 import { LocationSubnav } from "@/components/LocationSubnav";
+import { FuelsSubnav } from "@/components/FuelsSubnav";
 import { normalizeSpbuRecords } from "@/utils/location";
 import type { SpbuCityResponse } from "@/types/location";
 
@@ -74,8 +75,10 @@ describe("LocationAddressCell (CMPX-25)", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /salin alamat/i }));
     await waitFor(() => expect(writeText).toHaveBeenCalledWith(longAddress));
+    // The copied label is visible on the button and mirrored in the
+    // sr-only live region, so assert on all matches.
     await waitFor(() =>
-      expect(screen.getByText(/Alamat disalin/)).toBeTruthy()
+      expect(screen.getAllByText(/Alamat disalin/).length).toBeGreaterThan(0)
     );
   });
 
@@ -122,6 +125,42 @@ describe("LocationSubnav (CMPX-27)", () => {
     expect(searchLink.getAttribute("href")).toBe("/lokasi/cari");
     const active = container.querySelector('[aria-current="page"]');
     expect(active?.textContent).toContain("SPBU");
+  });
+});
+
+describe("FuelsSubnav", () => {
+  it("is plain navigation with the fuels pages and marks the current one", () => {
+    const { container } = renderWithProviders(<FuelsSubnav />, {
+      initialEntries: ["/perubahan"],
+    });
+    expect(container.querySelector("[role='tablist']")).toBeNull();
+    expect(
+      screen.getByRole("link", { name: "Ringkasan" }).getAttribute("href")
+    ).toBe("/bahan-bakar");
+    expect(
+      screen.getByRole("link", { name: "Harga BBM" }).getAttribute("href")
+    ).toBe("/harga");
+    expect(
+      screen.getByRole("link", { name: "Peringkat harga" }).getAttribute("href")
+    ).toBe("/peringkat");
+    const active = container.querySelector('[aria-current="page"]');
+    expect(active?.textContent).toContain("Riwayat harga");
+  });
+
+  it("marks Overview active on the fuels landing route", () => {
+    const { container } = renderWithProviders(<FuelsSubnav />, {
+      initialEntries: ["/bahan-bakar"],
+    });
+    const active = container.querySelector('[aria-current="page"]');
+    expect(active?.getAttribute("href")).toBe("/bahan-bakar");
+  });
+
+  it("marks Provinces active on a province detail route", () => {
+    const { container } = renderWithProviders(<FuelsSubnav />, {
+      initialEntries: ["/provinsi/jawa-barat"],
+    });
+    const active = container.querySelector('[aria-current="page"]');
+    expect(active?.getAttribute("href")).toBe("/provinsi");
   });
 });
 

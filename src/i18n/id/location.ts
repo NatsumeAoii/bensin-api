@@ -157,6 +157,7 @@ export const idLocation = {
   "location.pageSize": "Baris per halaman",
   "location.goToPage": "Ke halaman",
   "location.jump": "Pindah",
+  "location.invalidPage": "Masukkan nomor halaman antara 1 dan {total}.",
   "location.priceDisclaimer":
     "Harga regional provinsi {province} — bukan harga stasiun ini.",
   "location.priceEffective": "Berlaku sejak {date}",

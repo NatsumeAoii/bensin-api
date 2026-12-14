@@ -53,13 +53,13 @@ export function LocationFuelPriceStrip({
 
   return (
     <section>
-      <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+      <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-1">
         <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
           {t("location.priceTitle", { province: provinceName })}
         </h2>
         <Link
           to={`/provinsi/${provinceSlug}`}
-          className="inline-flex items-center gap-1 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
+          className="inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"
         >
           {t("location.viewFuelPrices")}
           <ArrowRight size={13} aria-hidden="true" />
@@ -67,7 +67,7 @@ export function LocationFuelPriceStrip({
       </div>
       {/* CMPX-26: the disclaimer is always-visible text, not a hover-only
           tooltip; the effective date is text with the ISO value as title. */}
-      <p className="mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-300">
+      <p className="mb-2.5 flex flex-wrap items-center gap-x-1 gap-y-[3px] text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-300">
         <Info
           size={13}
           aria-hidden="true"
@@ -86,7 +86,7 @@ export function LocationFuelPriceStrip({
           the strip scrolls horizontally and hides its scrollbar. */}
       {/* eslint-disable jsx-a11y/no-noninteractive-tabindex */}
       <div
-        className="flex gap-2 overflow-x-auto rounded-[10px] pb-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex gap-1 overflow-x-auto rounded-[10px] pb-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         tabIndex={0}
         role="group"
         aria-label={t("location.priceTitle", { province: provinceName })}

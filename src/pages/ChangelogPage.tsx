@@ -6,6 +6,7 @@ import { getFileUrl } from "@/utils/canonical-url";
 import { formatSyncTime, formatDateOnly } from "@/utils/date";
 import { useTranslation, type TranslationKey } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { TrustSection } from "@/components/TrustSection";
 
 interface ReleaseManifest {
@@ -98,17 +99,14 @@ export default function ChangelogPage() {
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("changelog.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("changelog.title") })}
         title={t("changelog.title")}
         lede={t("changelog.lede")}
       />
 
       <TrustSection title={t("changelog.currentTitle")}>
         {release ? (
-          <dl className="space-y-1.5 text-sm">
+          <dl className="space-y-[3px] text-sm">
             <div>
               {t("changelog.versionLabel", { version: release.appVersion })}
             </div>
@@ -137,7 +135,7 @@ export default function ChangelogPage() {
       </TrustSection>
 
       <TrustSection title={t("changelog.historyTitle")}>
-        <ol className="space-y-5">
+        <ol className="space-y-[12px]">
           {HISTORY_ENTRIES.map((entry) => (
             <li key={`${entry.date}-${entry.titleKey}`}>
               <p className="text-[12px] font-semibold tracking-wide text-stone-500 uppercase dark:text-stone-400">

@@ -22,7 +22,7 @@ interface NationalComparisonProps {
 }
 
 const actionButtonClass =
-  "min-h-[36px] rounded-full border border-stone-200 bg-stone-50 px-3 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
+  "min-h-[44px] rounded-full border border-stone-200 bg-stone-50 px-3 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
 /**
  * Side-by-side province comparison: pick up to 12 provinces, see their
@@ -77,7 +77,7 @@ export function NationalComparison({
       className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       aria-labelledby="comparison-title"
     >
-      <div className="flex flex-wrap items-start justify-between gap-3">
+      <div className="flex flex-wrap items-start justify-between gap-[7.5px]">
         <div>
           <h2
             id="comparison-title"
@@ -92,7 +92,7 @@ export function NationalComparison({
             })}
           </p>
         </div>
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-[3px]">
           <ShareButton
             title={t("national.compareTitle")}
             text={t("national.compareShareText")}
@@ -119,13 +119,13 @@ export function NationalComparison({
       {selectedSlugs.length > 0 && (
         <>
           <div
-            className="mt-4 flex flex-wrap gap-1.5"
+            className="mt-4 flex flex-wrap gap-[3px]"
             aria-label={t("national.comparisonTableTitle")}
           >
             {rows.map((row) => (
               <span
                 key={row.province.province_slug}
-                className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full bg-stone-900 py-1 pl-3 pr-1 text-[12px] font-semibold text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+                className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full bg-stone-900 py-1 pl-3 pr-1 text-[12px] font-semibold text-stone-50 dark:bg-stone-100 dark:text-stone-900"
               >
                 {row.province.province}
                 <button
@@ -134,7 +134,7 @@ export function NationalComparison({
                   aria-label={t("national.removeProvince", {
                     province: row.province.province,
                   })}
-                  className="inline-flex h-7 w-7 items-center justify-center rounded-full transition-colors hover:bg-stone-700 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-400 dark:hover:bg-stone-300"
+                  className="relative inline-flex h-7 w-7 items-center justify-center rounded-full after:absolute after:-inset-2 after:content-[''] transition-colors hover:bg-stone-700 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-400 dark:hover:bg-stone-300"
                 >
                   <X size={12} aria-hidden="true" />
                 </button>
@@ -142,7 +142,7 @@ export function NationalComparison({
             ))}
           </div>
 
-          <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <div className="mt-4 grid grid-cols-2 gap-1 sm:grid-cols-4">
             {statCells.map(([label, value]) => (
               <div
                 key={label}
@@ -248,7 +248,7 @@ export function NationalComparison({
                           aria-label={t("national.removeProvince", {
                             province: row.province.province,
                           })}
-                          className="inline-flex h-8 w-8 items-center justify-center rounded-full text-stone-400 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-red-400"
+                          className="relative inline-flex h-8 w-8 items-center justify-center rounded-full after:absolute after:-inset-1.5 after:content-[''] text-stone-500 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-red-400"
                         >
                           <X size={14} aria-hidden="true" />
                         </button>
@@ -262,13 +262,13 @@ export function NationalComparison({
         </>
       )}
 
-      <div className="mt-4 grid gap-1.5 sm:grid-cols-2">
+      <div className="mt-4 grid gap-[3px] sm:grid-cols-2">
         {filteredProvinces.map((province) => {
           const checked = selectedSlugs.includes(province.province_slug);
           return (
             <label
               key={province.province_slug}
-              className="flex min-h-[36px] items-center gap-2 rounded-[9px] border border-stone-200 bg-white/70 px-3 text-[13px] text-stone-700 dark:border-stone-700 dark:bg-stone-900/60 dark:text-stone-200"
+              className="flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-200 bg-white/70 px-3 text-base text-stone-700 sm:text-[13px] dark:border-stone-700 dark:bg-stone-900/60 dark:text-stone-200"
             >
               <input
                 type="checkbox"

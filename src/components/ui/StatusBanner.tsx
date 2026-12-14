@@ -87,7 +87,7 @@ export function StatusBanner({
     <div
       role="status"
       aria-live="polite"
-      className={`flex items-center gap-3 rounded-[14px] border px-4 py-3 ${styles.box}`}
+      className={`flex items-center gap-[7.5px] rounded-[14px] border px-4 py-3 ${styles.box}`}
     >
       <div
         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-[9px] ${styles.chip}`}

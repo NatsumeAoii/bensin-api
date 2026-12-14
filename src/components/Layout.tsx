@@ -1,14 +1,10 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Outlet, NavLink } from "react-router";
+import { Link, Outlet, NavLink, useLocation } from "react-router";
 import {
-  BarChart3,
   Bell,
   Bookmark,
   Calculator,
   Fuel,
-  Globe2,
-  History,
-  Landmark,
   LayoutDashboard,
   List,
   MapPin,
@@ -17,10 +13,18 @@ import type { LucideIcon } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { LocaleToggle } from "@/components/LocaleToggle";
 import { DesktopOverflowMenu, OverflowMenu } from "@/components/OverflowMenu";
+import { navTabClass } from "@/components/ui/nav-tab-class";
 import { Footer } from "@/components/Footer";
 import { useTranslation } from "@/i18n";
 import type { TranslationKey } from "@/i18n";
 import { ToastProvider } from "@/components/ui/Toast";
+import {
+  FUELS_OVERVIEW_PATH,
+  FUELS_SECTION_PATHS,
+  STATIONS_SECTION_PATHS,
+  TRIPS_SECTION_PATHS,
+  isPathInSection,
+} from "@/utils/sections";
 import { WifiOff } from "lucide-react";
 
 interface LayoutProps {
@@ -52,33 +56,59 @@ interface NavItem {
   to: string;
   label: TranslationKey;
   icon: LucideIcon;
-  end?: boolean;
+  /** Every route that keeps this tab lit (section membership). */
+  sectionPaths?: readonly string[];
 }
 
 const primaryNav: NavItem[] = [
-  { to: "/", label: "nav.overview", icon: LayoutDashboard, end: true },
-  { to: "/harga", label: "nav.prices", icon: BarChart3 },
-  { to: "/perubahan", label: "nav.changes", icon: History },
-  { to: "/lokasi", label: "nav.locations", icon: MapPin },
+  {
+    to: "/",
+    label: "nav.overview",
+    icon: LayoutDashboard,
+    sectionPaths: ["/"],
+  },
+  {
+    to: FUELS_OVERVIEW_PATH,
+    label: "nav.prices",
+    icon: Fuel,
+    sectionPaths: FUELS_SECTION_PATHS,
+  },
+  {
+    to: "/lokasi",
+    label: "nav.locations",
+    icon: MapPin,
+    sectionPaths: STATIONS_SECTION_PATHS,
+  },
+  {
+    to: "/perjalanan",
+    label: "nav.trip",
+    icon: Calculator,
+    sectionPaths: TRIPS_SECTION_PATHS,
+  },
 ];
 
-const secondaryNav: NavItem[] = [
-  { to: "/provinsi", label: "nav.provinces", icon: Landmark },
-  { to: "/nasional", label: "nav.national", icon: Globe2 },
-  { to: "/perjalanan", label: "nav.trip", icon: Calculator },
+function isTabActive(item: NavItem, pathname: string): boolean {
+  return item.sectionPaths
+    ? isPathInSection(pathname, item.sectionPaths)
+    : pathname === item.to;
+}
+
+const exploreNav: NavItem[] = [
   { to: "/pantauan", label: "nav.watchlist", icon: Bell },
   { to: "/daftar-stasiun", label: "nav.shortlist", icon: List },
   { to: "/tampilan", label: "nav.savedViews", icon: Bookmark },
 ];
 
 /**
- * App shell layout — sticky header with prototype-style nav pills, main
- * content via Outlet, footer, and mobile bottom nav. Uses React Router's
- * NavLink for SPA navigation without full page reloads.
+ * App shell layout — sticky header with tab navigation, main content
+ * via Outlet (Fuels and Stations sections render their own in-page
+ * subnav), footer, and a mobile bottom nav. Tabs stay lit for their
+ * whole section via `sectionPaths`, not just the tab's own URL.
  */
 export function Layout({ searchTrigger, status }: LayoutProps = {}) {
   const { t } = useTranslation();
   const online = useOnlineStatus();
+  const { pathname } = useLocation();
 
   return (
     <ToastProvider>
@@ -95,12 +125,12 @@ export function Layout({ searchTrigger, status }: LayoutProps = {}) {
         <header className="sticky top-0 z-100 border-b border-stone-200 bg-stone-50/90 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/90">
           <nav
             aria-label={t("layout.mainNav")}
-            className="mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 py-3"
+            className="mx-auto flex max-w-[1180px] items-center justify-between gap-[9px] px-5 py-3"
           >
-            <div className="flex min-w-0 items-center gap-5">
+            <div className="flex min-w-0 items-center gap-[12px]">
               <NavLink
                 to="/"
-                className="group inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center gap-2.5 rounded-[10px] px-1 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+                className="group inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center gap-[6px] rounded-[10px] px-1 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
               >
                 <span className="flex h-8 w-8 items-center justify-center rounded-[9px] bg-gradient-to-br from-orange-500 to-orange-600 shadow-[0_1px_2px_rgba(28,25,23,0.06)]">
                   <Fuel size={16} className="text-white" aria-hidden="true" />
@@ -115,27 +145,22 @@ export function Layout({ searchTrigger, status }: LayoutProps = {}) {
                 </span>
               </NavLink>
 
-              <ul className="hidden items-center gap-1 sm:flex">
+              <ul className="hidden items-center gap-[3px] lg:flex">
                 {primaryNav.map((item) => (
                   <li key={item.to}>
-                    <NavLink
+                    <HeaderTab
                       to={item.to}
-                      end={item.end}
-                      className={desktopNavClass}
-                      aria-label={t(item.label)}
-                    >
-                      {t(item.label)}
-                    </NavLink>
-                  </li>
-                ))}
-                {secondaryNav.length > 0 && (
-                  <li>
-                    <DesktopOverflowMenu
-                      items={secondaryNav}
-                      triggerLabel="nav.more"
+                      label={t(item.label)}
+                      active={isTabActive(item, pathname)}
                     />
                   </li>
-                )}
+                ))}
+                <li>
+                  <DesktopOverflowMenu
+                    items={exploreNav}
+                    triggerLabel="nav.more"
+                  />
+                </li>
               </ul>
             </div>
 
@@ -152,7 +177,7 @@ export function Layout({ searchTrigger, status }: LayoutProps = {}) {
             (!online && (
               <div
                 role="status"
-                className="flex items-center justify-center gap-2 border-t border-amber-200 bg-amber-50 px-5 py-2 text-center text-[13px] font-medium text-amber-800 dark:border-amber-800/50 dark:bg-amber-950/30 dark:text-amber-200"
+                className="flex items-center justify-center gap-1 border-t border-amber-200 bg-amber-50 px-5 py-2 text-center text-[13px] font-medium text-amber-800 dark:border-amber-800/50 dark:bg-amber-950/30 dark:text-amber-200"
               >
                 <WifiOff size={15} aria-hidden="true" className="shrink-0" />
                 {t("layout.offline")}
@@ -162,7 +187,7 @@ export function Layout({ searchTrigger, status }: LayoutProps = {}) {
 
         {/* Main content */}
         <main id="main-content" tabIndex={-1} className="flex-1 outline-none">
-          <div className="mx-auto max-w-[1180px] px-5 py-7 text-sm sm:py-9 sm:text-base animate-fade-in">
+          <div className="mx-auto max-w-[1180px] px-5 py-5 text-sm sm:py-6 sm:text-base animate-fade-in">
             <Outlet />
           </div>
         </main>
@@ -173,68 +198,85 @@ export function Layout({ searchTrigger, status }: LayoutProps = {}) {
         {/* Mobile bottom nav */}
         <nav
           aria-label={t("layout.mobileNav")}
-          className="fixed inset-x-0 bottom-0 z-100 border-t border-stone-200 bg-stone-50/95 backdrop-blur-xl sm:hidden dark:border-stone-800 dark:bg-stone-950/95"
+          className="fixed inset-x-0 bottom-0 z-100 border-t border-stone-200 bg-stone-50/95 backdrop-blur-xl lg:hidden dark:border-stone-800 dark:bg-stone-950/95"
         >
           <div className="mx-auto flex max-w-md items-center justify-around px-3 py-2">
             {primaryNav.map((item) => {
               const Icon = item.icon;
+              const active = isTabActive(item, pathname);
               return (
-                <NavLink
+                <Link
                   key={item.to}
                   to={item.to}
-                  end={item.end}
-                  className={mobileNavClass}
+                  className={mobileNavClass()}
                   aria-label={t(item.label)}
+                  aria-current={active ? "page" : undefined}
                 >
-                  {({ isActive }) => (
+                  <span className="flex flex-col items-center gap-[1.5px]">
                     <span
-                      className="flex flex-col items-center gap-0.5"
-                      aria-current={isActive ? "page" : undefined}
+                      className={`flex h-7 items-center justify-center rounded-full px-3 transition-colors ${
+                        active
+                          ? "bg-orange-100 text-orange-700 dark:bg-orange-950/60 dark:text-orange-300"
+                          : "text-stone-500 dark:text-stone-400"
+                      }`}
                     >
                       <Icon size={20} aria-hidden="true" />
-                      <span className="text-[10px] font-semibold">
-                        {t(item.label)}
-                      </span>
                     </span>
-                  )}
-                </NavLink>
+                    <span
+                      className={`text-[10px] ${
+                        active
+                          ? "font-bold text-orange-700 dark:text-orange-400"
+                          : "font-medium text-stone-500 dark:text-stone-400"
+                      }`}
+                    >
+                      {t(item.label)}
+                    </span>
+                  </span>
+                </Link>
               );
             })}
-            {secondaryNav.length > 0 && (
-              <OverflowMenu items={secondaryNav} triggerLabel="nav.more" />
+            {exploreNav.length > 0 && (
+              <OverflowMenu items={exploreNav} triggerLabel="nav.more" />
             )}
           </div>
         </nav>
 
         {/* Bottom padding spacer for mobile nav */}
-        <div className="h-16 sm:hidden" aria-hidden="true" />
+        <div className="h-16 lg:hidden" aria-hidden="true" />
       </div>
     </ToastProvider>
   );
 }
 
 /**
- * Active-aware className for desktop nav items — dark pill active state,
- * matching the prototype.
+ * Desktop header tab. Section tabs stay lit on sibling routes that don't
+ * share the tab's URL prefix (e.g. Fuels on `/peringkat`), so the active
+ * state is passed in rather than inferred from the `to` path.
  */
-function desktopNavClass({ isActive }: { isActive: boolean }): string {
-  const base =
-    "inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[13.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
-  const active =
-    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
-  const inactive =
-    "text-stone-600 hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
-  return `${base} ${isActive ? active : inactive}`;
+function HeaderTab({
+  to,
+  label,
+  active,
+}: {
+  to: string;
+  label: string;
+  active: boolean;
+}) {
+  return (
+    <Link
+      to={to}
+      className={navTabClass({ isActive: active })}
+      aria-current={active ? "page" : undefined}
+    >
+      {label}
+    </Link>
+  );
 }
 
 /**
- * Active-aware className for mobile bottom nav items.
+ * Layout-only className for mobile bottom nav items; the active icon chip
+ * and label colors are applied by the item content itself.
  */
-function mobileNavClass({ isActive }: { isActive: boolean }): string {
-  const base =
-    "flex min-h-[44px] min-w-[44px] flex-col items-center justify-center gap-0.5 rounded-xl px-3.5 py-1.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
-  const active =
-    "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
-  const inactive = "text-stone-500 dark:text-stone-400";
-  return `${base} ${isActive ? active : inactive}`;
+function mobileNavClass(): string {
+  return "flex min-h-[44px] min-w-[52px] flex-col items-center justify-center rounded-xl px-2 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 }

@@ -7,6 +7,7 @@ import { PRODUCT_ORDER } from "@/types/products";
 import { sortProductNames } from "@/utils/products";
 import { formatDeltaRupiah, formatPrice } from "@/utils/format";
 import { PageHeader } from "@/components/PageHeader";
+import { exploreCrumbs } from "@/utils/breadcrumbs";
 import { EmptyState } from "@/components/EmptyState";
 import { ErrorState } from "@/components/ErrorState";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
@@ -24,13 +25,13 @@ import {
 } from "./diff";
 
 const inputClass =
-  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-[15px] text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
 const labelClass =
   "mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
 const primaryButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50";
+  "inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50";
 const ghostButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
 /**
  * Watchlist inbox (NEW-04): local watches over province+product pairs,
@@ -165,10 +166,7 @@ export default function WatchlistPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("watchlist.title") },
-        ]}
+        crumbs={exploreCrumbs(t, { label: t("watchlist.title") })}
         title={t("watchlist.title")}
         lede={t("watchlist.lede")}
         badges={
@@ -192,14 +190,14 @@ export default function WatchlistPage() {
         </p>
       )}
 
-      <section aria-label={t("watchlist.add")} className="mb-8">
-        <h2 className="mb-3 flex items-center gap-2 text-[15px] font-bold text-stone-900 dark:text-white">
+      <section aria-label={t("watchlist.add")} className="mb-5">
+        <h2 className="mb-3 flex items-center gap-1 text-[15px] font-bold text-stone-900 dark:text-white">
           <Eye size={16} aria-hidden="true" className="text-orange-600" />
           {t("watchlist.add")}
         </h2>
         <form
           onSubmit={handleAdd}
-          className="grid items-end gap-3 rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[1fr_1fr_auto]"
+          className="grid items-end gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[1fr_1fr_auto]"
         >
           <div>
             <label htmlFor="watch-province" className={labelClass}>
@@ -261,8 +259,8 @@ export default function WatchlistPage() {
         <EmptyState message={t("watchlist.empty")} />
       ) : (
         <>
-          <section aria-label={t("watchlist.title")} className="mb-8">
-            <div className="mb-3 flex flex-wrap items-center gap-2">
+          <section aria-label={t("watchlist.title")} className="mb-5">
+            <div className="mb-3 flex flex-wrap items-center gap-1">
               <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
                 {t("watchlist.title")}
               </h2>
@@ -280,14 +278,14 @@ export default function WatchlistPage() {
               </button>
             </div>
 
-            <ul className="grid gap-2">
+            <ul className="grid gap-1">
               {watches.map((watch) => {
                 const unread = countUnreadForWatch(watch, events);
                 const name = watch.provinceName || watch.provinceSlug;
                 return (
                   <li
                     key={watch.id}
-                    className="flex flex-wrap items-center gap-2 rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
+                    className="flex flex-wrap items-center gap-1 rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
                   >
                     <div className="min-w-0 flex-1">
                       <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">
@@ -331,11 +329,11 @@ export default function WatchlistPage() {
             {inbox.length === 0 ? (
               <EmptyState message={t("watchlist.noUnread")} />
             ) : (
-              <ul className="grid gap-2">
+              <ul className="grid gap-1">
                 {inbox.map(({ event }) => (
                   <li
                     key={`${event.date}-${event.province_slug}-${event.product}-${event.new_price}`}
-                    className="flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
+                    className="flex flex-wrap items-baseline gap-x-[7.5px] gap-y-[3px] rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
                   >
                     <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
                       {event.product}

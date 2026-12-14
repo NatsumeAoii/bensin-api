@@ -96,7 +96,7 @@ export function ConfirmDialog({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-describedby={description ? descId : undefined}
-        className="relative w-full max-w-sm rounded-[14px] border border-stone-200 bg-white p-6 shadow-xl dark:border-stone-700 dark:bg-stone-900"
+        className="animate-enter-fade-scale relative w-full max-w-sm rounded-[14px] border border-stone-200 bg-white p-6 shadow-xl dark:border-stone-700 dark:bg-stone-900"
       >
         <h2
           id={titleId}
@@ -112,7 +112,7 @@ export function ConfirmDialog({
             {description}
           </p>
         )}
-        <div className="mt-5 flex flex-wrap justify-end gap-2">
+        <div className="mt-5 flex flex-wrap justify-end gap-1">
           <button
             type="button"
             onClick={onCancel}

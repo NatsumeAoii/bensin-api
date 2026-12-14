@@ -232,7 +232,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
   if (error) {
     const canRetry = isTransientError(error);
     return (
-      <section className="flex flex-col items-center gap-3 rounded-[14px] border border-stone-200 bg-stone-50 p-6 text-center shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+      <section className="flex flex-col items-center gap-[7.5px] rounded-[14px] border border-stone-200 bg-stone-50 p-6 text-center shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
         <AlertCircle size={24} className="text-amber-500" aria-hidden="true" />
         <p className="text-sm text-stone-600 dark:text-stone-400">
           {getApiErrorMessageKey(error)
@@ -243,7 +243,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           <button
             type="button"
             onClick={() => setReloadToken((token) => token + 1)}
-            className="inline-flex min-h-[36px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {t("error.retry")}
           </button>
@@ -254,8 +254,8 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
   if (products.length === 0) {
     return (
-      <section className="flex flex-col items-center gap-2 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
-        <TrendingUp size={24} className="text-stone-400" aria-hidden="true" />
+      <section className="flex flex-col items-center gap-1 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
+        <TrendingUp size={24} className="text-stone-500" aria-hidden="true" />
         <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
           {t("history.notAvailable")}
         </p>
@@ -275,8 +275,8 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
   return (
     <section className="rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-[19px] font-bold tracking-tight text-stone-900 dark:text-stone-100">
+      <div className="flex flex-wrap items-center justify-between gap-[7.5px]">
+        <h2 className="flex items-center gap-1 text-[19px] font-bold tracking-tight text-stone-900 dark:text-stone-100">
           <TrendingUp
             size={17}
             className="text-orange-500"
@@ -284,13 +284,13 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           />
           {t("history.title")}
         </h2>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1">
           <button
             type="button"
             onClick={handleExport}
             disabled={selectedProducts.length === 0}
             aria-label={t("history.export")}
-            className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-stone-200 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
           >
             <Download size={13} aria-hidden="true" />
             {t("history.export")}
@@ -298,9 +298,9 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
         </div>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2">
+      <div className="mt-3 flex flex-wrap items-center gap-1">
         <div
-          className="flex flex-wrap gap-1"
+          className="flex flex-wrap gap-[3px]"
           role="group"
           aria-label={t("history.timeRange")}
         >
@@ -331,7 +331,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
       {products.length > 1 && (
         <>
           <div
-            className="mt-3 flex flex-wrap gap-1"
+            className="mt-3 flex flex-wrap gap-[3px]"
             role="group"
             aria-label={t("history.selectProduct")}
           >
@@ -377,7 +377,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
       <div className="mt-4">
         {selectedProducts.length === 0 ? (
-          <div className="flex flex-col items-center gap-1.5 py-10 text-center">
+          <div className="flex flex-col items-center gap-[3px] py-6 text-center">
             <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
               {t("history.noProductSelected")}
             </p>
@@ -386,7 +386,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
             </p>
           </div>
         ) : !drawable ? (
-          <div className="flex flex-col items-center gap-1.5 py-10 text-center">
+          <div className="flex flex-col items-center gap-[3px] py-6 text-center">
             <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
               {t("history.notEnoughData")}
             </p>
@@ -434,12 +434,12 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
       </div>
 
       {perSeriesStats.length > 0 && (
-        <ul className="mt-3 space-y-1.5">
+        <ul className="mt-3 space-y-[3px]">
           {perSeriesStats.map(({ name, stats }) =>
             stats === null ? null : (
               <li
                 key={name}
-                className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 rounded-[9px] border border-stone-200 bg-stone-100/70 px-3 py-2 text-xs dark:border-stone-700 dark:bg-stone-800/50"
+                className="flex flex-wrap items-baseline gap-x-1 gap-y-[1.5px] rounded-[9px] border border-stone-200 bg-stone-100/70 px-3 py-2 text-xs dark:border-stone-700 dark:bg-stone-800/50"
               >
                 <span className="font-semibold text-stone-900 dark:text-stone-100">
                   {t("history.summary", {

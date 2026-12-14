@@ -72,10 +72,15 @@ function cspPlugin(connectSources: string[]): Plugin {
         html.matchAll(/<script>([\s\S]*?)<\/script>/g),
         (match) => match[1]
       );
-      const hashes = inlineScripts.map(
-        (script) =>
-          `'sha256-${createHash("sha256").update(script).digest("base64")}'`
-      );
+      const hashes = inlineScripts.map((script) => {
+        // Browsers hash inline scripts after HTML input-stream newline
+        // normalization (CRLF/CR -> LF). Hashing the raw bytes instead
+        // makes the CSP hash depend on the builder's OS: on Windows
+        // (CRLF checkout) the hash never matches what the browser
+        // computes, and the inline boot script is blocked on every page.
+        const normalized = script.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+        return `'sha256-${createHash("sha256").update(normalized).digest("base64")}'`;
+      });
       const tag = `<meta http-equiv="Content-Security-Policy" content="${buildCsp(hashes, connectSources)}" />`;
       const withCsp = html.replace(
         /<meta charset="[^"]+"\s*\/?>/i,
@@ -201,6 +206,13 @@ function routeShellsPlugin(): Plugin {
       const readJson = <T>(file: string): T =>
         JSON.parse(readFileSync(resolve(rootDir, file), "utf8")) as T;
 
+      add(
+        "bahan-bakar",
+        "0.9",
+        "hourly",
+        "Ringkasan BBM",
+        "Semua permukaan harga BBM dalam satu tempat: matriks harga, peringkat, riwayat, provinsi, dan perbandingan nasional."
+      );
       add(
         "harga",
         "0.9",

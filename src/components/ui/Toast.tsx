@@ -142,7 +142,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   return (
     <ToastContext.Provider value={{ push, dismiss }}>
       {children}
-      <div className="pointer-events-none fixed inset-x-4 bottom-20 z-[400] flex flex-col items-center gap-2 sm:bottom-6 sm:items-end sm:inset-x-auto sm:right-6">
+      <div className="pointer-events-none fixed inset-x-4 bottom-20 z-[400] flex flex-col items-center gap-1 sm:bottom-6 sm:items-end sm:inset-x-auto sm:right-6">
         {toasts.map((toast) => {
           const Icon = variantIcon[toast.variant];
           return (
@@ -150,7 +150,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
               key={toast.id}
               role={toast.assertive ? "alert" : "status"}
               aria-live={toast.assertive ? "assertive" : "polite"}
-              className={`pointer-events-auto flex w-full max-w-sm items-center gap-3 rounded-[14px] border px-4 py-3 shadow-lg ${variantClass[toast.variant]}`}
+              className={`animate-enter-rise pointer-events-auto flex w-full max-w-sm items-center gap-[7.5px] rounded-[14px] border px-4 py-3 shadow-lg ${variantClass[toast.variant]}`}
               onMouseEnter={() => pause(toast.id)}
               onMouseLeave={() => resume(toast.id, toast.remainingMs)}
               onFocus={() => pause(toast.id)}
@@ -166,7 +166,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
               {toast.action && (
                 <button
                   type="button"
-                  className="shrink-0 rounded-full border border-current px-3 py-1 text-[12px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2"
+                  className="inline-flex min-h-[44px] shrink-0 items-center rounded-full border border-current px-3.5 py-1 text-[12px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2"
                   onClick={() => {
                     toast.action?.onClick();
                     dismiss(toast.id);
@@ -178,7 +178,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
               <button
                 type="button"
                 aria-label={t("toast.dismiss")}
-                className="inline-flex min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full opacity-70 transition-opacity hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full opacity-70 transition-opacity hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={() => dismiss(toast.id)}
               >
                 <X size={15} aria-hidden="true" />

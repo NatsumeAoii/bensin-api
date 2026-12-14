@@ -46,14 +46,14 @@ export function StatCard({
   const DeltaIcon = delta ? deltaIcons[delta.direction] : null;
 
   const labelRow = (
-    <p className="flex items-center gap-1.5 text-[11.5px] font-bold uppercase tracking-[0.055em] text-stone-500 dark:text-stone-400">
+    <p className="flex items-center gap-[3px] text-[11.5px] font-bold uppercase tracking-[0.055em] text-stone-500 dark:text-stone-400">
       {label}
       {definition && (
         <Tooltip label={definition}>
           <button
             type="button"
             aria-label={t("stat.definitionLabel", { label })}
-            className="inline-flex h-5 w-5 items-center justify-center rounded-full text-stone-400 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
+            className="relative inline-flex h-5 w-5 items-center justify-center rounded-full after:absolute after:-inset-3 after:content-[''] text-stone-500 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
           >
             <Info size={13} aria-hidden="true" />
           </button>
@@ -74,7 +74,7 @@ export function StatCard({
       </p>
       {delta && DeltaIcon && (
         <p
-          className={`mt-1 flex items-center gap-1 text-[12.5px] font-semibold ${deltaClasses[delta.direction]}`}
+          className={`mt-1 flex items-center gap-[3px] text-[12.5px] font-semibold ${deltaClasses[delta.direction]}`}
         >
           <DeltaIcon size={13} aria-hidden="true" className="shrink-0" />
           {delta.text}

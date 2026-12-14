@@ -188,7 +188,7 @@ export function ChartCanvas({
 
   if (geometry === null) {
     return (
-      <p className="py-10 text-center text-sm text-stone-500 dark:text-stone-400">
+      <p className="py-6 text-center text-sm text-stone-500 dark:text-stone-400">
         {labels?.noChanges ?? "Tidak ada perubahan harga pada rentang ini."}
       </p>
     );
@@ -501,7 +501,7 @@ export function ChartCanvas({
         aria-live="polite"
       >
         {activeDateIdx !== null ? (
-          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5">
+          <div className="flex flex-wrap items-center justify-center gap-x-[7.5px] gap-y-[1.5px]">
             <span>
               {formatDateOnly(allDates[activeDateIdx], locale, "long")}
             </span>
@@ -511,7 +511,7 @@ export function ChartCanvas({
               );
               if (!pt) return null;
               return (
-                <span key={sd.name} className="flex items-center gap-1">
+                <span key={sd.name} className="flex items-center gap-[3px]">
                   <span
                     className="inline-block h-2 w-2 rounded-full"
                     style={{ backgroundColor: sd.color.from }}

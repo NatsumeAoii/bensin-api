@@ -8,6 +8,7 @@ import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { NotePanel } from "@/components/NotePanel";
 import { PageHeader } from "@/components/PageHeader";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { SectionHead } from "@/components/SectionHead";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { CopyButton } from "@/components/ui";
@@ -179,7 +180,12 @@ export default function PriceMatrixPage() {
   if (nationalError && !national) {
     return (
       <div>
-        <PageHeader title={t("matrix.title")} lede={t("matrix.lede")} />
+        <PageHeader
+          breadcrumbLabel={t("layout.breadcrumb")}
+          crumbs={fuelsCrumbs(t, { label: t("nav.fuelPrices") })}
+          title={t("matrix.title")}
+          lede={t("matrix.lede")}
+        />
         <ErrorState
           message={nationalError}
           onRetry={() => retry("national")}
@@ -206,10 +212,7 @@ export default function PriceMatrixPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("nav.prices") },
-        ]}
+        crumbs={fuelsCrumbs(t, { label: t("nav.fuelPrices") })}
         title={t("matrix.title")}
         lede={t("matrix.lede", { count: products.length })}
         badges={[
@@ -261,7 +264,7 @@ export default function PriceMatrixPage() {
       />
 
       {products.length === 0 ? (
-        <p className="rounded-[14px] border border-dashed border-stone-300 p-10 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
+        <p className="rounded-[14px] border border-dashed border-stone-300 p-6 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
           {t("matrix.empty")}
         </p>
       ) : (
@@ -274,14 +277,14 @@ export default function PriceMatrixPage() {
             <CoveragePanel coverage={coverage} />
           </section>
 
-          <section className="mt-9">
+          <section className="mt-6">
             <SectionHead
               title={t("matrix.matrixTitle")}
               hint={t("matrix.matrixHint")}
             />
 
-            <div className="mb-3 flex flex-wrap items-end gap-2">
-              <label className="flex flex-col gap-1 text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
+            <div className="mb-3 flex flex-wrap items-end gap-1">
+              <label className="flex flex-col gap-[3px] text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
                 {t("matrix.filterProduct")}
                 <select
                   value={visibleProducts.length === 1 ? visibleProducts[0] : ""}
@@ -296,7 +299,7 @@ export default function PriceMatrixPage() {
                   ))}
                 </select>
               </label>
-              <label className="flex flex-col gap-1 text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
+              <label className="flex flex-col gap-[3px] text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
                 {t("matrix.filterAvailability")}
                 <select
                   value={availability}
@@ -314,7 +317,7 @@ export default function PriceMatrixPage() {
                   ))}
                 </select>
               </label>
-              <label className="flex flex-col gap-1 text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
+              <label className="flex flex-col gap-[3px] text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
                 {t("matrix.sortLabel")}
                 <select
                   value={sort}
@@ -332,7 +335,7 @@ export default function PriceMatrixPage() {
                   </option>
                 </select>
               </label>
-              <div className="ml-auto flex flex-wrap items-center gap-2">
+              <div className="ml-auto flex flex-wrap items-center gap-1">
                 <button
                   type="button"
                   onClick={handleExportCsv}

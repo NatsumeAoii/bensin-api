@@ -35,7 +35,7 @@ export function CoveragePanel({ coverage }: { coverage: CoverageRow[] }) {
           <button
             type="button"
             aria-label={t("matrix.coverageInfoLabel")}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full text-stone-400 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
+            className="relative inline-flex h-8 w-8 items-center justify-center rounded-full after:absolute after:-inset-1.5 after:content-[''] text-stone-500 transition-colors hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-orange-400"
           >
             <Info size={15} aria-hidden="true" />
           </button>
@@ -44,7 +44,7 @@ export function CoveragePanel({ coverage }: { coverage: CoverageRow[] }) {
       {coverage.map((row, index) => (
         <div
           key={row.product}
-          className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2.5 gap-y-1 py-2 sm:grid-cols-[minmax(120px,168px)_1fr_92px] sm:gap-3 ${
+          className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-[6px] gap-y-[3px] py-2 sm:grid-cols-[minmax(120px,168px)_1fr_92px] sm:gap-[7.5px] ${
             index > 0 ? "border-t border-stone-200 dark:border-stone-800" : ""
           }`}
         >
@@ -110,7 +110,7 @@ export function MatrixTable({
         : undefined;
 
   const headerButtonClass =
-    "inline-flex min-h-[36px] items-center gap-1 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+    "inline-flex min-h-[44px] items-center gap-[3px] rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 
   return (
     <table
@@ -154,7 +154,7 @@ export function MatrixTable({
                 aria-sort={isSortColumn ? priceAriaSort : undefined}
                 className="sticky top-0 z-20 border-b border-stone-300 bg-stone-100 px-2.5 py-2.5 text-right text-[10.5px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
               >
-                <span className="inline-flex items-center justify-end gap-1">
+                <span className="inline-flex items-center justify-end gap-[3px]">
                   <Link
                     to={`/produk/${productSlug(product)}`}
                     aria-label={t("matrix.productPage", { product })}
@@ -256,7 +256,7 @@ export function MatrixMobileCards({
   }
 
   return (
-    <ul className="grid gap-3">
+    <ul className="grid gap-[7.5px]">
       {provinces.map((province) => (
         <li
           key={province.province_slug}
@@ -274,7 +274,7 @@ export function MatrixMobileCards({
               return (
                 <li
                   key={product}
-                  className="flex items-center justify-between gap-3 py-2 text-[13px]"
+                  className="flex items-center justify-between gap-[7.5px] py-2 text-[13px]"
                 >
                   <Link
                     to={`/produk/${productSlug(product)}`}

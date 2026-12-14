@@ -44,7 +44,7 @@ export function SaveViewButton() {
     return (
       <button
         type="button"
-        className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300"
+        className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300"
         onClick={() => setOpen(true)}
       >
         <Bookmark size={16} aria-hidden="true" />
@@ -56,7 +56,7 @@ export function SaveViewButton() {
   return (
     <form
       onSubmit={handleSave}
-      className="flex flex-wrap items-end gap-2 rounded-[9px] border border-stone-200 bg-white p-3 dark:border-stone-800 dark:bg-stone-900"
+      className="flex flex-wrap items-end gap-1 rounded-[9px] border border-stone-200 bg-white p-3 dark:border-stone-800 dark:bg-stone-900"
     >
       <div className="min-w-[200px] flex-1">
         <label

@@ -48,7 +48,7 @@ export function NotePanel({
   });
 
   const heading = (
-    <span className="inline-flex items-center gap-1.5">
+    <span className="inline-flex items-center gap-[3px]">
       <Icon size={14} aria-hidden="true" className="shrink-0" />
       {title}
     </span>
@@ -56,7 +56,7 @@ export function NotePanel({
 
   return (
     <section
-      className={`mt-7 rounded-[14px] border px-4 py-3.5 ${panel} ${className}`}
+      className={`mt-5 rounded-[14px] border px-4 py-3.5 ${panel} ${className}`}
     >
       {collapsible ? (
         <h2 className={`text-[13px] font-bold ${titleClass}`}>
@@ -65,7 +65,7 @@ export function NotePanel({
             aria-expanded={expanded}
             aria-controls={bodyId}
             onClick={() => setExpanded((value) => !value)}
-            className="inline-flex min-h-[36px] items-center gap-2 rounded-[7px] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center gap-1 rounded-[7px] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {heading}
             <ChevronDown

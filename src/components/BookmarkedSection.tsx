@@ -45,7 +45,7 @@ export function BookmarkedSection({ provinceNames }: BookmarkedSectionProps) {
 
   return (
     <section className="mb-5" aria-label={t("bookmark.section")}>
-      <div className="mb-3 flex items-center gap-2">
+      <div className="mb-3 flex items-center gap-1">
         <Bookmark size={15} className="text-orange-500" aria-hidden="true" />
         <h2 className="text-[13.5px] font-bold text-stone-800 dark:text-stone-200">
           {t("bookmark.section")}
@@ -57,7 +57,7 @@ export function BookmarkedSection({ provinceNames }: BookmarkedSectionProps) {
         <button
           type="button"
           onClick={() => setConfirmOpen(true)}
-          className="inline-flex min-h-[44px] min-w-[44px] items-center gap-1 rounded-lg px-2 text-xs font-medium text-stone-500 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:text-red-400"
+          className="inline-flex min-h-[44px] min-w-[44px] items-center gap-[3px] rounded-lg px-2 text-xs font-medium text-stone-500 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:text-red-400"
         >
           <Trash2 size={12} aria-hidden="true" />
           {t("bookmark.clearAll")}
@@ -74,7 +74,7 @@ export function BookmarkedSection({ provinceNames }: BookmarkedSectionProps) {
         onCancel={() => setConfirmOpen(false)}
       />
 
-      <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-thin">
+      <div className="flex gap-1 overflow-x-auto pb-2 scrollbar-thin">
         {bookmarks.map((slug) => {
           const name = provinceNames[slug] ?? slug;
           return (
@@ -84,7 +84,7 @@ export function BookmarkedSection({ provinceNames }: BookmarkedSectionProps) {
             >
               <Link
                 to={`/provinsi/${slug}`}
-                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-l-full py-2 pl-3.5 pr-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-white"
+                className="inline-flex min-h-[44px] items-center gap-[3px] rounded-l-full py-2 pl-3.5 pr-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-white"
               >
                 <span className="whitespace-nowrap">{name}</span>
               </Link>
@@ -92,7 +92,7 @@ export function BookmarkedSection({ provinceNames }: BookmarkedSectionProps) {
                 type="button"
                 onClick={() => handleRemove(slug)}
                 aria-label={t("bookmark.removeNamed", { name })}
-                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-r-full text-stone-400 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-red-400"
+                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-r-full text-stone-500 transition-colors hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-500 dark:hover:text-red-400"
               >
                 <X size={14} aria-hidden="true" />
               </button>

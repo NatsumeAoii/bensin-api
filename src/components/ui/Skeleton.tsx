@@ -13,7 +13,7 @@ function CardSkeleton() {
       className="relative overflow-hidden rounded-[9px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900"
     >
       <div className="absolute inset-x-0 top-0 h-[3px] shimmer" />
-      <div className="flex items-center gap-2.5">
+      <div className="flex items-center gap-[6px]">
         <div className="h-8 w-8 rounded-[9px] shimmer" />
         <div className="h-3 w-24 rounded-md shimmer" />
       </div>
@@ -27,7 +27,7 @@ function TableRowSkeleton() {
   return (
     <div
       aria-hidden="true"
-      className="flex h-[44px] items-center gap-3 rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 dark:border-stone-800 dark:bg-stone-900"
+      className="flex h-[44px] items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 dark:border-stone-800 dark:bg-stone-900"
     >
       <div className="h-4 w-32 rounded-md shimmer" />
       <div className="ml-auto h-4 w-20 rounded-md shimmer" />
@@ -40,7 +40,7 @@ function ListSkeleton() {
   return (
     <div
       aria-hidden="true"
-      className="flex h-[62px] items-center gap-3 rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 dark:border-stone-800 dark:bg-stone-900"
+      className="flex h-[62px] items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 dark:border-stone-800 dark:bg-stone-900"
     >
       <div className="h-9 w-9 rounded-[9px] shimmer" />
       <div className="h-4 w-40 rounded-md shimmer" />
@@ -85,10 +85,10 @@ export function Skeleton({
   const Shape = shape;
   const wrapperClass =
     variant === "card"
-      ? "grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(196px,1fr))]"
+      ? "grid gap-[7.5px] [grid-template-columns:repeat(auto-fill,minmax(196px,1fr))]"
       : variant === "stat"
-        ? "grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(160px,1fr))]"
-        : "grid gap-2.5";
+        ? "grid gap-[7.5px] [grid-template-columns:repeat(auto-fill,minmax(160px,1fr))]"
+        : "grid gap-[6px]";
 
   return (
     <div

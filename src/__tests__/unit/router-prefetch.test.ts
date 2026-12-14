@@ -4,6 +4,7 @@ import { resolvePrefetchKey } from "@/router";
 describe("resolvePrefetchKey (R-05)", () => {
   it("maps top-level routes to their page loaders", () => {
     expect(resolvePrefetchKey("/")).toBe("overview");
+    expect(resolvePrefetchKey("/bahan-bakar")).toBe("fuelsOverview");
     expect(resolvePrefetchKey("/harga")).toBe("priceMatrix");
     expect(resolvePrefetchKey("/provinsi")).toBe("provinceList");
     expect(resolvePrefetchKey("/nasional")).toBe("national");

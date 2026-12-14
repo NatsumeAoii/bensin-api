@@ -125,7 +125,7 @@ export function MenuButton({
           role="menu"
           aria-labelledby={buttonId}
           onKeyDown={handleMenuKeyDown}
-          className="absolute right-0 top-full z-[300] mt-2 min-w-[176px] rounded-[12px] border border-stone-200 bg-white p-1.5 shadow-lg dark:border-stone-700 dark:bg-stone-900"
+          className="animate-enter-drop absolute right-0 top-full z-[300] mt-2 min-w-[176px] rounded-[12px] border border-stone-200 bg-white p-1.5 shadow-lg dark:border-stone-700 dark:bg-stone-900"
         >
           {options.map((option, index) => {
             const Icon = option.icon;
@@ -144,7 +144,7 @@ export function MenuButton({
                     onSelect(option.value);
                     close(true);
                   }}
-                  className="flex min-h-[40px] w-full items-center gap-2.5 rounded-[9px] px-3 py-2 text-left text-[13px] font-semibold text-stone-700 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800"
+                  className="flex min-h-[44px] w-full items-center gap-[6px] rounded-[9px] px-3 py-2 text-left text-[13px] font-semibold text-stone-700 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800"
                 >
                   {Icon && <Icon size={16} aria-hidden="true" />}
                   <span className="flex-1">{option.label}</span>

@@ -8,6 +8,7 @@ import { getFileUrl } from "@/utils/canonical-url";
 import { formatSyncTime, formatDateOnly } from "@/utils/date";
 import { useTranslation } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { TrustSection } from "@/components/TrustSection";
 import type {
@@ -185,10 +186,7 @@ export default function StatusPage() {
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("status.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("status.title") })}
         title={t("status.title")}
         lede={t("status.lede")}
         badges={
@@ -212,9 +210,9 @@ export default function StatusPage() {
         <SkeletonLoader count={3} />
       ) : (
         <>
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-[9px] md:grid-cols-3">
             <section className={cardClass} aria-label={t("status.pricesTitle")}>
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center justify-between gap-1">
                 <h2 className="text-sm font-bold text-stone-900 dark:text-white">
                   {t("status.pricesTitle")}
                 </h2>
@@ -225,7 +223,7 @@ export default function StatusPage() {
                 </span>
               </div>
               {data.index ? (
-                <ul className="mt-3 space-y-1.5 text-[13px] text-stone-600 dark:text-stone-400">
+                <ul className="mt-3 space-y-[3px] text-[13px] text-stone-600 dark:text-stone-400">
                   <li>
                     {t("status.lastSync", {
                       time: formatSyncTime(
@@ -274,7 +272,7 @@ export default function StatusPage() {
               className={cardClass}
               aria-label={t("status.historyTitle")}
             >
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center justify-between gap-1">
                 <h2 className="text-sm font-bold text-stone-900 dark:text-white">
                   {t("status.historyTitle")}
                 </h2>
@@ -284,7 +282,7 @@ export default function StatusPage() {
                   {stateLabel(historyState)}
                 </span>
               </div>
-              <ul className="mt-3 space-y-1.5 text-[13px] text-stone-600 dark:text-stone-400">
+              <ul className="mt-3 space-y-[3px] text-[13px] text-stone-600 dark:text-stone-400">
                 {data.feed && (
                   <li>
                     {t("status.lastSync", {
@@ -313,7 +311,7 @@ export default function StatusPage() {
               className={cardClass}
               aria-label={t("status.locationsTitle")}
             >
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center justify-between gap-1">
                 <h2 className="text-sm font-bold text-stone-900 dark:text-white">
                   {t("status.locationsTitle")}
                 </h2>
@@ -324,7 +322,7 @@ export default function StatusPage() {
                 </span>
               </div>
               {data.summary ? (
-                <ul className="mt-3 space-y-1.5 text-[13px] text-stone-600 dark:text-stone-400">
+                <ul className="mt-3 space-y-[3px] text-[13px] text-stone-600 dark:text-stone-400">
                   <li>
                     {t("status.familyCounts", {
                       spbu: formatters.number(data.summary.totals.spbu),
@@ -364,11 +362,11 @@ export default function StatusPage() {
             {last90.length === 0 ? (
               <p>{t("status.noHistory90")}</p>
             ) : (
-              <ul className="space-y-1.5">
+              <ul className="space-y-[3px]">
                 {last90.map(([date, count]) => (
                   <li
                     key={date}
-                    className="flex items-center gap-3 text-[13px]"
+                    className="flex items-center gap-[7.5px] text-[13px]"
                   >
                     <span className="w-36 shrink-0 tabular-nums text-stone-600 dark:text-stone-400">
                       {formatDateOnly(date, locale)}
@@ -393,16 +391,16 @@ export default function StatusPage() {
             {incidents.length === 0 ? (
               <p>{t("status.incidentsEmpty")}</p>
             ) : (
-              <ul className="list-disc space-y-2 pl-5">
+              <ul className="list-disc space-y-1 pl-5">
                 {incidents.map((incident) => (
                   <li key={incident}>{incident}</li>
                 ))}
               </ul>
             )}
-            <p className="flex flex-wrap items-center gap-2">
+            <p className="flex flex-wrap items-center gap-1">
               <a
                 href={getFileUrl("/status.xml")}
-                className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+                className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
               >
                 <Rss size={14} aria-hidden="true" />
                 {t("status.rss")}

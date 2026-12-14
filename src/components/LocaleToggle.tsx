@@ -25,7 +25,7 @@ export function LocaleToggle() {
         { value: "id", label: t("locale.languageNameId") },
         { value: "en", label: t("locale.languageNameEn") },
       ]}
-      className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-full text-stone-600 transition-colors hover:bg-stone-100 hover:text-orange-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-orange-400"
+      className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full border border-stone-200 bg-white px-3 text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
     >
       <Languages size={18} aria-hidden="true" />
       <span className="text-xs font-bold uppercase">{currentCode}</span>

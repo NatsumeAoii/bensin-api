@@ -9,6 +9,7 @@ import { formatSyncTime } from "@/utils/date";
 import { copyText } from "@/components/ui/copy-text";
 import { useTranslation } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { TrustSection } from "@/components/TrustSection";
 
@@ -101,16 +102,13 @@ export default function DataDownloadsPage() {
   }
 
   const linkClass =
-    "inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300";
+    "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300";
 
   return (
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("dataDownloads.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("dataDownloads.title") })}
         title={t("dataDownloads.title")}
         lede={t("dataDownloads.lede")}
         badges={
@@ -183,7 +181,7 @@ export default function DataDownloadsPage() {
                     </td>
                     <td className="max-w-[260px] py-2.5 pr-4">
                       {file.sha256 ? (
-                        <span className="flex items-center gap-1.5">
+                        <span className="flex items-center gap-[3px]">
                           <code className="truncate" title={file.sha256}>
                             {file.sha256.slice(0, 16)}…
                           </code>
@@ -191,7 +189,7 @@ export default function DataDownloadsPage() {
                             type="button"
                             onClick={() => handleCopySha(file)}
                             aria-label={t("dataDownloads.copySha")}
-                            className="inline-flex min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-md text-stone-500 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400"
+                            className="inline-flex min-h-[36px] min-w-[36px] shrink-0 items-center justify-center rounded-md text-stone-500 transition-colors hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400"
                           >
                             <Copy size={14} aria-hidden="true" />
                           </button>

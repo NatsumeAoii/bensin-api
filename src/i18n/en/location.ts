@@ -155,6 +155,7 @@ export const enLocation = {
   "location.pageSize": "Rows per page",
   "location.goToPage": "Go to page",
   "location.jump": "Go",
+  "location.invalidPage": "Enter a page number between 1 and {total}.",
   "location.priceDisclaimer":
     "Regional province price for {province} — not this station's price.",
   "location.priceEffective": "Effective since {date}",

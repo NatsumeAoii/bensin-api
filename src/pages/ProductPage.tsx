@@ -14,6 +14,7 @@ import { productSlug } from "@/utils/slug";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { PageHeader } from "@/components/PageHeader";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { SectionHead } from "@/components/SectionHead";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { StatCard } from "@/components/StatCard";
@@ -163,22 +164,18 @@ export default function ProductPage() {
       <div className="pb-2">
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
-          crumbs={[
-            { label: t("nav.overview"), to: "/" },
-            { label: t("nav.prices"), to: "/harga" },
-            { label: t("product.unknownTitle") },
-          ]}
+          crumbs={fuelsCrumbs(t, { label: t("product.unknownTitle") })}
           title={t("product.unknownTitle")}
           lede={t("product.unknownBody", { slug: slug ?? "" })}
         />
         <section>
           <SectionHead title={t("product.allProducts")} />
-          <ul className="flex flex-wrap gap-1.5">
+          <ul className="flex flex-wrap gap-[3px]">
             {products.map((product) => (
               <li key={product}>
                 <Link
                   to={`/produk/${productSlug(product)}`}
-                  className="inline-flex min-h-[36px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
                 >
                   {product}
                 </Link>
@@ -196,11 +193,7 @@ export default function ProductPage() {
     <div className="pb-2">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("nav.prices"), to: "/harga" },
-          { label: resolved },
-        ]}
+        crumbs={fuelsCrumbs(t, { label: resolved })}
         title={t("product.title", { product: resolved })}
         lede={t("product.lede", { product: resolved })}
         badges={[
@@ -233,7 +226,7 @@ export default function ProductPage() {
       />
 
       <nav aria-label={t("product.allProducts")} className="mb-6">
-        <ul className="flex flex-wrap gap-1.5">
+        <ul className="flex flex-wrap gap-[3px]">
           {products.map((product) => {
             const active = product === resolved;
             return (
@@ -241,7 +234,7 @@ export default function ProductPage() {
                 <Link
                   to={`/produk/${productSlug(product)}`}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+                  className={`inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
                     active
                       ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
                       : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
@@ -257,7 +250,7 @@ export default function ProductPage() {
 
       <section>
         <SectionHead title={t("product.rangeTitle")} />
-        <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+        <div className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
           <StatCard
             label={t("national.minimum")}
             value={
@@ -308,7 +301,7 @@ export default function ProductPage() {
 
       <section
         aria-labelledby="product-history-title"
-        className="mt-9 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+        className="mt-6 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       >
         <h2
           id="product-history-title"
@@ -328,7 +321,7 @@ export default function ProductPage() {
         </p>
       </section>
 
-      <section className="mt-9">
+      <section className="mt-6">
         <SectionHead
           title={t("national.pricePerProvince", { product: resolved })}
           action={<CopyButton text={apiUrl} label={t("common.copyApiUrl")} />}

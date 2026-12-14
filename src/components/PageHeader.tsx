@@ -56,11 +56,11 @@ export function PageHeader({
   meta,
 }: PageHeaderProps) {
   return (
-    <div className="pb-7">
+    <div className="pb-5">
       {crumbs && crumbs.length > 0 && (
         <nav
           aria-label={breadcrumbLabel}
-          className="mb-5 flex flex-wrap items-center gap-1.5 text-[13px] text-stone-500 dark:text-stone-400"
+          className="mb-5 flex flex-wrap items-center gap-[3px] text-[13px] text-stone-500 dark:text-stone-400"
         >
           {crumbs.map((crumb, index) => (
             <span key={`${crumb.label}-${index}`} className="contents">
@@ -94,7 +94,7 @@ export function PageHeader({
         </nav>
       )}
 
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+      <div className="flex flex-col gap-[9px] sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0">
           {eyebrow && (
             <p className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-orange-700 dark:text-orange-400">
@@ -115,7 +115,7 @@ export function PageHeader({
             </div>
           )}
           {badges && badges.length > 0 && (
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-1">
               {badges.map((badge) => {
                 const badgeEl = badge.to ? (
                   <Link

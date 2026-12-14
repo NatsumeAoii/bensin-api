@@ -52,7 +52,7 @@ describe("overflow menu keyboard journey", () => {
         <DesktopOverflowMenu items={items} triggerLabel="nav.more" />
       </MemoryRouter>
     );
-    const trigger = screen.getByRole("button", { name: /lainnya/i });
+    const trigger = screen.getByRole("button", { name: /jelajahi/i });
     fireEvent.click(trigger);
     trigger.focus();
     return trigger;

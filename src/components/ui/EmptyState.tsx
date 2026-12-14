@@ -33,11 +33,11 @@ export function EmptyState({
   secondaryAction,
 }: EmptyStateProps) {
   return (
-    <div className="flex flex-col items-center justify-center gap-4 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-10 text-center dark:border-stone-700 dark:bg-stone-900/60">
+    <div className="flex flex-col items-center justify-center gap-[9px] rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
       <div className="flex h-14 w-14 items-center justify-center rounded-[14px] bg-stone-100 dark:bg-stone-800">
         {icon ?? (
           <SearchX
-            className="h-7 w-7 text-stone-400 dark:text-stone-500"
+            className="h-7 w-7 text-stone-500 dark:text-stone-500"
             aria-hidden="true"
           />
         )}
@@ -51,7 +51,7 @@ export function EmptyState({
         {message}
       </p>
       {(action || secondaryAction) && (
-        <div className="flex flex-wrap items-center justify-center gap-2">
+        <div className="flex flex-wrap items-center justify-center gap-1">
           {action && (
             <button
               type="button"

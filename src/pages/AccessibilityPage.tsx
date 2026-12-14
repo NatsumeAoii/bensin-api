@@ -2,6 +2,7 @@ import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation } from "@/i18n";
 import { PageHeader } from "@/components/PageHeader";
+import { siteCrumbs } from "@/utils/breadcrumbs";
 import { NotePanel } from "@/components/NotePanel";
 import { TrustExternalLink, TrustSection } from "@/components/TrustSection";
 
@@ -22,10 +23,7 @@ export default function AccessibilityPage() {
     <div>
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
-        crumbs={[
-          { label: t("nav.overview"), to: "/" },
-          { label: t("accessibility.title") },
-        ]}
+        crumbs={siteCrumbs({ label: t("accessibility.title") })}
         title={t("accessibility.title")}
         lede={t("accessibility.lede")}
         badges={[{ label: t("accessibility.reviewed"), tone: "neutral" }]}
@@ -36,7 +34,7 @@ export default function AccessibilityPage() {
       </TrustSection>
 
       <TrustSection title={t("accessibility.featuresTitle")}>
-        <ul className="list-disc space-y-2 pl-5">
+        <ul className="list-disc space-y-1 pl-5">
           <li>{t("accessibility.featureKeyboard")}</li>
           <li>{t("accessibility.featureChart")}</li>
           <li>{t("accessibility.featureMotion")}</li>
@@ -44,7 +42,7 @@ export default function AccessibilityPage() {
       </TrustSection>
 
       <TrustSection title={t("accessibility.knownTitle")}>
-        <ul className="list-disc space-y-2 pl-5">
+        <ul className="list-disc space-y-1 pl-5">
           <li>{t("accessibility.gapChart")}</li>
           <li>{t("accessibility.gapLocale")}</li>
           <li>{t("accessibility.gapMap")}</li>
