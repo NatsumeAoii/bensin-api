@@ -77,6 +77,11 @@ design-lab/
 prototype/
 data-baru/
 
+# Ephemeral agent audit/handoff notes (working artifacts, not project docs)
+/suggestion_audit*.md
+/AGENT*_HANDOFF*.md
+/docs/*handoff*.md
+
 # Logs
 *.log
 npm-debug.log*
