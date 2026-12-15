@@ -296,7 +296,16 @@ function NavigationAnnouncer() {
     if (navigationType !== "PUSH" || location.hash) {
       return;
     }
-    document.getElementById("main-content")?.focus({ preventScroll: true });
+    // Never steal focus from inside a modal dialog (command palette,
+    // sheet): a lazy chunk landing after the user opened one would
+    // otherwise yank focus to <main> and swallow their typing.
+    const active = document.activeElement;
+    const insideDialog =
+      active instanceof HTMLElement &&
+      active.closest('[role="dialog"], [aria-modal="true"]') !== null;
+    if (!insideDialog) {
+      document.getElementById("main-content")?.focus({ preventScroll: true });
+    }
 
     const announce = () => setAnnouncement(document.title);
     announce();
