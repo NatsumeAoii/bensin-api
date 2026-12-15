@@ -1,6 +1,6 @@
 import { screen } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
-import { StaleDataBanner } from "@/components/StaleDataBanner";
+import { StaleDataBanner } from "@/components/shared/StaleDataBanner";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("StaleDataBanner", () => {

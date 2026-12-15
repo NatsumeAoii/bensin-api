@@ -1,4 +1,4 @@
-import type { PageCrumb } from "@/components/PageHeader";
+import type { PageCrumb } from "@/components/shared/PageHeader";
 import type { TranslationKey } from "@/i18n";
 import { FUELS_OVERVIEW_PATH } from "@/utils/sections";
 

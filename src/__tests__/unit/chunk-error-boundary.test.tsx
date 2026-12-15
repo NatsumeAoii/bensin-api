@@ -1,6 +1,6 @@
 import { describe, expect, it, vi, beforeEach, afterEach } from "vitest";
 import { fireEvent, screen } from "@testing-library/react";
-import { ChunkErrorBoundary } from "@/components/ChunkErrorBoundary";
+import { ChunkErrorBoundary } from "@/app/ChunkErrorBoundary";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 function BrokenChunk(): never {

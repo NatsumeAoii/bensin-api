@@ -1,9 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { resetAllStores } from "@/__tests__/test-utils";
-import { useBookmarkStore } from "@/stores/bookmark-store";
-import { useLocaleStore, parseStoredLocale } from "@/stores/locale-store";
-import { useThemeStore } from "@/stores/theme-store";
-import { useWatchlistStore } from "@/stores/watchlist-store";
+import { useBookmarkStore } from "@/features/personal/bookmarks/bookmark-store";
+import { useLocaleStore, parseStoredLocale } from "@/app/stores/locale-store";
+import { useThemeStore } from "@/app/stores/theme-store";
+import { useWatchlistStore } from "@/features/personal/watchlist/watchlist-store";
 
 /**
  * TST-06 persistence matrix: for every persisted store, the five hostile

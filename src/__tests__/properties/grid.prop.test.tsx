@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import fc from "fast-check";
-import { PriceGrid } from "@/components/PriceGrid";
-import type { Product, Availability } from "@/types/api";
+import { PriceGrid } from "@/features/fuels/components/PriceGrid";
+import type { Product, Availability } from "@/types/fuels/api";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 /**

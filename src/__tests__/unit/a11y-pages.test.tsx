@@ -7,17 +7,17 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderWithI18n } from "@/__tests__/test-utils";
 import "@/__tests__/test-utils"; // registers toHaveNoAxeViolations
 import { apiClient } from "@/api/client";
-import { useFuelStore } from "@/stores/fuel-store";
-import PriceMatrixPage from "@/pages/PriceMatrixPage";
-import ProvinceDetailPage from "@/pages/ProvinceDetailPage";
-import PriceChangePage from "@/pages/PriceChangePage";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import PriceMatrixPage from "@/features/fuels/pages/PriceMatrixPage";
+import ProvinceDetailPage from "@/features/fuels/pages/ProvinceDetailPage";
+import PriceChangePage from "@/features/fuels/pages/PriceChangePage";
 import type {
   HistoryFeedResponse,
   HistoryResponse,
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
-} from "@/types/api";
+} from "@/types/fuels/api";
 
 /**
  * TST-02 unit half of the axe gate: the three main price surfaces must

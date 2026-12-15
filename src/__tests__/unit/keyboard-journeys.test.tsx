@@ -11,19 +11,19 @@ import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { MapPin } from "lucide-react";
 import { renderWithI18n, renderWithProviders } from "@/__tests__/test-utils";
-import { DesktopOverflowMenu } from "@/components/OverflowMenu";
-import type { NavItem } from "@/components/OverflowMenu";
+import { DesktopOverflowMenu } from "@/app/OverflowMenu";
+import type { NavItem } from "@/app/OverflowMenu";
 import { apiClient } from "@/api/client";
-import { useFuelStore } from "@/stores/fuel-store";
-import { useLocaleStore } from "@/stores/locale-store";
-import ProvinceDetailPage from "@/pages/ProvinceDetailPage";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import ProvinceDetailPage from "@/features/fuels/pages/ProvinceDetailPage";
 import type {
   HistoryFeedResponse,
   HistoryResponse,
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
-} from "@/types/api";
+} from "@/types/fuels/api";
 
 /**
  * TST-07 keyboard journeys (unit half; the location-sheet trap journey

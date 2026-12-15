@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderHook } from "@testing-library/react";
-import { filterByName, filterProvinces } from "@/utils/search";
+import { filterByName, filterProvinces } from "@/features/search/search";
 import { formatDateOnly, formatSyncTime, parseDateOnly } from "@/utils/date";
 import { sortByPrice } from "@/utils/sort";
 import {
@@ -8,9 +8,9 @@ import {
   useJsonLd,
   webPageSchema,
 } from "@/utils/structured-data";
-import { useLocaleStore } from "@/stores/locale-store";
-import { useThemeStore } from "@/stores/theme-store";
-import type { IndexProvinceEntry, ProvinceResponse } from "@/types/api";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import { useThemeStore } from "@/app/stores/theme-store";
+import type { IndexProvinceEntry, ProvinceResponse } from "@/types/fuels/api";
 
 /**
  * TST-13 regression tests: one named test per bug fixed across the

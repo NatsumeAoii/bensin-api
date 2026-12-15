@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import { screen, fireEvent, waitFor } from "@testing-library/react";
-import PriceChangePage from "@/pages/PriceChangePage";
-import { useFuelStore } from "@/stores/fuel-store";
+import PriceChangePage from "@/features/fuels/pages/PriceChangePage";
+import { useFuelStore } from "@/features/fuels/fuel-store";
 import { renderWithProviders } from "@/__tests__/test-utils";
-import type { PriceChangeEvent } from "@/types/api";
+import type { PriceChangeEvent } from "@/types/fuels/api";
 
 function event(partial: Partial<PriceChangeEvent>): PriceChangeEvent {
   return {

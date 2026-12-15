@@ -2,8 +2,8 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { CommandPalette } from "@/features/palette/CommandPalette";
-import { useFuelStore } from "@/stores/fuel-store";
-import { usePaletteStore } from "@/stores/palette-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { usePaletteStore } from "@/features/palette/palette-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("CommandPalette (PG-21)", () => {

@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import * as fc from "fast-check";
 import { screen } from "@testing-library/react";
-import { PriceCard } from "@/components/PriceCard";
+import { PriceCard } from "@/features/fuels/components/PriceCard";
 import { formatPrice } from "@/utils/format";
-import type { Product, Availability } from "@/types/api";
+import type { Product, Availability } from "@/types/fuels/api";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 /**

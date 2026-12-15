@@ -9,11 +9,11 @@ import {
 import { createPortal as createDomPortal } from "react-dom";
 import { useNavigate } from "react-router";
 import { CornerDownLeft, Search, X } from "lucide-react";
-import { useFuelStore } from "@/stores/fuel-store";
-import { usePaletteStore } from "@/stores/palette-store";
-import { PRODUCT_ORDER } from "@/types/products";
-import { LOCATION_FAMILY_INFO } from "@/utils/location";
-import type { LocationFamily } from "@/types/location";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { usePaletteStore } from "@/features/palette/palette-store";
+import { PRODUCT_ORDER } from "@/types/fuels/products";
+import { LOCATION_FAMILY_INFO } from "@/features/locations/location";
+import type { LocationFamily } from "@/types/locations/location";
 import { useTranslation, type TranslationKey } from "@/i18n";
 import { rankPaletteItems, type PaletteItem } from "./palette";
 

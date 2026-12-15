@@ -11,11 +11,11 @@ import { MemoryRouter } from "react-router";
 import axe from "axe-core";
 import { expect } from "vitest";
 import { I18nProvider } from "@/i18n";
-import { useFuelStore } from "@/stores/fuel-store";
-import { useLocationStore } from "@/stores/location-store";
-import { useLocaleStore } from "@/stores/locale-store";
-import { useThemeStore } from "@/stores/theme-store";
-import { useBookmarkStore } from "@/stores/bookmark-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { useLocationStore } from "@/features/locations/location-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import { useThemeStore } from "@/app/stores/theme-store";
+import { useBookmarkStore } from "@/features/personal/bookmarks/bookmark-store";
 
 function Wrapper({ children }: { children: ReactNode }) {
   return <I18nProvider>{children}</I18nProvider>;

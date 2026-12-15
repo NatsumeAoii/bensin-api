@@ -3,8 +3,8 @@ import {
   buildChangeFeed,
   dedupePointsByDate,
   roundChangePercent,
-} from "@/utils/history-feed";
-import type { HistoryPoint } from "@/types/api";
+} from "@/features/fuels/history-feed";
+import type { HistoryPoint } from "@/types/fuels/api";
 
 function pt(date: string, price: number): HistoryPoint {
   return { date, price_rupiah: price };

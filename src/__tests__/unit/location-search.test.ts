@@ -7,7 +7,7 @@ import {
   rankLocationResults,
   type LocationSearchEntry,
 } from "@/features/search";
-import { LOCATION_FAMILY_INFO } from "@/utils/location";
+import { LOCATION_FAMILY_INFO } from "@/features/locations/location";
 
 function entry(overrides: Partial<LocationSearchEntry>): LocationSearchEntry {
   return {

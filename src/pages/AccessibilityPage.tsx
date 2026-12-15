@@ -1,10 +1,10 @@
 import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { NotePanel } from "@/components/NotePanel";
-import { TrustExternalLink, TrustSection } from "@/components/TrustSection";
+import { NotePanel } from "@/components/shared/NotePanel";
+import { TrustExternalLink, TrustSection } from "@/components/shared/TrustSection";
 
 /** PG-19: accessibility statement with honest known gaps. */
 export default function AccessibilityPage() {

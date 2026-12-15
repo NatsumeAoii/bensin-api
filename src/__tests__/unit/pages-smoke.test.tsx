@@ -6,15 +6,15 @@ import { cleanup, render, waitFor } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router";
 import { I18nProvider } from "@/i18n";
 import { apiClient } from "@/api/client";
-import { useFuelStore } from "@/stores/fuel-store";
-import { useLocationStore } from "@/stores/location-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { useLocationStore } from "@/features/locations/location-store";
 import type {
   HistoryFeedResponse,
   HistoryResponse,
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
-} from "@/types/api";
+} from "@/types/fuels/api";
 import type {
   BrightCityResponse,
   BrightIndexResponse,
@@ -26,18 +26,18 @@ import type {
   LpgProvinceResponse,
   SpbuCityResponse,
   SpbuIndexResponse,
-} from "@/types/location";
-import OverviewPage from "@/pages/OverviewPage";
-import FuelsOverviewPage from "@/pages/FuelsOverviewPage";
-import PriceMatrixPage from "@/pages/PriceMatrixPage";
-import ProvinceListPage from "@/pages/ProvinceListPage";
-import ProvinceDetailPage from "@/pages/ProvinceDetailPage";
-import NationalPage from "@/pages/NationalPage";
-import PriceChangePage from "@/pages/PriceChangePage";
-import LocationOverviewPage from "@/pages/LocationOverviewPage";
-import LocationFamilyPage from "@/pages/LocationFamilyPage";
-import LocationSpbuProvincePage from "@/pages/LocationSpbuProvincePage";
-import LocationRecordsPage from "@/pages/LocationRecordsPage";
+} from "@/types/locations/location";
+import OverviewPage from "@/features/fuels/pages/OverviewPage";
+import FuelsOverviewPage from "@/features/fuels/pages/FuelsOverviewPage";
+import PriceMatrixPage from "@/features/fuels/pages/PriceMatrixPage";
+import ProvinceListPage from "@/features/fuels/pages/ProvinceListPage";
+import ProvinceDetailPage from "@/features/fuels/pages/ProvinceDetailPage";
+import NationalPage from "@/features/fuels/pages/NationalPage";
+import PriceChangePage from "@/features/fuels/pages/PriceChangePage";
+import LocationOverviewPage from "@/features/locations/pages/LocationOverviewPage";
+import LocationFamilyPage from "@/features/locations/pages/LocationFamilyPage";
+import LocationSpbuProvincePage from "@/features/locations/pages/LocationSpbuProvincePage";
+import LocationRecordsPage from "@/features/locations/pages/LocationRecordsPage";
 import NotFoundPage from "@/pages/NotFoundPage";
 
 function readJson<T>(path: string): T {

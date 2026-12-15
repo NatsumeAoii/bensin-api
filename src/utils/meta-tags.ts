@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLocaleStore } from "@/stores/locale-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { resolveTranslation } from "@/i18n/translations";
 import { getCanonicalUrl } from "./canonical-url";
 

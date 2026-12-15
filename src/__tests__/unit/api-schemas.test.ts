@@ -4,12 +4,12 @@ import {
   indexResponseSchema,
   productSchema,
   provinceResponseSchema,
-} from "../../types/schemas";
+} from "../../types/fuels/schemas";
 import {
   locationCatalogSchema,
   locationSummarySchema,
-} from "../../types/location-schemas";
-import { isKnownProductName, PRODUCT_ORDER } from "../../types/products";
+} from "../../types/locations/location-schemas";
+import { isKnownProductName, PRODUCT_ORDER } from "../../types/fuels/products";
 
 const validProduct = {
   product: "PERTAMAX",

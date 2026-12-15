@@ -1,13 +1,13 @@
 import { describe, it, expect } from "vitest";
-import type { PriceChangeEvent } from "@/types/api";
-import type { WatchEntry } from "@/stores/watchlist-store";
+import type { PriceChangeEvent } from "@/types/fuels/api";
+import type { WatchEntry } from "@/features/personal/watchlist/watchlist-store";
 import {
   countTotalUnread,
   countUnreadForWatch,
   latestWatchEventDate,
   unreadEventsForWatch,
   watchEventKey,
-} from "@/features/watchlist/diff";
+} from "@/features/personal/watchlist/diff";
 
 function evt(partial: Partial<PriceChangeEvent>): PriceChangeEvent {
   return {

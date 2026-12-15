@@ -1,8 +1,8 @@
 import { describe, it, expect, vi } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
-import { HistoryDataTable } from "@/components/HistoryDataTable";
+import { HistoryDataTable } from "@/features/fuels/components/HistoryDataTable";
 import { renderWithI18n } from "@/__tests__/test-utils";
-import type { HistoryPoint } from "@/types/api";
+import type { HistoryPoint } from "@/types/fuels/api";
 
 function pt(date: string, price: number): HistoryPoint {
   return { date, price_rupiah: price };

@@ -8,10 +8,10 @@ import { getFileUrl } from "@/utils/canonical-url";
 import { formatSyncTime } from "@/utils/date";
 import { copyText } from "@/components/ui/copy-text";
 import { useTranslation } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { SkeletonLoader } from "@/components/SkeletonLoader";
-import { TrustSection } from "@/components/TrustSection";
+import { SkeletonLoader } from "@/components/shared/SkeletonLoader";
+import { TrustSection } from "@/components/shared/TrustSection";
 
 interface ManifestFile {
   path: string;

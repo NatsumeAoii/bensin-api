@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import fc from "fast-check";
-import { filterProvinces, matchesSearchQuery } from "@/utils/search";
-import type { IndexProvinceEntry } from "@/types/api";
+import { filterProvinces, matchesSearchQuery } from "@/features/search/search";
+import type { IndexProvinceEntry } from "@/types/fuels/api";
 
 /**
  * Feature: fuel-price-dashboard, Property 5: Province Search Filter

@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { ApiError } from "@/api/client";
-import { useLocationStore } from "@/stores/location-store";
+import { useLocationStore } from "@/features/locations/location-store";
 import type {
   BrightCityResponse,
   EvProvinceResponse,
@@ -9,7 +9,7 @@ import type {
   LpgProvinceResponse,
   SpbuCityResponse,
   SpbuIndexResponse,
-} from "@/types/location";
+} from "@/types/locations/location";
 
 vi.mock("@/api/client", async () => {
   const actual =

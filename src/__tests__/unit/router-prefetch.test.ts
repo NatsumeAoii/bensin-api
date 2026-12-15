@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { resolvePrefetchKey } from "@/router";
+import { resolvePrefetchKey } from "@/app/router";
 
 describe("resolvePrefetchKey (R-05)", () => {
   it("maps top-level routes to their page loaders", () => {

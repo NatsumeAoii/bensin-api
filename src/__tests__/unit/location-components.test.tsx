@@ -1,17 +1,17 @@
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderWithProviders } from "@/__tests__/test-utils";
-import { useLocaleStore } from "@/stores/locale-store";
-import { LocationBadges } from "@/components/LocationBadges";
-import { LocationAddressCell } from "@/components/LocationAddressCell";
-import { LocationFuelPriceStrip } from "@/components/LocationFuelPriceStrip";
-import { LocationNotFound } from "@/components/LocationNotFound";
-import { LocationRecordList } from "@/components/LocationRecordList";
-import { LocationSheet } from "@/components/LocationSheet";
-import { LocationSubnav } from "@/components/LocationSubnav";
-import { FuelsSubnav } from "@/components/FuelsSubnav";
-import { normalizeSpbuRecords } from "@/utils/location";
-import type { SpbuCityResponse } from "@/types/location";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import { LocationBadges } from "@/features/locations/components/LocationBadges";
+import { LocationAddressCell } from "@/features/locations/components/LocationAddressCell";
+import { LocationFuelPriceStrip } from "@/features/locations/components/LocationFuelPriceStrip";
+import { LocationNotFound } from "@/features/locations/components/LocationNotFound";
+import { LocationRecordList } from "@/features/locations/components/LocationRecordList";
+import { LocationSheet } from "@/features/locations/components/LocationSheet";
+import { LocationSubnav } from "@/features/locations/components/LocationSubnav";
+import { FuelsSubnav } from "@/features/fuels/components/FuelsSubnav";
+import { normalizeSpbuRecords } from "@/features/locations/location";
+import type { SpbuCityResponse } from "@/types/locations/location";
 
 const payload: SpbuCityResponse = {
   family: "spbu",

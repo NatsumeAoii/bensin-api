@@ -13,6 +13,8 @@ export {
   type UrlStateSpec,
 } from "./use-url-state";
 export { useDebouncedValue } from "./use-debounce";
+export { useDocumentTitle, useCanonicalUrl } from "./use-document-title";
+export { useDataChangeAnnouncer } from "./use-data-change-announcer";
 export {
   useVisibilityRefresh,
   type VisibilityRefreshState,

@@ -4,7 +4,7 @@ import {
   sanitizeWatches,
   useWatchlistStore,
   watchId,
-} from "@/stores/watchlist-store";
+} from "@/features/personal/watchlist/watchlist-store";
 
 function reset() {
   useWatchlistStore.setState({

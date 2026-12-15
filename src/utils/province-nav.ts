@@ -1,4 +1,4 @@
-import type { IndexProvinceEntry } from "@/types/api";
+import type { IndexProvinceEntry } from "@/types/fuels/api";
 
 interface AdjacentSlugs {
   prev: IndexProvinceEntry | null;

@@ -6,7 +6,7 @@ import {
   nationalResponseSchema,
   productSchema,
   provinceResponseSchema,
-} from "@/types/schemas";
+} from "@/types/fuels/schemas";
 
 function readJson(path: string): unknown {
   return JSON.parse(readFileSync(resolve(process.cwd(), path), "utf8"));

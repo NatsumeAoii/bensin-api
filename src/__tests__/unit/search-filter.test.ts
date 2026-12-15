@@ -3,8 +3,8 @@ import {
   filterByName,
   filterProvinces,
   matchesSearchQuery,
-} from "@/utils/search";
-import type { IndexProvinceEntry } from "@/types/api";
+} from "@/features/search/search";
+import type { IndexProvinceEntry } from "@/types/fuels/api";
 
 function makeProvince(name: string): IndexProvinceEntry {
   return {

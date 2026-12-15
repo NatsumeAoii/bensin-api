@@ -1,9 +1,9 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { screen, fireEvent, act } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import WatchlistPage from "@/features/watchlist/WatchlistPage";
-import { useFuelStore } from "@/stores/fuel-store";
-import { useWatchlistStore } from "@/stores/watchlist-store";
+import WatchlistPage from "@/features/personal/watchlist/WatchlistPage";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { useWatchlistStore } from "@/features/personal/watchlist/watchlist-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 const events = [

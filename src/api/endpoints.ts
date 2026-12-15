@@ -11,13 +11,13 @@ import { ApiError } from "./errors";
 import { CACHE_STALE_TIMES, fetchJson } from "./transport";
 import type { ApiRequestOptions } from "./transport";
 import { getAllHistory } from "./bulk-history";
-import type { HistoryResponse, ProvinceResponse } from "../types/api";
+import type { HistoryResponse, ProvinceResponse } from "../types/fuels/api";
 import type {
   BrightCityResponse,
   EvProvinceResponse,
   LpgProvinceResponse,
   SpbuCityResponse,
-} from "../types/location";
+} from "../types/locations/location";
 import {
   historyFeedResponseSchema,
   historyIndexResponseSchema,
@@ -25,7 +25,7 @@ import {
   indexResponseSchema,
   nationalResponseSchema,
   provinceResponseSchema,
-} from "../types/schemas";
+} from "../types/fuels/schemas";
 import {
   brightCityResponseSchema,
   brightIndexSchema,
@@ -37,7 +37,7 @@ import {
   lpgProvinceResponseSchema,
   spbuCityResponseSchema,
   spbuIndexSchema,
-} from "../types/location-schemas";
+} from "../types/locations/location-schemas";
 import { isValidSlug } from "../utils/slug";
 
 export type {

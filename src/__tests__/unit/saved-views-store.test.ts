@@ -6,7 +6,7 @@ import {
   sanitizeViewName,
   savedViewUrl,
   useSavedViewsStore,
-} from "@/stores/saved-views-store";
+} from "@/features/personal/saved-views/saved-views-store";
 
 function reset() {
   useSavedViewsStore.setState({

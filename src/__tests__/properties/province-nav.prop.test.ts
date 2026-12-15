@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import * as fc from "fast-check";
 import { getAdjacentSlugs } from "@/utils/province-nav";
-import type { IndexProvinceEntry } from "@/types/api";
+import type { IndexProvinceEntry } from "@/types/fuels/api";
 
 function makeEntry(slug: string): IndexProvinceEntry {
   return {

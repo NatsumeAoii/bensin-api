@@ -4,9 +4,9 @@ import {
   normalizeForSearch,
   searchAliasesFor,
   tokenizeQuery,
-} from "@/utils/search";
+} from "@/features/search/search";
 import type { LocationSearchEntry } from "./search-index";
-import type { LocationFamily } from "@/types/location";
+import type { LocationFamily } from "@/types/locations/location";
 
 export interface RankedSearchResult {
   entry: LocationSearchEntry;

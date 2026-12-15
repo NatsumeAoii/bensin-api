@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import {
   buildChangeDigestMarkdown,
   changeEventCsvRows,
-} from "@/utils/history-digest";
-import type { PriceChangeEvent } from "@/types/api";
+} from "@/features/fuels/history-digest";
+import type { PriceChangeEvent } from "@/types/fuels/api";
 
 function event(partial: Partial<PriceChangeEvent>): PriceChangeEvent {
   return {

@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import * as fc from "fast-check";
-import { useFuelStore } from "@/stores/fuel-store";
-import type { Availability, Product, ProvinceResponse } from "@/types/api";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import type { Availability, Product, ProvinceResponse } from "@/types/fuels/api";
 
 /**
  * Feature: fuel-price-dashboard, Property 2: Store Data Round-Trip

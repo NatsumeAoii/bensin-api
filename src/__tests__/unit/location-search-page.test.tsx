@@ -3,8 +3,8 @@ import { resolve } from "node:path";
 import { fireEvent, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderWithProviders } from "@/__tests__/test-utils";
-import { useLocaleStore } from "@/stores/locale-store";
-import LocationSearchPage from "@/pages/LocationSearchPage";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import LocationSearchPage from "@/features/locations/pages/LocationSearchPage";
 
 const committed = JSON.parse(
   readFileSync(

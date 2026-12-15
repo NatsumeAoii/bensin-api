@@ -3,7 +3,7 @@
  * Sorts provinces by product price with nulls placed last.
  */
 
-import type { ProvinceResponse } from "@/types/api";
+import type { ProvinceResponse } from "@/types/fuels/api";
 
 /**
  * Sorts provinces by the price of a specified product in ascending order.

@@ -12,8 +12,8 @@ import {
 import { MemoryRouter, Route, Routes } from "react-router";
 import { I18nProvider } from "@/i18n";
 import { apiClient } from "@/api/client";
-import { useFuelStore } from "@/stores/fuel-store";
-import { useLocationStore } from "@/stores/location-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
+import { useLocationStore } from "@/features/locations/location-store";
 import { resetAllStores } from "@/__tests__/test-utils";
 import type {
   HistoryFeedResponse,
@@ -21,23 +21,23 @@ import type {
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
-} from "@/types/api";
+} from "@/types/fuels/api";
 import type {
   LocationCatalogResponse,
   LocationSummaryResponse,
-} from "@/types/location";
-import OverviewPage from "@/pages/OverviewPage";
-import PriceMatrixPage from "@/pages/PriceMatrixPage";
-import ProvinceListPage from "@/pages/ProvinceListPage";
-import ProvinceDetailPage from "@/pages/ProvinceDetailPage";
-import NationalPage from "@/pages/NationalPage";
-import RankingPage from "@/pages/RankingPage";
-import ProductPage from "@/pages/ProductPage";
-import { PriceCard } from "@/components/PriceCard";
-import { PriceGrid } from "@/components/PriceGrid";
-import { RegionGroup } from "@/components/RegionGroup";
-import { NotePanel } from "@/components/NotePanel";
-import { StatCard } from "@/components/StatCard";
+} from "@/types/locations/location";
+import OverviewPage from "@/features/fuels/pages/OverviewPage";
+import PriceMatrixPage from "@/features/fuels/pages/PriceMatrixPage";
+import ProvinceListPage from "@/features/fuels/pages/ProvinceListPage";
+import ProvinceDetailPage from "@/features/fuels/pages/ProvinceDetailPage";
+import NationalPage from "@/features/fuels/pages/NationalPage";
+import RankingPage from "@/features/fuels/pages/RankingPage";
+import ProductPage from "@/features/fuels/pages/ProductPage";
+import { PriceCard } from "@/features/fuels/components/PriceCard";
+import { PriceGrid } from "@/features/fuels/components/PriceGrid";
+import { RegionGroup } from "@/features/fuels/components/RegionGroup";
+import { NotePanel } from "@/components/shared/NotePanel";
+import { StatCard } from "@/components/shared/StatCard";
 
 function readJson<T>(path: string): T {
   return JSON.parse(readFileSync(resolve(process.cwd(), path), "utf8")) as T;

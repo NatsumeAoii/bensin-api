@@ -1,11 +1,11 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import App from "./App";
-import { AppErrorBoundary } from "@/components/AppErrorBoundary";
+import App from "./app/App";
+import { AppErrorBoundary } from "@/app/AppErrorBoundary";
 import { I18nProvider } from "@/i18n";
-import { useLocaleStore } from "@/stores/locale-store";
-import { useThemeStore } from "@/stores/theme-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
+import { useThemeStore } from "@/app/stores/theme-store";
 import { registerServiceWorker } from "@/utils/service-worker";
 import { initWebVitals } from "@/utils/web-vitals";
 

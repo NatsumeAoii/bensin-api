@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { render, act } from "@testing-library/react";
 import { useRef } from "react";
-import { useDataChangeAnnouncer } from "@/utils/use-data-change-announcer";
+import { useDataChangeAnnouncer } from "@/hooks/use-data-change-announcer";
 
 function Harness({
   fingerprint,

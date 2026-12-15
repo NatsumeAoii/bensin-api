@@ -1,11 +1,11 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { screen, waitFor, fireEvent } from "@testing-library/react";
 
-import { PriceHistoryChart } from "@/components/PriceHistoryChart";
-import { filterByRange } from "@/utils/history-range";
+import { PriceHistoryChart } from "@/features/fuels/components/PriceHistoryChart";
+import { filterByRange } from "@/features/fuels/history-range";
 import { apiClient, ApiError } from "@/api/client";
 import { exportToCsv } from "@/utils/csv-export";
-import type { HistoryPoint, HistoryResponse } from "@/types/api";
+import type { HistoryPoint, HistoryResponse } from "@/types/fuels/api";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 vi.mock("@/utils/csv-export", () => ({ exportToCsv: vi.fn() }));

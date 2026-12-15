@@ -4,8 +4,8 @@ import {
   shortlistEntryId,
   useShortlistStore,
   type ShortlistInput,
-} from "@/stores/shortlist-store";
-import { buildRouteText } from "@/features/shortlist/export";
+} from "@/features/personal/shortlist/shortlist-store";
+import { buildRouteText } from "@/features/personal/shortlist/export";
 
 function reset() {
   useShortlistStore.setState({

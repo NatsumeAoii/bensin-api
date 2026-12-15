@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { act, fireEvent, screen } from "@testing-library/react";
 import { afterEach, describe, it, expect, vi } from "vitest";
-import { SearchFilter } from "@/components/SearchFilter";
+import { SearchFilter } from "@/components/shared/SearchFilter";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 function Harness({

@@ -2,9 +2,9 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { screen, fireEvent, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { BarChart3, Map } from "lucide-react";
-import { OverflowMenu, DesktopOverflowMenu } from "@/components/OverflowMenu";
-import type { NavItem } from "@/components/OverflowMenu";
-import { useLocaleStore } from "@/stores/locale-store";
+import { OverflowMenu, DesktopOverflowMenu } from "@/app/OverflowMenu";
+import type { NavItem } from "@/app/OverflowMenu";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 const testItems: NavItem[] = [

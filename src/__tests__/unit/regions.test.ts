@@ -7,7 +7,7 @@ import {
   OTHER_REGION,
   REGION_MAP,
 } from "@/utils/regions";
-import type { ProvinceResponse } from "@/types/api";
+import type { ProvinceResponse } from "@/types/fuels/api";
 
 function makeProvince(slug: string): ProvinceResponse {
   return {

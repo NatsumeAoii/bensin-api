@@ -1,7 +1,7 @@
 import { describe, it, expect, afterEach, beforeAll, beforeEach } from "vitest";
 import { act, renderHook } from "@testing-library/react";
 import { useMetaTags } from "@/utils/meta-tags";
-import { useLocaleStore } from "@/stores/locale-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { loadEnglishDictionary } from "@/i18n/translations";
 
 beforeAll(async () => {

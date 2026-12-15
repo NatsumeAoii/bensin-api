@@ -4,8 +4,8 @@ import {
   CHART_HEIGHT,
   CHART_WIDTH,
   ChartCanvas,
-} from "@/components/PriceHistoryChart.canvas";
-import type { HistoryPoint } from "@/types/api";
+} from "@/features/fuels/components/PriceHistoryChart.canvas";
+import type { HistoryPoint } from "@/types/fuels/api";
 
 /**
  * TST-14 chart rendering contract. The chart is SVG (no raster canvas),

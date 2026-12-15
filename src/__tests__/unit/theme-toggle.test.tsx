@@ -1,7 +1,7 @@
 import { screen, fireEvent } from "@testing-library/react";
 import { describe, it, expect, beforeEach } from "vitest";
-import { ThemeToggle } from "@/components/ThemeToggle";
-import { useThemeStore } from "@/stores/theme-store";
+import { ThemeToggle } from "@/app/ThemeToggle";
+import { useThemeStore } from "@/app/stores/theme-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("ThemeToggle", () => {

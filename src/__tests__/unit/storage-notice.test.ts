@@ -4,8 +4,8 @@ import {
   resetStorageWriteFailureForTests,
   STORAGE_WRITE_FAILED_EVENT,
 } from "@/utils/storage-notice";
-import { useThemeStore } from "@/stores/theme-store";
-import { useLocaleStore } from "@/stores/locale-store";
+import { useThemeStore } from "@/app/stores/theme-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
 
 describe("storage write-failure notice (R-14)", () => {
   beforeEach(() => {

@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
-import { BookmarkButton } from "@/components/BookmarkButton";
-import { useBookmarkStore } from "@/stores/bookmark-store";
+import { BookmarkButton } from "@/features/personal/bookmarks/BookmarkButton";
+import { useBookmarkStore } from "@/features/personal/bookmarks/bookmark-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("BookmarkButton", () => {

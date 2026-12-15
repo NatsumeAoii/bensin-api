@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
-import { useThemeStore } from "@/stores/theme-store";
+import { useThemeStore } from "@/app/stores/theme-store";
 
 describe("Theme Store", () => {
   const originalMatchMedia = window.matchMedia;

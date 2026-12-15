@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import {
   useLocaleStore,
   resolveLocaleFromLanguages,
-} from "@/stores/locale-store";
+} from "@/app/stores/locale-store";
 
 function setNavigatorLanguages(languages: string[], language?: string) {
   Object.defineProperty(navigator, "languages", {

@@ -5,7 +5,7 @@ import {
   sanitizeBookmarks,
   useBookmarkStore,
   MAX_BOOKMARKS,
-} from "@/stores/bookmark-store";
+} from "@/features/personal/bookmarks/bookmark-store";
 import {
   enumField,
   intField,
@@ -15,7 +15,7 @@ import {
 } from "@/hooks/use-url-state";
 import { sortByPrice } from "@/utils/sort";
 import { formatDeltaRupiah, formatRupiah } from "@/utils/format";
-import type { ProvinceResponse } from "@/types/api";
+import type { ProvinceResponse } from "@/types/fuels/api";
 
 /**
  * TST-12 property tests owned by the quality gate: CSV round-trip,

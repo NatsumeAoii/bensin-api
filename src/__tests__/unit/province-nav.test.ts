@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { getAdjacentSlugs, PROVINCE_NAV_HINT } from "@/utils/province-nav";
-import type { IndexProvinceEntry } from "@/types/api";
+import type { IndexProvinceEntry } from "@/types/fuels/api";
 
 function makeEntry(name: string, slug: string): IndexProvinceEntry {
   return {

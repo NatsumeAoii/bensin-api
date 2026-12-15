@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { buildChangesFeed } from "../../../scripts/changes-feed.mjs";
-import { watchEventKey } from "@/features/watchlist/diff";
+import { watchEventKey } from "@/features/personal/watchlist/diff";
 
 const events = [
   {

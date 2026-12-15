@@ -7,16 +7,16 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { getFileUrl } from "@/utils/canonical-url";
 import { formatSyncTime, formatDateOnly } from "@/utils/date";
 import { useTranslation } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { SkeletonLoader } from "@/components/SkeletonLoader";
-import { TrustSection } from "@/components/TrustSection";
+import { SkeletonLoader } from "@/components/shared/SkeletonLoader";
+import { TrustSection } from "@/components/shared/TrustSection";
 import type {
   HistoryFeedResponse,
   HistoryIndexResponse,
   IndexResponse,
-} from "@/types/api";
-import type { LocationSummaryResponse } from "@/types/location";
+} from "@/types/fuels/api";
+import type { LocationSummaryResponse } from "@/types/locations/location";
 
 type ComponentState = "operational" | "degraded" | "down" | "unknown";
 

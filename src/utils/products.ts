@@ -1,8 +1,8 @@
-import type { ProvinceResponse } from "@/types/api";
+import type { ProvinceResponse } from "@/types/fuels/api";
 import { productSlug } from "@/utils/slug";
 
 export { productSlug };
-import { PRODUCT_ORDER } from "@/types/products";
+import { PRODUCT_ORDER } from "@/types/fuels/products";
 
 /**
  * Canonical display order for fuel products, mirroring the prototype matrix.

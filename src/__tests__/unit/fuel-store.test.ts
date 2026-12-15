@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
-import { useFuelStore } from "@/stores/fuel-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
 import { ApiError } from "@/api/client";
 import type {
   HistoryFeedResponse,
@@ -8,7 +8,7 @@ import type {
   IndexResponse,
   NationalResponse,
   ProvinceResponse,
-} from "@/types/api";
+} from "@/types/fuels/api";
 
 // Mock the API client
 vi.mock("@/api/client", async () => {

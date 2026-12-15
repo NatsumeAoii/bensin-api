@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import * as fc from "fast-check";
-import { useFuelStore } from "@/stores/fuel-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
 
 /**
  * Feature: fuel-price-dashboard, Property 4: Cache Invariant

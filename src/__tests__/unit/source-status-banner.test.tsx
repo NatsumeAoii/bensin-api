@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { screen } from "@testing-library/react";
 import { renderWithI18n } from "@/__tests__/test-utils";
-import { SourceStatusBanner } from "@/components/SourceStatusBanner";
+import { SourceStatusBanner } from "@/components/shared/SourceStatusBanner";
 
 describe("SourceStatusBanner", () => {
   it("shows a fresh source status", () => {

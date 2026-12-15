@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { screen } from "@testing-library/react";
-import { AppErrorBoundary } from "@/components/AppErrorBoundary";
+import { AppErrorBoundary } from "@/app/AppErrorBoundary";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 function Broken(): never {

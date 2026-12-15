@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
 import { MemoryRouter, useNavigate } from "react-router";
-import { ScrollToTop } from "@/components/ScrollToTop";
+import { ScrollToTop } from "@/app/ScrollToTop";
 import {
   readScrollPosition,
   writeScrollPosition,

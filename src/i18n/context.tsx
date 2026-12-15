@@ -8,7 +8,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { useLocaleStore } from "@/stores/locale-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { createLocaleFormatters, type LocaleFormatters } from "./formatters";
 import {
   hasEnglishDictionary,

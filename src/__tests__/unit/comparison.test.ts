@@ -4,8 +4,8 @@ import {
   calculateComparison,
   parseComparisonSlugs,
   MAX_COMPARISON_QUERY_LENGTH,
-} from "@/utils/comparison";
-import type { ProvinceResponse } from "@/types/api";
+} from "@/features/fuels/comparison";
+import type { ProvinceResponse } from "@/types/fuels/api";
 
 const province = (slug: string, price: number | null): ProvinceResponse => ({
   province: slug,

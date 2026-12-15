@@ -2,7 +2,7 @@ import { describe, it, expect, vi } from "vitest";
 import { render, screen } from "@testing-library/react";
 import { RouterProvider, createMemoryRouter, Outlet } from "react-router";
 import { I18nProvider } from "@/i18n";
-import { RouteErrorPage } from "@/components/RouteErrorPage";
+import { RouteErrorPage } from "@/app/RouteErrorPage";
 
 function Boom(): never {
   throw new Error("render exploded");

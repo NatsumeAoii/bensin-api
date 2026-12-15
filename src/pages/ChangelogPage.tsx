@@ -5,9 +5,9 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { getFileUrl } from "@/utils/canonical-url";
 import { formatSyncTime, formatDateOnly } from "@/utils/date";
 import { useTranslation, type TranslationKey } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { TrustSection } from "@/components/TrustSection";
+import { TrustSection } from "@/components/shared/TrustSection";
 
 interface ReleaseManifest {
   appVersion: string;

@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import Ajv2020 from "ajv/dist/2020.js";
-import type { IndexResponse } from "@/types/api";
+import type { IndexResponse } from "@/types/fuels/api";
 
 /**
  * TST-05 contract tests (source-tree side): the README endpoint table,

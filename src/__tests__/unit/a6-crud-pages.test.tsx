@@ -1,10 +1,10 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import SavedViewsPage from "@/features/saved-views/SavedViewsPage";
-import ShortlistPage from "@/features/shortlist/ShortlistPage";
-import { useSavedViewsStore } from "@/stores/saved-views-store";
-import { useShortlistStore } from "@/stores/shortlist-store";
+import SavedViewsPage from "@/features/personal/saved-views/SavedViewsPage";
+import ShortlistPage from "@/features/personal/shortlist/ShortlistPage";
+import { useSavedViewsStore } from "@/features/personal/saved-views/saved-views-store";
+import { useShortlistStore } from "@/features/personal/shortlist/shortlist-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 function resetStores() {

@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, vi } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import TripPage from "@/features/trip/TripPage";
-import { useFuelStore } from "@/stores/fuel-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 function seedFuelData() {

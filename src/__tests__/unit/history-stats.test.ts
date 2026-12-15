@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import {
   computeHistoryStats,
   computePerSeriesStats,
-} from "@/utils/history-stats";
-import type { HistoryPoint } from "@/types/api";
+} from "@/features/fuels/history-stats";
+import type { HistoryPoint } from "@/types/fuels/api";
 
 function pt(date: string, price: number): HistoryPoint {
   return { date, price_rupiah: price };

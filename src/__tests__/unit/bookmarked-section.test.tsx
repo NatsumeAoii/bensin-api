@@ -1,8 +1,8 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import { BookmarkedSection } from "@/components/BookmarkedSection";
-import { useBookmarkStore } from "@/stores/bookmark-store";
+import { BookmarkedSection } from "@/features/personal/bookmarks/BookmarkedSection";
+import { useBookmarkStore } from "@/features/personal/bookmarks/bookmark-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 const names = {

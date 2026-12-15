@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeAll, beforeEach } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
-import { LocaleToggle } from "@/components/LocaleToggle";
-import { useLocaleStore } from "@/stores/locale-store";
+import { LocaleToggle } from "@/app/LocaleToggle";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { loadEnglishDictionary } from "@/i18n/translations";
 import { renderWithI18n } from "@/__tests__/test-utils";
 

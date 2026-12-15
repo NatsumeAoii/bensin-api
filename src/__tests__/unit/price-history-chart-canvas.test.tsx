@@ -4,7 +4,7 @@ import {
   ChartCanvas,
   SERIES_LINE_STYLES,
   seriesStyleForIndex,
-} from "@/components/PriceHistoryChart.canvas";
+} from "@/features/fuels/components/PriceHistoryChart.canvas";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 const series = [

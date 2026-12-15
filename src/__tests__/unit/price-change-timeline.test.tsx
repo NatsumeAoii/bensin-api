@@ -1,8 +1,8 @@
 import { describe, it, expect } from "vitest";
 import { screen } from "@testing-library/react";
-import { PriceChangeTimeline } from "@/components/PriceChangeTimeline";
+import { PriceChangeTimeline } from "@/features/fuels/components/PriceChangeTimeline";
 import { renderWithProviders } from "@/__tests__/test-utils";
-import type { PriceChangeEvent } from "@/types/api";
+import type { PriceChangeEvent } from "@/types/fuels/api";
 
 function event(
   partial: Partial<PriceChangeEvent> & { date: string }

@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import * as fc from "fast-check";
-import { useFuelStore } from "@/stores/fuel-store";
+import { useFuelStore } from "@/features/fuels/fuel-store";
 import { ApiError } from "@/api/client";
 
 /**

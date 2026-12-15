@@ -1,6 +1,6 @@
 import { screen, fireEvent, act } from "@testing-library/react";
 import { afterEach, describe, it, expect, vi } from "vitest";
-import { ErrorState } from "@/components/ErrorState";
+import { ErrorState } from "@/components/shared/ErrorState";
 import { ApiError } from "@/api/client";
 import { renderWithI18n } from "@/__tests__/test-utils";
 

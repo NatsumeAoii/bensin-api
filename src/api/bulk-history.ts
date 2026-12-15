@@ -6,7 +6,7 @@
  */
 import { ApiError, toApiError } from "./errors";
 import type { ApiRequestOptions } from "./transport";
-import type { HistoryResponse } from "../types/api";
+import type { HistoryResponse } from "../types/fuels/api";
 import { isValidSlug } from "../utils/slug";
 
 export interface HistoryProgress {

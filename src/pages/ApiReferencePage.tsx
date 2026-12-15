@@ -6,9 +6,9 @@ import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { copyText } from "@/components/ui/copy-text";
 import { useTranslation, type TranslationKey } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { TrustSection } from "@/components/TrustSection";
+import { TrustSection } from "@/components/shared/TrustSection";
 
 type EndpointGroup = "prices" | "history" | "locations";
 

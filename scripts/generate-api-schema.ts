@@ -27,7 +27,7 @@ import {
   nationalResponseSchema,
   provinceResponseSchema,
   productSchema,
-} from "../src/types/schemas";
+} from "../src/types/fuels/schemas";
 import {
   brightCityResponseSchema,
   brightIndexSchema,
@@ -39,7 +39,7 @@ import {
   lpgProvinceResponseSchema,
   spbuCityResponseSchema,
   spbuIndexSchema,
-} from "../src/types/location-schemas";
+} from "../src/types/locations/location-schemas";
 
 type JsonObject = Record<string, unknown>;
 

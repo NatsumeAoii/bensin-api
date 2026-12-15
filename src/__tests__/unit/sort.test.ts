@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { sortByPrice } from "@/utils/sort";
-import type { ProvinceResponse, Product } from "@/types/api";
+import type { ProvinceResponse, Product } from "@/types/fuels/api";
 
 function makeProvince(name: string, products: Product[]): ProvinceResponse {
   return {

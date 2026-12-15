@@ -8,7 +8,7 @@ import {
   sanitizeRecents,
   usePaletteStore,
   MAX_RECENTS,
-} from "@/stores/palette-store";
+} from "@/features/palette/palette-store";
 
 const items: PaletteItem[] = [
   { id: "a", title: "Harga BBM", group: "Pages", path: "/harga" },

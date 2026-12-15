@@ -4,7 +4,7 @@ import {
   buildCanonicalUrl,
   useCanonicalUrl,
   useDocumentTitle,
-} from "@/utils/use-document-title";
+} from "@/hooks/use-document-title";
 
 function TitleSetter({ title }: { title: string | null }) {
   useDocumentTitle(title);

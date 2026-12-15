@@ -1,6 +1,6 @@
-import type { LocationFamily } from "@/types/location";
-import { LOCATION_FAMILIES } from "@/types/location";
-import { isLocationFamily } from "@/utils/location";
+import type { LocationFamily } from "@/types/locations/location";
+import { LOCATION_FAMILIES } from "@/types/locations/location";
+import { isLocationFamily } from "@/features/locations/location";
 
 /**
  * One slim row of the generated global search index

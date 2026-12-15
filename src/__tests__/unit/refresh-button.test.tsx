@@ -1,6 +1,6 @@
 import { screen, fireEvent } from "@testing-library/react";
 import { describe, it, expect, vi } from "vitest";
-import { RefreshButton } from "@/components/RefreshButton";
+import { RefreshButton } from "@/components/shared/RefreshButton";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("RefreshButton", () => {

@@ -3,7 +3,7 @@ import {
   MAX_BOOKMARKS,
   sanitizeBookmarks,
   useBookmarkStore,
-} from "@/stores/bookmark-store";
+} from "@/features/personal/bookmarks/bookmark-store";
 
 function readPersistedBookmarks(): string[] {
   const raw = localStorage.getItem("bbm-bookmarks");

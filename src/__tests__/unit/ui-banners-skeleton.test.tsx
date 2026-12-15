@@ -2,9 +2,9 @@ import { describe, it, expect, vi } from "vitest";
 import { screen, fireEvent } from "@testing-library/react";
 import { StatusBanner } from "@/components/ui/StatusBanner";
 import { Skeleton } from "@/components/ui/Skeleton";
-import { SkeletonLoader } from "@/components/SkeletonLoader";
+import { SkeletonLoader } from "@/components/shared/SkeletonLoader";
 import { EmptyState } from "@/components/ui/EmptyState";
-import { useLocaleStore } from "@/stores/locale-store";
+import { useLocaleStore } from "@/app/stores/locale-store";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("ui/StatusBanner (CMP-07)", () => {

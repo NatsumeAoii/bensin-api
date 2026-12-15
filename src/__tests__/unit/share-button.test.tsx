@@ -1,6 +1,6 @@
 import { screen, fireEvent, waitFor } from "@testing-library/react";
 import { describe, it, expect, vi, afterEach } from "vitest";
-import { ShareButton } from "@/components/ShareButton";
+import { ShareButton } from "@/components/shared/ShareButton";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 /**

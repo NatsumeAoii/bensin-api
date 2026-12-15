@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import * as fc from "fast-check";
-import { useThemeStore } from "@/stores/theme-store";
+import { useThemeStore } from "@/app/stores/theme-store";
 
 /**
  * Property 11: Theme Validation

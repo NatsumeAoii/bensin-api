@@ -1,4 +1,4 @@
-import type { ProvinceResponse } from "@/types/api";
+import type { ProvinceResponse } from "@/types/fuels/api";
 import type { TranslationKey } from "@/i18n/translations";
 
 export interface Region {

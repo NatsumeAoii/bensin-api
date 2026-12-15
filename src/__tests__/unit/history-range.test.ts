@@ -3,8 +3,8 @@ import {
   filterByRange,
   HISTORY_RANGE_DAYS,
   historyRangeDays,
-} from "@/utils/history-range";
-import type { HistoryPoint } from "@/types/api";
+} from "@/features/fuels/history-range";
+import type { HistoryPoint } from "@/types/fuels/api";
 
 const NOW = new Date("2026-06-30T00:00:00Z");
 

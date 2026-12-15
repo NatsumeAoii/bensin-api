@@ -1,9 +1,9 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { screen, fireEvent, within } from "@testing-library/react";
 import { MemoryRouter, Routes, Route } from "react-router";
-import { Layout } from "@/components/Layout";
-import { Footer } from "@/components/Footer";
-import { PageHeader } from "@/components/PageHeader";
+import { Layout } from "@/app/Layout";
+import { Footer } from "@/app/Footer";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("Layout (CMPX-03)", () => {

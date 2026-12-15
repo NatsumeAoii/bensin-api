@@ -2,9 +2,9 @@ import { Link } from "react-router";
 import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation } from "@/i18n";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
-import { TrustExternalLink, TrustSection } from "@/components/TrustSection";
+import { TrustExternalLink, TrustSection } from "@/components/shared/TrustSection";
 
 const REPO = "https://github.com/NatsumeAoii/bensin-api";
 

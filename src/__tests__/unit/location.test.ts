@@ -3,7 +3,7 @@ import type {
   EvProvinceResponse,
   LocationRecord,
   SpbuCityResponse,
-} from "@/types/location";
+} from "@/types/locations/location";
 import {
   addressPercent,
   buildErrataMailto,
@@ -22,7 +22,7 @@ import {
   normalizeEvRecords,
   normalizeSpbuRecords,
   sortLocationRecords,
-} from "@/utils/location";
+} from "@/features/locations/location";
 
 const spbuPayload: SpbuCityResponse = {
   family: "spbu",
