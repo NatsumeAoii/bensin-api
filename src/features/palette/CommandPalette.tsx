@@ -105,12 +105,22 @@ export function CommandPalette() {
   useEffect(() => {
     if (!open) return;
     inputRef.current?.focus({ preventScroll: true });
+    // The portal input can miss the first focus call when it runs before
+    // the portal commit lands (slow CI runners); retry after paint.
+    const frame = requestAnimationFrame(() => {
+      if (document.activeElement !== inputRef.current) {
+        inputRef.current?.focus({ preventScroll: true });
+      }
+    });
     // Escape closes from anywhere in the palette, not only in the input.
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") closePalette(true);
     }
     document.addEventListener("keydown", onKeyDown);
-    return () => document.removeEventListener("keydown", onKeyDown);
+    return () => {
+      cancelAnimationFrame(frame);
+      document.removeEventListener("keydown", onKeyDown);
+    };
   }, [open, closePalette]);
 
   const items = useMemo<PaletteItem[]>(() => {
@@ -302,7 +312,6 @@ export function CommandPalette() {
                 />
                 <input
                   ref={inputRef}
-                  autoFocus
                   type="text"
                   role="combobox"
                   aria-expanded={true}
