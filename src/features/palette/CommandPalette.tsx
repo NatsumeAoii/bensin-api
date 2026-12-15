@@ -302,6 +302,7 @@ export function CommandPalette() {
                 />
                 <input
                   ref={inputRef}
+                  autoFocus
                   type="text"
                   role="combobox"
                   aria-expanded={true}

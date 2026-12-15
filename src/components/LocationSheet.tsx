@@ -348,7 +348,7 @@ export function LocationSheet({
                 key={label}
                 className={`bg-stone-50 px-3 py-2.5 dark:bg-stone-900 ${full ? "col-span-2" : ""}`}
               >
-                <dt className="mb-0.5 text-[9.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
+                <dt className="mb-0.5 text-[9.5px] font-bold uppercase tracking-[0.07em] text-stone-600 dark:text-stone-300">
                   {label}
                 </dt>
                 <dd className="text-[12.5px] font-semibold leading-snug text-stone-900 dark:text-stone-100">
