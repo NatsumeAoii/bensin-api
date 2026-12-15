@@ -442,7 +442,7 @@ export function LocationSheet({
             </p>
           )}
 
-          <p className="mt-4 text-[10.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+          <p className="mt-4 text-[10.5px] leading-relaxed text-stone-600 dark:text-stone-300">
             {t("location.sheetSource", { source: record.source })}
           </p>
         </div>
