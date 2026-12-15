@@ -20,7 +20,7 @@ describe("CommandPalette (PG-21)", () => {
       </MemoryRouter>
     );
     const trigger = screen.getByRole("button", {
-      name: /^Ctrl K: Buka pencarian perintah$/,
+      name: /^Cari… Ctrl K: Buka pencarian perintah$/,
     });
     trigger.focus();
     fireEvent.click(trigger);

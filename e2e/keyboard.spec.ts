@@ -13,7 +13,7 @@ test.describe("overflow menu keyboard journey", () => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await gotoRoute(page, "/");
     const trigger = page
-      .getByRole("button", { name: /lainnya|more/i })
+      .getByRole("button", { name: /lainnya|more|jelajahi|explore/i })
       .filter({ visible: true })
       .first();
     await trigger.focus();

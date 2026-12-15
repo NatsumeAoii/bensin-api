@@ -262,7 +262,7 @@ export function CommandPalette() {
       <button
         type="button"
         onClick={openPalette}
-        aria-label={`Ctrl K: ${t("palette.open")}`}
+        aria-label={`${t("palette.searchLabel")} Ctrl K: ${t("palette.open")}`}
         aria-haspopup="dialog"
         className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full border border-stone-200 bg-white text-stone-500 transition-colors hover:border-stone-300 hover:text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 lg:w-44 lg:justify-start lg:px-3.5 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-stone-200"
       >
