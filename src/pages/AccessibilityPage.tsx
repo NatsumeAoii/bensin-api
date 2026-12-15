@@ -4,7 +4,10 @@ import { useTranslation } from "@/i18n";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { siteCrumbs } from "@/utils/breadcrumbs";
 import { NotePanel } from "@/components/shared/NotePanel";
-import { TrustExternalLink, TrustSection } from "@/components/shared/TrustSection";
+import {
+  TrustExternalLink,
+  TrustSection,
+} from "@/components/shared/TrustSection";
 
 /** PG-19: accessibility statement with honest known gaps. */
 export default function AccessibilityPage() {

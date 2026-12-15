@@ -1,7 +1,11 @@
 import { describe, it, expect } from "vitest";
 import * as fc from "fast-check";
 import { extractDistinctProducts, getProductColor } from "@/utils/products";
-import type { ProvinceResponse, Product, Availability } from "@/types/fuels/api";
+import type {
+  ProvinceResponse,
+  Product,
+  Availability,
+} from "@/types/fuels/api";
 
 /**
  * Property 9: Distinct Product Name Extraction

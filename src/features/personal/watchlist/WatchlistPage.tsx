@@ -2,7 +2,10 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
 import { Bell, Eye, Trash2 } from "lucide-react";
 import { useFuelStore } from "@/features/fuels/fuel-store";
-import { useWatchlistStore, MAX_WATCHES } from "@/features/personal/watchlist/watchlist-store";
+import {
+  useWatchlistStore,
+  MAX_WATCHES,
+} from "@/features/personal/watchlist/watchlist-store";
 import { PRODUCT_ORDER } from "@/types/fuels/products";
 import { sortProductNames } from "@/utils/products";
 import { formatDeltaRupiah, formatPrice } from "@/utils/format";

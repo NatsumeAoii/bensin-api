@@ -42,10 +42,13 @@ const pageLoaders = {
   ranking: () => import("@/features/fuels/pages/RankingPage"),
   product: () => import("@/features/fuels/pages/ProductPage"),
   priceChanges: () => import("@/features/fuels/pages/PriceChangePage"),
-  locationOverview: () => import("@/features/locations/pages/LocationOverviewPage"),
+  locationOverview: () =>
+    import("@/features/locations/pages/LocationOverviewPage"),
   locationFamily: () => import("@/features/locations/pages/LocationFamilyPage"),
-  locationSpbuProvince: () => import("@/features/locations/pages/LocationSpbuProvincePage"),
-  locationRecords: () => import("@/features/locations/pages/LocationRecordsPage"),
+  locationSpbuProvince: () =>
+    import("@/features/locations/pages/LocationSpbuProvincePage"),
+  locationRecords: () =>
+    import("@/features/locations/pages/LocationRecordsPage"),
   locationSearch: () => import("@/features/locations/pages/LocationSearchPage"),
   trip: () => import("@/features/trip/TripPage"),
   watchlist: () => import("@/features/personal/watchlist/WatchlistPage"),

@@ -2,7 +2,10 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { LocationFamily } from "@/types/locations/location";
 import { LOCATION_FAMILIES } from "@/types/locations/location";
-import { attachCrossTabSync, createVersionedStorage } from "@/app/stores/persisted";
+import {
+  attachCrossTabSync,
+  createVersionedStorage,
+} from "@/app/stores/persisted";
 
 export const MAX_SHORTLIST = 100;
 export const SHORTLIST_STORAGE_KEY = "bbm-shortlist-v1";

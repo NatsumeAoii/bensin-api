@@ -6,7 +6,10 @@ import {
   Zap,
   type LucideIcon,
 } from "lucide-react";
-import type { LocationBadge, LocationBadgeTone } from "@/types/locations/location";
+import type {
+  LocationBadge,
+  LocationBadgeTone,
+} from "@/types/locations/location";
 
 const toneClass: Record<LocationBadgeTone, string> = {
   accent:

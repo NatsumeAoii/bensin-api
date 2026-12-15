@@ -1,6 +1,9 @@
 import { useId } from "react";
 import { Bookmark, BookmarkCheck } from "lucide-react";
-import { MAX_BOOKMARKS, useBookmarkStore } from "@/features/personal/bookmarks/bookmark-store";
+import {
+  MAX_BOOKMARKS,
+  useBookmarkStore,
+} from "@/features/personal/bookmarks/bookmark-store";
 import { Tooltip, useToast } from "@/components/ui";
 import { useTranslation } from "@/i18n";
 

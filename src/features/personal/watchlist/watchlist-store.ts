@@ -1,7 +1,10 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { isValidSlug } from "@/utils/slug";
-import { attachCrossTabSync, createVersionedStorage } from "@/app/stores/persisted";
+import {
+  attachCrossTabSync,
+  createVersionedStorage,
+} from "@/app/stores/persisted";
 
 export const MAX_WATCHES = 50;
 export const WATCHLIST_STORAGE_KEY = "bbm-watchlist-v1";

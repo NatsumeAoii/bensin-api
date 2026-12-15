@@ -1,7 +1,11 @@
 import { describe, it, expect } from "vitest";
 import * as fc from "fast-check";
 import { sortByPrice } from "@/utils/sort";
-import type { ProvinceResponse, Product, Availability } from "@/types/fuels/api";
+import type {
+  ProvinceResponse,
+  Product,
+  Availability,
+} from "@/types/fuels/api";
 
 /**
  * Property 10: Price Sort with Nulls Last

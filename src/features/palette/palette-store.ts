@@ -1,6 +1,9 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import { attachCrossTabSync, createVersionedStorage } from "@/app/stores/persisted";
+import {
+  attachCrossTabSync,
+  createVersionedStorage,
+} from "@/app/stores/persisted";
 
 export const MAX_RECENTS = 8;
 export const PALETTE_RECENTS_KEY = "bbm-palette-recents-v1";

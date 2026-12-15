@@ -1,7 +1,10 @@
 import { useLocation } from "react-router";
 import { BookmarkPlus, Check } from "lucide-react";
 import type { LocationRecord } from "@/types/locations/location";
-import { useShortlistStore, shortlistEntryId } from "@/features/personal/shortlist/shortlist-store";
+import {
+  useShortlistStore,
+  shortlistEntryId,
+} from "@/features/personal/shortlist/shortlist-store";
 import { useToast } from "@/components/ui";
 import { useTranslation } from "@/i18n";
 

@@ -1,6 +1,9 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import { attachCrossTabSync, createVersionedStorage } from "@/app/stores/persisted";
+import {
+  attachCrossTabSync,
+  createVersionedStorage,
+} from "@/app/stores/persisted";
 
 export const MAX_SAVED_VIEWS = 30;
 export const SAVED_VIEWS_STORAGE_KEY = "bbm-saved-views-v1";

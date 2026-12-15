@@ -7,7 +7,10 @@ import {
   ExternalLink,
 } from "lucide-react";
 import type { LocationRecord } from "@/types/locations/location";
-import { buildMapsSearchUrl, isUsableAddress } from "@/features/locations/location";
+import {
+  buildMapsSearchUrl,
+  isUsableAddress,
+} from "@/features/locations/location";
 import { copyText } from "@/components/ui/copy-text";
 import { useTranslation } from "@/i18n";
 

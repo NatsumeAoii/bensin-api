@@ -3,7 +3,10 @@ import { Link, useParams } from "react-router";
 import { ArrowRight, MapPin, Search } from "lucide-react";
 import { useLocationStore } from "@/features/locations/location-store";
 import { useFuelStore } from "@/features/fuels/fuel-store";
-import { addressPercent, formatLocationCount } from "@/features/locations/location";
+import {
+  addressPercent,
+  formatLocationCount,
+} from "@/features/locations/location";
 import { stringField, useUrlState } from "@/hooks/use-url-state";
 import { useDebouncedCallback } from "@/hooks/use-debounce";
 import { isValidSlug } from "@/utils/slug";
