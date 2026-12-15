@@ -1,6 +1,7 @@
-import { screen, fireEvent } from "@testing-library/react";
-import { describe, it, expect, vi } from "vitest";
+import { screen, fireEvent, act } from "@testing-library/react";
+import { afterEach, describe, it, expect, vi } from "vitest";
 import { ErrorState } from "@/components/ErrorState";
+import { ApiError } from "@/api/client";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("ErrorState", () => {
@@ -46,14 +47,55 @@ describe("ErrorState", () => {
     expect(onRetry).not.toHaveBeenCalled();
   });
 
-  it("uses aria-live='assertive' for screen reader announcement", () => {
+  it("relies on role=alert semantics without a redundant aria-live", () => {
     const onRetry = vi.fn();
     renderWithI18n(
       <ErrorState message="Koneksi terlalu lama" onRetry={onRetry} />
     );
 
     const alert = screen.getByRole("alert");
-    expect(alert).toHaveAttribute("aria-live", "assertive");
+    expect(alert).not.toHaveAttribute("aria-live");
+  });
+
+  it("never shows a retry prompt for a cancelled request", () => {
+    const onRetry = vi.fn();
+    renderWithI18n(
+      <ErrorState message={new ApiError("CANCELLED")} onRetry={onRetry} />
+    );
+
+    expect(screen.queryByRole("button")).not.toBeInTheDocument();
+  });
+
+  it("counts down Retry-After before enabling retry on transient errors", () => {
+    vi.useFakeTimers();
+    try {
+      const onRetry = vi.fn();
+      renderWithI18n(
+        <ErrorState
+          message={
+            new ApiError("HTTP_ERROR", { status: 503, retryAfterMs: 3000 })
+          }
+          onRetry={onRetry}
+        />
+      );
+
+      const button = screen.getByRole("button", { name: /3 detik/ });
+      expect(button).toBeDisabled();
+
+      act(() => {
+        vi.advanceTimersByTime(3000);
+      });
+
+      expect(
+        screen.getByRole("button", { name: "Coba Lagi" })
+      ).not.toBeDisabled();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  afterEach(() => {
+    vi.useRealTimers();
   });
 
   it("shows 'Coba Lagi' button text when not disabled", () => {

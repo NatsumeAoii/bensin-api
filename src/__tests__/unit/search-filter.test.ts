@@ -1,5 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { filterProvinces } from "@/utils/search";
+import {
+  filterByName,
+  filterProvinces,
+  matchesSearchQuery,
+} from "@/utils/search";
 import type { IndexProvinceEntry } from "@/types/api";
 
 function makeProvince(name: string): IndexProvinceEntry {
@@ -20,6 +24,7 @@ const provinces: IndexProvinceEntry[] = [
   makeProvince("Jawa Timur"),
   makeProvince("Bali"),
   makeProvince("DKI Jakarta"),
+  makeProvince("DI Yogyakarta"),
 ];
 
 describe("filterProvinces", () => {
@@ -65,5 +70,47 @@ describe("filterProvinces", () => {
     const result = filterProvinces(provinces, "jak");
     expect(result).toHaveLength(1);
     expect(result[0].name).toBe("DKI Jakarta");
+  });
+
+  it("returns all provinces for a whitespace-only query (UT-18 regression)", () => {
+    expect(filterProvinces(provinces, "   ")).toEqual(provinces);
+    expect(filterProvinces(provinces, " \t\n ")).toEqual(provinces);
+  });
+
+  it("requires every token to match (token AND)", () => {
+    const result = filterProvinces(provinces, "jawa barat");
+    expect(result.map((p) => p.name)).toEqual(["Jawa Barat"]);
+    expect(filterProvinces(provinces, "jawa xyz")).toEqual([]);
+  });
+
+  it("resolves the jogja alias to Yogyakarta", () => {
+    expect(filterProvinces(provinces, "jogja").map((p) => p.name)).toEqual([
+      "DI Yogyakarta",
+    ]);
+    expect(filterProvinces(provinces, "yogyakarta").map((p) => p.name)).toEqual(
+      ["DI Yogyakarta"]
+    );
+  });
+
+  it("resolves the dki alias to Jakarta", () => {
+    expect(filterProvinces(provinces, "dki").map((p) => p.name)).toEqual([
+      "DKI Jakarta",
+    ]);
+  });
+
+  it("matches diacritics-insensitively", () => {
+    const items = [{ name: "Résumé Utara" }, { name: "Biasa Selatan" }];
+    expect(filterByName(items, (i) => i.name, "resume")).toEqual([items[0]]);
+    expect(matchesSearchQuery("Résumé Utara", "RESUME")).toBe(true);
+  });
+
+  it("does not crash on prototype-polluting tokens", () => {
+    expect(() => filterProvinces(provinces, "__proto__")).not.toThrow();
+    expect(filterProvinces(provinces, "__proto__")).toEqual([]);
+    expect(filterProvinces(provinces, "constructor")).toEqual([]);
+  });
+
+  it("trims surrounding whitespace before matching", () => {
+    expect(filterProvinces(provinces, "  bali  ")).toHaveLength(1);
   });
 });

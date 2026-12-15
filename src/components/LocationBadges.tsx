@@ -1,3 +1,11 @@
+import {
+  AlertTriangle,
+  CheckCircle2,
+  Info,
+  Tag,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
 import type { LocationBadge, LocationBadgeTone } from "@/types/location";
 
 const toneClass: Record<LocationBadgeTone, string> = {
@@ -7,6 +15,18 @@ const toneClass: Record<LocationBadgeTone, string> = {
   good: "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300",
   warn: "bg-amber-50 text-amber-800 dark:bg-amber-950/40 dark:text-amber-300",
   neutral: "bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300",
+};
+
+/**
+ * Tone → icon. Every badge carries an icon *and* its text label, so meaning
+ * never depends on colour alone (CMPX-24).
+ */
+const toneIcon: Record<LocationBadgeTone, LucideIcon> = {
+  accent: Zap,
+  accent2: Info,
+  good: CheckCircle2,
+  warn: AlertTriangle,
+  neutral: Tag,
 };
 
 interface LocationBadgesProps {
@@ -21,15 +41,19 @@ export function LocationBadges({
   if (badges.length === 0) return null;
 
   return (
-    <div className={`flex flex-wrap gap-1 ${className}`}>
-      {badges.map((badge) => (
-        <span
-          key={`${badge.label}-${badge.tone}`}
-          className={`inline-flex items-center rounded-full px-2 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
-        >
-          {badge.label}
-        </span>
-      ))}
+    <div className={`flex flex-wrap gap-[3px] ${className}`}>
+      {badges.map((badge) => {
+        const Icon = toneIcon[badge.tone];
+        return (
+          <span
+            key={`${badge.label}-${badge.tone}`}
+            className={`inline-flex items-center gap-[3px] rounded-full px-2 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
+          >
+            <Icon size={11} aria-hidden="true" className="shrink-0" />
+            {badge.label}
+          </span>
+        );
+      })}
     </div>
   );
 }

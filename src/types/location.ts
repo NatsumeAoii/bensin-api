@@ -4,224 +4,87 @@
  * The location feed is separate from the v1 fuel snapshot. It has no
  * coordinates: every record carries text only, and Maps links are search
  * handoffs rather than verified pins.
+ *
+ * Wire types are derived from the runtime schemas in `./location-schemas`
+ * with `z.infer` (TY-01), including the per-family freshness fields
+ * (`generated_at` / `synced_at` / `status`, TY-06). The normalized
+ * `LocationRecord` / `LocationIndexItem` shapes at the bottom are UI-level
+ * types built by `src/utils/location.ts`, not wire shapes.
  */
+import type { z } from "./zod";
+import { locationFamilySchema } from "./location-schemas";
+import type {
+  brightCityIndexEntrySchema,
+  brightCityResponseSchema,
+  brightIndexSchema,
+  brightOutletSchema,
+  evIndexSchema,
+  evOutletSchema,
+  evProvinceIndexEntrySchema,
+  evProvinceResponseSchema,
+  locationCatalogSchema,
+  locationCatalogSectionSchema,
+  locationFamilyMetaSchema,
+  locationSummarySchema,
+  locationValidationCheckSchema,
+  lpgIndexSchema,
+  lpgLocationSchema,
+  lpgProvinceIndexEntrySchema,
+  lpgProvinceResponseSchema,
+  spbuCityIndexEntrySchema,
+  spbuCityResponseSchema,
+  spbuIndexSchema,
+  spbuOutletSchema,
+  spbuProvinceIndexEntrySchema,
+} from "./location-schemas";
 
-export const LOCATION_FAMILIES = ["spbu", "lpg", "ev", "bright"] as const;
+export const LOCATION_FAMILIES = locationFamilySchema.options;
 
-export type LocationFamily = (typeof LOCATION_FAMILIES)[number];
+export type LocationFamily = z.infer<typeof locationFamilySchema>;
 
-export type LocationPartition = "city" | "province";
+export type LocationPartition = z.infer<
+  typeof locationFamilyMetaSchema
+>["partition"];
 
-export interface LocationFamilyMeta {
-  id: LocationFamily;
-  label: string;
-  total: number;
-  unit: string;
-  partition: LocationPartition;
-  provinces?: number;
-  cities?: boolean;
-}
+export type LocationFamilyMeta = z.infer<typeof locationFamilyMetaSchema>;
+export type LocationCatalogSection = z.infer<
+  typeof locationCatalogSectionSchema
+>;
+export type LocationCatalogResponse = z.infer<typeof locationCatalogSchema>;
+export type LocationValidationCheck = z.infer<
+  typeof locationValidationCheckSchema
+>;
+export type LocationSummaryResponse = z.infer<typeof locationSummarySchema>;
 
-export interface LocationCatalogSection {
-  id: string;
-  label: string;
-  kind: string;
-  total: number;
-  unit: string;
-}
+export type SpbuCityIndexEntry = z.infer<typeof spbuCityIndexEntrySchema>;
+export type SpbuProvinceIndexEntry = z.infer<
+  typeof spbuProvinceIndexEntrySchema
+>;
+export type SpbuIndexResponse = z.infer<typeof spbuIndexSchema>;
 
-export interface LocationCatalogResponse {
-  version: string;
-  sections: LocationCatalogSection[];
-  families: LocationFamilyMeta[];
-}
+export type LpgProvinceIndexEntry = z.infer<typeof lpgProvinceIndexEntrySchema>;
+export type LpgIndexResponse = z.infer<typeof lpgIndexSchema>;
 
-export interface LocationValidationCheck {
-  name: string;
-  expected: number;
-  actual: number;
-  excluded?: number;
-  note?: string;
-  ok: boolean;
-}
+export type EvProvinceIndexEntry = z.infer<typeof evProvinceIndexEntrySchema>;
+export type EvIndexResponse = z.infer<typeof evIndexSchema>;
 
-export interface LocationSummaryResponse {
-  prices: {
-    provinces: number;
-    products: number;
-    source_status: string;
-    pertamina_updated_at: string | null;
-    synced_at: string;
-    history_provinces: number;
-    history_points: number;
-  };
-  totals: {
-    spbu: number;
-    lpg: number;
-    ev: number;
-    bright: number;
-    outlets: number;
-  };
-  ev: {
-    spklu: number;
-    spbklu: number;
-    provinces: number;
-  };
-  provinces: {
-    spbu: number;
-    lpg: number;
-    ev: number;
-  };
-  cities: {
-    bright: number;
-  };
-  validation: {
-    source: string;
-    checks: LocationValidationCheck[];
-    all_ok: boolean;
-  };
-  excluded: Record<string, Record<string, number>>;
-}
-
-export interface SpbuCityIndexEntry {
-  name: string;
-  count: number;
-}
-
-export interface SpbuProvinceIndexEntry {
-  name: string;
-  province_slug: string;
-  count: number;
-  cities: Record<string, SpbuCityIndexEntry>;
-}
-
-export interface SpbuIndexResponse {
-  family: "spbu";
-  total: number;
-  province_count: number;
-  provinces: Record<string, SpbuProvinceIndexEntry>;
-}
-
-export interface LpgProvinceIndexEntry {
-  name: string;
-  province_slug: string;
-  count: number;
-  agent_count: number;
-  outlet_count: number;
-}
-
-export interface LpgIndexResponse {
-  family: "lpg";
-  total: number;
-  province_count: number;
-  provinces: Record<string, LpgProvinceIndexEntry>;
-}
-
-export interface EvProvinceIndexEntry {
-  name: string;
-  province_slug: string;
-  count: number;
-  spklu_count: number;
-  spbklu_count: number;
-}
-
-export interface EvIndexResponse {
-  family: "ev";
-  total: number;
-  spklu_total: number;
-  spbklu_total: number;
-  province_count: number;
-  provinces: Record<string, EvProvinceIndexEntry>;
-}
-
-export interface BrightCityIndexEntry {
-  name: string;
-  city_slug: string;
-  count: number;
-  stores: number;
-  cafes: number;
-}
-
-export interface BrightIndexResponse {
-  family: "bright";
-  total: number;
-  city_count: number;
-  cities: Record<string, BrightCityIndexEntry>;
-}
+export type BrightCityIndexEntry = z.infer<typeof brightCityIndexEntrySchema>;
+export type BrightIndexResponse = z.infer<typeof brightIndexSchema>;
 
 export type LocationIndexResponse =
   SpbuIndexResponse | LpgIndexResponse | EvIndexResponse | BrightIndexResponse;
 
-export interface SpbuOutlet {
-  id: string;
-  address: string | null;
-}
+export type SpbuOutlet = z.infer<typeof spbuOutletSchema>;
+export type SpbuCityResponse = z.infer<typeof spbuCityResponseSchema>;
 
-export interface SpbuCityResponse {
-  family: "spbu";
-  province: string;
-  province_slug: string;
-  city: string;
-  city_slug: string;
-  count: number;
-  outlets: SpbuOutlet[];
-}
+export type LpgLocation = z.infer<typeof lpgLocationSchema>;
+export type LpgProvinceResponse = z.infer<typeof lpgProvinceResponseSchema>;
 
-export interface LpgLocation {
-  id: string;
-  name: string;
-  type: string;
-  city: string;
-  address: string | null;
-}
+export type EvOutlet = z.infer<typeof evOutletSchema>;
+export type EvProvinceResponse = z.infer<typeof evProvinceResponseSchema>;
 
-export interface LpgProvinceResponse {
-  family: "lpg";
-  province: string;
-  province_slug: string;
-  count: number;
-  agent_count: number;
-  outlet_count: number;
-  locations: LpgLocation[];
-}
-
-export interface EvOutlet {
-  id: string;
-  city: string;
-  address: string | null;
-  spklu: boolean;
-  spbklu: boolean;
-  spklu_brand: string | null;
-  spbklu_brand: string | null;
-}
-
-export interface EvProvinceResponse {
-  family: "ev";
-  province: string;
-  province_slug: string;
-  count: number;
-  spklu_count: number;
-  spbklu_count: number;
-  outlets: EvOutlet[];
-}
-
-export interface BrightOutlet {
-  id: number;
-  kind: "store" | "cafe";
-  name: string;
-  city: string;
-  address: string | null;
-}
-
-export interface BrightCityResponse {
-  family: "bright";
-  city: string;
-  city_slug: string;
-  count: number;
-  stores: number;
-  cafes: number;
-  outlets: BrightOutlet[];
-}
+export type BrightOutlet = z.infer<typeof brightOutletSchema>;
+export type BrightCityResponse = z.infer<typeof brightCityResponseSchema>;
 
 export type LocationPayload =
   | SpbuCityResponse
@@ -269,4 +132,5 @@ export interface LocationIndexItem {
   spbkluCount?: number;
   stores?: number;
   cafes?: number;
+  addressCount?: number;
 }

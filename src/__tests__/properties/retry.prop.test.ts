@@ -88,7 +88,7 @@ describe("Property 12: Retry Maximum Invariant", () => {
               );
             } else {
               vi.mocked(apiClient.getIndex).mockRejectedValueOnce(
-                new ApiError("Gagal memuat data", "NETWORK_ERROR")
+                new ApiError("NETWORK_ERROR")
               );
             }
 
@@ -151,7 +151,7 @@ describe("Property 12: Retry Maximum Invariant", () => {
         // Simulate `failuresBefore` consecutive failures
         for (let i = 0; i < failuresBefore; i++) {
           vi.mocked(apiClient.getIndex).mockRejectedValueOnce(
-            new ApiError("Gagal memuat data", "NETWORK_ERROR")
+            new ApiError("NETWORK_ERROR")
           );
           useFuelStore.setState({ index: null });
           await useFuelStore.getState().fetchIndex();
@@ -195,7 +195,7 @@ describe("Property 12: Retry Maximum Invariant", () => {
         // Cause exactly 3 failures
         for (let i = 0; i < 3; i++) {
           vi.mocked(apiClient.getIndex).mockRejectedValueOnce(
-            new ApiError("Gagal memuat data", "NETWORK_ERROR")
+            new ApiError("NETWORK_ERROR")
           );
           useFuelStore.setState({ index: null });
           await useFuelStore.getState().fetchIndex();

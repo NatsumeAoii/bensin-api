@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getAdjacentSlugs } from "@/utils/province-nav";
+import { getAdjacentSlugs, PROVINCE_NAV_HINT } from "@/utils/province-nav";
 import type { IndexProvinceEntry } from "@/types/api";
 
 function makeEntry(name: string, slug: string): IndexProvinceEntry {
@@ -66,6 +66,22 @@ describe("getAdjacentSlugs", () => {
     expect(result.prev).toBeNull();
     expect(result.next).toBeNull();
     expect(result.index).toBe(-1);
+  });
+
+  it("never wraps around at either boundary", () => {
+    const first = getAdjacentSlugs(provinces, "aceh");
+    const last = getAdjacentSlugs(provinces, "papua");
+    expect(first.prev).toBeNull();
+    expect(last.next).toBeNull();
+    expect(first.prev?.slug).not.toBe("papua");
+    expect(last.next?.slug).not.toBe("aceh");
+  });
+
+  it("exposes the arrow-key hint contract", () => {
+    expect(PROVINCE_NAV_HINT.prevKey).toBe("ArrowLeft");
+    expect(PROVINCE_NAV_HINT.nextKey).toBe("ArrowRight");
+    expect(PROVINCE_NAV_HINT.prevLabel).toBe("←");
+    expect(PROVINCE_NAV_HINT.nextLabel).toBe("→");
   });
 
   it("sorts alphabetically by Indonesian locale", () => {

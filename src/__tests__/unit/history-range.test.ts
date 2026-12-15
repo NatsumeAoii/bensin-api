@@ -1,5 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { filterByRange } from "@/utils/history-range";
+import {
+  filterByRange,
+  HISTORY_RANGE_DAYS,
+  historyRangeDays,
+} from "@/utils/history-range";
 import type { HistoryPoint } from "@/types/api";
 
 const NOW = new Date("2026-06-30T00:00:00Z");
@@ -60,6 +64,60 @@ describe("filterByRange", () => {
     const points = [point("not-a-date", 9999), point("2026-06-20", 11000)];
     const result = filterByRange(points, 30, NOW);
     expect(result).toEqual([point("2026-06-20", 11000)]);
+  });
+
+  it("includes a point exactly on the cutoff day, once (UT-07 boundary)", () => {
+    // NOW is 2026-06-30 (UTC midnight); 30-day window starts 2026-05-31.
+    const boundary = point("2026-05-31", 10000);
+    const result = filterByRange(
+      [point("2026-05-01", 9000), boundary, point("2026-06-15", 11000)],
+      30,
+      NOW
+    );
+    expect(result.filter((p) => p.date === boundary.date)).toHaveLength(1);
+    // The pre-window point still carries in as the step anchor.
+    expect(result).toEqual([
+      point("2026-05-01", 9000),
+      boundary,
+      point("2026-06-15", 11000),
+    ]);
+  });
+
+  it("treats the boundary day-granularly regardless of now's time of day", () => {
+    const afternoon = new Date("2026-06-30T15:30:00Z");
+    const result = filterByRange(
+      [point("2026-05-31", 10000), point("2026-06-15", 11000)],
+      30,
+      afternoon
+    );
+    expect(result.map((p) => p.date)).toContain("2026-05-31");
+  });
+
+  it("collapses same-day duplicates keeping the last point", () => {
+    const result = filterByRange(
+      [
+        point("2026-06-10", 10000),
+        point("2026-06-10", 10500),
+        point("2026-06-20", 11000),
+      ],
+      30,
+      NOW
+    );
+    expect(result).toEqual([
+      point("2026-06-10", 10500),
+      point("2026-06-20", 11000),
+    ]);
+  });
+
+  it("exports the preset day map for UI pills (UT-07)", () => {
+    expect(HISTORY_RANGE_DAYS).toEqual({
+      "1m": 30,
+      "3m": 90,
+      "1y": 365,
+      all: null,
+    });
+    expect(historyRangeDays("3m")).toBe(90);
+    expect(historyRangeDays("all")).toBeNull();
   });
 
   it("handles a single point inside the window", () => {

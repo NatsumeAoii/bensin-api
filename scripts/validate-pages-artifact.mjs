@@ -41,6 +41,32 @@ for (const directive of [
     throw new Error(`Pages artifact CSP is missing: ${directive}`);
   }
 }
+// Every inline script's CSP sha256 must match the hash a browser
+// computes: browsers normalize CRLF/CR to LF (HTML input-stream rules)
+// before hashing, so a build produced from a CRLF checkout must hash
+// the normalized text or the inline boot script is blocked everywhere.
+{
+  const cspHashes = new Set(
+    [...indexHtmlText.matchAll(/'sha256-([A-Za-z0-9+/=]+)'/g)].map(
+      (match) => match[1]
+    )
+  );
+  const inlineScripts = [...indexHtmlText.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(
+    (match) => match[1]
+  );
+  if (inlineScripts.length === 0) {
+    throw new Error("Pages artifact index.html has no inline script to hash");
+  }
+  for (const script of inlineScripts) {
+    const normalized = script.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+    const digest = createHash("sha256").update(normalized).digest("base64");
+    if (!cspHashes.has(digest)) {
+      throw new Error(
+        `Pages artifact CSP sha256 mismatch for an inline script (expected ${digest} in CSP)`
+      );
+    }
+  }
+}
 
 const webManifest = JSON.parse(
   await readFile(join(root, "manifest.webmanifest"), "utf8")

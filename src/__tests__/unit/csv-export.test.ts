@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { exportToCsv } from "@/utils/csv-export";
+import { buildCsv, exportToCsv, sanitizeCsvFilename } from "@/utils/csv-export";
+import { downloadText } from "@/utils/download";
 
 let capturedBlob: Blob | null = null;
 let clickSpy: ReturnType<typeof vi.spyOn>;
@@ -44,13 +45,44 @@ describe("exportToCsv", () => {
   it("includes header and data rows", async () => {
     exportToCsv("test.csv", ["Name", "Value"], [["foo", 42]]);
     const text = await getBlobContent();
-    expect(text).toBe("\uFEFFName,Value\nfoo,42");
+    expect(text).toBe("\uFEFFName,Value\r\nfoo,42");
+  });
+
+  it("uses CRLF line endings per RFC 4180 (UT-03)", async () => {
+    exportToCsv(
+      "test.csv",
+      ["A", "B"],
+      [
+        [1, 2],
+        [3, 4],
+      ]
+    );
+    const text = await getBlobContent();
+    expect(text).toBe("\uFEFFA,B\r\n1,2\r\n3,4");
+    expect(text.replaceAll("\r\n", "")).not.toContain("\n");
   });
 
   it("escapes commas, quotes, and newlines", async () => {
     exportToCsv("test.csv", ["X"], [["a,b", 'say "hi"', "line1\nline2"]]);
     const text = await getBlobContent();
-    expect(text).toBe('\uFEFFX\n"a,b","say ""hi""","line1\nline2"');
+    expect(text).toBe('\uFEFFX\r\n"a,b","say ""hi""","line1\nline2"');
+  });
+
+  it("pads short rows to the header width without dropping extra cells", () => {
+    expect(buildCsv(["A", "B", "C"], [[1], [1, 2, 3, 4]])).toBe(
+      "\uFEFFA,B,C\r\n1,,\r\n1,2,3,4"
+    );
+  });
+
+  it("throws on an empty header list", () => {
+    expect(() => buildCsv([], [[1]])).toThrow(/at least one header/);
+  });
+
+  it("throws on duplicate headers in dev (S01 guard)", () => {
+    // Vitest runs with import.meta.env.DEV=true.
+    expect(() => buildCsv(["Price", "price"], [[1, 2]])).toThrow(
+      /Duplicate CSV header/
+    );
   });
 
   it("neutralizes formula-leading cells", async () => {
@@ -68,6 +100,18 @@ describe("exportToCsv", () => {
     expect(text).toContain(`"'\rbar"`);
   });
 
+  it("sanitizes filenames and guarantees the .csv suffix", () => {
+    expect(sanitizeCsvFilename("riwayat-aceh-pertalite-1y.csv")).toBe(
+      "riwayat-aceh-pertalite-1y.csv"
+    );
+    expect(sanitizeCsvFilename("../evil/path/report")).toBe("report.csv");
+    expect(sanitizeCsvFilename('a:b*c?"<>|d')).toBe("a-b-c-----d.csv");
+    expect(sanitizeCsvFilename("my report final")).toBe("my-report-final.csv");
+    expect(sanitizeCsvFilename("")).toBe("download.csv");
+    expect(sanitizeCsvFilename("...")).toBe("download.csv");
+    expect(sanitizeCsvFilename("UPPER.CSV")).toBe("UPPER.csv");
+  });
+
   it("starts with UTF-8 BOM for Excel compatibility", async () => {
     exportToCsv("test.csv", ["H"], [[1]]);
     const bytes = await getBlobBytes();
@@ -82,6 +126,13 @@ describe("exportToCsv", () => {
     expect(appendSpy).toHaveBeenCalledOnce();
     expect(clickSpy).toHaveBeenCalledOnce();
     expect(document.querySelector("a[download]")).toBeNull();
+  });
+
+  it("downloadText saves text content with the given filename (UT-25)", async () => {
+    downloadText("digest.md", "# Ringkasan", "text/markdown;charset=utf-8");
+    expect(clickSpy).toHaveBeenCalledOnce();
+    expect(capturedBlob?.type).toBe("text/markdown;charset=utf-8");
+    expect(await capturedBlob!.text()).toBe("# Ringkasan");
   });
 
   it("defers object-URL revocation until after the click task", () => {

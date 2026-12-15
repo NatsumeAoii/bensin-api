@@ -49,23 +49,53 @@ describe("BookmarkedSection", () => {
     expect(screen.getByText("2 tersimpan")).toBeInTheDocument();
   });
 
-  it("clear all button requires confirmation", () => {
+  it("clear all button requires confirmation via dialog", () => {
     useBookmarkStore.setState({ bookmarks: ["aceh"] });
     renderSection();
 
-    const clearBtn = screen.getByText("Hapus semua");
-    fireEvent.click(clearBtn);
+    fireEvent.click(screen.getByText("Hapus semua"));
 
-    // First click shows confirmation
+    // First click opens the confirm dialog; nothing is cleared yet.
+    expect(screen.getByRole("dialog")).toBeInTheDocument();
     expect(
       screen.getByText("Hapus semua provinsi tersimpan?")
     ).toBeInTheDocument();
     expect(useBookmarkStore.getState().bookmarks).toEqual(["aceh"]);
 
-    // Second click actually clears
-    const confirmBtn = screen.getByText("Hapus semua");
-    fireEvent.click(confirmBtn);
+    // Cancel is localized, never a hardcoded aria-label.
+    const dialog = screen.getByRole("dialog");
+    fireEvent.click(
+      Array.from(dialog.querySelectorAll("button")).find(
+        (b) => b.textContent === "Batal"
+      )!
+    );
+    expect(useBookmarkStore.getState().bookmarks).toEqual(["aceh"]);
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+
+    // Confirming actually clears, and the snapshot survives for undo.
+    fireEvent.click(screen.getByText("Hapus semua"));
+    const confirmDialog = screen.getByRole("dialog");
+    fireEvent.click(
+      Array.from(confirmDialog.querySelectorAll("button")).find(
+        (b) => b.textContent === "Hapus semua"
+      )!
+    );
     expect(useBookmarkStore.getState().bookmarks).toEqual([]);
+    expect(useBookmarkStore.getState().lastCleared).toEqual(["aceh"]);
+  });
+
+  it("each chip has a labeled remove button with a 44px target", () => {
+    useBookmarkStore.setState({ bookmarks: ["aceh"] });
+    renderSection();
+
+    const removeBtn = screen.getByRole("button", {
+      name: "Hapus Aceh dari simpanan",
+    });
+    expect(removeBtn.className).toContain("min-h-[44px]");
+
+    fireEvent.click(removeBtn);
+    expect(useBookmarkStore.getState().bookmarks).toEqual([]);
+    expect(useBookmarkStore.getState().lastRemoved?.slug).toBe("aceh");
   });
 
   it("links navigate to province pages", () => {

@@ -106,4 +106,18 @@ describe("ShareButton", () => {
     // The action is not silent — a failure message is shown.
     expect(await screen.findByText("Gagal menyalin")).toBeInTheDocument();
   });
+
+  it("does not fall through to clipboard when native share fails (CMPX-17)", async () => {
+    const share = vi.fn().mockRejectedValue(new Error("share unavailable"));
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    cleanups.push(defineNavigatorProp("share", share));
+    cleanups.push(defineNavigatorProp("maxTouchPoints", 5));
+    cleanups.push(defineNavigatorProp("clipboard", { writeText }));
+
+    renderWithI18n(<ShareButton title="Harga BBM Aceh" text="Lihat harga" />);
+    fireEvent.click(screen.getByRole("button"));
+
+    expect(await screen.findByText("Gagal menyalin")).toBeInTheDocument();
+    expect(writeText).not.toHaveBeenCalled();
+  });
 });

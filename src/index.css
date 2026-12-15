@@ -69,6 +69,41 @@
   html {
     overflow-x: hidden;
     max-width: 100vw;
+    /* R-11: stop iOS Safari auto-zooming inputs/text on focus. */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scrollbar-width: thin;
+    scrollbar-color: #a8a29e transparent;
+  }
+
+  html.dark {
+    scrollbar-color: #57534e transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #a8a29e;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  html.dark ::-webkit-scrollbar-thumb {
+    background-color: #57534e;
+  }
+
+  ::selection {
+    background-color: #fed7aa;
+    color: #7c2d12;
+  }
+
+  html.dark ::selection {
+    background-color: #9a3412;
+    color: #ffedd5;
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -100,8 +135,10 @@
     background-color: #0c0a09;
   }
 
+  /* R-08: #f97316 on white is 2.80:1 (fails WCAG 1.4.11 3:1);
+     #c2410c is 5.18:1. Dark keeps #fb923c (8.73:1 on #0c0a09). */
   :focus-visible {
-    outline: 2px solid #f97316;
+    outline: 2px solid #c2410c;
     outline-offset: 2px;
   }
 
@@ -116,6 +153,70 @@
       --tw-backdrop-blur: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       backdrop-filter: blur(8px);
+    }
+  }
+
+  /* R-10: Windows high-contrast / forced-colors mode. Native widgets
+     keep their system colors; author borders and focus must survive. */
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline: 2px solid Highlight;
+      outline-offset: 2px;
+    }
+
+    table th,
+    table td {
+      border: 1px solid CanvasText;
+    }
+
+    .card-glow {
+      box-shadow: none;
+      border: 1px solid CanvasText;
+    }
+  }
+
+  /* R-09: print. Header/footer/nav chrome and anything marked
+     data-print="hide" (action bars) stay off paper; tables repeat
+     their header and never split a row. */
+  @media print {
+    @page {
+      size: A4;
+      margin: 12mm;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-size: 10.5pt;
+    }
+
+    header,
+    footer,
+    nav,
+    [data-print="hide"] {
+      display: none !important;
+    }
+
+    main {
+      padding: 0 !important;
+    }
+
+    thead {
+      display: table-header-group;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .card-glow {
+      box-shadow: none;
+      border: 1px solid #d6d3d1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
     }
   }
 }
@@ -238,6 +339,19 @@
   @keyframes fade-in {
     from {
       opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.2s ease-out;
+  }
+
+  @keyframes enter-rise {
+    from {
+      opacity: 0;
       transform: translateY(8px);
     }
     to {
@@ -246,8 +360,38 @@
     }
   }
 
-  .animate-fade-in {
-    animation: fade-in 0.3s ease-out;
+  .animate-enter-rise {
+    animation: enter-rise 200ms ease-out;
+  }
+
+  @keyframes enter-drop {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-enter-drop {
+    animation: enter-drop 150ms ease-out;
+  }
+
+  @keyframes enter-fade-scale {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-enter-fade-scale {
+    animation: enter-fade-scale 180ms ease-out;
   }
 
   @keyframes location-sheet-in {
@@ -283,7 +427,10 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .animate-fade-in {
+    .animate-fade-in,
+    .animate-enter-rise,
+    .animate-enter-drop,
+    .animate-enter-fade-scale {
       animation: none;
     }
 
@@ -294,5 +441,18 @@
     .shimmer {
       animation: none;
     }
+  }
+
+  /* R-10: opt-in below-fold rendering hint for heavy sections
+     (charts, long tables, location lists). */
+  .content-visibility-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 480px;
+  }
+
+  /* R-09: opt-in exact color printing for small meaningful chips. */
+  .print-exact {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

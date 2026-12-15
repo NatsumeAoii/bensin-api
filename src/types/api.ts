@@ -1,106 +1,40 @@
 /**
- * TypeScript types matching the Pertamindex JSON response structures.
- * Source: generated static JSON under /v1/.
+ * TypeScript types for the Pertamindex JSON responses under `/v1/`.
+ *
+ * Every wire type is derived from the runtime schema in `./schemas` with
+ * `z.infer` (TY-01): the schema is the single source of truth, so a schema
+ * change that removes or renames a field fails `tsc` here instead of
+ * drifting silently. Hand-written flags kept below are UI-level aliases,
+ * not wire shapes.
  */
+import type { z } from "./zod";
+import type {
+  availabilitySchema,
+  historyFeedResponseSchema,
+  historyIndexEntrySchema,
+  historyIndexResponseSchema,
+  historyPointSchema,
+  historyResponseSchema,
+  indexProvinceEntrySchema,
+  indexResponseSchema,
+  nationalResponseSchema,
+  priceChangeEventSchema,
+  productSchema,
+  provinceResponseSchema,
+} from "./schemas";
 
-export interface IndexProvinceEntry {
-  name: string;
-  slug: string;
-  path: string;
-  pertamina_updated_at: string | null;
-  synced_at: string;
-  products_count: number;
-  file_size_bytes: number;
-}
+export type { KnownProductName, ProductName } from "./products";
+export { isKnownProductName } from "./products";
 
-export interface IndexResponse {
-  api_name: string;
-  version: string;
-  author: string;
-  github_repository: string;
-  synced_at: string;
-  pertamina_updated_at: string | null;
-  generated_at?: string;
-  source_status?: "fresh" | "fallback";
-  source_snapshot_at?: string | null;
-  source_fetched_at?: string | null;
-  source_hash?: string | null;
-  provinsi_count: number;
-  provinsi: Record<string, IndexProvinceEntry>;
-  endpoints: Record<string, string>;
-}
-
-export type Availability = "available" | "unavailable" | "unknown";
-
-export interface Product {
-  product: string;
-  price_rupiah: number | null;
-  availability: Availability;
-  pertamina_updated_at?: string;
-}
-
-export interface ProvinceResponse {
-  province: string;
-  province_slug: string;
-  pertamina_updated_at: string | null;
-  synced_at: string;
-  generated_at?: string;
-  source_status?: "fresh" | "fallback";
-  source_snapshot_at?: string | null;
-  source_fetched_at?: string | null;
-  source_hash?: string | null;
-  products: Product[];
-}
-
-export interface NationalResponse {
-  version: string;
-  synced_at: string;
-  pertamina_updated_at: string | null;
-  generated_at?: string;
-  source_status?: "fresh" | "fallback";
-  source_snapshot_at?: string | null;
-  source_fetched_at?: string | null;
-  source_hash?: string | null;
-  provinces: ProvinceResponse[];
-}
-
-export interface HistoryPoint {
-  date: string;
-  price_rupiah: number;
-}
-
-export interface HistoryResponse {
-  province: string;
-  province_slug: string;
-  products: Record<string, HistoryPoint[]>;
-}
-
-export interface HistoryIndexEntry {
-  slug: string;
-  name: string;
-  path: string;
-  point_count: number;
-}
-
-export interface HistoryIndexResponse {
-  count: number;
-  synced_at: string;
-  provinsi: HistoryIndexEntry[];
-}
-
-export interface PriceChangeEvent {
-  date: string;
-  province: string;
-  province_slug: string;
-  product: string;
-  old_price: number;
-  new_price: number;
-  change_absolute: number;
-  change_percent: number;
-}
-
-export interface HistoryFeedResponse {
-  synced_at: string;
-  count: number;
-  events: PriceChangeEvent[];
-}
+export type IndexProvinceEntry = z.infer<typeof indexProvinceEntrySchema>;
+export type IndexResponse = z.infer<typeof indexResponseSchema>;
+export type Availability = z.infer<typeof availabilitySchema>;
+export type Product = z.infer<typeof productSchema>;
+export type ProvinceResponse = z.infer<typeof provinceResponseSchema>;
+export type NationalResponse = z.infer<typeof nationalResponseSchema>;
+export type HistoryPoint = z.infer<typeof historyPointSchema>;
+export type HistoryResponse = z.infer<typeof historyResponseSchema>;
+export type HistoryIndexEntry = z.infer<typeof historyIndexEntrySchema>;
+export type HistoryIndexResponse = z.infer<typeof historyIndexResponseSchema>;
+export type PriceChangeEvent = z.infer<typeof priceChangeEventSchema>;
+export type HistoryFeedResponse = z.infer<typeof historyFeedResponseSchema>;

@@ -16,11 +16,12 @@ interface LocationPageHeaderProps {
   lede?: string;
   badges?: LocationHeaderBadge[];
   action?: ReactNode;
+  meta?: ReactNode;
 }
 
 /**
  * Location-specific wrapper around the shared editorial header so the
- * breadcrumb landmark keeps its directory-specific label.
+ * breadcrumb landmark keeps its directory-specific label (CMPX-18).
  */
 export function LocationPageHeader(props: LocationPageHeaderProps) {
   const { t } = useTranslation();

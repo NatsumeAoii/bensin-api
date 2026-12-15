@@ -32,6 +32,9 @@ var/
 *.egg
 
 # Test / coverage reports
+test-results/
+playwright-report/
+playwright/.cache/
 .tox/
 .nox/
 .coverage
@@ -68,6 +71,11 @@ Thumbs.db
 
 # Raw upstream payloads
 raw/
+
+# Local-only design/prototype experiments
+design-lab/
+prototype/
+data-baru/
 
 # Logs
 *.log

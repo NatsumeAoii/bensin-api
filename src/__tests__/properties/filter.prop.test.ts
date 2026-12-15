@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import fc from "fast-check";
-import { filterProvinces } from "@/utils/search";
+import { filterProvinces, matchesSearchQuery } from "@/utils/search";
 import type { IndexProvinceEntry } from "@/types/api";
 
 /**
@@ -47,17 +47,20 @@ describe("Property 5: Province Search Filter", () => {
     );
   });
 
-  it("(b) all returned provinces contain the query as case-insensitive substring in their name", () => {
+  // UT-18 changed the contract from single-substring to token-AND +
+  // aliases, and whitespace-only queries now return everything (the old
+  // behaviour returned [] for "   "). Property (b) therefore asserts the
+  // new matching semantics instead of the superseded substring rule.
+  it("(b) all returned provinces match the query under token-AND/alias semantics", () => {
     fc.assert(
       fc.property(
         fc.array(provinceEntry, { minLength: 0, maxLength: 30 }),
         fc.string({ minLength: 1, maxLength: 100 }),
         (provinces, query) => {
           const result = filterProvinces(provinces, query);
-          const normalizedQuery = query.slice(0, 100).toLowerCase();
 
           for (const province of result) {
-            expect(province.name.toLowerCase()).toContain(normalizedQuery);
+            expect(matchesSearchQuery(province.name, query)).toBe(true);
           }
         }
       ),

@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Pertamindex: perubahan harga BBM</title>
+    <link>https://portfolio.whub.my.id/bensin-api/</link>
+    <description>Perubahan harga BBM per provinsi dari data Pertamina yang diterbitkan Pertamindex.</description>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>PERTAMINA DEX Prov. Sumatera Utara: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-utara|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sumatera Utara berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sumatera Utara: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-utara|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sumatera Utara berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sumatera Utara: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-utara|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sumatera Utara berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sumatera Selatan: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-selatan|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sumatera Selatan berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sumatera Selatan: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-selatan|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sumatera Selatan berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sumatera Selatan: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-selatan|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sumatera Selatan berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sumatera Barat: Rp 22.100 menjadi Rp 26.300 (+Rp 4.200)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-barat|PERTAMINA DEX|26300</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sumatera Barat berubah dari Rp 22.100 menjadi Rp 26.300 (+Rp 4.200) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sumatera Barat: Rp 19.100 menjadi Rp 20.450 (+Rp 1.350)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-barat|PERTAMAX TURBO|20450</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sumatera Barat berubah dari Rp 19.100 menjadi Rp 20.450 (+Rp 1.350) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sumatera Barat: Rp 20.550 menjadi Rp 24.750 (+Rp 4.200)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sumatera-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sumatera-barat|DEXLITE|24750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sumatera Barat berubah dari Rp 20.550 menjadi Rp 24.750 (+Rp 4.200) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sulawesi Utara: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-utara|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sulawesi Utara berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sulawesi Utara: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-utara|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sulawesi Utara berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sulawesi Utara: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-utara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-utara|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sulawesi Utara berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sulawesi Tenggara: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tenggara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tenggara|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sulawesi Tenggara berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sulawesi Tenggara: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tenggara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tenggara|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sulawesi Tenggara berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sulawesi Tenggara: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tenggara/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tenggara|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sulawesi Tenggara berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sulawesi Tengah: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tengah/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tengah|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sulawesi Tengah berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sulawesi Tengah: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tengah/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tengah|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sulawesi Tengah berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sulawesi Tengah: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-tengah/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-tengah|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sulawesi Tengah berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sulawesi Selatan: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-selatan|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sulawesi Selatan berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sulawesi Selatan: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-selatan|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sulawesi Selatan berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sulawesi Selatan: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-selatan|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sulawesi Selatan berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Sulawesi Barat: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-barat|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Sulawesi Barat berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Sulawesi Barat: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-barat|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Sulawesi Barat berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Sulawesi Barat: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/sulawesi-barat/</link>
+      <guid isPermaLink="false">2026-09-02|sulawesi-barat|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Sulawesi Barat berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Riau: Rp 22.100 menjadi Rp 26.300 (+Rp 4.200)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/riau/</link>
+      <guid isPermaLink="false">2026-09-02|riau|PERTAMINA DEX|26300</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Riau berubah dari Rp 22.100 menjadi Rp 26.300 (+Rp 4.200) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Riau: Rp 19.100 menjadi Rp 20.450 (+Rp 1.350)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/riau/</link>
+      <guid isPermaLink="false">2026-09-02|riau|PERTAMAX TURBO|20450</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Riau berubah dari Rp 19.100 menjadi Rp 20.450 (+Rp 1.350) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Riau: Rp 20.550 menjadi Rp 24.750 (+Rp 4.200)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/riau/</link>
+      <guid isPermaLink="false">2026-09-02|riau|DEXLITE|24750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Riau berubah dari Rp 20.550 menjadi Rp 24.750 (+Rp 4.200) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua Tengah: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-tengah/</link>
+      <guid isPermaLink="false">2026-09-02|papua-tengah|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua Tengah berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua Selatan: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-selatan/</link>
+      <guid isPermaLink="false">2026-09-02|papua-selatan|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua Selatan berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua Pegunungan: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-pegunungan/</link>
+      <guid isPermaLink="false">2026-09-02|papua-pegunungan|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua Pegunungan berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Papua Barat Daya: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-barat-daya/</link>
+      <guid isPermaLink="false">2026-09-02|papua-barat-daya|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Papua Barat Daya berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua Barat Daya: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-barat-daya/</link>
+      <guid isPermaLink="false">2026-09-02|papua-barat-daya|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua Barat Daya berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Papua Barat: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-barat/</link>
+      <guid isPermaLink="false">2026-09-02|papua-barat|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Papua Barat berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua Barat: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua-barat/</link>
+      <guid isPermaLink="false">2026-09-02|papua-barat|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua Barat berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Papua: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua/</link>
+      <guid isPermaLink="false">2026-09-02|papua|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Papua berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Papua: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/papua/</link>
+      <guid isPermaLink="false">2026-09-02|papua|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Papua berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Nusa Tenggara Timur: Rp 21.150 menjadi Rp 25.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-timur/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-timur|PERTAMINA DEX|25200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Nusa Tenggara Timur berubah dari Rp 21.150 menjadi Rp 25.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Nusa Tenggara Timur: Rp 18.300 menjadi Rp 19.600 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-timur/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-timur|PERTAMAX TURBO|19600</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Nusa Tenggara Timur berubah dari Rp 18.300 menjadi Rp 19.600 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Nusa Tenggara Timur: Rp 19.700 menjadi Rp 23.700 (+Rp 4.000)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-timur/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-timur|DEXLITE|23700</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Nusa Tenggara Timur berubah dari Rp 19.700 menjadi Rp 23.700 (+Rp 4.000) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>BIOSOLAR NON SUBSIDI Prov. Nusa Tenggara Timur: Rp 19.600 menjadi Rp 23.600 (+Rp 4.000)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-timur/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-timur|BIOSOLAR NON SUBSIDI|23600</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>BIOSOLAR NON SUBSIDI di Prov. Nusa Tenggara Timur berubah dari Rp 19.600 menjadi Rp 23.600 (+Rp 4.000) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Nusa Tenggara Barat: Rp 21.150 menjadi Rp 25.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-barat/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-barat|PERTAMINA DEX|25200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Nusa Tenggara Barat berubah dari Rp 21.150 menjadi Rp 25.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Nusa Tenggara Barat: Rp 18.300 menjadi Rp 19.600 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-barat/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-barat|PERTAMAX TURBO|19600</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Nusa Tenggara Barat berubah dari Rp 18.300 menjadi Rp 19.600 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Nusa Tenggara Barat: Rp 19.700 menjadi Rp 23.700 (+Rp 4.000)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/nusa-tenggara-barat/</link>
+      <guid isPermaLink="false">2026-09-02|nusa-tenggara-barat|DEXLITE|23700</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Nusa Tenggara Barat berubah dari Rp 19.700 menjadi Rp 23.700 (+Rp 4.000) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Maluku Utara: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/maluku-utara/</link>
+      <guid isPermaLink="false">2026-09-02|maluku-utara|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Maluku Utara berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Maluku: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/maluku/</link>
+      <guid isPermaLink="false">2026-09-02|maluku|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Maluku berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Lampung: Rp 21.650 menjadi Rp 25.750 (+Rp 4.100)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/lampung/</link>
+      <guid isPermaLink="false">2026-09-02|lampung|PERTAMINA DEX|25750</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Lampung berubah dari Rp 21.650 menjadi Rp 25.750 (+Rp 4.100) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Lampung: Rp 18.700 menjadi Rp 20.000 (+Rp 1.300)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/lampung/</link>
+      <guid isPermaLink="false">2026-09-02|lampung|PERTAMAX TURBO|20000</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Lampung berubah dari Rp 18.700 menjadi Rp 20.000 (+Rp 1.300) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>DEXLITE Prov. Lampung: Rp 20.150 menjadi Rp 24.200 (+Rp 4.050)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/lampung/</link>
+      <guid isPermaLink="false">2026-09-02|lampung|DEXLITE|24200</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>DEXLITE di Prov. Lampung berubah dari Rp 20.150 menjadi Rp 24.200 (+Rp 4.050) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMINA DEX Prov. Kepulauan Riau: Rp 22.100 menjadi Rp 26.300 (+Rp 4.200)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/kepulauan-riau/</link>
+      <guid isPermaLink="false">2026-09-02|kepulauan-riau|PERTAMINA DEX|26300</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMINA DEX di Prov. Kepulauan Riau berubah dari Rp 22.100 menjadi Rp 26.300 (+Rp 4.200) pada 2026-09-02.</description>
+    </item>
+    <item>
+      <title>PERTAMAX TURBO Prov. Kepulauan Riau: Rp 19.100 menjadi Rp 20.450 (+Rp 1.350)</title>
+      <link>https://portfolio.whub.my.id/bensin-api/provinsi/kepulauan-riau/</link>
+      <guid isPermaLink="false">2026-09-02|kepulauan-riau|PERTAMAX TURBO|20450</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <description>PERTAMAX TURBO di Prov. Kepulauan Riau berubah dari Rp 19.100 menjadi Rp 20.450 (+Rp 1.350) pada 2026-09-02.</description>
+    </item>
+  </channel>
+</rss>

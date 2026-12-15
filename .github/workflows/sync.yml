@@ -2,7 +2,9 @@ name: Sync Pertamina Data
 
 on:
   schedule:
-    - cron: "0 */6 * * *" # every 6 hours; GitHub may coalesce delayed runs
+    # Every 6 hours, off the top of the hour: GitHub delays/drops queued
+    # runs at minute 0 under load (S64); minute 17 takes the quiet slot.
+    - cron: "17 */6 * * *"
   # Exercise the live refresh whenever the update path itself changes.
   push:
     branches:
@@ -24,6 +26,7 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Set up Python
@@ -106,3 +109,13 @@ jobs:
           else
             echo "No changes to commit"
           fi
+      # A failed or dropped sync must not stay invisible (S65): open an
+      # issue pointing at the run so a human sees it within one cycle.
+      - name: Alert on sync failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Sync pipeline failed" \
+            --body "The scheduled Pertamina sync failed and stale prices may be served until the next successful run. Inspect the run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

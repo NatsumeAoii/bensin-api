@@ -1,6 +1,11 @@
 import { screen } from "@testing-library/react";
 import { describe, it, expect } from "vitest";
 import { StaleTimeBanner } from "@/components/StaleTimeBanner";
+import {
+  isSyncStale,
+  STALE_THRESHOLD_HOURS,
+  SYNC_INTERVAL_HOURS,
+} from "@/utils/stale-threshold";
 import { renderWithI18n } from "@/__tests__/test-utils";
 
 describe("StaleTimeBanner", () => {
@@ -59,5 +64,23 @@ describe("StaleTimeBanner", () => {
     renderWithI18n(<StaleTimeBanner syncedAt={twoDaysAgo} now={now} />);
 
     expect(screen.getByRole("status")).toHaveAttribute("aria-live", "polite");
+  });
+
+  it("explains the threshold in its copy (CMPX-14)", () => {
+    const twoDaysAgo = new Date("2026-06-03T12:00:00Z").toISOString();
+    renderWithI18n(<StaleTimeBanner syncedAt={twoDaysAgo} now={now} />);
+
+    expect(screen.getByText(/13 jam/)).toBeInTheDocument();
+    expect(screen.getByText(/tiap 6 jam/)).toBeInTheDocument();
+  });
+
+  it("exports the tested threshold constants and predicate", () => {
+    expect(SYNC_INTERVAL_HOURS).toBe(6);
+    expect(STALE_THRESHOLD_HOURS).toBe(13);
+    const justFresh = new Date(now.getTime() - 12 * 3600 * 1000).toISOString();
+    const justStale = new Date(now.getTime() - 13 * 3600 * 1000).toISOString();
+    expect(isSyncStale(justFresh, now)).toBe(false);
+    expect(isSyncStale(justStale, now)).toBe(true);
+    expect(isSyncStale("not-a-date", now)).toBe(false);
   });
 });

@@ -1,4 +1,7 @@
+import { downloadBlob } from "./download";
+
 const FORMULA_PREFIX = /^[=+\-@\t\r]/;
+const LINE_BREAK = "\r\n";
 
 function escapeCell(value: string | number): string {
   let str = String(value);
@@ -18,28 +21,76 @@ function escapeCell(value: string | number): string {
   return str;
 }
 
+/**
+ * Dev-only guard: duplicate headers almost always mean a copy-paste bug in
+ * the caller (see the audit's S01). Production exports stay permissive so a
+ * bad header can never break a user's download.
+ */
+function assertUniqueHeaders(headers: string[]): void {
+  if (!import.meta.env.DEV) return;
+  const seen = new Set<string>();
+  for (const header of headers) {
+    const normalized = String(header).trim().toLowerCase();
+    // Unnamed columns are degenerate but not a copy-paste naming bug.
+    if (normalized === "") continue;
+    if (seen.has(normalized)) {
+      throw new Error(`Duplicate CSV header: "${header}"`);
+    }
+    seen.add(normalized);
+  }
+}
+
+/**
+ * Builds an RFC 4180 CSV document: UTF-8 BOM (Excel), CRLF line endings,
+ * formula-injection-neutralized cells. Short rows are padded to the header
+ * width; extra cells are kept. Empty header lists are rejected outright.
+ */
+export function buildCsv(
+  headers: string[],
+  rows: (string | number)[][]
+): string {
+  if (headers.length === 0) {
+    throw new Error("CSV export requires at least one header");
+  }
+  assertUniqueHeaders(headers);
+
+  const width = headers.length;
+  const headerLine = headers.map(escapeCell).join(",");
+  const bodyLines = rows.map((row) => {
+    // Pad short rows; never drop cells from long ones.
+    const normalized = [...row];
+    while (normalized.length < width) normalized.push("");
+    return normalized.map(escapeCell).join(",");
+  });
+  return "\uFEFF" + [headerLine, ...bodyLines].join(LINE_BREAK);
+}
+
+/**
+ * Makes a caller-supplied filename safe for the `download` attribute:
+ * directory components and OS-forbidden characters are stripped, runs of
+ * whitespace collapse to hyphens, and a `.csv` suffix is guaranteed.
+ */
+export function sanitizeCsvFilename(filename: string): string {
+  const base = filename.split(/[\\/]/).pop() ?? "";
+  const cleaned = base
+    // eslint-disable-next-line no-control-regex -- stripping control chars from filenames is the point
+    .replace(/[\u0000-\u001f\u007f]/g, "")
+    .replace(/[\\/:*?"<>|]/g, "-")
+    .replace(/\s+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .replace(/\.+$/, "");
+  const stem = cleaned.replace(/\.csv$/i, "");
+  return stem.length > 0 ? `${stem}.csv` : "download.csv";
+}
+
 export function exportToCsv(
   filename: string,
   headers: string[],
   rows: (string | number)[][]
 ): void {
-  const BOM = "\uFEFF";
-  const headerLine = headers.map(escapeCell).join(",");
-  const bodyLines = rows.map((row) => row.map(escapeCell).join(","));
-  const csv = BOM + [headerLine, ...bodyLines].join("\n");
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = filename;
-  a.style.display = "none";
-  document.body.appendChild(a);
-  try {
-    a.click();
-  } finally {
-    a.remove();
-    // Some browsers cancel a download if the object URL is revoked in the same
-    // task as the click. Revoke on the next task instead.
-    setTimeout(() => URL.revokeObjectURL(url), 0);
-  }
+  const csv = buildCsv(headers, rows);
+  downloadBlob(
+    new Blob([csv], { type: "text/csv;charset=utf-8" }),
+    sanitizeCsvFilename(filename)
+  );
 }

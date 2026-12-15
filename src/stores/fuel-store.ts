@@ -1,5 +1,10 @@
 import { create } from "zustand";
-import { apiClient, ApiError } from "@/api/client";
+import {
+  apiClient,
+  ApiError,
+  toApiError,
+  type ApiErrorCode,
+} from "@/api/client";
 import { buildChangeFeed } from "@/utils/history-feed";
 import type {
   IndexResponse,
@@ -39,16 +44,29 @@ interface FuelState {
   historyFeedError: ApiError | null;
   historyFeedSyncedAt: string | null;
   historyFeedFailures: string[];
+  historyFeedFailureDetails: { slug: string; code: ApiErrorCode }[];
   historyFeedTotal: number;
 
   // Retry tracking per request key
   retryCount: Record<string, number>;
 
+  // Epoch-ms of the last successful fetch, keyed like retryCount
+  // ("index", "national", "province:{slug}", "historyFeed"). Lets the UI
+  // judge staleness honestly instead of guessing from mount time.
+  lastFetchedAt: Record<string, number>;
+
   // Actions
-  fetchIndex: (bypassCache?: boolean) => Promise<void>;
-  fetchProvince: (slug: string, bypassCache?: boolean) => Promise<void>;
-  fetchNational: (bypassCache?: boolean) => Promise<void>;
-  fetchHistoryFeed: (bypassCache?: boolean) => Promise<void>;
+  fetchIndex: (bypassCache?: boolean, signal?: AbortSignal) => Promise<void>;
+  fetchProvince: (
+    slug: string,
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
+  fetchNational: (bypassCache?: boolean, signal?: AbortSignal) => Promise<void>;
+  fetchHistoryFeed: (
+    bypassCache?: boolean,
+    signal?: AbortSignal
+  ) => Promise<void>;
   retry: (key: string) => Promise<void>;
 }
 
@@ -89,13 +107,6 @@ function scheduleRetryReset(
   }, delayMs);
 }
 
-/** Normalizes any thrown value into an ApiError. */
-function toApiError(error: unknown): ApiError {
-  return error instanceof ApiError
-    ? error
-    : new ApiError("Gagal memuat data", "NETWORK_ERROR");
-}
-
 /**
  * Shared fetch orchestration: cache short-circuit, retry-limit gate, loading
  * flag management, success/failure state application, and retry-reset
@@ -119,7 +130,8 @@ async function runFetch<T>(
   fetcher: () => Promise<T>,
   onStart: () => void,
   onSuccess: (data: T) => void,
-  onError: (error: ApiError) => void
+  onError: (error: ApiError) => void,
+  onCancelled: () => void
 ): Promise<void> {
   if (!bypassCache && hasCache) return;
   if ((get().retryCount[key] ?? 0) >= MAX_RETRY_COUNT) return;
@@ -133,9 +145,18 @@ async function runFetch<T>(
     try {
       const data = await fetcher();
       onSuccess(data);
-      set({ retryCount: { ...get().retryCount, [key]: 0 } });
+      set({
+        retryCount: { ...get().retryCount, [key]: 0 },
+        lastFetchedAt: { ...get().lastFetchedAt, [key]: Date.now() },
+      });
     } catch (error) {
       const apiError = toApiError(error);
+      if (apiError.code === "CANCELLED") {
+        // The caller navigated away on purpose: clear loading and stop.
+        // No error state, no retry budget spent.
+        onCancelled();
+        return;
+      }
       const newRetryCount = (get().retryCount[key] ?? 0) + 1;
       onError(apiError);
       set({ retryCount: { ...get().retryCount, [key]: newRetryCount } });
@@ -177,24 +198,30 @@ export const useFuelStore = create<FuelState>((set, get) => ({
   historyFeedError: null,
   historyFeedSyncedAt: null,
   historyFeedFailures: [],
+  historyFeedFailureDetails: [],
   historyFeedTotal: 0,
 
   retryCount: {},
+  lastFetchedAt: {},
 
-  fetchIndex: (bypassCache = false) =>
+  fetchIndex: (bypassCache = false, signal?: AbortSignal) =>
     runFetch(
       "index",
       get().index !== null,
       bypassCache,
       get,
       set,
-      () => apiClient.getIndex(),
+      () =>
+        signal
+          ? apiClient.getIndex({ signal, forceRefresh: bypassCache })
+          : apiClient.getIndex({ forceRefresh: bypassCache }),
       () => set({ indexLoading: true, indexError: null }),
       (data) => set({ index: data, indexLoading: false, indexError: null }),
-      (error) => set({ indexLoading: false, indexError: error })
+      (error) => set({ indexLoading: false, indexError: error }),
+      () => set({ indexLoading: false })
     ),
 
-  fetchProvince: (slug: string, bypassCache = false) => {
+  fetchProvince: (slug: string, bypassCache = false, signal?: AbortSignal) => {
     const key = `province:${slug}`;
 
     // Hydrate from already-fetched national data to skip a redundant request.
@@ -203,7 +230,13 @@ export const useFuelStore = create<FuelState>((set, get) => ({
         (p) => p.province_slug === slug
       );
       if (fromNational) {
-        set({ provinces: { ...get().provinces, [slug]: fromNational } });
+        set({
+          provinces: { ...get().provinces, [slug]: fromNational },
+          lastFetchedAt: {
+            ...get().lastFetchedAt,
+            [key]: get().lastFetchedAt["national"] ?? Date.now(),
+          },
+        });
         return Promise.resolve();
       }
     }
@@ -214,7 +247,10 @@ export const useFuelStore = create<FuelState>((set, get) => ({
       bypassCache,
       get,
       set,
-      () => apiClient.getProvince(slug),
+      () =>
+        signal
+          ? apiClient.getProvince(slug, { signal, forceRefresh: bypassCache })
+          : apiClient.getProvince(slug, { forceRefresh: bypassCache }),
       () =>
         set({
           provinceLoading: { ...get().provinceLoading, [slug]: true },
@@ -231,25 +267,33 @@ export const useFuelStore = create<FuelState>((set, get) => ({
         set({
           provinceLoading: { ...get().provinceLoading, [slug]: false },
           provinceError: { ...get().provinceError, [slug]: error },
+        }),
+      () =>
+        set({
+          provinceLoading: { ...get().provinceLoading, [slug]: false },
         })
     );
   },
 
-  fetchNational: (bypassCache = false) =>
+  fetchNational: (bypassCache = false, signal?: AbortSignal) =>
     runFetch(
       "national",
       get().national !== null,
       bypassCache,
       get,
       set,
-      () => apiClient.getNational(),
+      () =>
+        signal
+          ? apiClient.getNational({ signal, forceRefresh: bypassCache })
+          : apiClient.getNational({ forceRefresh: bypassCache }),
       () => set({ nationalLoading: true, nationalError: null }),
       (data) =>
         set({ national: data, nationalLoading: false, nationalError: null }),
-      (error) => set({ nationalLoading: false, nationalError: error })
+      (error) => set({ nationalLoading: false, nationalError: error }),
+      () => set({ nationalLoading: false })
     ),
 
-  fetchHistoryFeed: (bypassCache = false) =>
+  fetchHistoryFeed: (bypassCache = false, signal?: AbortSignal) =>
     runFetch(
       "historyFeed",
       get().historyFeed !== null,
@@ -257,15 +301,17 @@ export const useFuelStore = create<FuelState>((set, get) => ({
       get,
       set,
       async () => {
+        const options = { signal, forceRefresh: bypassCache };
         // Prefer the aggregate feed: one request instead of index + 40 files.
         // Fall back to per-province loading only when the feed is not deployed
         // yet (404/HTML) or fails validation, never on a plain network error.
         try {
-          const feed = await apiClient.getHistoryFeed();
+          const feed = await apiClient.getHistoryFeed(options);
           return {
             feed: feed.events,
             syncedAt: feed.synced_at,
             failures: [] as string[],
+            failureDetails: [] as { slug: string; code: ApiErrorCode }[],
             total: feed.count,
           };
         } catch (error) {
@@ -277,15 +323,19 @@ export const useFuelStore = create<FuelState>((set, get) => ({
           if (!feedUnavailable) throw error;
         }
 
-        const index = await apiClient.getHistoryIndex();
+        const index = await apiClient.getHistoryIndex(options);
         const slugs = index.provinsi.map((p) => p.slug);
-        const results = await apiClient.getAllHistory(slugs);
+        const results = await apiClient.getAllHistory(slugs, {
+          ...options,
+          concurrency: 5,
+        });
         const histories: Array<{
           slug: string;
           name: string;
           products: Record<string, import("@/types/api").HistoryPoint[]>;
         }> = [];
         const failures: string[] = [];
+        const failureDetails: { slug: string; code: ApiErrorCode }[] = [];
         for (let i = 0; i < results.length; i++) {
           const result = results[i];
           if (result.status === "fulfilled") {
@@ -295,13 +345,18 @@ export const useFuelStore = create<FuelState>((set, get) => ({
               products: result.value.products,
             });
           } else {
-            failures.push(slugs[i]);
+            failures.push(result.slug);
+            failureDetails.push({
+              slug: result.slug,
+              code: toApiError(result.reason).code,
+            });
           }
         }
         return {
           feed: buildChangeFeed(histories),
-          syncedAt: index.synced_at,
+          syncedAt: index.synced_at ?? null,
           failures,
+          failureDetails,
           total: slugs.length,
         };
       },
@@ -313,9 +368,11 @@ export const useFuelStore = create<FuelState>((set, get) => ({
           historyFeedLoading: false,
           historyFeedError: null,
           historyFeedFailures: data.failures,
+          historyFeedFailureDetails: data.failureDetails,
           historyFeedTotal: data.total,
         }),
-      (error) => set({ historyFeedLoading: false, historyFeedError: error })
+      (error) => set({ historyFeedLoading: false, historyFeedError: error }),
+      () => set({ historyFeedLoading: false })
     ),
 
   retry: async (key: string) => {

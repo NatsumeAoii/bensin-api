@@ -29,7 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      # For workflow_run deployments, build the exact commit the sync
+      # produced rather than whatever the default branch tip is by then (S66).
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Set up Node.js
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
@@ -51,6 +55,9 @@ jobs:
       - name: Validate Pages artifact
         run: node scripts/validate-pages-artifact.mjs dist
 
+      - name: Verify dist API contract
+        run: node scripts/check-api-contract.mjs
+
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
@@ -70,3 +77,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+      # Post-deploy smoke (S68): artifact checks run before deployment,
+      # so verify the live site actually serves the shell, CSP meta,
+      # sitemap, and one JSON payload.
+      - name: Post-deploy smoke check
+        run: |
+          base="${{ steps.deployment.outputs.page_url }}"
+          curl -fsS --retry 6 --retry-delay 10 --retry-all-errors "${base}" -o /tmp/smoke-index.html
+          grep -qi 'Content-Security-Policy' /tmp/smoke-index.html
+          curl -fsS --retry 6 --retry-delay 10 --retry-all-errors "${base}sitemap.xml" -o /tmp/smoke-sitemap.xml
+          curl -fsS --retry 6 --retry-delay 10 --retry-all-errors "${base}v1/index.json" -o /tmp/smoke-index.json
+          echo "Live smoke check passed for ${base}"

@@ -31,12 +31,13 @@ describe("useDocumentTitle", () => {
     expect(document.title).toBe("Harga BBM Terkini — Pertamindex");
   });
 
-  it("restores the default title on unmount", () => {
+  it("restores the previous title on unmount (delegates to useMetaTags)", () => {
+    document.title = "Judul Sebelumnya";
     const { unmount } = render(<TitleSetter title="Perbandingan Nasional" />);
     expect(document.title).toBe("Perbandingan Nasional — Pertamindex");
 
     unmount();
-    expect(document.title).toBe("Harga BBM Terkini — Pertamindex");
+    expect(document.title).toBe("Judul Sebelumnya");
   });
 
   it("updates the title when the prop changes", () => {

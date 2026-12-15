@@ -157,7 +157,7 @@ describe("location store", () => {
   });
 
   it("records a catalog error without throwing", async () => {
-    const error = new ApiError("Gagal memuat data", "NETWORK_ERROR");
+    const error = new ApiError("NETWORK_ERROR");
     vi.mocked(apiClient.getLocationCatalog).mockRejectedValueOnce(error);
 
     await useLocationStore.getState().fetchCatalog();
@@ -238,7 +238,7 @@ describe("location store", () => {
   });
 
   it("stores a typed error when a payload fetch fails", async () => {
-    const error = new ApiError("Koneksi terlalu lama", "TIMEOUT");
+    const error = new ApiError("TIMEOUT");
     vi.mocked(apiClient.getLpgProvince).mockRejectedValueOnce(error);
 
     await useLocationStore.getState().fetchLpgProvince("aceh");
@@ -246,6 +246,103 @@ describe("location store", () => {
     const state = useLocationStore.getState();
     expect(state.errors["lpg:aceh"]).toEqual(error);
     expect(state.loading["lpg:aceh"]).toBe(false);
+  });
+
+  it("stamps lastFetchedAt per key on success (ST-03)", async () => {
+    vi.mocked(apiClient.getLocationCatalog).mockResolvedValueOnce(catalog);
+    vi.mocked(apiClient.getSpbuIndex).mockResolvedValueOnce(spbuIndex);
+    vi.mocked(apiClient.getSpbuCity).mockResolvedValueOnce(spbuCity);
+
+    await useLocationStore.getState().fetchCatalog();
+    await useLocationStore.getState().fetchIndex("spbu");
+    await useLocationStore.getState().fetchSpbuCity("aceh", "banda-aceh");
+
+    const stamps = useLocationStore.getState().lastFetchedAt;
+    expect(stamps["catalog"]).toBeTypeOf("number");
+    expect(stamps["index:spbu"]).toBeTypeOf("number");
+    expect(stamps["spbu:aceh/banda-aceh"]).toBeTypeOf("number");
+  });
+
+  it("bounds per-family payload caches with LRU eviction (ST-03)", async () => {
+    vi.mocked(apiClient.getBrightCity).mockImplementation((slug: string) =>
+      Promise.resolve({ ...brightCity, city_slug: slug })
+    );
+
+    const slugs = Array.from({ length: 21 }, (_, i) => `city-${i}`);
+    for (const slug of slugs) {
+      await useLocationStore.getState().fetchBrightCity(slug);
+    }
+
+    let cache = useLocationStore.getState().brightCities;
+    expect(Object.keys(cache)).toHaveLength(20);
+    expect(cache["bright:city-0"]).toBeUndefined();
+    expect(cache["bright:city-20"]).toBeDefined();
+
+    // Touching city-1 (cache hit) makes it most-recently-used.
+    await useLocationStore.getState().fetchBrightCity("city-1");
+    await useLocationStore.getState().fetchBrightCity("city-21");
+
+    cache = useLocationStore.getState().brightCities;
+    expect(Object.keys(cache)).toHaveLength(20);
+    expect(cache["bright:city-1"]).toBeDefined();
+    expect(cache["bright:city-2"]).toBeUndefined();
+  });
+
+  it("stops after 3 failures and re-enables after the reset window (ST-03)", async () => {
+    vi.useFakeTimers();
+    try {
+      const error = new ApiError("NETWORK_ERROR");
+      vi.mocked(apiClient.getLpgProvince).mockRejectedValue(error);
+
+      await useLocationStore.getState().fetchLpgProvince("aceh");
+      await useLocationStore.getState().fetchLpgProvince("aceh");
+      await useLocationStore.getState().fetchLpgProvince("aceh");
+      expect(apiClient.getLpgProvince).toHaveBeenCalledTimes(3);
+      expect(useLocationStore.getState().retryCount["lpg:aceh"]).toBe(3);
+
+      await useLocationStore.getState().fetchLpgProvince("aceh", true);
+      expect(apiClient.getLpgProvince).toHaveBeenCalledTimes(3);
+
+      await vi.advanceTimersByTimeAsync(30_000);
+      expect(useLocationStore.getState().retryCount["lpg:aceh"]).toBe(0);
+
+      vi.mocked(apiClient.getLpgProvince).mockResolvedValueOnce(lpgProvince);
+      await useLocationStore.getState().fetchLpgProvince("aceh", true);
+      expect(apiClient.getLpgProvince).toHaveBeenCalledTimes(4);
+      expect(useLocationStore.getState().lpgProvinces["lpg:aceh"]).toEqual(
+        lpgProvince
+      );
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("swallows CANCELLED silently without spending retry budget (UT-01)", async () => {
+    vi.mocked(apiClient.getEvProvince).mockRejectedValueOnce(
+      new ApiError("CANCELLED")
+    );
+
+    await useLocationStore.getState().fetchEvProvince("aceh");
+
+    const state = useLocationStore.getState();
+    expect(state.errors["ev:aceh"] ?? null).toBeNull();
+    expect(state.loading["ev:aceh"]).toBe(false);
+    expect(state.retryCount["ev:aceh"] ?? 0).toBe(0);
+  });
+
+  it("threads an AbortSignal to the client (ST-03 abort wiring)", async () => {
+    const controller = new AbortController();
+    vi.mocked(apiClient.getSpbuCity).mockResolvedValueOnce(spbuCity);
+
+    await useLocationStore
+      .getState()
+      .fetchSpbuCity("aceh", "banda-aceh", false, controller.signal);
+
+    expect(apiClient.getSpbuCity).toHaveBeenCalledWith(
+      "aceh",
+      "banda-aceh",
+      expect.objectContaining({ signal: controller.signal })
+    );
   });
 
   it("fetches Bright and LPG payloads into their caches", async () => {

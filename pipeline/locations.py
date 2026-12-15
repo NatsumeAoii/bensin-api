@@ -377,7 +377,26 @@ def _load_prices() -> Dict[str, Any]:
     return {"index": index, "national": national, "history": history}
 
 
-def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
+def _freshness(generated_at: Optional[str]) -> Dict[str, Any]:
+    # TY-06: every location payload carries generated_at/synced_at/status.
+    # The location tree is generated in one pass from freshly fetched raw
+    # feeds, so both stamps share the build time and status is "fresh".
+    if not generated_at:
+        return {}
+    return {
+        "generated_at": generated_at,
+        "synced_at": generated_at,
+        "status": "fresh",
+    }
+
+
+def _address_count(addresses: List[Any]) -> int:
+    return sum(1 for address in addresses if clean_address(address))
+
+
+def _build_spbu(
+    rows: List[Dict[str, Any]], out: str, generated_at: Optional[str] = None
+) -> Dict[str, Any]:
     by_province: Dict[str, List[Dict[str, Any]]] = {}
     dropped: Dict[str, int] = {}
     for row in rows:
@@ -389,6 +408,7 @@ def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
 
     index: Dict[str, Any] = {}
     total = 0
+    with_address_total = 0
     for slug, province_rows in sorted(by_province.items()):
         cities: Dict[str, List[Dict[str, Any]]] = {}
         for row in province_rows:
@@ -399,6 +419,7 @@ def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
         for city_slug, city_rows in sorted(cities.items()):
             city_rows.sort(key=lambda row: row["no"])
             payload = {
+                **_freshness(generated_at),
                 "family": "spbu",
                 "province": province_display(slug),
                 "province_slug": slug,
@@ -414,9 +435,14 @@ def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
                 ],
             }
             write_json(out, f"spbu/{slug}/{city_slug}.json", payload)
+            city_with_address = _address_count(
+                [row["address"] for row in city_rows]
+            )
+            with_address_total += city_with_address
             city_entries[city_slug] = {
                 "name": payload["city"],
                 "count": payload["count"],
+                "address_count": city_with_address,
             }
             total += len(city_rows)
 
@@ -424,6 +450,9 @@ def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
             "name": province_display(slug),
             "province_slug": slug,
             "count": len(province_rows),
+            "address_count": _address_count(
+                [row["address"] for row in province_rows]
+            ),
             "cities": city_entries,
         }
 
@@ -431,16 +460,24 @@ def _build_spbu(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
         out,
         "spbu-index.json",
         {
+            **_freshness(generated_at),
             "family": "spbu",
             "total": total,
             "province_count": len(index),
             "provinces": index,
         },
     )
-    return {"total": total, "dropped": dropped, "provinces": len(index)}
+    return {
+        "total": total,
+        "dropped": dropped,
+        "provinces": len(index),
+        "address_count": with_address_total,
+    }
 
 
-def _build_lpg(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
+def _build_lpg(
+    rows: List[Dict[str, Any]], out: str, generated_at: Optional[str] = None
+) -> Dict[str, Any]:
     by_province: Dict[str, List[Dict[str, Any]]] = {}
     dropped: Dict[str, int] = {}
     for row in rows:
@@ -452,11 +489,13 @@ def _build_lpg(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
 
     index: Dict[str, Any] = {}
     total = 0
+    with_address_total = 0
     for slug, province_rows in sorted(by_province.items()):
         province_rows.sort(key=lambda row: (row["typeName"], row["name"]))
         agents = sum(1 for row in province_rows if row["typeName"] == "Agen")
         outlets = sum(1 for row in province_rows if row["typeName"] == "Outlet")
         payload = {
+            **_freshness(generated_at),
             "family": "lpg",
             "province": province_display(slug),
             "province_slug": slug,
@@ -475,12 +514,17 @@ def _build_lpg(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
             ],
         }
         write_json(out, f"lpg/{slug}.json", payload)
+        province_with_address = _address_count(
+            [row["address"] for row in province_rows]
+        )
+        with_address_total += province_with_address
         index[slug] = {
             "name": province_display(slug),
             "province_slug": slug,
             "count": len(province_rows),
             "agent_count": agents,
             "outlet_count": outlets,
+            "address_count": province_with_address,
         }
         total += len(province_rows)
 
@@ -488,19 +532,26 @@ def _build_lpg(rows: List[Dict[str, Any]], out: str) -> Dict[str, Any]:
         out,
         "lpg-index.json",
         {
+            **_freshness(generated_at),
             "family": "lpg",
             "total": total,
             "province_count": len(index),
             "provinces": index,
         },
     )
-    return {"total": total, "dropped": dropped, "provinces": len(index)}
+    return {
+        "total": total,
+        "dropped": dropped,
+        "provinces": len(index),
+        "address_count": with_address_total,
+    }
 
 
 def _build_ev(
     rows: List[Dict[str, Any]],
     spbu_rows: List[Dict[str, Any]],
     out: str,
+    generated_at: Optional[str] = None,
 ) -> Dict[str, Any]:
     spbu = {row["no"]: row for row in spbu_rows}
     by_province: Dict[str, List[Dict[str, Any]]] = {}
@@ -525,11 +576,13 @@ def _build_ev(
 
     index: Dict[str, Any] = {}
     total = charging = swapping = 0
+    with_address_total = 0
     for slug, stations in sorted(by_province.items()):
         stations.sort(key=lambda station: station["id"])
         spklu = sum(1 for station in stations if station["spklu"])
         spbklu = sum(1 for station in stations if station["spbklu"])
         payload = {
+            **_freshness(generated_at),
             "family": "ev",
             "province": province_display(slug),
             "province_slug": slug,
@@ -539,12 +592,17 @@ def _build_ev(
             "outlets": stations,
         }
         write_json(out, f"ev/{slug}.json", payload)
+        station_with_address = _address_count(
+            [station["address"] for station in stations]
+        )
+        with_address_total += station_with_address
         index[slug] = {
             "name": province_display(slug),
             "province_slug": slug,
             "count": len(stations),
             "spklu_count": spklu,
             "spbklu_count": spbklu,
+            "address_count": station_with_address,
         }
         total += len(stations)
         charging += spklu
@@ -554,6 +612,7 @@ def _build_ev(
         out,
         "ev-index.json",
         {
+            **_freshness(generated_at),
             "family": "ev",
             "total": total,
             "spklu_total": charging,
@@ -567,6 +626,7 @@ def _build_ev(
         "spklu": charging,
         "spbklu": swapping,
         "provinces": len(index),
+        "address_count": with_address_total,
     }
 
 
@@ -574,6 +634,7 @@ def _build_bright(
     stores: List[Dict[str, Any]],
     cafes: List[Dict[str, Any]],
     out: str,
+    generated_at: Optional[str] = None,
 ) -> Dict[str, Any]:
     by_city: Dict[str, List[Dict[str, Any]]] = {}
     for row in stores:
@@ -603,11 +664,13 @@ def _build_bright(
 
     index: Dict[str, Any] = {}
     total = 0
+    with_address_total = 0
     for city_slug, outlets in sorted(by_city.items()):
         outlets.sort(key=lambda outlet: (outlet["kind"], outlet["name"]))
         stores_n = sum(1 for outlet in outlets if outlet["kind"] == "store")
         cafes_n = sum(1 for outlet in outlets if outlet["kind"] == "cafe")
         payload = {
+            **_freshness(generated_at),
             "family": "bright",
             "city": outlets[0]["city"],
             "city_slug": city_slug,
@@ -617,12 +680,17 @@ def _build_bright(
             "outlets": outlets,
         }
         write_json(out, f"bright/{city_slug}.json", payload)
+        city_with_address = _address_count(
+            [outlet["address"] for outlet in outlets]
+        )
+        with_address_total += city_with_address
         index[city_slug] = {
             "name": outlets[0]["city"],
             "city_slug": city_slug,
             "count": len(outlets),
             "stores": stores_n,
             "cafes": cafes_n,
+            "address_count": city_with_address,
         }
         total += len(outlets)
 
@@ -630,13 +698,18 @@ def _build_bright(
         out,
         "bright-index.json",
         {
+            **_freshness(generated_at),
             "family": "bright",
             "total": total,
             "city_count": len(index),
             "cities": index,
         },
     )
-    return {"total": total, "cities": len(index)}
+    return {
+        "total": total,
+        "cities": len(index),
+        "address_count": with_address_total,
+    }
 
 
 def _build_summary(
@@ -646,6 +719,7 @@ def _build_summary(
     ev: Dict[str, Any],
     bright: Dict[str, Any],
     out: str,
+    generated_at: Optional[str] = None,
 ) -> None:
     index = prices["index"]
     national = prices["national"]
@@ -699,6 +773,11 @@ def _build_summary(
         out,
         "ringkasan.json",
         {
+            **_freshness(generated_at),
+            "families": {
+                family: _freshness(generated_at)
+                for family in ("spbu", "lpg", "ev", "bright")
+            },
             "prices": {
                 "provinces": int(index.get("provinsi_count", 0)),
                 "products": len(product_names),
@@ -745,6 +824,7 @@ def _build_summary(
         "catalog.json",
         {
             "version": "v1",
+            **_freshness(generated_at),
             "sections": [
                 {
                     "id": "harga",
@@ -769,6 +849,7 @@ def _build_summary(
                     "unit": "station",
                     "partition": "city",
                     "provinces": spbu["provinces"],
+                    "address_count": spbu.get("address_count"),
                 },
                 {
                     "id": "lpg",
@@ -777,6 +858,7 @@ def _build_summary(
                     "unit": "outlet",
                     "partition": "province",
                     "provinces": lpg["provinces"],
+                    "address_count": lpg.get("address_count"),
                 },
                 {
                     "id": "ev",
@@ -785,6 +867,7 @@ def _build_summary(
                     "unit": "station",
                     "partition": "province",
                     "provinces": ev["provinces"],
+                    "address_count": ev.get("address_count"),
                 },
                 {
                     "id": "bright",
@@ -794,10 +877,113 @@ def _build_summary(
                     "partition": "city",
                     "cities": True,
                     "provinces": bright["cities"],
+                    "address_count": bright.get("address_count"),
                 },
             ],
         },
     )
+
+
+def _share_key(parts: List[Any]) -> str:
+    return json.dumps(parts, ensure_ascii=False, separators=(",", ":"))
+
+
+def _build_search_index(out: str, generated_at: Optional[str] = None) -> int:
+    """Write the slim global search index from the payloads just built.
+
+    One row per record with short keys (f/id/t/k/c/p/a/path/s). Written
+    compactly on purpose: the whole directory must stay cheap to fetch.
+    The client ranks these rows in memory (src/features/search/).
+    """
+    records: List[Dict[str, Any]] = []
+
+    def load(relpath: str) -> Dict[str, Any]:
+        with open(os.path.join(out, relpath), encoding="utf-8") as handle:
+            return json.load(handle)
+
+    spbu_root = os.path.join(out, "spbu")
+    for province_slug in sorted(os.listdir(spbu_root)):
+        province_dir = os.path.join(spbu_root, province_slug)
+        if not os.path.isdir(province_dir):
+            continue
+        for name in sorted(os.listdir(province_dir)):
+            payload = load(os.path.join("spbu", province_slug, name))
+            path = f"/lokasi/spbu/{payload['province_slug']}/{payload['city_slug']}"
+            for outlet in payload["outlets"]:
+                records.append({
+                    "f": "spbu",
+                    "id": outlet["id"],
+                    "t": f"SPBU {outlet['id']}",
+                    "k": "SPBU",
+                    "c": payload["city"],
+                    "p": payload["province"],
+                    "a": outlet["address"],
+                    "path": path,
+                    "s": _share_key(["spbu", outlet["id"]]),
+                })
+
+    for family, field in (("lpg", "locations"), ("ev", "outlets")):
+        root = os.path.join(out, family)
+        for name in sorted(os.listdir(root)):
+            payload = load(os.path.join(family, name))
+            path = f"/lokasi/{family}/{payload['province_slug']}"
+            for row in payload[field]:
+                if family == "lpg":
+                    title = row["name"]
+                    kind = row["type"] or "LPG"
+                    parts: List[Any] = [
+                        "lpg", row["name"], row["city"],
+                        row["address"] or "", payload["province"],
+                    ]
+                else:
+                    facilities = [
+                        label for label, flag in
+                        (("SPKLU", row["spklu"]), ("SPBKLU", row["spbklu"])) if flag
+                    ]
+                    title = f"{'/'.join(facilities) or 'EV Charging'} {row['id']}"
+                    kind = "EV Charging"
+                    parts = ["ev", row["id"]]
+                records.append({
+                    "f": family,
+                    "id": str(row["id"]),
+                    "t": title,
+                    "k": kind,
+                    "c": row["city"],
+                    "p": payload["province"],
+                    "a": row["address"],
+                    "path": path,
+                    "s": _share_key(parts),
+                })
+
+    bright_root = os.path.join(out, "bright")
+    for name in sorted(os.listdir(bright_root)):
+        payload = load(os.path.join("bright", name))
+        path = f"/lokasi/bright/{payload['city_slug']}"
+        for outlet in payload["outlets"]:
+            kind = "Bright Cafe" if outlet["kind"] == "cafe" else "Bright Store"
+            records.append({
+                "f": "bright",
+                "id": str(outlet["id"]),
+                "t": outlet["name"],
+                "k": kind,
+                "c": outlet["city"],
+                "p": None,
+                "a": outlet["address"],
+                "path": path,
+                "s": _share_key(["bright", str(outlet["id"])]),
+            })
+
+    document = {
+        "version": "v1",
+        **_freshness(generated_at),
+        "total": len(records),
+        "records": records,
+    }
+    path = os.path.join(out, "search-index.json")
+    text = json.dumps(document, ensure_ascii=False, separators=(",", ":"))
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+    return len(records)
 
 
 def build_tree(raw: Dict[str, Any], out: str) -> Dict[str, Any]:
@@ -808,12 +994,22 @@ def build_tree(raw: Dict[str, Any], out: str) -> Dict[str, Any]:
             "v1 price snapshots are missing; run the price pipeline before the "
             "location pipeline so the summary can include current price metadata"
         )
-    spbu = _build_spbu(raw["spbu"], out)
-    lpg = _build_lpg(raw["lpg"], out)
-    ev = _build_ev(raw["ges"], raw["spbu"], out)
-    bright = _build_bright(raw["bright_store"], raw["bright_cafe"], out)
-    _build_summary(prices, spbu, lpg, ev, bright, out)
-    stats = {"spbu": spbu, "lpg": lpg, "ev": ev, "bright": bright}
+    generated_at = iso_now()
+    spbu = _build_spbu(raw["spbu"], out, generated_at)
+    lpg = _build_lpg(raw["lpg"], out, generated_at)
+    ev = _build_ev(raw["ges"], raw["spbu"], out, generated_at)
+    bright = _build_bright(
+        raw["bright_store"], raw["bright_cafe"], out, generated_at
+    )
+    _build_summary(prices, spbu, lpg, ev, bright, out, generated_at)
+    search_records = _build_search_index(out, generated_at)
+    stats = {
+        "spbu": spbu,
+        "lpg": lpg,
+        "ev": ev,
+        "bright": bright,
+        "search_records": search_records,
+    }
     validate_tree(out)
     return stats
 
@@ -923,6 +1119,18 @@ def validate_tree(root: str) -> None:
         raise ValueError(
             f"Location payload total {payload_total} does not match summary outlet total"
         )
+
+    search_path = os.path.join(root, "search-index.json")
+    if not os.path.exists(search_path):
+        raise ValueError("search-index.json is missing from the location tree")
+    with open(search_path, encoding="utf-8") as handle:
+        search_index = json.load(handle)
+    search_records = search_index.get("records", [])
+    if (
+        search_index.get("total") != payload_total
+        or len(search_records) != payload_total
+    ):
+        raise ValueError("search-index.json total does not match payload total")
 
 
 def _replace_tree(staged: str, target: str) -> None:

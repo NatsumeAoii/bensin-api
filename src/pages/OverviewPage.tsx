@@ -1,20 +1,11 @@
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { Link } from "react-router";
-import {
-  AlertTriangle,
-  ArrowRight,
-  CheckCircle2,
-  Flame,
-  Fuel,
-  History,
-  Store,
-  Zap,
-} from "lucide-react";
+import { ArrowRight, Flame, Fuel, History, Store, Zap } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useLocationStore } from "@/stores/location-store";
-import type { LocationFamily, LocationSummaryResponse } from "@/types/location";
+import { useFuelStore } from "@/stores/fuel-store";
+import type { LocationFamily } from "@/types/location";
 import { formatLocationCount } from "@/utils/location";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { NotePanel } from "@/components/NotePanel";
@@ -22,6 +13,13 @@ import { PageHeader } from "@/components/PageHeader";
 import { SectionHead } from "@/components/SectionHead";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { StatCard } from "@/components/StatCard";
+import { ValidationPanel } from "@/components/ValidationPanel";
+import {
+  CheapestVsNationalHero,
+  FreshnessRows,
+  RecentChangesStrip,
+  SinceLastVisitCard,
+} from "@/components/OverviewPriceSections";
 import { useTranslation, type TranslationKey } from "@/i18n";
 
 const familyIcons: Record<LocationFamily, LucideIcon> = {
@@ -45,81 +43,72 @@ const familyUnitKey: Record<LocationFamily, TranslationKey> = {
   bright: "location.family.bright.unit",
 };
 
-function ValidationPanel({ summary }: { summary: LocationSummaryResponse }) {
-  const { t } = useTranslation();
-  const { validation } = summary;
+const cardClass =
+  "group relative overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none";
 
+function IconBadge({ Icon }: { Icon: LucideIcon }) {
   return (
-    <div className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <h3 className="text-sm font-bold text-stone-900 dark:text-white">
-            {validation.all_ok
-              ? t("overview.validationAllOk")
-              : t("overview.validationMismatch")}
-          </h3>
-          <p className="mt-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
-            {t("overview.validationSource", { source: validation.source })}
-          </p>
-        </div>
-        <span
-          className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-bold ${
-            validation.all_ok
-              ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-300"
-              : "bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
-          }`}
-        >
-          {validation.all_ok ? (
-            <CheckCircle2 size={12} aria-hidden="true" />
-          ) : (
-            <AlertTriangle size={12} aria-hidden="true" />
-          )}
-          {validation.all_ok
-            ? t("location.validationOk")
-            : t("location.validationCheck")}
-        </span>
-      </div>
-
-      <div className="mt-2 divide-y divide-stone-200 dark:divide-stone-800">
-        {validation.checks.map((check) => (
-          <div
-            key={check.name}
-            className="flex items-center gap-2 py-2.5 text-[13px]"
-          >
-            {check.ok ? (
-              <CheckCircle2
-                size={14}
-                className="shrink-0 text-emerald-500"
-                aria-hidden="true"
-              />
-            ) : (
-              <AlertTriangle
-                size={14}
-                className="shrink-0 text-amber-500"
-                aria-hidden="true"
-              />
-            )}
-            <span className="min-w-0 flex-1 text-stone-600 dark:text-stone-300">
-              {check.name}
-              {check.excluded ? (
-                <span className="ml-1.5 rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500 dark:bg-stone-800 dark:text-stone-400">
-                  {t("location.excluded", { count: check.excluded })}
-                </span>
-              ) : null}
-            </span>
-            <span className="shrink-0 font-mono text-[12.5px] font-semibold tabular-nums text-stone-700 dark:text-stone-200">
-              {formatLocationCount(check.actual)} /{" "}
-              {formatLocationCount(check.expected)}
-            </span>
-          </div>
-        ))}
-      </div>
+    <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
+      <Icon size={18} aria-hidden="true" />
     </div>
   );
 }
 
+function CardArrow() {
+  return (
+    <ArrowRight
+      size={16}
+      className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
+      aria-hidden="true"
+    />
+  );
+}
+
+function RunningLinkCard({
+  to,
+  icon: Icon,
+  title,
+  unit,
+  value,
+  children,
+}: {
+  to: string;
+  icon: LucideIcon;
+  title: string;
+  unit: string;
+  value: string;
+  children?: ReactNode;
+}) {
+  return (
+    <Link to={to} className={cardClass}>
+      <div className="flex items-start justify-between gap-1">
+        <div className="flex min-w-0 items-center gap-[6px]">
+          <IconBadge Icon={Icon} />
+          <div className="min-w-0">
+            <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
+              {title}
+            </h3>
+            <p className="mt-0.5 text-xs leading-snug text-stone-500 dark:text-stone-400">
+              {unit}
+            </p>
+          </div>
+        </div>
+        <CardArrow />
+      </div>
+      <div className="mt-4 text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
+        {value}
+      </div>
+      {children && (
+        <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
+          {children}
+        </div>
+      )}
+    </Link>
+  );
+}
+
 export default function OverviewPage() {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const catalog = useLocationStore((state) => state.catalog);
   const summary = useLocationStore((state) => state.summary);
   const catalogLoading = useLocationStore((state) => state.catalogLoading);
@@ -128,18 +117,26 @@ export default function OverviewPage() {
   const summaryError = useLocationStore((state) => state.summaryError);
   const fetchCatalog = useLocationStore((state) => state.fetchCatalog);
   const fetchSummary = useLocationStore((state) => state.fetchSummary);
+  const national = useFuelStore((state) => state.national);
+  const historyFeed = useFuelStore((state) => state.historyFeed);
+  const historyFeedSyncedAt = useFuelStore(
+    (state) => state.historyFeedSyncedAt
+  );
+  const fetchNational = useFuelStore((state) => state.fetchNational);
+  const fetchHistoryFeed = useFuelStore((state) => state.fetchHistoryFeed);
 
-  useDocumentTitle(t("overview.metaTitle"));
-  useCanonicalUrl("/");
   useMetaTags({
     title: t("overview.metaTitle"),
     description: t("overview.lede"),
+    path: "/",
   });
 
   useEffect(() => {
     fetchCatalog();
     fetchSummary();
-  }, [fetchCatalog, fetchSummary]);
+    fetchNational();
+    fetchHistoryFeed();
+  }, [fetchCatalog, fetchSummary, fetchNational, fetchHistoryFeed]);
 
   const loading = (catalogLoading || summaryLoading) && !catalog && !summary;
   const error = catalogError || summaryError;
@@ -166,7 +163,7 @@ export default function OverviewPage() {
                 },
                 {
                   label: t("overview.outletsPill", {
-                    count: formatLocationCount(summary.totals.outlets),
+                    count: formatLocationCount(summary.totals.outlets, locale),
                   }),
                   tone: "brand" as const,
                 },
@@ -201,27 +198,30 @@ export default function OverviewPage() {
 
       {!loading && !error && catalog && summary && (
         <>
-          <div className="mb-9 grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+          <CheapestVsNationalHero national={national} />
+
+          <div className="mb-6 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
             <StatCard
               label={t("overview.fuelCardTitle")}
-              value={formatLocationCount(summary.prices.products)}
+              value={formatLocationCount(summary.prices.products, locale)}
               foot={t("overview.statProductsFoot", {
                 count: summary.prices.provinces,
               })}
             />
             <StatCard
               label={t("overview.historyCardTitle")}
-              value={formatLocationCount(summary.prices.history_points)}
+              value={formatLocationCount(summary.prices.history_points, locale)}
               foot={t("overview.statHistoryFoot")}
+              definition={t("overview.statHistoryFoot")}
             />
             <StatCard
               label={t("overview.statOutlets")}
-              value={formatLocationCount(summary.totals.outlets)}
+              value={formatLocationCount(summary.totals.outlets, locale)}
               foot={t("location.familyCount", { count: 4 })}
             />
             <StatCard
               label="SPBU"
-              value={formatLocationCount(summary.totals.spbu)}
+              value={formatLocationCount(summary.totals.spbu, locale)}
               foot={t("location.provinceCount", {
                 count: summary.provinces.spbu,
               })}
@@ -235,114 +235,82 @@ export default function OverviewPage() {
               action={
                 <Link
                   to="/provinsi"
-                  className="inline-flex items-center gap-1 text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 dark:text-orange-400 dark:hover:text-orange-300"
+                  className="inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 dark:text-orange-400 dark:hover:text-orange-300"
                 >
                   {t("overview.provinceLink")}
                   <ArrowRight size={13} aria-hidden="true" />
                 </Link>
               }
             />
-            <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
-              <Link
+            <div className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
+              <RunningLinkCard
                 to="/harga"
-                className="group relative overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none"
+                icon={Fuel}
+                title={t("overview.fuelCardTitle")}
+                unit={t("overview.fuelCardUnit", {
+                  products: summary.prices.products,
+                  provinces: summary.prices.provinces,
+                })}
+                value={formatLocationCount(summary.prices.products, locale)}
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="flex min-w-0 items-center gap-2.5">
-                    <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
-                      <Fuel size={18} aria-hidden="true" />
-                    </div>
-                    <div className="min-w-0">
-                      <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
-                        {t("overview.fuelCardTitle")}
-                      </h3>
-                      <p className="mt-0.5 text-xs leading-snug text-stone-500 dark:text-stone-400">
-                        {t("overview.fuelCardUnit", {
-                          products: summary.prices.products,
-                          provinces: summary.prices.provinces,
-                        })}
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight
-                    size={16}
-                    className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
-                    aria-hidden="true"
-                  />
-                </div>
-                <div className="mt-4 text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
-                  {formatLocationCount(summary.prices.products)}
-                </div>
-                <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
-                  <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
-                    {t("overview.runningTag")}
-                  </span>
-                  <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
-                    {summary.prices.source_status}
-                  </span>
-                </div>
-              </Link>
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                  {t("overview.runningTag")}
+                </span>
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                  {summary.prices.source_status}
+                </span>
+              </RunningLinkCard>
 
-              <Link
+              <RunningLinkCard
                 to="/perubahan"
-                className="group relative overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none"
+                icon={History}
+                title={t("overview.historyCardTitle")}
+                unit={t("overview.historyCardUnit")}
+                value={formatLocationCount(
+                  summary.prices.history_points,
+                  locale
+                )}
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div className="flex min-w-0 items-center gap-2.5">
-                    <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
-                      <History size={18} aria-hidden="true" />
-                    </div>
-                    <div className="min-w-0">
-                      <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
-                        {t("overview.historyCardTitle")}
-                      </h3>
-                      <p className="mt-0.5 text-xs leading-snug text-stone-500 dark:text-stone-400">
-                        {t("overview.historyCardUnit")}
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight
-                    size={16}
-                    className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
-                    aria-hidden="true"
-                  />
-                </div>
-                <div className="mt-4 text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
-                  {formatLocationCount(summary.prices.history_points)}
-                </div>
-                <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
-                  <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
-                    {t("overview.runningTag")}
-                  </span>
-                  <span>
-                    {t("location.provinceCount", {
-                      count: summary.prices.history_provinces,
-                    })}
-                  </span>
-                </div>
-              </Link>
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                  {t("overview.runningTag")}
+                </span>
+                <span>
+                  {t("location.provinceCount", {
+                    count: summary.prices.history_provinces,
+                  })}
+                </span>
+              </RunningLinkCard>
             </div>
           </section>
 
-          <section className="mt-9">
+          <RecentChangesStrip events={historyFeed} />
+
+          <div className="mt-6 grid items-start gap-[7.5px] lg:grid-cols-2">
+            <FreshnessRows
+              summary={summary}
+              catalogVersion={catalog.version}
+              historySyncedAt={historyFeedSyncedAt}
+            />
+            <SinceLastVisitCard events={historyFeed} />
+          </div>
+
+          <section className="mt-6">
             <SectionHead
               title={t("overview.expansionTitle")}
               hint={t("overview.expansionHint")}
             />
-            <div className="grid gap-3.5 [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
+            <div className="grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(238px,1fr))]">
               {catalog.families.map((family) => {
                 const Icon = familyIcons[family.id];
                 return (
                   <Link
                     key={family.id}
                     to={`/lokasi/${family.id}`}
-                    className="group relative flex flex-col overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none"
+                    className={cardClass}
                   >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="flex min-w-0 items-center gap-2.5">
-                        <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
-                          <Icon size={18} aria-hidden="true" />
-                        </div>
+                    <div className="flex items-start justify-between gap-1">
+                      <div className="flex min-w-0 items-center gap-[6px]">
+                        <IconBadge Icon={Icon} />
                         <div className="min-w-0">
                           <h3 className="text-[15px] font-bold leading-tight text-stone-900 dark:text-white">
                             {family.label}
@@ -352,16 +320,12 @@ export default function OverviewPage() {
                           </p>
                         </div>
                       </div>
-                      <ArrowRight
-                        size={16}
-                        className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
-                        aria-hidden="true"
-                      />
+                      <CardArrow />
                     </div>
 
-                    <div className="mt-4 flex items-end justify-between gap-2">
+                    <div className="mt-4 flex items-end justify-between gap-1">
                       <span className="text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
-                        {formatLocationCount(family.total)}
+                        {formatLocationCount(family.total, locale)}
                       </span>
                       <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                         {family.partition === "city"
@@ -370,7 +334,7 @@ export default function OverviewPage() {
                       </span>
                     </div>
 
-                    <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12.5px] text-stone-500 dark:text-stone-400">
+                    <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
                       <span>{t(familyUnitKey[family.id])}</span>
                       {family.provinces !== undefined && (
                         <>
@@ -393,7 +357,7 @@ export default function OverviewPage() {
             </div>
           </section>
 
-          <section className="mt-9">
+          <section className="mt-6">
             <SectionHead
               title={t("overview.validationTitle")}
               hint={t("overview.validationHint")}
@@ -401,15 +365,15 @@ export default function OverviewPage() {
             <ValidationPanel summary={summary} />
           </section>
 
-          <NotePanel title={t("overview.noteTitle")}>
-            <ul className="space-y-1.5">
+          <NotePanel title={t("overview.noteTitle")} collapsible>
+            <ul className="space-y-[3px]">
               {[
                 t("overview.noteFuel"),
                 t("overview.notePartition"),
                 t("overview.noteProvince"),
                 t("overview.noteNoMap"),
               ].map((note) => (
-                <li key={note} className="flex gap-2">
+                <li key={note} className="flex gap-1">
                   <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
                   {note}
                 </li>

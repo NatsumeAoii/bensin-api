@@ -101,4 +101,36 @@ describe("sortByPrice", () => {
     );
     expect(prices).toEqual([12500, 12800, 13000, null]);
   });
+
+  it("breaks equal-price ties by locale-aware province name in both directions", () => {
+    const tied: ProvinceResponse[] = [
+      makeProvince("Papua", [makeProduct("Pertamax", 12500)]),
+      makeProvince("Bali", [makeProduct("Pertamax", 12500)]),
+      makeProvince("Aceh", [makeProduct("Pertamax", 12500)]),
+    ];
+    expect(sortByPrice(tied, "Pertamax").map((p) => p.province)).toEqual([
+      "Aceh",
+      "Bali",
+      "Papua",
+    ]);
+    expect(
+      sortByPrice(tied, "Pertamax", "desc").map((p) => p.province)
+    ).toEqual(["Aceh", "Bali", "Papua"]);
+  });
+
+  it("orders null-price provinces by name after priced ones in both directions", () => {
+    const withNulls: ProvinceResponse[] = [
+      makeProvince("Papua", [makeProduct("Pertamax", null)]),
+      makeProvince("Bali", [makeProduct("Pertamax", 13000)]),
+      makeProvince("Aceh", [makeProduct("Pertamax", null)]),
+    ];
+    expect(sortByPrice(withNulls, "Pertamax").map((p) => p.province)).toEqual([
+      "Bali",
+      "Aceh",
+      "Papua",
+    ]);
+    expect(
+      sortByPrice(withNulls, "Pertamax", "desc").map((p) => p.province)
+    ).toEqual(["Bali", "Aceh", "Papua"]);
+  });
 });

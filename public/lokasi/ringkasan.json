@@ -78,5 +78,20 @@
       "Bandar Lampung": 2,
       "Kota Bengkulu": 1
     }
+  },
+  "generated_at": "2026-12-05T09:34:14.607575Z",
+  "families": {
+    "spbu": {
+      "generated_at": "2026-12-05T09:34:14.607575Z"
+    },
+    "lpg": {
+      "generated_at": "2026-12-05T09:34:14.607575Z"
+    },
+    "ev": {
+      "generated_at": "2026-12-05T09:34:14.607575Z"
+    },
+    "bright": {
+      "generated_at": "2026-12-05T09:34:14.607575Z"
+    }
   }
 }

@@ -21,7 +21,8 @@ import type { ProvinceResponse } from "@/types/api";
 export function sortByPrice(
   provinces: ProvinceResponse[],
   productName: string,
-  direction: "asc" | "desc" = "asc"
+  direction: "asc" | "desc" = "asc",
+  locale = "id"
 ): ProvinceResponse[] {
   // Build price map in O(n·p) — one pass over all products
   const priceMap = new Map<ProvinceResponse, number | null>();
@@ -31,14 +32,21 @@ export function sortByPrice(
   }
 
   const multiplier = direction === "asc" ? 1 : -1;
+  // Equal prices (and equal nulls) tie-break by province name in the active
+  // locale, always ascending by name so the order is deterministic and does
+  // not flip when the price direction flips. Nulls stay last in both
+  // directions; the multiplier never applies to null placement or tie-breaks.
+  const byName = (a: ProvinceResponse, b: ProvinceResponse) =>
+    a.province.localeCompare(b.province, locale);
 
   return [...provinces].sort((a, b) => {
     const priceA = priceMap.get(a) ?? null;
     const priceB = priceMap.get(b) ?? null;
 
-    if (priceA === null && priceB === null) return 0;
+    if (priceA === null && priceB === null) return byName(a, b);
     if (priceA === null) return 1;
     if (priceB === null) return -1;
+    if (priceA === priceB) return byName(a, b);
 
     return (priceA - priceB) * multiplier;
   });

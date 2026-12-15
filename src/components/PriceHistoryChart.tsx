@@ -1,12 +1,16 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useState } from "react";
 import { TrendingUp, AlertCircle, Download } from "lucide-react";
 import { apiClient, ApiError } from "@/api/client";
 import type { HistoryResponse } from "@/types/api";
-import { filterByRange } from "@/utils/history-range";
+import {
+  filterByRange,
+  HISTORY_RANGE_DAYS,
+  type HistoryRangeKey,
+} from "@/utils/history-range";
 import { isTransientError } from "@/utils/api-error";
-import { formatRupiah } from "@/utils/format";
+import { formatDeltaRupiah, formatRupiah } from "@/utils/format";
 import { getProductColor } from "@/utils/products";
-import { computeHistoryStats } from "@/utils/history-stats";
+import { computePerSeriesStats } from "@/utils/history-stats";
 import { exportToCsv } from "@/utils/csv-export";
 import { ChartCanvas } from "@/components/PriceHistoryChart.canvas";
 import { HistoryDataTable } from "@/components/HistoryDataTable";
@@ -17,12 +21,12 @@ interface PriceHistoryChartProps {
   slug: string;
 }
 
-type RangeKey = "1m" | "3m" | "1y" | "all";
+type RangeKey = HistoryRangeKey;
 
-const MAX_SELECTED = 3;
+export const MAX_SELECTED = 3;
 
 export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const [result, setResult] = useState<{
     key: string;
     data: HistoryResponse;
@@ -34,16 +38,34 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
   const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
   const [range, setRange] = useState<RangeKey>("1y");
   const [reloadToken, setReloadToken] = useState(0);
+  const [activeDate, setActiveDate] = useState<string | null>(null);
+  const [capNotice, setCapNotice] = useState<{
+    product: string;
+    replaced: string;
+  } | null>(null);
+  const longDescId = useId();
 
   const requestKey = `${slug}:${reloadToken}`;
 
   const RANGES: Array<{ key: RangeKey; label: string; days: number | null }> =
     useMemo(
       () => [
-        { key: "1m", label: t("history.1month"), days: 30 },
-        { key: "3m", label: t("history.3months"), days: 90 },
-        { key: "1y", label: t("history.1year"), days: 365 },
-        { key: "all", label: t("history.all"), days: null },
+        {
+          key: "1m",
+          label: t("history.1month"),
+          days: HISTORY_RANGE_DAYS["1m"],
+        },
+        {
+          key: "3m",
+          label: t("history.3months"),
+          days: HISTORY_RANGE_DAYS["3m"],
+        },
+        {
+          key: "1y",
+          label: t("history.1year"),
+          days: HISTORY_RANGE_DAYS["1y"],
+        },
+        { key: "all", label: t("history.all"), days: HISTORY_RANGE_DAYS.all },
       ],
       [t]
     );
@@ -74,9 +96,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           setErrorState({
             key: `${slug}:${reloadToken}`,
             error:
-              err instanceof ApiError
-                ? err
-                : new ApiError(t("error.loadHistory"), "NETWORK_ERROR"),
+              err instanceof ApiError ? err : new ApiError("NETWORK_ERROR"),
           });
         }
       });
@@ -92,17 +112,24 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
   const products = history ? Object.keys(history.products) : [];
 
-  const toggleProduct = useCallback((product: string) => {
-    setSelectedProducts((prev) => {
-      if (prev.includes(product)) {
-        return prev.filter((p) => p !== product);
+  const toggleProduct = useCallback(
+    (product: string) => {
+      if (selectedProducts.includes(product)) {
+        setCapNotice(null);
+        setSelectedProducts(selectedProducts.filter((p) => p !== product));
+        return;
       }
-      if (prev.length >= MAX_SELECTED) {
-        return [...prev.slice(1), product];
+      if (selectedProducts.length >= MAX_SELECTED) {
+        // CMPX-33: the cap never swaps silently — announce what was replaced.
+        setCapNotice({ product, replaced: selectedProducts[0] });
+        setSelectedProducts([...selectedProducts.slice(1), product]);
+        return;
       }
-      return [...prev, product];
-    });
-  }, []);
+      setCapNotice(null);
+      setSelectedProducts([...selectedProducts, product]);
+    },
+    [selectedProducts]
+  );
 
   const rangeDef = RANGES.find((r) => r.key === range);
 
@@ -117,32 +144,78 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
       .filter((s) => s.points.length > 0);
   }, [history, selectedProducts, rangeDef]);
 
-  const firstSeries = useMemo(
-    () => multiSeries[0]?.points ?? [],
+  // CMPX-33/UT-08: stats for EVERY selected series, not just the first.
+  const perSeriesStats = useMemo(
+    () => computePerSeriesStats(multiSeries),
     [multiSeries]
   );
-  const stats = useMemo(() => computeHistoryStats(firstSeries), [firstSeries]);
+
+  const distinctDateCount = useMemo(() => {
+    const dates = new Set<string>();
+    for (const s of multiSeries) for (const p of s.points) dates.add(p.date);
+    return dates.size;
+  }, [multiSeries]);
+
+  const overall = useMemo(() => {
+    let min: number | null = null;
+    let max: number | null = null;
+    for (const { stats } of perSeriesStats) {
+      if (!stats) continue;
+      min = min === null ? stats.minPrice : Math.min(min, stats.minPrice);
+      max = max === null ? stats.maxPrice : Math.max(max, stats.maxPrice);
+    }
+    return { min, max };
+  }, [perSeriesStats]);
+
+  const drawable = multiSeries.some((s) => s.points.length >= 2);
+  const chartLongDescription = perSeriesStats
+    .filter((entry) => entry.stats !== null)
+    .map(({ name, stats }) =>
+      t("history.seriesLong", {
+        product: name,
+        count: stats!.pointCount,
+        start: formatRupiah(stats!.startPrice, locale),
+        end: formatRupiah(stats!.endPrice, locale),
+        delta: formatDeltaRupiah(
+          stats!.changeAbsolute,
+          stats!.changePercent,
+          locale
+        ),
+        min: formatRupiah(stats!.minPrice, locale),
+        max: formatRupiah(stats!.maxPrice, locale),
+      })
+    )
+    .join(" ");
 
   const handleExport = useCallback(() => {
     if (!history || selectedProducts.length === 0) return;
+    const headers = [
+      t("history.date"),
+      t("history.product"),
+      t("history.priceRupiah"),
+      t("history.priceFormatted"),
+    ];
+    const rows: Array<[string, string, number, string]> = [];
     for (const productName of selectedProducts) {
       const raw = history.products[productName] ?? [];
       const points = filterByRange(raw, rangeDef?.days ?? null, new Date());
-      const slugifiedProduct = productName.toLowerCase().replace(/\s+/g, "-");
-      const filename = `riwayat-${slug}-${slugifiedProduct}-${range}.csv`;
-      const headers = [
-        t("history.date"),
-        t("history.price"),
-        t("history.price"),
-      ];
-      const rows: (string | number)[][] = points.map((p) => [
-        p.date,
-        p.price_rupiah,
-        formatRupiah(p.price_rupiah),
-      ]);
-      exportToCsv(filename, headers, rows);
+      for (const p of points) {
+        rows.push([
+          p.date,
+          productName,
+          p.price_rupiah,
+          formatRupiah(p.price_rupiah, locale),
+        ]);
+      }
     }
-  }, [history, selectedProducts, rangeDef, slug, range, t]);
+    rows.sort((a, b) => {
+      const byDate = a[0].localeCompare(b[0]);
+      return byDate !== 0 ? byDate : a[1].localeCompare(b[1]);
+    });
+    if (rows.length === 0) return;
+    // S02: one file for every selected product, with a product column.
+    exportToCsv(`riwayat-${slug}-${range}.csv`, headers, rows);
+  }, [history, selectedProducts, rangeDef, slug, range, t, locale]);
 
   if (loading) {
     return (
@@ -159,7 +232,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
   if (error) {
     const canRetry = isTransientError(error);
     return (
-      <section className="flex flex-col items-center gap-3 rounded-[14px] border border-stone-200 bg-stone-50 p-6 text-center shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+      <section className="flex flex-col items-center gap-[7.5px] rounded-[14px] border border-stone-200 bg-stone-50 p-6 text-center shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
         <AlertCircle size={24} className="text-amber-500" aria-hidden="true" />
         <p className="text-sm text-stone-600 dark:text-stone-400">
           {getApiErrorMessageKey(error)
@@ -170,7 +243,7 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           <button
             type="button"
             onClick={() => setReloadToken((token) => token + 1)}
-            className="inline-flex min-h-[36px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {t("error.retry")}
           </button>
@@ -181,8 +254,8 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
 
   if (products.length === 0) {
     return (
-      <section className="flex flex-col items-center gap-2 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
-        <TrendingUp size={24} className="text-stone-400" aria-hidden="true" />
+      <section className="flex flex-col items-center gap-1 rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-6 text-center dark:border-stone-700 dark:bg-stone-900/60">
+        <TrendingUp size={24} className="text-stone-500" aria-hidden="true" />
         <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
           {t("history.notAvailable")}
         </p>
@@ -193,12 +266,17 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
     );
   }
 
-  const dataPointCount = firstSeries.length;
+  const latestPriceText = perSeriesStats
+    .filter((entry) => entry.stats !== null)
+    .map(
+      ({ name, stats }) => `${name}: ${formatRupiah(stats!.endPrice, locale)}`
+    )
+    .join(" · ");
 
   return (
     <section className="rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="flex items-center gap-2 text-[19px] font-bold tracking-tight text-stone-900 dark:text-stone-100">
+      <div className="flex flex-wrap items-center justify-between gap-[7.5px]">
+        <h2 className="flex items-center gap-1 text-[19px] font-bold tracking-tight text-stone-900 dark:text-stone-100">
           <TrendingUp
             size={17}
             className="text-orange-500"
@@ -206,12 +284,13 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           />
           {t("history.title")}
         </h2>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1">
           <button
             type="button"
             onClick={handleExport}
+            disabled={selectedProducts.length === 0}
             aria-label={t("history.export")}
-            className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-stone-200 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
           >
             <Download size={13} aria-hidden="true" />
             {t("history.export")}
@@ -219,9 +298,9 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
         </div>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2">
+      <div className="mt-3 flex flex-wrap items-center gap-1">
         <div
-          className="flex flex-wrap gap-1"
+          className="flex flex-wrap gap-[3px]"
           role="group"
           aria-label={t("history.timeRange")}
         >
@@ -243,99 +322,158 @@ export function PriceHistoryChart({ slug }: PriceHistoryChartProps) {
           ))}
         </div>
         <span className="text-xs text-stone-500 dark:text-stone-400">
-          {dataPointCount === 1
+          {distinctDateCount === 1
             ? t("history.singlePoint")
-            : t("history.dataPoints", { count: dataPointCount })}
+            : t("history.dataPoints", { count: distinctDateCount })}
         </span>
       </div>
 
       {products.length > 1 && (
-        <div
-          className="mt-3 flex flex-wrap gap-1"
-          role="group"
-          aria-label={t("history.selectProduct")}
-        >
-          {products.map((p) => (
-            <button
-              key={p}
-              type="button"
-              onClick={() => toggleProduct(p)}
-              aria-pressed={selectedProducts.includes(p)}
-              className={
-                "rounded-full px-3 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 " +
-                (selectedProducts.includes(p)
-                  ? "bg-stone-900 text-white dark:bg-white dark:text-stone-900"
-                  : "border border-stone-200 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-white")
-              }
+        <>
+          <div
+            className="mt-3 flex flex-wrap gap-[3px]"
+            role="group"
+            aria-label={t("history.selectProduct")}
+          >
+            {products.map((p) => (
+              <button
+                key={p}
+                type="button"
+                onClick={() => toggleProduct(p)}
+                aria-pressed={selectedProducts.includes(p)}
+                className={
+                  "rounded-full px-3 py-1 text-[12px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 " +
+                  (selectedProducts.includes(p)
+                    ? "bg-stone-900 text-white dark:bg-white dark:text-stone-900"
+                    : "border border-stone-200 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-white")
+                }
+              >
+                {p}
+              </button>
+            ))}
+          </div>
+          <p className="mt-1.5 text-[11.5px] text-stone-500 dark:text-stone-400">
+            {t("history.selectedCount", {
+              count: selectedProducts.length,
+              max: MAX_SELECTED,
+            })}{" "}
+            · {t("history.legendHint")}
+          </p>
+          {capNotice && (
+            <p
+              role="status"
+              aria-live="polite"
+              className="mt-1.5 text-[11.5px] font-medium text-orange-700 dark:text-orange-400"
             >
-              {p}
-            </button>
-          ))}
-        </div>
+              {t("history.maxSelected", {
+                max: MAX_SELECTED,
+                product: capNotice.product,
+                replaced: capNotice.replaced,
+              })}
+            </p>
+          )}
+        </>
       )}
 
       <div className="mt-4">
-        <ChartCanvas
-          series={multiSeries}
-          productName={selectedProducts.join(", ")}
-          labels={{
-            noChanges: t("chart.noChanges"),
-            ariaLabel: t("chart.ariaLabel", {
-              product: selectedProducts.join(", "),
-              count: dataPointCount,
-              min: formatRupiah(firstSeries[0]?.price_rupiah ?? 0),
-              max: formatRupiah(
-                firstSeries[firstSeries.length - 1]?.price_rupiah ?? 0
-              ),
-            }),
-            latestPrice:
-              dataPointCount > 0
-                ? t("chart.latestPrice", {
-                    price: formatRupiah(
-                      firstSeries[firstSeries.length - 1].price_rupiah
-                    ),
-                  })
-                : undefined,
-          }}
-        />
+        {selectedProducts.length === 0 ? (
+          <div className="flex flex-col items-center gap-[3px] py-6 text-center">
+            <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
+              {t("history.noProductSelected")}
+            </p>
+            <p className="max-w-xs text-xs text-stone-500 dark:text-stone-400">
+              {t("history.noProductSelectedDesc")}
+            </p>
+          </div>
+        ) : !drawable ? (
+          <div className="flex flex-col items-center gap-[3px] py-6 text-center">
+            <p className="text-sm font-medium text-stone-700 dark:text-stone-300">
+              {t("history.notEnoughData")}
+            </p>
+            <p className="max-w-sm text-xs text-stone-500 dark:text-stone-400">
+              {t("history.notEnoughDataDesc")}
+            </p>
+            {latestPriceText && (
+              <p className="mt-1 text-xs font-medium text-stone-600 dark:text-stone-300">
+                {t("chart.latestPrice", { price: latestPriceText })}
+              </p>
+            )}
+          </div>
+        ) : (
+          <figure>
+            <ChartCanvas
+              series={multiSeries}
+              productName={selectedProducts.join(", ")}
+              locale={locale}
+              activeDate={activeDate}
+              onActiveDateChange={setActiveDate}
+              describedById={longDescId}
+              labels={{
+                noChanges: t("chart.noChanges"),
+                ariaLabel: t("chart.ariaLabel", {
+                  product: selectedProducts.join(", "),
+                  count: distinctDateCount,
+                  min: formatRupiah(overall.min ?? 0, locale),
+                  max: formatRupiah(overall.max ?? 0, locale),
+                }),
+                pointLabel: t("chart.pointLabel"),
+                keyboardHint: t("chart.keyboardHint"),
+                latestPrice:
+                  perSeriesStats.length > 0
+                    ? t("chart.latestPrice", { price: latestPriceText })
+                    : undefined,
+              }}
+            />
+            <figcaption id={longDescId} className="sr-only">
+              {t("history.chartLongDescription", {
+                details: chartLongDescription,
+              })}
+            </figcaption>
+          </figure>
+        )}
       </div>
 
-      {stats && stats.pointCount > 0 && (
-        <div className="mt-3 flex flex-wrap items-center gap-2 rounded-[9px] border border-stone-200 bg-stone-100/70 px-3 py-2 text-xs dark:border-stone-700 dark:bg-stone-800/50">
-          <span className="text-stone-500 dark:text-stone-400">
-            {t("history.startPrice")}:
-          </span>
-          <span className="font-medium text-stone-900 dark:text-stone-100">
-            {formatRupiah(stats.startPrice)}
-          </span>
-          <span className="text-stone-400">→</span>
-          <span className="text-stone-500 dark:text-stone-400">
-            {t("history.endPrice")}:
-          </span>
-          <span className="font-medium text-stone-900 dark:text-stone-100">
-            {formatRupiah(stats.endPrice)}
-          </span>
-          <span
-            className={
-              "font-semibold " +
-              (stats.changeAbsolute < 0
-                ? "text-emerald-600 dark:text-emerald-400"
-                : stats.changeAbsolute > 0
-                  ? "text-red-600 dark:text-red-400"
-                  : "text-stone-500")
-            }
-          >
-            ({stats.changeAbsolute > 0 ? "+" : ""}
-            {stats.changePercent.toFixed(1)}%)
-          </span>
-        </div>
+      {perSeriesStats.length > 0 && (
+        <ul className="mt-3 space-y-[3px]">
+          {perSeriesStats.map(({ name, stats }) =>
+            stats === null ? null : (
+              <li
+                key={name}
+                className="flex flex-wrap items-baseline gap-x-1 gap-y-[1.5px] rounded-[9px] border border-stone-200 bg-stone-100/70 px-3 py-2 text-xs dark:border-stone-700 dark:bg-stone-800/50"
+              >
+                <span className="font-semibold text-stone-900 dark:text-stone-100">
+                  {t("history.summary", {
+                    product: name,
+                    range: rangeDef?.label ?? "",
+                    delta: formatDeltaRupiah(
+                      stats.changeAbsolute,
+                      stats.changePercent,
+                      locale
+                    ),
+                  })}
+                </span>
+                <span className="text-stone-600 dark:text-stone-400">
+                  {formatRupiah(stats.startPrice, locale)} →{" "}
+                  {formatRupiah(stats.endPrice, locale)}
+                </span>
+                <span className="text-stone-600 dark:text-stone-400">
+                  {t("history.minPrice")} {formatRupiah(stats.minPrice, locale)}{" "}
+                  · {t("history.maxPrice")}{" "}
+                  {formatRupiah(stats.maxPrice, locale)} ·{" "}
+                  {t("history.changesCount", { count: stats.changeCount })}
+                </span>
+              </li>
+            )
+          )}
+        </ul>
       )}
 
-      {selectedProducts.length > 0 && history && (
+      {selectedProducts.length > 0 && history && multiSeries.length > 0 && (
         <HistoryDataTable
-          series={firstSeries}
-          productName={selectedProducts[0]}
+          series={multiSeries}
           provinceName={history.province}
+          activeDate={activeDate}
+          onActiveDateChange={setActiveDate}
         />
       )}
     </section>

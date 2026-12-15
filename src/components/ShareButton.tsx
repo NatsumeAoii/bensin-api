@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Share2, Check, AlertCircle } from "lucide-react";
 import { useTranslation } from "@/i18n";
+import { copyText } from "@/components/ui/copy-text";
 
 interface ShareButtonProps {
   title: string;
@@ -10,13 +11,27 @@ interface ShareButtonProps {
 type ShareStatus = "idle" | "copied" | "error";
 
 /**
- * Share button — uses native Web Share API when available,
- * falls back to copying the URL to clipboard. Surfaces a brief error state if
- * both share and clipboard are unavailable, so the action is never silent.
+ * Share button — uses the native Web Share API when available, otherwise
+ * copies the URL. Dismissing the share sheet (AbortError) is silent and
+ * copies nothing; a genuine share failure surfaces an error state instead
+ * of silently falling through to a clipboard copy the user did not ask
+ * for (CMPX-17).
  */
 export function ShareButton({ title, text }: ShareButtonProps) {
   const [status, setStatus] = useState<ShareStatus>("idle");
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const { t } = useTranslation();
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current) clearTimeout(timerRef.current);
+    };
+  }, []);
+
+  function scheduleReset(ms: number) {
+    if (timerRef.current) clearTimeout(timerRef.current);
+    timerRef.current = setTimeout(() => setStatus("idle"), ms);
+  }
 
   async function handleShare() {
     const shareData = {
@@ -25,27 +40,27 @@ export function ShareButton({ title, text }: ShareButtonProps) {
       url: window.location.href,
     };
 
-    // Use native share on supported platforms (mobile)
     if (navigator.share && canUseNativeShare()) {
       try {
         await navigator.share(shareData);
         return;
       } catch (error) {
-        // User cancelled — not an error, just stop.
+        // User dismissed the share sheet — not an error, copy nothing.
         if (error instanceof Error && error.name === "AbortError") return;
-        // Otherwise fall through to clipboard fallback.
+        // Genuine failure: say so, do not silently copy instead.
+        setStatus("error");
+        scheduleReset(3000);
+        return;
       }
     }
 
-    // Fallback: copy URL to clipboard
-    try {
-      await navigator.clipboard.writeText(window.location.href);
+    const ok = await copyText(window.location.href);
+    if (ok) {
       setStatus("copied");
-      setTimeout(() => setStatus("idle"), 2000);
-    } catch {
-      // Both Web Share and clipboard failed — tell the user instead of going silent.
+      scheduleReset(2000);
+    } else {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 3000);
+      scheduleReset(3000);
     }
   }
 
@@ -70,7 +85,7 @@ export function ShareButton({ title, text }: ShareButtonProps) {
       type="button"
       onClick={handleShare}
       aria-label={config.srLabel}
-      className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+      className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
     >
       <Icon size={13} aria-hidden="true" />
       <span
@@ -89,11 +104,10 @@ export function ShareButton({ title, text }: ShareButtonProps) {
 }
 
 /**
- * Heuristic: native share is mainly useful on mobile/tablet.
+ * Heuristic: native share is mainly useful on mobile/tablet touch devices.
  * On desktop, clipboard copy is more predictable.
  */
 function canUseNativeShare(): boolean {
   if (typeof navigator === "undefined" || !navigator.share) return false;
-  // Use native share on touch devices (likely mobile)
   return "ontouchstart" in window || navigator.maxTouchPoints > 0;
 }

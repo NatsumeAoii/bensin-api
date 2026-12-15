@@ -7,4 +7,6 @@ for (const [slug, entry] of Object.entries(index.provinsi)) {
   entry.file_size_bytes = Buffer.byteLength(contents.replaceAll("\r\n", "\n"));
 }
 await writeFile(indexPath, `${JSON.stringify(index, null, 2)}\n`);
-console.log(`Updated ${Object.keys(index.provinsi).length} province file sizes`);
+console.log(
+  `Updated ${Object.keys(index.provinsi).length} province file sizes`
+);

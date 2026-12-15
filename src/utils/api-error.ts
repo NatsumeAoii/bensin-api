@@ -5,6 +5,8 @@ export function getApiErrorMessageKey(error: ApiError): TranslationKey {
   switch (error.code) {
     case "TIMEOUT":
       return "error.timeout";
+    case "CANCELLED":
+      return "error.cancelled";
     case "NETWORK_ERROR":
       return "error.network";
     case "PARSE_ERROR":
@@ -21,8 +23,10 @@ export function getApiErrorMessageKey(error: ApiError): TranslationKey {
  * Classifies an ApiError as transient (worth retrying) or permanent.
  *
  * Transient: network blips, timeouts, and server-side 5xx responses — a retry
- * may succeed. Permanent: validation failures, invalid input, and non-404 4xx
- * client errors — retrying will not help, so the UI should not offer a retry.
+ * may succeed. Permanent: validation failures, invalid input, cancellations,
+ * and non-404 4xx client errors — retrying will not help, so the UI should
+ * not offer a retry. A cancelled request (the caller navigated away) must
+ * never be presented as a failure at all.
  *
  * 404 is intentionally treated as permanent here; callers that render a 404 as
  * an "empty" state (e.g. history not yet generated) handle it before reaching
@@ -44,6 +48,9 @@ export function isTransientError(error: ApiError): boolean {
     case "VALIDATION_ERROR":
     case "PARSE_ERROR":
     case "INVALID_INPUT":
+    case "CANCELLED":
+      // A caller-initiated cancellation is not a failure at all; the UI must
+      // never offer a retry for it.
       return false;
     default:
       return false;

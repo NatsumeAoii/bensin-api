@@ -19,6 +19,13 @@ class ProductModel(BaseModel):
     price_rupiah: Optional[int] = Field(default=None, ge=1, le=10_000_000)
     availability: Availability
     pertamina_updated_at: Optional[str] = None
+    # Lifecycle fields (TY-05): when the price took effect upstream and when
+    # the pipeline observed it. Optional so older snapshots stay valid.
+    effective_from: Optional[str] = None
+    observed_at: Optional[str] = None
+    # Reserved stub (TY-10): accepted by the schema, never emitted until a
+    # verified non-Pertamina source exists.
+    brand: Optional[str] = None
 
     @model_validator(mode='after')
     def validate_price_availability(self) -> 'ProductModel':
@@ -28,7 +35,9 @@ class ProductModel(BaseModel):
             raise ValueError('unavailable products require a null price')
         return self
 
-    @field_validator('pertamina_updated_at')
+    @field_validator(
+        'pertamina_updated_at', 'effective_from', 'observed_at'
+    )
     @classmethod
     def validate_timestamp(cls, value: Optional[str]) -> Optional[str]:
         if value is not None:
@@ -56,7 +65,13 @@ class ProvinceModel(BaseModel):
             raise ValueError('province products must be unique')
         return self
 
-    @field_validator('synced_at', 'pertamina_updated_at')
+    @field_validator(
+        'synced_at',
+        'pertamina_updated_at',
+        'generated_at',
+        'source_snapshot_at',
+        'source_fetched_at',
+    )
     @classmethod
     def validate_timestamp(cls, value: Optional[str]) -> Optional[str]:
         if value is not None:
@@ -127,6 +142,8 @@ class HistoryModel(BaseModel):
     """
     province: NonEmptyStr
     province_slug: NonEmptyStr
+    synced_at: Optional[str] = None
+    generated_at: Optional[str] = None
     products: dict[str, List[HistoryPointModel]]
 
     @model_validator(mode='after')
@@ -172,6 +189,8 @@ class HistoryFeedEventModel(BaseModel):
 
 
 class HistoryFeedModel(BaseModel):
+    version: Optional[str] = None
     synced_at: NonEmptyStr
+    generated_at: Optional[str] = None
     count: int = Field(..., ge=0)
     events: List[HistoryFeedEventModel]

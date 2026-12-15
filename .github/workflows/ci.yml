@@ -41,6 +41,9 @@ jobs:
       - name: Format check
         run: npm run format:check
 
+      - name: Flake policy check
+        run: node scripts/check-flake-policy.mjs
+
       - name: Test with coverage
         run: npm run test:coverage
 
@@ -54,6 +57,54 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Verify dist API contract
+        run: node scripts/check-api-contract.mjs
+
+  e2e:
+    name: E2E (Playwright, both base paths)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build (production base)
+        run: npm run build
+
+      - name: Verify dist API contract
+        run: node scripts/check-api-contract.mjs
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: E2E against production base (/bensin-api/)
+        run: npm run test:e2e -- --grep-invert @visual
+
+      # Visual baselines are generated per-OS; keep this suite visible
+      # but non-blocking and upload diffs for review (see e2e/README.md).
+      - name: Visual regression (non-blocking)
+        continue-on-error: true
+        run: npx playwright test --config e2e/playwright.config.ts e2e/visual.spec.ts --project=chromium
+
+      - name: E2E against root base (/)
+        run: npm run test:e2e:root -- --grep-invert @visual
+
+      - name: Upload Playwright artifacts
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: playwright-results
+          path: test-results/
+          if-no-files-found: ignore
 
   pipeline:
     name: Pipeline (pytest)
@@ -72,9 +123,12 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.lock
+          python -m pip install pytest-cov==7.1.0
 
-      - name: Run pipeline tests
-        run: python -m pytest pipeline/tests/
+      # Coverage gate (S57): production modules only (.coveragerc omits
+      # tests); 75% is the measured floor minus headroom, ratchet up.
+      - name: Run pipeline tests with coverage
+        run: python -m pytest pipeline/tests/ --cov --cov-report=term --cov-fail-under=75
 
       - name: Validate committed location directory
         run: python -m pipeline.locations --check --output public/lokasi
@@ -103,6 +157,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Audit Python dependencies
+        # Pinned (S54): the audit tool must not be an unpinned supply-chain input.
         run: |
-          python -m pip install --upgrade pip pip-audit
+          python -m pip install --upgrade pip pip-audit==2.10.1
           pip-audit -r requirements.lock

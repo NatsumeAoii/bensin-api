@@ -1,5 +1,12 @@
 import { describe, it, expect } from "vitest";
-import { getRegion, groupByRegion, REGION_MAP } from "@/utils/regions";
+import {
+  FALLBACK_REGION_KEY,
+  getRegion,
+  getRegionInfo,
+  groupByRegion,
+  OTHER_REGION,
+  REGION_MAP,
+} from "@/utils/regions";
 import type { ProvinceResponse } from "@/types/api";
 
 function makeProvince(slug: string): ProvinceResponse {
@@ -71,11 +78,24 @@ describe("regions", () => {
       expect(groups.get("bali_nt")).toHaveLength(1);
     });
 
-    it("skips provinces with unknown slugs", () => {
+    it("groups unknown slugs under the fallback region instead of dropping them", () => {
       const provinces = [makeProvince("aceh"), makeProvince("unknown-region")];
       const groups = groupByRegion(provinces);
-      expect(groups.size).toBe(1);
-      expect(groups.has("sumatera")).toBe(true);
+      expect(groups.size).toBe(2);
+      expect(groups.get("sumatera")).toHaveLength(1);
+      expect(groups.get(FALLBACK_REGION_KEY)).toEqual([
+        makeProvince("unknown-region"),
+      ]);
+    });
+
+    it("gives every region (including fallback) an i18n label key", () => {
+      for (const region of Object.values(REGION_MAP)) {
+        expect(region.labelKey).toMatch(/^region\./);
+      }
+      expect(OTHER_REGION.labelKey).toBe("region.other");
+      expect(getRegionInfo(FALLBACK_REGION_KEY)).toBe(OTHER_REGION);
+      expect(getRegionInfo("jawa").labelKey).toBe("region.jawa");
+      expect(getRegionInfo("nope")).toBe(OTHER_REGION);
     });
 
     it("returns empty map for empty input", () => {

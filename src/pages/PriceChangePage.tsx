@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState, useCallback } from "react";
-import { AlertTriangle } from "lucide-react";
+import { useEffect, useMemo, useCallback } from "react";
+import { AlertTriangle, Download } from "lucide-react";
 import { useFuelStore } from "@/stores/fuel-store";
 import { filterByName } from "@/utils/search";
 import type { PriceChangeEvent } from "@/types/api";
@@ -12,14 +12,38 @@ import { StaleTimeBanner } from "@/components/StaleTimeBanner";
 import { PriceChangeTimeline } from "@/components/PriceChangeTimeline";
 import { NotePanel } from "@/components/NotePanel";
 import { PageHeader } from "@/components/PageHeader";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
+import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { useMetaTags } from "@/utils/meta-tags";
 import { useJsonLd, webPageSchema } from "@/utils/structured-data";
-import { useVisibilityRefresh } from "@/utils/use-visibility-refresh";
+import { useVisibilityRefresh } from "@/hooks/use-visibility-refresh";
 import { useTranslation } from "@/i18n";
 import { WarningBanner } from "@/components/WarningBanner";
+import { SaveViewButton } from "@/features/saved-views/SaveViewButton";
+import { enumField, stringField, useUrlState } from "@/hooks/use-url-state";
+import {
+  addDaysToDateString,
+  formatDateOnly,
+  jakartaDateString,
+} from "@/utils/date";
+import { exportToCsv } from "@/utils/csv-export";
+import { downloadText } from "@/utils/download";
+import {
+  buildChangeDigestMarkdown,
+  changeEventCsvRows,
+} from "@/utils/history-digest";
+import { sortProductNames } from "@/utils/products";
 
 type DateRange = "7d" | "30d" | "all";
+
+// PG-06: all three filters live in the URL (?product=&range=&q=) so reloads,
+// Back/Forward, and shared links restore the exact view. Defaults are
+// omitted from the URL. (Left unannotated so useUrlState infers field types,
+// matching the other list pages.)
+const CHANGES_FILTER_SPEC = {
+  product: stringField(""),
+  range: enumField(["7d", "30d", "all"] as const, "all"),
+  q: stringField(""),
+};
 
 function filterByDateRange(
   events: PriceChangeEvent[],
@@ -27,21 +51,23 @@ function filterByDateRange(
 ): PriceChangeEvent[] {
   if (range === "all") return events;
   const days = range === "7d" ? 7 : 30;
-  const cutoff = new Date();
-  cutoff.setDate(cutoff.getDate() - days);
-  const cutoffStr = cutoff.toISOString().slice(0, 10);
-  return events.filter((e) => e.date >= cutoffStr);
+  // Day-granular cutoff in Asia/Jakarta, matching the date-only event dates.
+  const cutoff = addDaysToDateString(jakartaDateString(), -days);
+  return events.filter((e) => e.date >= cutoff);
 }
 
 const pillBase =
-  "inline-flex min-h-[36px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  "inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 const pillActive =
   "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
 const pillIdle =
   "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
+const digestButtonClass =
+  "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
+
 export default function PriceChangePage() {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const {
     historyFeed,
     historyFeedLoading,
@@ -53,21 +79,25 @@ export default function PriceChangePage() {
     retry,
   } = useFuelStore();
 
-  const [selectedProduct, setSelectedProduct] = useState<string>("");
-  const [dateRange, setDateRange] = useState<DateRange>("all");
-  const [searchQuery, setSearchQuery] = useState("");
+  const [filters, setFilters] = useUrlState(CHANGES_FILTER_SPEC);
+  const {
+    product: selectedProduct,
+    range: dateRange,
+    q: searchQuery,
+  } = filters;
 
-  useDocumentTitle(t("changes.title"));
-  useCanonicalUrl("/perubahan");
   useMetaTags({
     title: t("changes.title"),
     description: t("changes.lede"),
+    path: "/perubahan",
   });
-  useJsonLd(webPageSchema(t("changes.title")));
+  useJsonLd(webPageSchema(t("changes.title"), { path: "/perubahan", locale }));
 
   const handleVisibilityRefresh = useCallback(() => {
-    // Cache-respecting: the feed only re-fetches when nothing is loaded.
-    fetchHistoryFeed();
+    // S07: refresh for real when stale — the visibility hook already gates
+    // on the staleness window, so a cache-respecting fetch here would be a
+    // no-op on an already-loaded feed.
+    fetchHistoryFeed(true);
   }, [fetchHistoryFeed]);
 
   useVisibilityRefresh(handleVisibilityRefresh);
@@ -76,45 +106,106 @@ export default function PriceChangePage() {
     fetchHistoryFeed();
   }, [fetchHistoryFeed]);
 
-  const products = useMemo(() => {
-    if (!historyFeed) return [];
-    const names = new Set<string>();
-    for (const event of historyFeed) {
-      names.add(event.product);
+  const productCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    if (historyFeed) {
+      for (const event of historyFeed) {
+        counts.set(event.product, (counts.get(event.product) ?? 0) + 1);
+      }
     }
-    return Array.from(names);
+    return counts;
   }, [historyFeed]);
 
-  const effectiveProduct = selectedProduct;
+  const products = useMemo(
+    () => sortProductNames([...productCounts.keys()]),
+    [productCounts]
+  );
 
   const filteredEvents = useMemo(() => {
     if (!historyFeed) return [];
     let events = historyFeed;
-    if (effectiveProduct) {
-      events = events.filter((e) => e.product === effectiveProduct);
+    if (selectedProduct) {
+      events = events.filter((e) => e.product === selectedProduct);
     }
     events = filterByDateRange(events, dateRange);
-    events = filterByName(events, (e) => e.province, searchQuery);
+    events = filterByName(
+      events,
+      (e) => `${e.province} ${e.product}`,
+      searchQuery.trim()
+    );
     return events;
-  }, [historyFeed, effectiveProduct, dateRange, searchQuery]);
+  }, [historyFeed, selectedProduct, dateRange, searchQuery]);
 
+  // PG-06: header totals describe the FILTERED set, labelled as such.
   const totals = useMemo(() => {
-    const feed = historyFeed ?? [];
     let up = 0;
     let down = 0;
     const provinces = new Set<string>();
-    for (const event of feed) {
+    for (const event of filteredEvents) {
       if (event.change_absolute > 0) up++;
       else if (event.change_absolute < 0) down++;
       provinces.add(event.province_slug);
     }
-    return { total: feed.length, up, down, provinces: provinces.size };
-  }, [historyFeed]);
+    return {
+      total: filteredEvents.length,
+      up,
+      down,
+      provinces: provinces.size,
+    };
+  }, [filteredEvents]);
+
+  const hasActiveFilters =
+    selectedProduct !== "" || dateRange !== "all" || searchQuery.trim() !== "";
+
+  function clearFilters() {
+    setFilters({ product: "", range: "all", q: "" });
+  }
+
+  function handleExportCsv() {
+    if (filteredEvents.length === 0) return;
+    const headers = [
+      t("history.date"),
+      t("national.csvProvince"),
+      t("history.product"),
+      t("changes.csvOldPrice"),
+      t("changes.csvNewPrice"),
+      t("history.change"),
+    ];
+    exportToCsv(
+      `ringkasan-perubahan-${jakartaDateString()}.csv`,
+      headers,
+      changeEventCsvRows(filteredEvents, locale)
+    );
+  }
+
+  function handleExportMarkdown() {
+    if (filteredEvents.length === 0) return;
+    const content = buildChangeDigestMarkdown(filteredEvents, {
+      title: t("changes.digestTitle"),
+      generatedLabel: t("changes.digestGenerated", {
+        date: formatDateOnly(jakartaDateString(), locale, "long"),
+      }),
+      locale,
+      headings: {
+        date: t("history.date"),
+        province: t("national.csvProvince"),
+        product: t("history.product"),
+        oldPrice: t("changes.csvOldPrice"),
+        newPrice: t("changes.csvNewPrice"),
+        change: t("history.change"),
+      },
+    });
+    downloadText(
+      `ringkasan-perubahan-${jakartaDateString()}.md`,
+      content,
+      "text/markdown;charset=utf-8"
+    );
+  }
 
   if (historyFeedLoading && !historyFeed) {
     return (
       <div>
-        <div className="mb-6 space-y-3">
+        <div className="mb-6 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -141,6 +232,8 @@ export default function PriceChangePage() {
     fetchHistoryFeed(true);
   }
 
+  const feedIsEmpty = (historyFeed?.length ?? 0) === 0;
+
   return (
     <div className="pb-2">
       <ChangesHeader
@@ -149,6 +242,10 @@ export default function PriceChangePage() {
         onRefresh={handleRefresh}
         loading={historyFeedLoading}
       />
+
+      <div className="mb-4">
+        <SaveViewButton />
+      </div>
 
       {historyFeedSyncedAt && (
         <div className="mb-5">
@@ -169,31 +266,32 @@ export default function PriceChangePage() {
 
       <nav aria-label={t("national.selectProduct")} className="mb-4">
         <div
-          className="flex flex-wrap gap-1.5"
+          className="flex flex-wrap gap-[3px]"
           role="group"
           aria-label={t("national.products")}
         >
           <button
             type="button"
-            onClick={() => setSelectedProduct("")}
-            aria-pressed={effectiveProduct === ""}
+            onClick={() => setFilters({ product: "" })}
+            aria-pressed={selectedProduct === ""}
             className={`${pillBase} ${
-              effectiveProduct === "" ? pillActive : pillIdle
+              selectedProduct === "" ? pillActive : pillIdle
             }`}
           >
             {t("changes.allProducts")}
           </button>
           {products.map((name) => {
-            const isActive = effectiveProduct === name;
+            const isActive = selectedProduct === name;
+            const count = productCounts.get(name) ?? 0;
             return (
               <button
                 key={name}
                 type="button"
-                onClick={() => setSelectedProduct(name)}
+                onClick={() => setFilters({ product: name })}
                 aria-pressed={isActive}
                 className={`${pillBase} ${isActive ? pillActive : pillIdle}`}
               >
-                {name}
+                {name} <span className="ml-1 tabular-nums">{count}</span>
               </button>
             );
           })}
@@ -201,7 +299,7 @@ export default function PriceChangePage() {
       </nav>
 
       <div
-        className="mb-4 flex flex-wrap gap-1.5"
+        className="mb-4 flex flex-wrap gap-[3px]"
         role="group"
         aria-label={t("changes.dateRange")}
       >
@@ -213,7 +311,7 @@ export default function PriceChangePage() {
           <button
             key={opt.key}
             type="button"
-            onClick={() => setDateRange(opt.key)}
+            onClick={() => setFilters({ range: opt.key })}
             aria-pressed={dateRange === opt.key}
             className={`${pillBase} ${
               dateRange === opt.key ? pillActive : pillIdle
@@ -224,18 +322,69 @@ export default function PriceChangePage() {
         ))}
       </div>
 
-      <div className="mb-5">
+      <div className="mb-3">
         <SearchFilter
           value={searchQuery}
-          onChange={setSearchQuery}
+          onChange={(value) => setFilters({ q: value })}
           placeholder={t("changes.searchPlaceholder")}
           label={t("changes.searchPlaceholder")}
         />
       </div>
 
+      <div className="mb-5 flex flex-wrap items-center gap-1">
+        <p
+          aria-live="polite"
+          className="text-xs text-stone-500 dark:text-stone-400"
+        >
+          {t("changes.showingCount", {
+            count: filteredEvents.length,
+            total: historyFeed?.length ?? 0,
+          })}
+        </p>
+        {hasActiveFilters && (
+          <button
+            type="button"
+            onClick={clearFilters}
+            className="inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12px] font-semibold text-orange-700 underline-offset-2 transition-colors hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400"
+          >
+            {t("changes.clearFilters")}
+          </button>
+        )}
+        <span className="ml-auto flex flex-wrap gap-[3px]">
+          <button
+            type="button"
+            onClick={handleExportCsv}
+            disabled={filteredEvents.length === 0}
+            className={digestButtonClass}
+          >
+            <Download size={13} aria-hidden="true" />
+            {t("changes.downloadCsv")}
+          </button>
+          <button
+            type="button"
+            onClick={handleExportMarkdown}
+            disabled={filteredEvents.length === 0}
+            className={digestButtonClass}
+          >
+            <Download size={13} aria-hidden="true" />
+            {t("changes.downloadMarkdown")}
+          </button>
+        </span>
+      </div>
+
       <section aria-label={t("changes.title")}>
-        {filteredEvents.length === 0 ? (
-          <EmptyState message={t("changes.empty")} />
+        {feedIsEmpty ? (
+          <div className="space-y-[7.5px]">
+            <EmptyState message={t("changes.empty")} />
+            <p className="text-center text-xs text-stone-500 dark:text-stone-400">
+              {t("changes.emptyFeedDesc")}
+            </p>
+          </div>
+        ) : filteredEvents.length === 0 ? (
+          <EmptyState
+            message={t("changes.emptyFiltered")}
+            action={{ label: t("changes.clearFilters"), onClick: clearFilters }}
+          />
         ) : (
           <PriceChangeTimeline events={filteredEvents} />
         )}
@@ -269,17 +418,14 @@ function ChangesHeader({
   return (
     <PageHeader
       breadcrumbLabel={t("layout.breadcrumb")}
-      crumbs={[
-        { label: t("nav.overview"), to: "/" },
-        { label: t("nav.changes") },
-      ]}
+      crumbs={fuelsCrumbs(t, { label: t("nav.changes") })}
       title={t("changes.title")}
       lede={t("changes.lede")}
       badges={
         totals
           ? [
               {
-                label: t("changes.totalPill", { count: totals.total }),
+                label: t("changes.filteredCount", { count: totals.total }),
                 tone: "brand" as const,
               },
               {

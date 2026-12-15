@@ -1,37 +1,73 @@
 import { describe, it, expect, beforeEach, vi } from "vitest";
-import { useBookmarkStore } from "@/stores/bookmark-store";
+import {
+  MAX_BOOKMARKS,
+  sanitizeBookmarks,
+  useBookmarkStore,
+} from "@/stores/bookmark-store";
+
+function readPersistedBookmarks(): string[] {
+  const raw = localStorage.getItem("bbm-bookmarks");
+  if (!raw) return [];
+  const parsed = JSON.parse(raw) as {
+    state?: { bookmarks?: string[] };
+    version?: number;
+  };
+  return parsed.state?.bookmarks ?? [];
+}
+
+function resetStore() {
+  useBookmarkStore.setState({
+    bookmarks: [],
+    lastRemoved: null,
+    lastCleared: null,
+    persistError: false,
+  });
+}
 
 describe("Bookmark Store", () => {
   beforeEach(() => {
-    useBookmarkStore.setState({ bookmarks: [] });
+    resetStore();
     localStorage.clear();
   });
 
   describe("toggleBookmark", () => {
     it("adds a bookmark when not bookmarked", () => {
-      useBookmarkStore.getState().toggleBookmark("aceh");
+      expect(useBookmarkStore.getState().toggleBookmark("aceh")).toBe("added");
       expect(useBookmarkStore.getState().bookmarks).toContain("aceh");
     });
 
     it("removes a bookmark when already bookmarked", () => {
       useBookmarkStore.setState({ bookmarks: ["aceh"] });
-      useBookmarkStore.getState().toggleBookmark("aceh");
+      expect(useBookmarkStore.getState().toggleBookmark("aceh")).toBe(
+        "removed"
+      );
       expect(useBookmarkStore.getState().bookmarks).not.toContain("aceh");
     });
 
-    it("persists to localStorage", () => {
-      useBookmarkStore.getState().toggleBookmark("bali");
-      expect(JSON.parse(localStorage.getItem("bbm-bookmarks")!)).toEqual([
-        "bali",
-      ]);
+    it("rejects invalid slugs", () => {
+      expect(useBookmarkStore.getState().toggleBookmark("Not A Slug")).toBe(
+        "invalid"
+      );
+      expect(useBookmarkStore.getState().toggleBookmark("../admin")).toBe(
+        "invalid"
+      );
+      expect(useBookmarkStore.getState().bookmarks).toEqual([]);
     });
 
-    it("does not add beyond max 20 bookmarks", () => {
+    it("persists to localStorage as a v1 envelope", () => {
+      useBookmarkStore.getState().toggleBookmark("bali");
+      expect(readPersistedBookmarks()).toEqual(["bali"]);
+      const parsed = JSON.parse(localStorage.getItem("bbm-bookmarks")!);
+      expect(parsed.version).toBe(1);
+    });
+
+    it("reports the cap instead of silently doing nothing", () => {
       const slugs = Array.from({ length: 20 }, (_, i) => `slug-${i}`);
       useBookmarkStore.setState({ bookmarks: slugs });
 
-      useBookmarkStore.getState().toggleBookmark("new-slug");
-      expect(useBookmarkStore.getState().bookmarks).not.toContain("new-slug");
+      expect(useBookmarkStore.getState().toggleBookmark("new-slug")).toBe(
+        "cap"
+      );
       expect(useBookmarkStore.getState().bookmarks).toHaveLength(20);
     });
 
@@ -56,7 +92,7 @@ describe("Bookmark Store", () => {
     });
   });
 
-  describe("clearAll", () => {
+  describe("clearAll and undo", () => {
     it("empties the bookmarks array", () => {
       useBookmarkStore.setState({ bookmarks: ["aceh", "bali"] });
       useBookmarkStore.getState().clearAll();
@@ -66,42 +102,82 @@ describe("Bookmark Store", () => {
     it("persists empty array to localStorage", () => {
       useBookmarkStore.setState({ bookmarks: ["aceh"] });
       useBookmarkStore.getState().clearAll();
-      expect(JSON.parse(localStorage.getItem("bbm-bookmarks")!)).toEqual([]);
+      expect(readPersistedBookmarks()).toEqual([]);
     });
-  });
 
-  describe("persistence round-trip", () => {
-    it("restores bookmarks from localStorage", () => {
-      localStorage.setItem("bbm-bookmarks", JSON.stringify(["aceh", "bali"]));
-      useBookmarkStore.setState({ bookmarks: [] });
-
-      // Re-initialize by calling loadBookmarks pattern
-      const raw = localStorage.getItem("bbm-bookmarks");
-      const parsed = JSON.parse(raw!);
-      useBookmarkStore.setState({ bookmarks: parsed });
-
+    it("restoreCleared brings back the cleared list", () => {
+      useBookmarkStore.setState({ bookmarks: ["aceh", "bali"] });
+      useBookmarkStore.getState().clearAll();
+      useBookmarkStore.getState().restoreCleared();
       expect(useBookmarkStore.getState().bookmarks).toEqual(["aceh", "bali"]);
     });
 
-    it("handles corrupted JSON gracefully", () => {
+    it("undoRemove restores the slug at its original index", () => {
+      useBookmarkStore.setState({ bookmarks: ["aceh", "bali", "papua"] });
+      useBookmarkStore.getState().toggleBookmark("bali");
+      useBookmarkStore.getState().undoRemove();
+      expect(useBookmarkStore.getState().bookmarks).toEqual([
+        "aceh",
+        "bali",
+        "papua",
+      ]);
+    });
+  });
+
+  describe("load validation (ST-01)", () => {
+    it("sanitizeBookmarks keeps <=20 valid unique slugs from hostile input", () => {
+      const hostile: unknown[] = [];
+      for (let i = 0; i < 10_000; i += 1) hostile.push(`slug-${i}`);
+      hostile.push("aceh", "aceh", 42, null, {}, "Bad Slug", "", "  bali  ");
+      const result = sanitizeBookmarks(hostile);
+      expect(result.length).toBe(MAX_BOOKMARKS);
+      expect(new Set(result).size).toBe(result.length);
+      expect(sanitizeBookmarks("not-an-array")).toEqual([]);
+      expect(sanitizeBookmarks(null)).toEqual([]);
+    });
+
+    it("migrates a legacy v0 bare array on rehydrate", async () => {
+      localStorage.setItem(
+        "bbm-bookmarks",
+        JSON.stringify(["aceh", "aceh", "Bad Slug", "bali"])
+      );
+      await useBookmarkStore.persist.rehydrate();
+      expect(useBookmarkStore.getState().bookmarks).toEqual(["aceh", "bali"]);
+    });
+
+    it("caps a legacy payload with thousands of entries at load", async () => {
+      const many = Array.from({ length: 10_000 }, (_, i) => `slug-${i}`);
+      localStorage.setItem("bbm-bookmarks", JSON.stringify(many));
+      await useBookmarkStore.persist.rehydrate();
+      expect(useBookmarkStore.getState().bookmarks).toHaveLength(MAX_BOOKMARKS);
+    });
+
+    it("falls back to empty bookmarks for corrupt JSON", async () => {
       localStorage.setItem("bbm-bookmarks", "not-json{");
-      // The store init calls loadBookmarks which catches parse errors
-      // Simulate by calling toggle which reads from storage
+      await useBookmarkStore.persist.rehydrate();
+      expect(useBookmarkStore.getState().bookmarks).toEqual([]);
+      // And the store keeps working afterwards.
       useBookmarkStore.getState().toggleBookmark("aceh");
       expect(useBookmarkStore.getState().bookmarks).toContain("aceh");
     });
 
-    it("handles empty localStorage gracefully", () => {
+    it("falls back to empty bookmarks for non-array JSON", async () => {
+      localStorage.setItem("bbm-bookmarks", '{"not": "array"}');
+      await useBookmarkStore.persist.rehydrate();
       expect(useBookmarkStore.getState().bookmarks).toEqual([]);
     });
-  });
 
-  describe("corrupted storage", () => {
-    it("falls back to empty array for non-array JSON", () => {
-      localStorage.setItem("bbm-bookmarks", '{"not": "array"}');
-      // Re-trigger load by creating a fresh toggle
-      useBookmarkStore.getState().toggleBookmark("test");
-      expect(useBookmarkStore.getState().bookmarks).toContain("test");
+    it("updates when another tab writes the bookmarks key", async () => {
+      useBookmarkStore.setState({ bookmarks: ["aceh"] });
+      localStorage.setItem(
+        "bbm-bookmarks",
+        JSON.stringify({ state: { bookmarks: ["bali"] }, version: 1 })
+      );
+      window.dispatchEvent(
+        new StorageEvent("storage", { key: "bbm-bookmarks" })
+      );
+      await new Promise((resolve) => setTimeout(resolve, 0));
+      expect(useBookmarkStore.getState().bookmarks).toEqual(["bali"]);
     });
   });
 
@@ -130,10 +206,16 @@ describe("Bookmark Store", () => {
         .mergeBookmarks(["new-1", "new-2", "new-3", "new-4"]);
       expect(useBookmarkStore.getState().bookmarks).toHaveLength(20);
     });
+
+    it("drops invalid slugs during merge", () => {
+      useBookmarkStore.setState({ bookmarks: ["aceh"] });
+      useBookmarkStore.getState().mergeBookmarks(["Nope", "", "bali"]);
+      expect(useBookmarkStore.getState().bookmarks).toEqual(["aceh", "bali"]);
+    });
   });
 
   describe("localStorage write failure", () => {
-    it("swallows write errors silently", () => {
+    it("does not throw and surfaces persistError", () => {
       vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
         throw new DOMException("QuotaExceededError");
       });
@@ -142,6 +224,7 @@ describe("Bookmark Store", () => {
         useBookmarkStore.getState().toggleBookmark("aceh")
       ).not.toThrow();
       expect(useBookmarkStore.getState().bookmarks).toContain("aceh");
+      expect(useBookmarkStore.getState().persistError).toBe(true);
 
       vi.mocked(Storage.prototype.setItem).mockRestore();
     });

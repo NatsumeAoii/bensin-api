@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { isInteractiveTarget } from "@/utils/keyboard";
+import {
+  hasModifierKey,
+  isComposingEvent,
+  isEditableTarget,
+  isInteractiveTarget,
+  shouldHandleGlobalShortcut,
+} from "@/utils/keyboard";
 
 describe("isInteractiveTarget", () => {
   it("ignores form controls, links, and buttons", () => {
@@ -40,5 +46,60 @@ describe("isInteractiveTarget", () => {
     const paragraph = document.createElement("p");
     expect(isInteractiveTarget(paragraph)).toBe(false);
     expect(isInteractiveTarget(null)).toBe(false);
+  });
+});
+
+describe("IME and modifier guards (UT-09)", () => {
+  it("detects composing events via isComposing and the 229 sentinel", () => {
+    expect(isComposingEvent({ isComposing: true })).toBe(true);
+    expect(isComposingEvent({ keyCode: 229 })).toBe(true);
+    expect(isComposingEvent({ isComposing: false, keyCode: 13 })).toBe(false);
+    expect(isComposingEvent({})).toBe(false);
+  });
+
+  it("detects browser/OS modifier chords", () => {
+    expect(hasModifierKey({ ctrlKey: true })).toBe(true);
+    expect(hasModifierKey({ metaKey: true })).toBe(true);
+    expect(hasModifierKey({ altKey: true })).toBe(true);
+    expect(hasModifierKey({})).toBe(false);
+  });
+
+  it("classifies editable targets", () => {
+    for (const tag of ["input", "textarea", "select"]) {
+      const element = document.createElement(tag);
+      document.body.appendChild(element);
+      expect(isEditableTarget(element)).toBe(true);
+      element.remove();
+    }
+    const editable = document.createElement("div");
+    editable.setAttribute("contenteditable", "");
+    document.body.appendChild(editable);
+    expect(isEditableTarget(editable)).toBe(true);
+    editable.remove();
+
+    const button = document.createElement("button");
+    document.body.appendChild(button);
+    expect(isEditableTarget(button)).toBe(false);
+    button.remove();
+    expect(isEditableTarget(document.body)).toBe(false);
+    expect(isEditableTarget(null)).toBe(false);
+  });
+
+  it("shouldHandleGlobalShortcut blocks composing/modifier/editable only", () => {
+    const input = document.createElement("input");
+    document.body.appendChild(input);
+    try {
+      expect(shouldHandleGlobalShortcut({ target: document.body })).toBe(true);
+      expect(
+        shouldHandleGlobalShortcut({ target: document.body, isComposing: true })
+      ).toBe(false);
+      expect(
+        shouldHandleGlobalShortcut({ target: document.body, metaKey: true })
+      ).toBe(false);
+      expect(shouldHandleGlobalShortcut({ target: input })).toBe(false);
+      expect(shouldHandleGlobalShortcut({})).toBe(true);
+    } finally {
+      input.remove();
+    }
   });
 });

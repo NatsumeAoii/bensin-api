@@ -13,19 +13,27 @@
     />
     <meta name="theme-color" content="#f97316" />
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Pertamindex: perubahan harga BBM"
+      href="%BASE_URL%v1/changes.xml"
+    />
     <script>
       (function () {
         var root = document.documentElement;
         var theme = "light";
 
         try {
-          var stored = localStorage.getItem("theme");
+          var stored =
+            localStorage.getItem("bbm-theme") || localStorage.getItem("theme");
           if (stored === "light" || stored === "dark") {
             theme = stored;
           } else if (
             window.matchMedia &&
             window.matchMedia("(prefers-color-scheme: dark)").matches
           ) {
+            // Covers stored === "system" and unset: follow the OS.
             theme = "dark";
           }
         } catch (error) {
@@ -42,6 +50,60 @@
             theme === "dark" ? "#0c0a09" : "#f97316"
           );
         }
+
+        // Locale before first paint (R-03): mirror the store chain —
+        // stored choice, then explicit id-*, then en*, then Indonesian.
+        var locale = "id";
+        try {
+          var urlLang = new URLSearchParams(window.location.search).get(
+            "lang"
+          );
+          var rawLocale = localStorage.getItem("bbm-locale");
+          var storedLocale = rawLocale;
+          try {
+            var parsedLocale = JSON.parse(rawLocale);
+            if (
+              parsedLocale &&
+              parsedLocale.state &&
+              (parsedLocale.state.locale === "id" ||
+                parsedLocale.state.locale === "en")
+            ) {
+              storedLocale = parsedLocale.state.locale;
+            }
+          } catch (ignored) {
+            // Bare legacy string such as "en" stays as-is.
+          }
+          if (urlLang === "id" || urlLang === "en") {
+            locale = urlLang;
+          } else if (storedLocale === "id" || storedLocale === "en") {
+            locale = storedLocale;
+          } else {
+            var candidates = (
+              navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || ""]
+            ).map(function (value) {
+              return String(value).toLowerCase();
+            });
+            if (
+              candidates.some(function (value) {
+                return value.indexOf("id") === 0;
+              })
+            ) {
+              locale = "id";
+            } else if (
+              candidates.some(function (value) {
+                return value.indexOf("en") === 0;
+              })
+            ) {
+              locale = "en";
+            }
+          }
+        } catch (error) {
+          // Keep Indonesian default; the store resolves again on boot.
+        }
+        root.lang = locale;
+        root.dataset.locale = locale;
       })();
     </script>
     <meta property="og:title" content="Pertamindex — Harga BBM & Lokasi Energi" />

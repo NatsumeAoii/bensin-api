@@ -156,6 +156,8 @@ https://portfolio.whub.my.id/bensin-api
 | `/v1/history/index.json`           | Index of provinces that have recorded price history.                   |
 | `/v1/history/feed.json`            | Aggregate change feed used by `/perubahan` in a single request.        |
 | `/v1/history/provinsi/{slug}.json` | Change-based price history for one province slug.                      |
+| `/v1/changes.xml`                  | RSS 2.0 price-change feed (latest 50 changes), generated at build.     |
+| `/v1/changes.json`                 | JSON twin of the RSS feed; item ids match the in-app watchlist inbox.  |
 
 Example:
 
@@ -170,6 +172,19 @@ if (!response.ok) {
 const province = await response.json();
 console.log(province.province, province.products);
 ```
+
+The in-app pages mirror this surface: `/api` documents every endpoint with
+a live try-it request and curl snippets, `/data` lists the same files with
+build-time sizes and SHA-256 checksums (`data-manifest.json`), `/status`
+reports snapshot health derived from the deployed files (with an RSS feed
+at `/status.xml`), `/tentang/data` explains provenance and corrections,
+`/aksesibilitas` is the accessibility statement, and `/catatan-rilis`
+shows the deployed app/API versions from `changelog.json`.
+
+Locale: Indonesian is the canonical, indexable language. English is a
+client-side view selected with `?lang=en` (the toggle keeps the query
+parameter in sync, and it wins over the stored preference on load); see
+`docs/adr/0001-locale-routing.md` for the decision and its trade-offs.
 
 ## Location Directory
 
@@ -209,6 +224,13 @@ family (`spbu-index.json`, `lpg-index.json`, `ev-index.json`,
 `bright-index.json`). Record payloads are partitioned under `spbu/{province}/{city}.json`,
 `lpg/{province}.json`, `ev/{province}.json`, and `bright/{city}.json`.
 
+Index entries and the catalog also carry `address_count` (records with a
+usable address) and `generated_at` (snapshot time), so the dashboard can show
+address completeness and freshness per family. `search-index.json` is a slim
+one-row-per-record index (short keys, list path, and share key per row) built
+by the pipeline for the global search page at `/lokasi/cari`; ranking runs
+client-side over it, and results deep-link into the record sheet.
+
 SPBU payloads expose the upstream station `id` and `address` only; the feed does
 not provide a station name. The UI therefore shows “SPBU {id}” as the display
 title, and a small number of records with a `null` upstream address show no
@@ -216,8 +238,11 @@ street line. This is an upstream data limitation, not a missing join.
 
 Dashboard routes:
 
-- `/lokasi` — overview of all four families.
-- `/lokasi/{family}` — family index (`spbu`, `lpg`, `ev`, `bright`).
+- `/lokasi` — overview of all four families (refresh time, validation
+  status, and address completeness per family).
+- `/lokasi/cari` — global text search over every record (`?q=`, `?family=`).
+- `/lokasi/{family}` — family index (`spbu`, `lpg`, `ev`, `bright`), with
+  query/sort in the URL.
 - `/lokasi/spbu/{province}` — SPBU cities in a province.
 - `/lokasi/spbu/{province}/{city}` — SPBU records in a city.
 - `/lokasi/{family}/{slug}` — LPG, EV, or Bright records for one province or
@@ -264,22 +289,118 @@ fetch succeeded; `fallback` means it failed and the last committed `price.json`
 was used. `pertamina_updated_at` is the date published by MyPertamina and can
 remain unchanged across fresh fetches.
 
+## API Contract
+
+The machine-readable contract is published with the data itself:
+
+- `v1/openapi.json` — OpenAPI 3.1 document for all 16 endpoints (6 price /
+  history, 10 location). Every response `$ref`s a schema file.
+- `v1/schema/<Type>.json` — JSON Schema (draft 2020-12) per wire type,
+  generated from the same Zod schemas the dashboard validates against
+  (`npm run schema:generate`, implemented in
+  `scripts/generate-api-schema.ts`). A contract test regenerates them in
+  memory, resolves every `$ref`, and validates committed payloads, so the
+  published schemas cannot drift from the code.
+
+Contract semantics worth knowing:
+
+- **Versioning.** Payloads carry `version: "v1"`. Clients accept only major
+  `1`; unknown future majors are rejected as validation errors, never
+  silently trusted.
+- **Prices.** `price_rupiah` is a safe integer or `null`. `0` is never
+  emitted: an upstream zero/empty/null becomes `available: "unavailable"`
+  with a null price. `available` requires a positive price.
+- **Lifecycle fields.** Products may carry `effective_from` (when the price
+  took effect upstream) and `observed_at` (when the pipeline observed it).
+  History and location payloads may carry `generated_at` / `synced_at` /
+  `status`. All are optional so older snapshots remain valid.
+- **Forward compatibility.** Unknown keys are stripped by dashboard clients
+  (the published generator side stays exact), so additive fields never break
+  older consumers.
+- **`brand` is reserved.** The product schema accepts an optional `brand`,
+  but the pipeline never emits it and no UI renders it until a verified
+  non-Pertamina source exists.
+
+Client behaviour (`src/api/`): identical in-flight requests are deduped;
+successful payloads are cached briefly (prices 60 s, locations 5 min) and
+explicit refresh bypasses the cache; `429`/`503` responses are retried once
+honouring `Retry-After`. Failures surface as typed codes — `NETWORK_ERROR`,
+`TIMEOUT`, `CANCELLED` (the caller aborted; never shown as a failure),
+`HTTP_ERROR` (with `status`), `PARSE_ERROR`, `VALIDATION_ERROR` (with field
+paths in development), `INVALID_INPUT` — and the UI maps codes to localized
+copy, so error text is never baked into the transport.
+
 ## Configuration
 
-No `.env` file is required. The frontend reads one optional environment
-variable, `VITE_API_BASE_URL` (see `.env.example`); when unset it uses the
-same deployment base path as the dashboard.
+No `.env` file is required. Every `import.meta.env` key the app uses is
+declared in `src/vite-env.d.ts` (R-13), so `tsc` fails on an undeclared
+key. Optional app variables (see `.env.example`):
+
+| Variable                        | Purpose                                                                                                                                 |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `VITE_API_BASE_URL`             | Static JSON API base URL; when unset the dashboard uses the same deployment base path.                                                |
+| `VITE_WEB_VITALS_BEACON_URL`    | Optional endpoint for the flagged web-vitals self-report; reporting still requires DEV mode, `?webvitals=1`, or localStorage opt-in. |
+
+Vite built-ins (`MODE`, `DEV`, `PROD`, `BASE_URL`, `SSR`) are also
+declared there and restated identically to `vite/client`.
 
 Observed configuration values:
 
 | Location                                                  | Value                                                                                                        |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| `src/api/client.ts`                                       | Fetch base URL, overridable via `VITE_API_BASE_URL`; defaults to the dashboard's same-origin Vite base path. |
-| `src/api/client.ts`                                       | Fetch timeout is 10 seconds; responses are validated against Zod schemas.                                    |
+| `src/api/transport.ts`                                    | Fetch base URL, overridable via `VITE_API_BASE_URL`; defaults to the dashboard's same-origin Vite base path. |
+| `src/api/transport.ts`                                    | Fetch timeout is 10 seconds (per-call override available); responses are validated against Zod schemas.     |
 | `pipeline/config.py`                                      | Price endpoint follows `PRICING_SOURCE`: `/price` for `NOPROFIT`, `/v2/price` for `PROFIT`; probe uses `/v2/price/check-source`. |
 | `pipeline/fetch_normalize.py`                             | Upstream fetch timeout is 15 seconds with 3 attempts; source probe failure falls back to `/price`.          |
 | `scripts/check-bundle-size.js`                            | JS chunk limit is 200 KB gzipped; CSS limit is 75 KB gzipped.                                                |
 | `vite.config.ts`, `vitest.config.ts`, `tsconfig.app.json` | `@/` resolves to `src/`.                                                                                     |
+
+## Fonts
+
+Plus Jakarta Sans is self-hosted as two subset woff2 files under
+`src/assets/fonts/` (latin and latin-ext, split by `unicode-range`), so
+an Indonesian/English first paint only downloads the latin subset. The
+build preloads **only** the latin file (`fetchpriority="high"`, injected
+by `fontPreloadPlugin` in `vite.config.ts` once the hashed asset name is
+known); latin-ext loads lazily when a glyph outside latin appears.
+
+`font-display` stays `swap` (FNT-02). `optional` was rejected: it can
+leave text in the fallback font for the whole session on slow networks,
+and the split-subset setup plus preload already bounds the swap window.
+Revisit only if field data from the R-12 web-vitals report shows CLS
+above 0.1 on throttled profiles.
+
+Glyph audit (FNT-03, checked against the subset cmaps): `Rp`, `—`, `’`,
+non-breaking space, `↑`, `↓`, and `−` are present in the latin subset.
+`▲`/`▼` (U+25B2/U+25BC) are absent from both subsets, so the UI uses
+`↑`/`↓` instead; those two codepoints are deliberately not claimed in
+any `unicode-range`.
+
+The woff2 sources build from `src/assets/fonts/`, while the SIL OFL 1.1
+license text is served at `public/fonts/OFL.txt` (deployed as
+`/fonts/OFL.txt`, FNT-04). The license file lives in `public/` on
+purpose: it must ship verbatim at a stable URL, whereas files under
+`src/assets/` are bundled and renamed with content hashes.
+
+## Offline / PWA
+
+`public/sw.js` is a hand-written service worker (no build plugin),
+registered in production only from `src/main.tsx`. Strategies:
+navigations are network-first (4 s timeout) with cached-page, precached
+shell, then `public/offline.html` fallbacks; hashed assets are
+cache-first; static JSON under `v1/` and `lokasi/` is
+stale-while-revalidate with bounded caches. Cache names are versioned;
+bumping `CACHE_VERSION` in `sw.js` purges the previous generation on
+activation.
+
+Updates never activate silently: a waiting worker shows the
+"Versi baru tersedia" prompt, and only the user's reload tap posts
+`SKIP_WAITING` (the reload happens once, guarded against loops).
+Rollback/kill switch: set `KILL_SWITCH = true` at the top of `sw.js`
+and deploy — the worker unregisters, clears all `pertamindex-*`
+caches, and reloads open clients. The offline page is self-contained
+(inline CSS/JS, no external requests), lists the main routes, and shows
+when the last copy was cached (Asia/Jakarta).
 
 ## Scripts
 
@@ -302,6 +423,7 @@ Observed configuration values:
 | `npm run pipeline`       | Runs the Python generator against local `price.json`.         |
 | `npm run pipeline:fetch` | Fetches upstream data, then runs the generator.               |
 | `npm run pipeline:test`  | Runs pipeline pytest tests.                                   |
+| `npm run schema:generate` | Regenerates `v1/schema/*.json` and `v1/openapi.json` from the Zod schemas. |
 
 ## Comparison Workspace
 
@@ -311,6 +433,21 @@ and region grouping state. It displays minimum, maximum, average, spread,
 differences from average, and percentage differences. The visible result can be
 exported as CSV. Unavailable and missing products remain explicit and are
 excluded from numeric statistics.
+
+## Price Surfaces
+
+`/peringkat` ranks every province for one product (cheapest to priciest,
+with spread, national average, and the latest change-feed event), and
+`/produk/:slug` shows one product's national range, extremes, availability
+counts, history summary, and province table. The slug is the canonical
+product name lowercased with spaces as hyphens, for example
+`/produk/pertamax-green-95`. Unknown slugs render a not-found state listing
+the products that exist. `/harga` filters by product and availability
+(including a separate "missing" bucket for provinces whose payload has no
+entry for a product) with sorting and CSV export of the visible matrix; all
+of these states live in the URL. Province cards on `/provinsi/:slug` show
+the change since the previous event and the difference from the national
+average, and subsidised products (Pertalite, Biosolar) carry a badge.
 
 ## Testing
 
@@ -399,6 +536,8 @@ bensin-api/
   pipeline/tests/                  pytest and Hypothesis tests
   public/                          Static browser assets
   public/fonts/OFL.txt             Plus Jakarta Sans license text
+  public/offline.html              Self-contained offline fallback page
+  public/sw.js                     Service worker (shell/data caches)
   public/icons/                    PWA install icons (192, 512, maskable)
   public/og-image.png              Social preview card
   public/lokasi/                   Location directory JSON (SPBU, LPG, EV, Bright)
@@ -493,9 +632,10 @@ e.g. `http://localhost:3000`.
 
 <details><summary><strong>Are there environment variables I must set?</strong></summary>
 
-None are required. The frontend reads one optional variable,
-`VITE_API_BASE_URL` (see `.env.example`). The sync workflow uses GitHub's
-built-in `GITHUB_TOKEN`.
+None are required. The frontend reads two optional variables,
+`VITE_API_BASE_URL` and `VITE_WEB_VITALS_BEACON_URL` (see `.env.example`
+and `src/vite-env.d.ts`). The sync workflow uses GitHub's built-in
+`GITHUB_TOKEN`.
 
 </details>
 

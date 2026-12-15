@@ -2,42 +2,60 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import { MapPin, Search } from "lucide-react";
 import { useLocationStore } from "@/stores/location-store";
-import type { LocationFamily } from "@/types/location";
 import {
+  LOCATION_FAMILY_INFO,
+  addressPercent,
   buildLocationIndexItems,
   formatLocationCount,
   getLocationFamilyInfo,
   getLocationFamilyPath,
   isLocationFamily,
 } from "@/utils/location";
-import { useDocumentTitle, useCanonicalUrl } from "@/utils/use-document-title";
+import { enumField, stringField, useUrlState } from "@/hooks/use-url-state";
+import { useDebouncedCallback } from "@/hooks/use-debounce";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/ErrorState";
 import { EmptyState } from "@/components/EmptyState";
 import { LocationPageHeader } from "@/components/LocationPageHeader";
+import { stationsCrumbs } from "@/utils/breadcrumbs";
 import { SkeletonLoader } from "@/components/SkeletonLoader";
 import { LocationNotFound } from "@/components/LocationNotFound";
-import { useTranslation, type TranslationKey } from "@/i18n";
+import { useTranslation } from "@/i18n";
 
-const familyBlurbKey: Record<LocationFamily, TranslationKey> = {
-  spbu: "location.family.spbu.blurb",
-  lpg: "location.family.lpg.blurb",
-  ev: "location.family.ev.blurb",
-  bright: "location.family.bright.blurb",
-};
-
-const familyUnitKey: Record<LocationFamily, TranslationKey> = {
-  spbu: "location.family.spbu.unit",
-  lpg: "location.family.lpg.unit",
-  ev: "location.family.ev.unit",
-  bright: "location.family.bright.unit",
+const FAMILY_SPEC = {
+  q: stringField(""),
+  sort: enumField(["count", "name"] as const, "count" as const),
 };
 
 export default function LocationFamilyPage() {
   const { family: familyParam } = useParams<{ family: string }>();
-  const { t } = useTranslation();
-  const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<"count" | "name">("count");
+  const { t, locale } = useTranslation();
+  const fmt = (value: number) => formatLocationCount(value, locale);
+  const [urlState, setUrlState] = useUrlState(FAMILY_SPEC);
+  const { q: query, sort } = urlState;
+  const [queryInput, setQueryInput] = useState(query);
+  const [commitQuery, cancelCommitQuery] = useDebouncedCallback(
+    (value: string) => setUrlState({ q: value }),
+    250
+  );
+
+  // Back/Forward adjustments land in the input during render.
+  const [prevQuery, setPrevQuery] = useState(query);
+  if (query !== prevQuery) {
+    setPrevQuery(query);
+    if (query !== queryInput) setQueryInput(query);
+  }
+
+  function handleQueryChange(value: string) {
+    setQueryInput(value);
+    commitQuery(value);
+  }
+
+  function clearFilters() {
+    cancelCommitQuery();
+    setQueryInput("");
+    setUrlState({ q: "", sort: "count" });
+  }
 
   const spbuIndex = useLocationStore((state) => state.spbuIndex);
   const lpgIndex = useLocationStore((state) => state.lpgIndex);
@@ -63,11 +81,10 @@ export default function LocationFamilyPage() {
   const loading = family ? indexLoading[family] : false;
   const error = family ? indexError[family] : null;
 
-  useDocumentTitle(familyInfo?.label ?? t("location.title"));
-  useCanonicalUrl(family ? getLocationFamilyPath(family) : null);
   useMetaTags({
     title: familyInfo?.label ?? t("location.title"),
-    description: family ? t(familyBlurbKey[family]) : undefined,
+    description: family ? t(LOCATION_FAMILY_INFO[family].blurbKey) : undefined,
+    path: family ? getLocationFamilyPath(family) : undefined,
   });
 
   useEffect(() => {
@@ -85,10 +102,10 @@ export default function LocationFamilyPage() {
       : all;
     return [...filtered].sort((a, b) =>
       sort === "name"
-        ? a.name.localeCompare(b.name, "id")
-        : b.count - a.count || a.name.localeCompare(b.name, "id")
+        ? a.name.localeCompare(b.name, locale)
+        : b.count - a.count || a.name.localeCompare(b.name, locale)
     );
-  }, [index, query, sort]);
+  }, [index, query, sort, locale]);
 
   if (!family || !familyInfo) {
     return <LocationNotFound />;
@@ -99,19 +116,16 @@ export default function LocationFamilyPage() {
   return (
     <div>
       <LocationPageHeader
-        crumbs={[
-          { label: t("location.title"), to: "/lokasi" },
-          { label: familyInfo.label },
-        ]}
+        crumbs={stationsCrumbs(t, { label: familyInfo.label })}
         title={familyInfo.label}
-        lede={t(familyBlurbKey[family])}
+        lede={t(LOCATION_FAMILY_INFO[family].blurbKey)}
         badges={
           index
             ? [
                 {
                   label: t("location.familyTotal", {
-                    count: formatLocationCount(index.total),
-                    unit: t(familyUnitKey[family]),
+                    count: fmt(index.total),
+                    unit: t(LOCATION_FAMILY_INFO[family].unitKey),
                   }),
                   tone: "brand" as const,
                 },
@@ -146,30 +160,32 @@ export default function LocationFamilyPage() {
 
       {index && (
         <section>
-          <div className="mb-5 flex flex-col gap-2.5 sm:flex-row sm:items-center">
+          <div className="mb-5 flex flex-col gap-[6px] sm:flex-row sm:items-center">
             <div className="relative flex-1">
               <label htmlFor="location-family-search" className="sr-only">
                 {t("location.searchFamily")}
               </label>
               <Search
                 size={16}
-                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400"
+                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-500"
                 aria-hidden="true"
               />
               <input
                 id="location-family-search"
                 type="search"
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
+                value={queryInput}
+                onChange={(event) => handleQueryChange(event.target.value)}
                 placeholder={t("location.searchFamily")}
                 maxLength={100}
-                className="w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
+                className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
               />
             </div>
             <select
               value={sort}
               onChange={(event) =>
-                setSort(event.target.value as "count" | "name")
+                setUrlState({
+                  sort: event.target.value as "count" | "name",
+                })
               }
               aria-label={t("location.sort")}
               className="min-h-[42px] rounded-xl border border-stone-200 bg-stone-50 px-3 text-sm font-medium text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
@@ -182,17 +198,13 @@ export default function LocationFamilyPage() {
           {items.length === 0 ? (
             <EmptyState
               message={t("location.noResults")}
-              action={
-                query
-                  ? {
-                      label: t("location.clearFilters"),
-                      onClick: () => setQuery(""),
-                    }
-                  : undefined
-              }
+              action={{
+                label: t("location.clearFilters"),
+                onClick: clearFilters,
+              }}
             />
           ) : (
-            <ul className="grid gap-2.5">
+            <ul className="grid gap-[6px]">
               {items.map((item) => {
                 const to =
                   family === "spbu"
@@ -202,7 +214,7 @@ export default function LocationFamilyPage() {
                   <li key={item.slug}>
                     <Link
                       to={to}
-                      className="group flex items-center gap-3.5 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
+                      className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
                     >
                       <div className="min-w-0 flex-1">
                         <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
@@ -211,27 +223,32 @@ export default function LocationFamilyPage() {
                         <p className="mt-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
                           {family === "spbu" &&
                             t("location.spbuMeta", {
-                              cities: formatLocationCount(item.cityCount ?? 0),
+                              cities: fmt(item.cityCount ?? 0),
                             })}
                           {family === "lpg" &&
                             t("location.lpgMeta", {
-                              agents: formatLocationCount(item.agentCount ?? 0),
-                              outlets: formatLocationCount(
-                                item.outletCount ?? 0
-                              ),
+                              agents: fmt(item.agentCount ?? 0),
+                              outlets: fmt(item.outletCount ?? 0),
                             })}
                           {family === "ev" &&
                             t("location.evMeta", {
-                              spklu: formatLocationCount(item.spkluCount ?? 0),
-                              spbklu: formatLocationCount(
-                                item.spbkluCount ?? 0
-                              ),
+                              spklu: fmt(item.spkluCount ?? 0),
+                              spbklu: fmt(item.spbkluCount ?? 0),
                             })}
                           {family === "bright" &&
                             t("location.brightMeta", {
-                              stores: formatLocationCount(item.stores ?? 0),
-                              cafes: formatLocationCount(item.cafes ?? 0),
+                              stores: fmt(item.stores ?? 0),
+                              cafes: fmt(item.cafes ?? 0),
                             })}
+                          {(() => {
+                            const pct = addressPercent(
+                              item.count,
+                              item.addressCount
+                            );
+                            return pct !== null
+                              ? ` · ${t("location.addressPercent", { percent: pct })}`
+                              : "";
+                          })()}
                         </p>
                       </div>
 
@@ -245,7 +262,7 @@ export default function LocationFamilyPage() {
                         />
                       </div>
                       <span className="w-12 shrink-0 text-right text-[15px] font-bold tabular-nums text-orange-700 dark:text-orange-400">
-                        {formatLocationCount(item.count)}
+                        {fmt(item.count)}
                       </span>
                     </Link>
                   </li>
@@ -256,7 +273,7 @@ export default function LocationFamilyPage() {
         </section>
       )}
 
-      <p className="mt-6 flex items-start gap-2 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-6 flex items-start gap-1 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
         <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
         {t("location.directoryNote")}
       </p>
