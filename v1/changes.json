@@ -2,7 +2,7 @@
   "version": "1",
   "title": "Pertamindex: perubahan harga BBM",
   "description": "Perubahan harga BBM per provinsi dari data Pertamina yang diterbitkan Pertamindex.",
-  "synced_at": "2026-12-16T02:28:51.178985Z",
+  "synced_at": "2026-12-16T17:23:47.940713Z",
   "feed_url": "https://portfolio.whub.my.id/bensin-api/v1/changes.xml",
   "json_url": "https://portfolio.whub.my.id/bensin-api/v1/changes.json",
   "source_url": "https://portfolio.whub.my.id/bensin-api/v1/history/feed.json",
