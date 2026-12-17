@@ -64,15 +64,6 @@ export const idPrices = {
   "overview.validationAllOk": "Semua cocok",
   "overview.validationMismatch": "Ada selisih",
   "overview.validationSource": "Sumber: {source}",
-  "overview.noteTitle": "Catatan desain",
-  "overview.noteFuel":
-    "Harga BBM tidak diubah — halaman baru membaca snapshot v1/ yang sama dengan situs produksi.",
-  "overview.notePartition":
-    "SPBU dipartisi per kota; LPG, EV, dan Bright dipartisi per provinsi karena jumlahnya lebih kecil.",
-  "overview.noteProvince":
-    "Label provinsi dinormalisasi lewat peta alias; baris agregat seperti “Sumbagut (Aceh & Sumut)” dibuang, bukan ditebak.",
-  "overview.noteNoMap":
-    "Tidak ada fitur peta: seluruh dataset tidak memiliki latitude/longitude.",
   "overview.fuelCardTitle": "Harga BBM",
   "overview.fuelCardUnit": "matriks {products} produk × {provinces} provinsi",
   "overview.historyCardTitle": "Riwayat Harga",

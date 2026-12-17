@@ -8,7 +8,6 @@ import type { LocationFamily } from "@/types/locations/location";
 import { formatLocationCount } from "@/features/locations/location";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/shared/ErrorState";
-import { NotePanel } from "@/components/shared/NotePanel";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { SectionHead } from "@/components/shared/SectionHead";
 import { SkeletonLoader } from "@/components/shared/SkeletonLoader";
@@ -364,22 +363,6 @@ export default function OverviewPage() {
             />
             <ValidationPanel summary={summary} />
           </section>
-
-          <NotePanel title={t("overview.noteTitle")} collapsible>
-            <ul className="space-y-[3px]">
-              {[
-                t("overview.noteFuel"),
-                t("overview.notePartition"),
-                t("overview.noteProvince"),
-                t("overview.noteNoMap"),
-              ].map((note) => (
-                <li key={note} className="flex gap-1">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
-                  {note}
-                </li>
-              ))}
-            </ul>
-          </NotePanel>
         </>
       )}
     </div>

@@ -64,15 +64,6 @@ export const enPrices = {
   "overview.validationAllOk": "Everything matches",
   "overview.validationMismatch": "Differences found",
   "overview.validationSource": "Source: {source}",
-  "overview.noteTitle": "Design notes",
-  "overview.noteFuel":
-    "Fuel prices are unchanged — the new pages read the same v1/ snapshot as the production site.",
-  "overview.notePartition":
-    "SPBU is partitioned per city; LPG, EV, and Bright per province because they are smaller.",
-  "overview.noteProvince":
-    "Province labels are normalised through an alias map; aggregate rows such as “Sumbagut (Aceh & Sumut)” are dropped, never guessed.",
-  "overview.noteNoMap":
-    "No map feature: the entire dataset has no latitude/longitude.",
   "overview.fuelCardTitle": "Fuel Prices",
   "overview.fuelCardUnit":
     "matrix of {products} products × {provinces} provinces",
