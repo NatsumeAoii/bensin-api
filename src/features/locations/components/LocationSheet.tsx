@@ -264,7 +264,7 @@ export function LocationSheet({
           />
           <div className="flex items-start justify-between gap-[9px]">
             <div className="min-w-0">
-              <p className="mb-1 flex items-center gap-[3px] text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-700 dark:text-orange-400">
+              <p className="mb-1 flex items-center gap-[3px] text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-800 dark:text-orange-400">
                 <MapPin size={11} aria-hidden="true" />
                 {t("location.sheetKicker", { kind: record.kind })}
               </p>
