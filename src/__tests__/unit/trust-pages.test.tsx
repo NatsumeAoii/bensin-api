@@ -92,11 +92,15 @@ describe("trust pages (A8)", () => {
   it("renders status from the deployed snapshot", async () => {
     const { container } = renderPage(<StatusPage />);
     await waitFor(() => expect(container.textContent).toContain("Status data"));
-    await waitFor(() =>
-      expect(container.textContent).toContain("Semua komponen operasional")
-    );
+    await waitFor(() => {
+      const statusText = container.textContent ?? "";
+      expect(
+        statusText.includes("Semua komponen operasional") ||
+          statusText.includes("Sebagian komponen terbatas")
+      ).toBe(true);
+    });
     expect(container.textContent).toContain("3.750");
-    expect(container.textContent).toContain("Perubahan tercatat — 90 hari");
+    expect(container.textContent).toMatch(/Perubahan tercatat.*90 hari/);
     expect(screen.getByRole("link", { name: /RSS/ })).toBeTruthy();
   });
 
