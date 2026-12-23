@@ -235,7 +235,7 @@ export default function ProvinceDetailPage() {
   if (loading && !data) {
     return (
       <div>
-        <div className="mb-6 space-y-[7.5px]">
+        <div className="mb-4 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -354,6 +354,11 @@ export default function ProvinceDetailPage() {
         tone: "neutral" as const,
         to: `/lokasi/spbu/${slug}`,
       },
+      {
+        label: t("location.globalSearchTitle"),
+        tone: "neutral" as const,
+        to: `/lokasi/cari?province=${encodeURIComponent(data.province)}`,
+      },
     ];
 
     const actions = (
@@ -372,7 +377,7 @@ export default function ProvinceDetailPage() {
     );
 
     return (
-      <div className="pb-24 sm:pb-2">
+      <div className="pb-16 sm:pb-1.5">
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
           crumbs={fuelsCrumbs(
@@ -392,13 +397,13 @@ export default function ProvinceDetailPage() {
         />
 
         {/* Action bar: Share + Refresh + Bookmark + copy the raw API URL */}
-        <div className="mb-5 flex flex-wrap items-center gap-1">
+        <div className="mb-3 flex flex-wrap items-center gap-0.5">
           {actions}
           <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
         </div>
 
         {data.source_status && (
-          <div className="mb-5">
+          <div className="mb-3">
             <SourceStatusBanner
               status={data.source_status}
               sourceSnapshotAt={data.source_snapshot_at ?? data.synced_at}
@@ -407,11 +412,11 @@ export default function ProvinceDetailPage() {
         )}
 
         {adjacent && (adjacent.prev || adjacent.next) && (
-          <p className="mb-5 flex flex-wrap items-center gap-1 text-[12.5px] text-stone-500 dark:text-stone-400">
-            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1.5 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+          <p className="mb-3 flex flex-wrap items-center gap-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
+            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
               {PROVINCE_NAV_HINT.prevLabel}
             </kbd>
-            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1.5 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+            <kbd className="inline-flex min-h-[24px] items-center rounded-[6px] border border-stone-300 bg-stone-100 px-1 font-sans text-[12px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
               {PROVINCE_NAV_HINT.nextLabel}
             </kbd>
             {t("detail.navHint")}
@@ -419,7 +424,7 @@ export default function ProvinceDetailPage() {
         )}
 
         {hasStaleData && (
-          <div className="mb-5">
+          <div className="mb-3">
             <StaleDataBanner
               visible={hasStaleData}
               onRetry={retryDisabled ? undefined : () => retry(requestKey)}
@@ -429,7 +434,7 @@ export default function ProvinceDetailPage() {
         )}
 
         {!hasStaleData && (
-          <div className="mb-5">
+          <div className="mb-3">
             <StaleTimeBanner syncedAt={data.synced_at} />
           </div>
         )}
@@ -441,7 +446,7 @@ export default function ProvinceDetailPage() {
           chartHref="#price-history"
         />
 
-        <div id="price-history" className="mt-5 scroll-mt-24">
+        <div id="price-history" className="mt-3 scroll-mt-16">
           <Suspense
             fallback={
               <div
@@ -463,9 +468,9 @@ export default function ProvinceDetailPage() {
         <div
           role="group"
           aria-label={t("detail.stickyActions")}
-          className="sticky bottom-20 z-40 mt-6 sm:hidden"
+          className="sticky bottom-12 z-40 mt-4 sm:hidden"
         >
-          <div className="flex items-center justify-center gap-1 rounded-full border border-stone-200 bg-stone-50/95 px-3 py-2 shadow-[0_8px_24px_-8px_rgba(28,25,23,0.35)] backdrop-blur dark:border-stone-800 dark:bg-stone-900/95">
+          <div className="flex items-center justify-center gap-2 rounded-full border border-stone-200 bg-stone-50/95 px-2 py-1.5 shadow-[0_8px_24px_-8px_rgba(28,25,23,0.35)] backdrop-blur dark:border-stone-800 dark:bg-stone-900/95">
             {actions}
             <CopyButton text={apiUrl} label={t("common.copyApiUrl")} />
           </div>
@@ -493,7 +498,7 @@ function ProvincePager({ adjacent, total }: ProvincePagerProps) {
   if (!adjacent || !total || total <= 0) return null;
 
   const buttonClass =
-    "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 px-2.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+    "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 px-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
   return (
     <nav

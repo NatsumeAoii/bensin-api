@@ -65,7 +65,7 @@ const defaultIcon: Record<StatusBannerVariant, LucideIcon> = {
 };
 
 const actionClass =
-  "shrink-0 rounded-full border border-current/30 bg-white/60 px-3 py-1.5 text-[12px] font-semibold transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:bg-stone-900/40 dark:hover:bg-stone-900/70";
+  "shrink-0 rounded-full border border-current/30 bg-white/60 px-2 py-1 text-[12px] font-semibold transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:bg-stone-900/40 dark:hover:bg-stone-900/70";
 
 /**
  * The one banner system (CMP-07 / CMPX-15): source freshness, stale-data,
@@ -87,7 +87,7 @@ export function StatusBanner({
     <div
       role="status"
       aria-live="polite"
-      className={`flex items-center gap-[7.5px] rounded-[14px] border px-4 py-3 ${styles.box}`}
+      className={`flex items-center gap-[7.5px] rounded-[14px] border px-2.5 py-2 ${styles.box}`}
     >
       <div
         className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-[9px] ${styles.chip}`}

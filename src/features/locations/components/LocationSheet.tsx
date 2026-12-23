@@ -13,6 +13,7 @@ import {
   Share2,
   X,
 } from "lucide-react";
+import { Link } from "react-router";
 import type { LocationRecord } from "@/types/locations/location";
 import {
   buildErrataMailto,
@@ -24,8 +25,17 @@ import {
 import { copyText } from "@/components/ui/copy-text";
 import { getDateFormatter } from "@/i18n/formatters";
 import { LocationBadges } from "@/features/locations/components/LocationBadges";
+import { LocationFuelPriceStrip } from "@/features/locations/components/LocationFuelPriceStrip";
 import { ShortlistButton } from "@/features/personal/shortlist/ShortlistButton";
 import { useTranslation } from "@/i18n";
+import type { Product } from "@/types/fuels/api";
+
+interface FuelContext {
+  provinceSlug: string;
+  provinceName: string;
+  products: Product[];
+  effectiveAt?: string | null;
+}
 
 interface LocationSheetProps {
   record: LocationRecord | null;
@@ -36,6 +46,8 @@ interface LocationSheetProps {
   positionLabel?: string;
   /** ISO timestamp of the location snapshot, shown as a meta row. */
   refreshedAt?: string | null;
+  /** Optional provincial fuel-price context (regional, not this station). */
+  fuelContext?: FuelContext | null;
 }
 
 const SWIPE_CLOSE_THRESHOLD_PX = 80;
@@ -53,6 +65,7 @@ export function LocationSheet({
   onNext,
   positionLabel,
   refreshedAt,
+  fuelContext,
 }: LocationSheetProps) {
   const { t, locale } = useTranslation();
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -253,18 +266,18 @@ export function LocationSheet({
         className={`location-sheet-panel absolute inset-y-0 right-0 flex w-full max-w-md flex-col overflow-y-auto border-l border-stone-200 bg-stone-50 text-stone-900 shadow-2xl dark:border-stone-800 dark:bg-stone-950 dark:text-stone-100 max-sm:inset-y-auto max-sm:bottom-0 max-sm:max-h-[88vh] max-sm:rounded-t-[14px] max-sm:border-l-0 max-sm:border-t ${dragging ? "" : "transition-transform duration-200 ease-out motion-reduce:transition-none"}`}
       >
         <div
-          className="sticky top-0 z-10 border-b border-stone-200 bg-stone-50/95 px-5 py-4 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/95"
+          className="sticky top-0 z-10 border-b border-stone-200 bg-stone-50/95 px-3 py-2.5 backdrop-blur-xl dark:border-stone-800 dark:bg-stone-950/95"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
         >
           <div
-            className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-stone-300 dark:bg-stone-600 sm:hidden"
+            className="mx-auto mb-2 h-1.5 w-10 rounded-full bg-stone-300 dark:bg-stone-600 sm:hidden"
             aria-hidden="true"
           />
           <div className="flex items-start justify-between gap-[9px]">
             <div className="min-w-0">
-              <p className="mb-1 flex items-center gap-[3px] text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-800 dark:text-orange-400">
+              <p className="mb-0.5 flex items-center gap-[3px] text-[10.5px] font-bold uppercase tracking-[0.07em] text-orange-800 dark:text-orange-400">
                 <MapPin size={11} aria-hidden="true" />
                 {t("location.sheetKicker", { kind: record.kind })}
               </p>
@@ -288,13 +301,13 @@ export function LocationSheet({
         </div>
 
         {(onPrevious || onNext) && (
-          <div className="flex items-center justify-between gap-1 border-b border-stone-200 px-5 py-2.5 dark:border-stone-800">
+          <div className="flex items-center justify-between gap-0.5 border-b border-stone-200 px-3 py-1.5 dark:border-stone-800">
             <button
               type="button"
               onClick={onPrevious}
               disabled={!onPrevious}
               aria-label={t("location.prevRecord")}
-              className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+              className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-2 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
             >
               <ChevronLeft size={15} aria-hidden="true" />
               {t("location.prev")}
@@ -309,7 +322,7 @@ export function LocationSheet({
               onClick={onNext}
               disabled={!onNext}
               aria-label={t("location.nextRecord")}
-              className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-700 dark:hover:text-white"
+              className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-2 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-700 dark:hover:text-white"
             >
               {t("location.next")}
               <ChevronRight size={15} aria-hidden="true" />
@@ -317,10 +330,10 @@ export function LocationSheet({
           </div>
         )}
 
-        <div className="px-5 py-5">
+        <div className="px-3 py-3">
           <p
             id="location-sheet-desc"
-            className="mb-4 text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-400"
+            className="mb-2.5 text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-400"
           >
             {t("location.sheetLede")}
           </p>
@@ -340,13 +353,41 @@ export function LocationSheet({
             </p>
           )}
 
-          <LocationBadges badges={record.badges} className="mt-3 gap-[3px]" />
+          <LocationBadges badges={record.badges} className="mt-2 gap-[3px]" />
 
-          <dl className="mt-5 grid grid-cols-2 gap-px overflow-hidden rounded-[9px] border border-stone-200 bg-stone-200 dark:border-stone-700 dark:bg-stone-700">
+          {fuelContext && fuelContext.products.length > 0 && (
+            <div className="mt-3 rounded-[12px] border border-stone-200 bg-white p-2.5 dark:border-stone-800 dark:bg-stone-900">
+              <div className="mb-1.5 flex items-start gap-1.5 rounded-[9px] border border-amber-200 bg-amber-50 px-2 py-1.5 text-[12.5px] leading-relaxed text-amber-900 dark:border-amber-800/60 dark:bg-amber-950/30 dark:text-amber-100">
+                <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-100 text-[11px] font-bold text-amber-800 dark:bg-amber-900/50 dark:text-amber-200">
+                  !
+                </span>
+                <div>
+                  <p className="font-semibold">{t("location.stationPriceNoteTitle")}</p>
+                  <p className="mt-0.5">{t("location.stationPriceNote", { province: fuelContext.provinceName })}</p>
+                </div>
+              </div>
+              <LocationFuelPriceStrip
+                provinceSlug={fuelContext.provinceSlug}
+                provinceName={fuelContext.provinceName}
+                products={fuelContext.products}
+                effectiveAt={fuelContext.effectiveAt}
+              />
+              <p className="mt-1.5 text-[12px] text-stone-500 dark:text-stone-400">
+                <Link
+                  to={`/lokasi/spbu/${fuelContext.provinceSlug}`}
+                  className="font-semibold text-orange-700 underline decoration-orange-300 underline-offset-2 hover:text-orange-800 dark:text-orange-400"
+                >
+                  {t("location.spbuDirectory")}
+                </Link>
+              </p>
+            </div>
+          )}
+
+          <dl className="mt-3 grid grid-cols-2 gap-px overflow-hidden rounded-[9px] border border-stone-200 bg-stone-200 dark:border-stone-700 dark:bg-stone-700">
             {meta.map(({ label, value, full }) => (
               <div
                 key={label}
-                className={`bg-stone-50 px-3 py-2.5 dark:bg-stone-900 ${full ? "col-span-2" : ""}`}
+                className={`bg-stone-50 px-2 py-1.5 dark:bg-stone-900 ${full ? "col-span-2" : ""}`}
               >
                 <dt className="mb-0.5 text-[9.5px] font-bold uppercase tracking-[0.07em] text-stone-600 dark:text-stone-300">
                   {label}
@@ -358,13 +399,13 @@ export function LocationSheet({
             ))}
           </dl>
 
-          <div className="mt-5 grid gap-1">
+          <div className="mt-3 grid gap-0.5">
             {mapsUrl && (
               <a
                 href={mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-xs font-bold text-white shadow-[0_1px_2px_rgba(28,25,23,0.12)] transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-xs font-bold text-white shadow-[0_1px_2px_rgba(28,25,23,0.12)] transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
               >
                 {t("location.mapsAction")}
                 <ExternalLink size={13} aria-hidden="true" />
@@ -375,7 +416,7 @@ export function LocationSheet({
                 href={routeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
               >
                 <Navigation size={13} aria-hidden="true" />
                 {t("location.route")}
@@ -385,7 +426,7 @@ export function LocationSheet({
               <button
                 type="button"
                 onClick={handleCopyAddress}
-                className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
               >
                 {addressStatus === "copied" ? (
                   <Check size={13} aria-hidden="true" />
@@ -404,7 +445,7 @@ export function LocationSheet({
             <button
               type="button"
               onClick={handleShare}
-              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
             >
               {shareStatus === "copied" ? (
                 <Check size={13} aria-hidden="true" />
@@ -422,7 +463,7 @@ export function LocationSheet({
             <ShortlistButton record={record} />
             <a
               href={buildErrataMailto(record)}
-              className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
             >
               <Flag size={13} aria-hidden="true" />
               {t("location.reportErrata")}
@@ -437,12 +478,12 @@ export function LocationSheet({
           </div>
 
           {note && (
-            <p className="mt-4 border-l-2 border-amber-400 pl-3 text-[11.5px] leading-relaxed text-stone-500 dark:border-amber-500 dark:text-stone-400">
+            <p className="mt-2.5 border-l-2 border-amber-400 pl-2 text-[11.5px] leading-relaxed text-stone-500 dark:border-amber-500 dark:text-stone-400">
               {note}
             </p>
           )}
 
-          <p className="mt-4 text-[10.5px] leading-relaxed text-stone-600 dark:text-stone-300">
+          <p className="mt-2.5 text-[10.5px] leading-relaxed text-stone-600 dark:text-stone-300">
             {t("location.sheetSource", { source: record.source })}
           </p>
         </div>

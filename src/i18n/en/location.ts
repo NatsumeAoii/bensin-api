@@ -32,6 +32,7 @@ export const enLocation = {
     "The address is the action. Detail opens the location sheet to copy the address, open a route, or share the record.",
   "location.noteSource":
     "Location data comes from MyPertamina feeds. Fuel prices still come from the existing v1 snapshot.",
+  "location.spbuDirectory": "SPBU directory",
   "location.viewFuelPrices": "View fuel prices",
   "location.noAddress": "No address",
   "location.mapsTitle": "Google Maps address search, not a verified pin",
@@ -146,6 +147,13 @@ export const enLocation = {
     "Search name, number, city, province, or address...",
   "location.globalSearchEmpty":
     "No matching locations. Try different keywords.",
+  "location.filterProvince": "Province",
+  "location.filterCity": "City",
+  "location.allProvinces": "All provinces",
+  "location.allCities": "All cities",
+  "location.filterHasAddress": "Only with address",
+  "location.resultsLimited": "Showing {shown} of {total} results. Narrow the search for more specific matches.",
+  "location.resultMeta": "{total} results for \"{query}\"",
   "location.globalSearchHint":
     "Use the arrow keys to move, Enter to open. Aliases like jogja and dki are recognized.",
   "location.allFamilies": "All categories",
@@ -156,6 +164,9 @@ export const enLocation = {
   "location.goToPage": "Go to page",
   "location.jump": "Go",
   "location.invalidPage": "Enter a page number between 1 and {total}.",
+  "location.stationPriceNoteTitle": "Province price, not this station's pump price",
+  "location.stationPriceNote":
+    "The figures below are the official provincial prices for {province}. This station may sell only a subset of products and does not set its own price.",
   "location.priceDisclaimer":
     "Regional province price for {province} — not this station's price.",
   "location.priceEffective": "Effective since {date}",

@@ -17,13 +17,13 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation, type TranslationKey } from "@/i18n";
 
 const inputClass =
-  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
 const labelClass =
-  "mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
+  "mb-1 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
 const primaryButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  "inline-flex min-h-[44px] items-center justify-center gap-0.5 rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 const ghostButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-2.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 const iconButtonClass =
   "inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[9px] text-stone-500 transition-colors hover:bg-stone-100 hover:text-stone-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-white";
 
@@ -115,7 +115,7 @@ export default function SavedViewsPage() {
   }
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={exploreCrumbs(t, { label: t("views.title") })}
@@ -126,19 +126,19 @@ export default function SavedViewsPage() {
       {persistError && (
         <p
           role="status"
-          className="mb-5 rounded-[9px] border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+          className="mb-3 rounded-[9px] border border-amber-300 bg-amber-50 px-2.5 py-2 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
         >
           {t("common.storageError")}
         </p>
       )}
 
-      <section aria-label={t("views.create")} className="mb-5">
-        <h2 className="mb-3 text-[15px] font-bold text-stone-900 dark:text-white">
+      <section aria-label={t("views.create")} className="mb-3">
+        <h2 className="mb-2 text-[15px] font-bold text-stone-900 dark:text-white">
           {t("views.create")}
         </h2>
         <form
           onSubmit={handleCreate}
-          className="grid gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900"
+          className="grid gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-2.5 dark:border-stone-800 dark:bg-stone-900"
         >
           <div>
             <label htmlFor="view-name" className={labelClass}>
@@ -188,7 +188,7 @@ export default function SavedViewsPage() {
               />
               <span
                 id="view-query-hint"
-                className="mt-1.5 block text-xs text-stone-500 dark:text-stone-400"
+                className="mt-1 block text-xs text-stone-500 dark:text-stone-400"
               >
                 {t("views.queryHint")}
               </span>
@@ -217,12 +217,12 @@ export default function SavedViewsPage() {
           {views.map((view) => (
             <li
               key={view.id}
-              className="rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900"
+              className="rounded-[14px] border border-stone-200 bg-white p-2.5 dark:border-stone-800 dark:bg-stone-900"
             >
               {renamingId === view.id ? (
                 <form
                   onSubmit={(event) => handleRename(view, event)}
-                  className="flex flex-wrap items-end gap-1"
+                  className="flex flex-wrap items-end gap-0.5"
                 >
                   <div className="min-w-[220px] flex-1">
                     <label htmlFor={`rename-${view.id}`} className={labelClass}>
@@ -251,12 +251,12 @@ export default function SavedViewsPage() {
                 </form>
               ) : (
                 <>
-                  <div className="flex flex-wrap items-start gap-1">
+                  <div className="flex flex-wrap items-start gap-0.5">
                     <div className="min-w-0 flex-1">
                       <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
                         {view.name}
                       </h2>
-                      <p className="mt-1 break-all font-mono text-xs text-stone-500 dark:text-stone-400">
+                      <p className="mt-0.5 break-all font-mono text-xs text-stone-500 dark:text-stone-400">
                         {savedViewUrl(view)}
                       </p>
                     </div>
@@ -290,10 +290,10 @@ export default function SavedViewsPage() {
                       </button>
                     </div>
                   </div>
-                  <p className="mt-3">
+                  <p className="mt-2">
                     <Link
                       to={savedViewUrl(view)}
-                      className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+                      className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
                       aria-label={t("views.restore", { name: view.name })}
                     >
                       {t("views.restore", { name: view.name })}

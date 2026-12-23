@@ -37,7 +37,7 @@ export default function AccessibilityPage() {
       </TrustSection>
 
       <TrustSection title={t("accessibility.featuresTitle")}>
-        <ul className="list-disc space-y-1 pl-5">
+        <ul className="list-disc space-y-0.5 pl-3">
           <li>{t("accessibility.featureKeyboard")}</li>
           <li>{t("accessibility.featureChart")}</li>
           <li>{t("accessibility.featureMotion")}</li>
@@ -45,7 +45,7 @@ export default function AccessibilityPage() {
       </TrustSection>
 
       <TrustSection title={t("accessibility.knownTitle")}>
-        <ul className="list-disc space-y-1 pl-5">
+        <ul className="list-disc space-y-0.5 pl-3">
           <li>{t("accessibility.gapChart")}</li>
           <li>{t("accessibility.gapLocale")}</li>
           <li>{t("accessibility.gapMap")}</li>

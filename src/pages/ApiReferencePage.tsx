@@ -145,7 +145,7 @@ export default function ApiReferencePage() {
   const [response, setResponse] = useState<string | null>(null);
   const [errorStatus, setErrorStatus] = useState<number | null>(null);
   const [loading, setLoading] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<string | null>(null);
   const [copyFailed, setCopyFailed] = useState(false);
 
   useMetaTags({
@@ -163,13 +163,14 @@ export default function ApiReferencePage() {
     : selected.example;
   const absoluteUrl = `${getApiBaseUrl()}${resolvedPath}`;
   const curlCommand = `curl -fsS "${absoluteUrl}"`;
+  const fetchSnippet = `const res = await fetch("${absoluteUrl}");\nif (!res.ok) throw new Error("HTTP " + res.status);\nconst data = await res.json();\nconsole.log(data);`;
 
   async function handleTry(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setLoading(true);
     setErrorStatus(null);
     setResponse(null);
-    setCopied(false);
+    setCopied(null);
     try {
       const res = await fetch(absoluteUrl);
       if (!res.ok) {
@@ -195,9 +196,9 @@ export default function ApiReferencePage() {
     }
   }
 
-  async function handleCopyCurl() {
-    const ok = await copyText(curlCommand);
-    setCopied(ok);
+  async function handleCopy(kind: "curl" | "fetch") {
+    const ok = await copyText(kind === "curl" ? curlCommand : fetchSnippet);
+    setCopied(ok ? kind : null);
     setCopyFailed(!ok);
   }
 
@@ -209,7 +210,7 @@ export default function ApiReferencePage() {
   const groups: EndpointGroup[] = ["prices", "history", "locations"];
 
   const endpointButtonClass = (active: boolean) =>
-    `inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+    `inline-flex min-h-[44px] items-center rounded-full border px-2.5 py-1 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
       active
         ? "border-orange-700 bg-orange-700 text-white hover:bg-orange-800"
         : "border-stone-200 bg-white text-stone-700 hover:border-orange-300 hover:text-orange-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
@@ -230,12 +231,12 @@ export default function ApiReferencePage() {
             <h3 className="text-[13px] font-bold text-stone-800 dark:text-stone-200">
               {t(groupLabel[group])}
             </h3>
-            <ul className="mt-2 space-y-1">
+            <ul className="mt-1.5 space-y-0.5">
               {API_ENDPOINTS.filter((endpoint) => endpoint.group === group).map(
                 (endpoint) => (
                   <li
                     key={endpoint.id}
-                    className="flex flex-wrap items-center gap-1"
+                    className="flex flex-wrap items-center gap-0.5"
                   >
                     <button
                       type="button"
@@ -243,7 +244,7 @@ export default function ApiReferencePage() {
                         setSelectedId(endpoint.id);
                         setResponse(null);
                         setErrorStatus(null);
-                        setCopied(false);
+                        setCopied(null);
                       }}
                       aria-pressed={endpoint.id === selectedId}
                       className={endpointButtonClass(
@@ -272,12 +273,22 @@ export default function ApiReferencePage() {
 
       <TrustSection title={t("apiRef.tryIt")}>
         <p>{t("apiRef.contractNote")}</p>
-        <form onSubmit={handleTry} className="space-y-[7.5px]">
-          <div className="flex flex-wrap items-end gap-1">
+
+        <div className="mt-1.5 rounded-[12px] border border-stone-200 bg-stone-50 p-2 dark:border-stone-800 dark:bg-stone-900/60">
+          <p className="mb-1.5 text-[12px] font-bold uppercase tracking-[0.05em] text-stone-500 dark:text-stone-400">{t("apiRef.presetTitle")}</p>
+          <div className="flex flex-wrap gap-1.5">
+            <button type="button" className={endpointButtonClass(selectedId === "province")} onClick={() => { setSelectedId("province"); setParam("dki-jakarta"); setResponse(null); setErrorStatus(null); }}>{t("apiRef.presetProvince")}</button>
+            <button type="button" className={endpointButtonClass(selectedId === "national")} onClick={() => { setSelectedId("national"); setResponse(null); setErrorStatus(null); }}>{t("apiRef.presetProduct")}</button>
+            <button type="button" className={endpointButtonClass(selectedId === "history-province")} onClick={() => { setSelectedId("history-province"); setParam("dki-jakarta"); setResponse(null); setErrorStatus(null); }}>{t("apiRef.presetHistory")}</button>
+          </div>
+        </div>
+
+        <form onSubmit={handleTry} className="mt-2 space-y-[7.5px]">
+          <div className="flex flex-wrap items-end gap-0.5">
             <div>
               <label
                 htmlFor="api-param"
-                className="mb-1 block text-[12px] font-semibold text-stone-700 dark:text-stone-300"
+                className="mb-0.5 block text-[12px] font-semibold text-stone-700 dark:text-stone-300"
               >
                 {t("apiRef.paramLabel")}
               </label>
@@ -287,24 +298,32 @@ export default function ApiReferencePage() {
                 value={param}
                 onChange={(event) => setParam(event.target.value)}
                 disabled={!selected.template.includes("{")}
-                className="min-h-[44px] w-56 rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-sm text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
+                className="min-h-[44px] w-56 rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-sm text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
               />
             </div>
             <button
               type="submit"
               disabled={loading}
-              className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-60"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:opacity-60"
             >
               <Play size={15} aria-hidden="true" />
               {loading ? t("apiRef.loading") : t("apiRef.tryButton")}
             </button>
             <button
               type="button"
-              onClick={handleCopyCurl}
-              className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-300 bg-white px-4 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+              onClick={() => handleCopy("curl")}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
             >
               <Copy size={15} aria-hidden="true" />
-              {copied ? t("apiRef.copied") : t("apiRef.copyCurl")}
+              {copied === "curl" ? t("apiRef.copied") : t("apiRef.copyCurl")}
+            </button>
+            <button
+              type="button"
+              onClick={() => handleCopy("fetch")}
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+            >
+              <Copy size={15} aria-hidden="true" />
+              {copied === "fetch" ? t("apiRef.snippetCopied") : t("apiRef.copySnippet")}
             </button>
             {copyFailed && (
               <span
@@ -315,11 +334,17 @@ export default function ApiReferencePage() {
               </span>
             )}
           </div>
-          <p className="text-[13px]">
-            <code className="break-all rounded-md bg-stone-100 px-2 py-1 dark:bg-stone-800">
-              {curlCommand}
-            </code>
-          </p>
+
+          <div className="mt-1.5 grid gap-2 md:grid-cols-2">
+            <div>
+              <p className="mb-1 text-[12px] font-bold uppercase tracking-[0.05em] text-stone-500 dark:text-stone-400">{t("apiRef.snippetCurl")}</p>
+              <pre className="overflow-auto rounded-[10px] border border-stone-200 bg-stone-950 p-2 text-[12px] leading-relaxed text-stone-100 dark:border-stone-800"><code>{curlCommand}</code></pre>
+            </div>
+            <div>
+              <p className="mb-1 text-[12px] font-bold uppercase tracking-[0.05em] text-stone-500 dark:text-stone-400">{t("apiRef.snippetFetch")}</p>
+              <pre className="overflow-auto rounded-[10px] border border-stone-200 bg-stone-950 p-2 text-[12px] leading-relaxed text-stone-100 dark:border-stone-800"><code>{fetchSnippet}</code></pre>
+            </div>
+          </div>
         </form>
 
         {errorStatus !== null && (
@@ -335,7 +360,7 @@ export default function ApiReferencePage() {
             <h3 className="text-[13px] font-bold text-stone-800 dark:text-stone-200">
               {t("apiRef.responseTitle")}
             </h3>
-            <pre className="mt-2 max-h-96 overflow-auto rounded-[10px] border border-stone-200 bg-stone-950 p-4 text-[12px] leading-relaxed text-stone-100 dark:border-stone-800">
+            <pre className="mt-1.5 max-h-96 overflow-auto rounded-[10px] border border-stone-200 bg-stone-950 p-2.5 text-[12px] leading-relaxed text-stone-100 dark:border-stone-800">
               {response}
             </pre>
           </div>

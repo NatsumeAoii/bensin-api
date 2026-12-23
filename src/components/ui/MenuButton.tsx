@@ -144,7 +144,7 @@ export function MenuButton({
                     onSelect(option.value);
                     close(true);
                   }}
-                  className="flex min-h-[44px] w-full items-center gap-[6px] rounded-[9px] px-3 py-2 text-left text-[13px] font-semibold text-stone-700 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800"
+                  className="flex min-h-[44px] w-full items-center gap-2.5 rounded-[9px] px-3 py-2.5 text-left text-[13px] font-semibold text-stone-700 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800"
                 >
                   {Icon && <Icon size={16} aria-hidden="true" />}
                   <span className="flex-1">{option.label}</span>

@@ -53,7 +53,7 @@ export function LocationFuelPriceStrip({
 
   return (
     <section>
-      <div className="mb-2.5 flex flex-wrap items-baseline justify-between gap-1">
+      <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-0.5">
         <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
           {t("location.priceTitle", { province: provinceName })}
         </h2>
@@ -67,7 +67,7 @@ export function LocationFuelPriceStrip({
       </div>
       {/* CMPX-26: the disclaimer is always-visible text, not a hover-only
           tooltip; the effective date is text with the ISO value as title. */}
-      <p className="mb-2.5 flex flex-wrap items-center gap-x-1 gap-y-[3px] text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-300">
+      <p className="mb-1.5 flex flex-wrap items-center gap-x-0.5 gap-y-[3px] text-[12.5px] leading-relaxed text-stone-600 dark:text-stone-300">
         <Info
           size={13}
           aria-hidden="true"
@@ -86,7 +86,7 @@ export function LocationFuelPriceStrip({
           the strip scrolls horizontally and hides its scrollbar. */}
       {/* eslint-disable jsx-a11y/no-noninteractive-tabindex */}
       <div
-        className="flex gap-1 overflow-x-auto rounded-[10px] pb-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex gap-0.5 overflow-x-auto rounded-[10px] pb-0.5 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         tabIndex={0}
         role="group"
         aria-label={t("location.priceTitle", { province: provinceName })}
@@ -99,13 +99,13 @@ export function LocationFuelPriceStrip({
           return (
             <div
               key={product.product}
-              className="min-w-[128px] shrink-0 rounded-[10px] border border-stone-200 bg-stone-50 px-3 py-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+              className="min-w-[128px] shrink-0 rounded-[10px] border border-stone-200 bg-stone-50 px-2 py-1.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
             >
               <p className="truncate text-[10.5px] font-bold uppercase tracking-[0.045em] text-stone-500 dark:text-stone-400">
                 {product.product}
               </p>
               <p
-                className={`mt-1 text-[15px] font-extrabold tabular-nums ${
+                className={`mt-0.5 text-[15px] font-extrabold tabular-nums ${
                   available
                     ? "text-stone-900 dark:text-white"
                     : "text-stone-500 dark:text-stone-400"

@@ -6,6 +6,8 @@ import { exportToCsv } from "@/utils/csv-export";
 import { useUrlState, stringField, enumField } from "@/hooks/use-url-state";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/shared/ErrorState";
+import { StaleTimeBanner } from "@/components/shared/StaleTimeBanner";
+import { SourceStatusBanner } from "@/components/shared/SourceStatusBanner";
 import { NotePanel } from "@/components/shared/NotePanel";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { fuelsCrumbs } from "@/utils/breadcrumbs";
@@ -46,7 +48,7 @@ const matrixSpec = {
 };
 
 const selectClass =
-  "min-h-[44px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 text-[12.5px] font-semibold text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
+  "min-h-[44px] rounded-[9px] border border-stone-200 bg-stone-50 px-1.5 py-1.5 text-[12.5px] font-semibold text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200";
 
 /**
  * Price matrix: every province × product price in one table, with product,
@@ -171,7 +173,7 @@ export default function PriceMatrixPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 h-10 w-64 rounded-lg shimmer" />
+        <div className="mb-4 h-10 w-64 rounded-lg shimmer" />
         <SkeletonLoader count={8} />
       </div>
     );
@@ -209,7 +211,7 @@ export default function PriceMatrixPage() {
   );
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={fuelsCrumbs(t, { label: t("nav.fuelPrices") })}
@@ -264,11 +266,15 @@ export default function PriceMatrixPage() {
       />
 
       {products.length === 0 ? (
-        <p className="rounded-[14px] border border-dashed border-stone-300 p-6 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
+        <p className="rounded-[14px] border border-dashed border-stone-300 p-4 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
           {t("matrix.empty")}
         </p>
       ) : (
         <>
+          <div className="mb-3 space-y-2">
+            <SourceStatusBanner status={status} sourceSnapshotAt={national.source_fetched_at ?? national.synced_at} />
+            <StaleTimeBanner syncedAt={national.synced_at} />
+          </div>
           <section>
             <SectionHead
               title={t("matrix.coverageTitle")}
@@ -277,13 +283,13 @@ export default function PriceMatrixPage() {
             <CoveragePanel coverage={coverage} />
           </section>
 
-          <section className="mt-6">
+          <section className="mt-4">
             <SectionHead
               title={t("matrix.matrixTitle")}
               hint={t("matrix.matrixHint")}
             />
 
-            <div className="mb-3 flex flex-wrap items-end gap-1">
+            <div className="mb-2 flex flex-wrap items-end gap-0.5">
               <label className="flex flex-col gap-[3px] text-[11px] font-bold uppercase tracking-[0.04em] text-stone-500 dark:text-stone-400">
                 {t("matrix.filterProduct")}
                 <select
@@ -335,11 +341,11 @@ export default function PriceMatrixPage() {
                   </option>
                 </select>
               </label>
-              <div className="ml-auto flex flex-wrap items-center gap-1">
+              <div className="ml-auto flex flex-wrap items-center gap-0.5">
                 <button
                   type="button"
                   onClick={handleExportCsv}
-                  className="inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
                 >
                   {t("matrix.exportVisibleCsv")}
                 </button>
@@ -349,7 +355,7 @@ export default function PriceMatrixPage() {
 
             <p
               aria-live="polite"
-              className="mb-3 text-[12.5px] text-stone-500 dark:text-stone-400"
+              className="mb-2 text-[12.5px] text-stone-500 dark:text-stone-400"
             >
               {t("matrix.showingRows", {
                 shown: visibleProvinces.length,

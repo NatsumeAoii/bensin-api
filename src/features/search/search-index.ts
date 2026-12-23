@@ -16,6 +16,7 @@ export interface LocationSearchEntry {
   city: string | null;
   province: string | null;
   address: string | null;
+  phone?: string | null;
   path: string;
   shareKey: string;
 }

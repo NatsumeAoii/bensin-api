@@ -148,7 +148,7 @@ export function HistoryDataTable({
               : "descending"
             : undefined
         }
-        className="sticky top-0 z-10 bg-stone-50 px-2 py-2 dark:bg-stone-900"
+        className="sticky top-0 z-10 bg-stone-50 px-1.5 py-1.5 dark:bg-stone-900"
       >
         <button
           type="button"
@@ -158,7 +158,7 @@ export function HistoryDataTable({
               ? "history.sortAscending"
               : "history.sortDescending"
           )}`}
-          className="inline-flex min-h-[44px] items-center gap-[3px] rounded px-1 font-semibold text-stone-700 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-stone-100"
+          className="inline-flex min-h-[44px] items-center gap-[3px] rounded px-0.5 font-semibold text-stone-700 transition-colors hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-300 dark:hover:text-stone-100"
         >
           {label}
           {isSorted &&
@@ -173,13 +173,13 @@ export function HistoryDataTable({
   }
 
   return (
-    <div className="mt-3">
+    <div className="mt-2">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls={tableId}
-        className="inline-flex min-h-[44px] items-center gap-[3px] rounded-lg px-3 py-1.5 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800"
+        className="inline-flex min-h-[44px] items-center gap-[3px] rounded-lg px-2 py-1 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-stone-800"
       >
         <Table2 size={14} aria-hidden="true" />
         {open ? t("history.hideTable") : t("history.showTable")}
@@ -193,7 +193,7 @@ export function HistoryDataTable({
       {open && (
         <div
           id={tableId}
-          className="mt-2 max-h-[340px] overflow-auto rounded-[9px] border border-stone-200 dark:border-stone-700"
+          className="mt-1.5 max-h-[340px] overflow-auto rounded-[9px] border border-stone-200 dark:border-stone-700"
         >
           <table className="w-full text-left text-xs">
             <caption className="sr-only">
@@ -211,7 +211,7 @@ export function HistoryDataTable({
                 {showProductColumn && (
                   <th
                     scope="col"
-                    className="sticky top-0 z-10 bg-stone-50 px-2 py-2 font-semibold text-stone-700 dark:bg-stone-900 dark:text-stone-300"
+                    className="sticky top-0 z-10 bg-stone-50 px-1.5 py-1.5 font-semibold text-stone-700 dark:bg-stone-900 dark:text-stone-300"
                   >
                     {t("history.product")}
                   </th>
@@ -219,7 +219,7 @@ export function HistoryDataTable({
                 {sortHeader("price", t("history.price"), "history.sortByPrice")}
                 <th
                   scope="col"
-                  className="sticky top-0 z-10 bg-stone-50 px-2 py-2 font-semibold text-stone-700 dark:bg-stone-900 dark:text-stone-300"
+                  className="sticky top-0 z-10 bg-stone-50 px-1.5 py-1.5 font-semibold text-stone-700 dark:bg-stone-900 dark:text-stone-300"
                 >
                   {t("history.change")}
                 </th>
@@ -243,21 +243,21 @@ export function HistoryDataTable({
                   >
                     <td
                       aria-current={isActive ? "true" : undefined}
-                      className="px-2 py-2 text-stone-600 dark:text-stone-400"
+                      className="px-1.5 py-1.5 text-stone-600 dark:text-stone-400"
                     >
                       {formatDateOnly(row.date, locale)}
                     </td>
                     {showProductColumn && (
-                      <td className="px-2 py-2 font-medium text-stone-800 dark:text-stone-200">
+                      <td className="px-1.5 py-1.5 font-medium text-stone-800 dark:text-stone-200">
                         {row.product}
                       </td>
                     )}
-                    <td className="px-2 py-2 font-medium text-stone-900 dark:text-stone-100">
+                    <td className="px-1.5 py-1.5 font-medium text-stone-900 dark:text-stone-100">
                       {formatRupiah(row.price, locale)}
                     </td>
                     <td
                       className={
-                        "px-2 py-2 font-medium tabular-nums " +
+                        "px-1.5 py-1.5 font-medium tabular-nums " +
                         (row.deltaAbsolute === null || row.deltaAbsolute === 0
                           ? "text-stone-500 dark:text-stone-400"
                           : row.deltaAbsolute > 0

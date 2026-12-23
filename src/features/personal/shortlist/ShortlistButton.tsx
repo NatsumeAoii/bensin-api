@@ -61,7 +61,7 @@ export function ShortlistButton({ record }: ShortlistButtonProps) {
       type="button"
       onClick={handleClick}
       aria-pressed={saved}
-      className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
+      className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-bold text-stone-700 transition-colors hover:border-stone-300 hover:bg-stone-100 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:bg-stone-800 dark:hover:text-white"
     >
       {saved ? (
         <Check size={13} aria-hidden="true" className="text-orange-600" />

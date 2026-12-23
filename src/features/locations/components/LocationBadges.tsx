@@ -50,7 +50,7 @@ export function LocationBadges({
         return (
           <span
             key={`${badge.label}-${badge.tone}`}
-            className={`inline-flex items-center gap-[3px] rounded-full px-2 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
+            className={`inline-flex items-center gap-[3px] rounded-full px-1.5 py-[3px] text-[11px] font-semibold ${toneClass[badge.tone]}`}
           >
             <Icon size={11} aria-hidden="true" className="shrink-0" />
             {badge.label}

@@ -22,7 +22,7 @@ interface NationalComparisonProps {
 }
 
 const actionButtonClass =
-  "min-h-[44px] rounded-full border border-stone-200 bg-stone-50 px-3 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
+  "min-h-[44px] rounded-full border border-stone-200 bg-stone-50 px-2 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
 /**
  * Side-by-side province comparison: pick up to 12 provinces, see their
@@ -74,7 +74,7 @@ export function NationalComparison({
 
   return (
     <section
-      className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+      className="rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       aria-labelledby="comparison-title"
     >
       <div className="flex flex-wrap items-start justify-between gap-[7.5px]">
@@ -85,7 +85,7 @@ export function NationalComparison({
           >
             {t("national.compareTitle")}
           </h2>
-          <p className="mt-1 text-xs text-stone-600 dark:text-stone-400">
+          <p className="mt-0.5 text-xs text-stone-600 dark:text-stone-400">
             {t("national.compareCount", {
               count: selectedSlugs.length,
               max: MAX_COMPARISON_PROVINCES,
@@ -119,13 +119,13 @@ export function NationalComparison({
       {selectedSlugs.length > 0 && (
         <>
           <div
-            className="mt-4 flex flex-wrap gap-[3px]"
+            className="mt-2.5 flex flex-wrap gap-[3px]"
             aria-label={t("national.comparisonTableTitle")}
           >
             {rows.map((row) => (
               <span
                 key={row.province.province_slug}
-                className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full bg-stone-900 py-1 pl-3 pr-1 text-[12px] font-semibold text-stone-50 dark:bg-stone-100 dark:text-stone-900"
+                className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full bg-stone-900 py-0.5 pl-2 pr-0.5 text-[12px] font-semibold text-stone-50 dark:bg-stone-100 dark:text-stone-900"
               >
                 {row.province.province}
                 <button
@@ -142,16 +142,16 @@ export function NationalComparison({
             ))}
           </div>
 
-          <div className="mt-4 grid grid-cols-2 gap-1 sm:grid-cols-4">
+          <div className="mt-2.5 grid grid-cols-2 gap-0.5 sm:grid-cols-4">
             {statCells.map(([label, value]) => (
               <div
                 key={label}
-                className="rounded-[9px] border border-stone-200 bg-stone-100/70 p-2.5 dark:border-stone-700 dark:bg-stone-800/60"
+                className="rounded-[9px] border border-stone-200 bg-stone-100/70 p-1.5 dark:border-stone-700 dark:bg-stone-800/60"
               >
                 <div className="text-[10.5px] font-bold uppercase tracking-[0.045em] text-stone-500 dark:text-stone-400">
                   {label}
                 </div>
-                <div className="mt-1 text-[13.5px] font-bold tabular-nums text-stone-900 dark:text-white">
+                <div className="mt-0.5 text-[13.5px] font-bold tabular-nums text-stone-900 dark:text-white">
                   {value === null
                     ? t("price.unavailableLabel")
                     : formatRupiah(value, locale)}
@@ -160,7 +160,7 @@ export function NationalComparison({
             ))}
           </div>
 
-          <div className="mt-4 overflow-x-auto rounded-[9px] border border-stone-200 dark:border-stone-700">
+          <div className="mt-2.5 overflow-x-auto rounded-[9px] border border-stone-200 dark:border-stone-700">
             <table className="w-full min-w-[520px] border-collapse text-[13px]">
               <caption className="sr-only">
                 {t("national.comparisonTableTitle")}
@@ -169,25 +169,25 @@ export function NationalComparison({
                 <tr className="bg-stone-100/70 dark:bg-stone-800/60">
                   <th
                     scope="col"
-                    className="px-3 py-2 text-left font-semibold text-stone-700 dark:text-stone-200"
+                    className="px-2 py-1.5 text-left font-semibold text-stone-700 dark:text-stone-200"
                   >
                     {t("national.csvProvince")}
                   </th>
                   <th
                     scope="col"
-                    className="px-3 py-2 text-right font-semibold text-stone-700 dark:text-stone-200"
+                    className="px-2 py-1.5 text-right font-semibold text-stone-700 dark:text-stone-200"
                   >
                     {t("national.csvPrice")}
                   </th>
                   <th
                     scope="col"
-                    className="px-3 py-2 text-right font-semibold text-stone-700 dark:text-stone-200"
+                    className="px-2 py-1.5 text-right font-semibold text-stone-700 dark:text-stone-200"
                   >
                     {t("national.diffVsAverage")}
                   </th>
                   <th
                     scope="col"
-                    className="px-3 py-2 text-right font-semibold text-stone-700 dark:text-stone-200"
+                    className="px-2 py-1.5 text-right font-semibold text-stone-700 dark:text-stone-200"
                   >
                     <span className="sr-only">
                       {t("national.removeProvince", { province: "" })}
@@ -208,7 +208,7 @@ export function NationalComparison({
                     >
                       <th
                         scope="row"
-                        className="px-3 py-2 text-left font-medium text-stone-800 dark:text-stone-100"
+                        className="px-2 py-1.5 text-left font-medium text-stone-800 dark:text-stone-100"
                       >
                         <Link
                           to={`/provinsi/${slug}`}
@@ -217,22 +217,22 @@ export function NationalComparison({
                           {row.province.province}
                         </Link>
                         {isCheapest && (
-                          <span className="ml-2 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
+                          <span className="ml-1.5 rounded-full bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                             {t("national.cheapest")}
                           </span>
                         )}
                         {isPriciest && (
-                          <span className="ml-2 rounded-full bg-red-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
+                          <span className="ml-1.5 rounded-full bg-red-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
                             {t("national.mostExpensive")}
                           </span>
                         )}
                       </th>
-                      <td className="px-3 py-2 text-right font-bold tabular-nums text-stone-900 dark:text-white">
+                      <td className="px-2 py-1.5 text-right font-bold tabular-nums text-stone-900 dark:text-white">
                         {row.price === null
                           ? t("price.unavailableLabel")
                           : formatRupiah(row.price, locale)}
                       </td>
-                      <td className="px-3 py-2 text-right tabular-nums text-stone-600 dark:text-stone-300">
+                      <td className="px-2 py-1.5 text-right tabular-nums text-stone-600 dark:text-stone-300">
                         {row.differenceFromAverage === null
                           ? t("price.unavailableLabel")
                           : formatDeltaRupiah(
@@ -241,7 +241,7 @@ export function NationalComparison({
                               locale
                             )}
                       </td>
-                      <td className="px-3 py-2 text-right">
+                      <td className="px-2 py-1.5 text-right">
                         <button
                           type="button"
                           onClick={() => onRemoveProvince(slug)}
@@ -262,13 +262,13 @@ export function NationalComparison({
         </>
       )}
 
-      <div className="mt-4 grid gap-[3px] sm:grid-cols-2">
+      <div className="mt-2.5 grid gap-[3px] sm:grid-cols-2">
         {filteredProvinces.map((province) => {
           const checked = selectedSlugs.includes(province.province_slug);
           return (
             <label
               key={province.province_slug}
-              className="flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-200 bg-white/70 px-3 text-base text-stone-700 sm:text-[13px] dark:border-stone-700 dark:bg-stone-900/60 dark:text-stone-200"
+              className="flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-200 bg-white/70 px-2 text-base text-stone-700 sm:text-[13px] dark:border-stone-700 dark:bg-stone-900/60 dark:text-stone-200"
             >
               <input
                 type="checkbox"

@@ -93,7 +93,7 @@ export function CheapestVsNationalHero({
   return (
     <section
       aria-labelledby="overview-hero-title"
-      className="mb-6 rounded-[14px] border border-orange-200 bg-orange-50 px-4 py-4 dark:border-orange-900/60 dark:bg-orange-950/20"
+      className="mb-4 rounded-[14px] border border-orange-200 bg-orange-50 px-2.5 py-2.5 dark:border-orange-900/60 dark:bg-orange-950/20"
     >
       <div className="flex flex-wrap items-start justify-between gap-[7.5px]">
         <div className="min-w-0">
@@ -103,7 +103,7 @@ export function CheapestVsNationalHero({
           >
             {t("overview.heroTitle")}
           </h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-stone-700 dark:text-stone-200">
+          <p className="mt-1.5 text-[15px] leading-relaxed text-stone-700 dark:text-stone-200">
             {t("overview.heroBody", {
               product: hero.product,
               price: formatRupiah(hero.cheapest.price, locale),
@@ -122,14 +122,14 @@ export function CheapestVsNationalHero({
         <div className="flex shrink-0 flex-wrap gap-[3px]">
           <Link
             to={`/peringkat?product=${encodeURIComponent(hero.product)}`}
-            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full bg-orange-700 px-3.5 py-1.5 text-[12.5px] font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full bg-orange-700 px-2.5 py-1 text-[12.5px] font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {t("overview.heroLink")}
             <ArrowRight size={13} aria-hidden="true" />
           </Link>
           <Link
             to={`/produk/${productSlug(hero.product)}`}
-            className="inline-flex min-h-[44px] items-center rounded-full border border-orange-300 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-orange-800 transition-colors hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-orange-800 dark:bg-stone-900 dark:text-orange-300"
+            className="inline-flex min-h-[44px] items-center rounded-full border border-orange-300 bg-stone-50 px-2.5 py-1 text-[12.5px] font-semibold text-orange-800 transition-colors hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-orange-800 dark:bg-stone-900 dark:text-orange-300"
           >
             {t("product.title", { product: hero.product })}
           </Link>
@@ -156,7 +156,7 @@ export function RecentChangesStrip({
   if (!events) return null;
 
   return (
-    <section className="mt-6">
+    <section className="mt-4">
       <SectionHead
         title={t("overview.recentTitle")}
         hint={t("overview.recentHint")}
@@ -171,7 +171,7 @@ export function RecentChangesStrip({
         }
       />
       {latest.length === 0 ? (
-        <p className="rounded-[14px] border border-dashed border-stone-300 p-6 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
+        <p className="rounded-[14px] border border-dashed border-stone-300 p-4 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
           {t("overview.recentEmpty")}
         </p>
       ) : (
@@ -182,7 +182,7 @@ export function RecentChangesStrip({
             >
               <Link
                 to={`/provinsi/${event.province_slug}`}
-                className="flex flex-wrap items-center justify-between gap-1 px-4 py-3 transition-colors hover:bg-orange-50/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:hover:bg-orange-950/20"
+                className="flex flex-wrap items-center justify-between gap-0.5 px-2.5 py-2 transition-colors hover:bg-orange-50/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:hover:bg-orange-950/20"
               >
                 <span className="min-w-0">
                   <span className="block truncate text-[13.5px] font-semibold text-stone-800 dark:text-stone-100">
@@ -259,11 +259,11 @@ export function FreshnessRows({
   return (
     <section
       aria-labelledby="overview-freshness-title"
-      className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+      className="rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
     >
       <h2
         id="overview-freshness-title"
-        className="flex items-center gap-1 text-[13px] font-bold text-stone-900 dark:text-white"
+        className="flex items-center gap-0.5 text-[13px] font-bold text-stone-900 dark:text-white"
       >
         <History
           size={15}
@@ -272,11 +272,11 @@ export function FreshnessRows({
         />
         {t("overview.freshnessTitle")}
       </h2>
-      <dl className="mt-2 divide-y divide-stone-200 dark:divide-stone-800">
+      <dl className="mt-1.5 divide-y divide-stone-200 dark:divide-stone-800">
         {rows.map((row) => (
           <div
             key={row.label}
-            className="flex items-center justify-between gap-[7.5px] py-2.5"
+            className="flex items-center justify-between gap-[7.5px] py-1.5"
           >
             <dt className="text-[13px] font-medium text-stone-600 dark:text-stone-300">
               {row.label}
@@ -324,7 +324,7 @@ export function SinceLastVisitCard({
   return (
     <section
       aria-labelledby="overview-since-title"
-      className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+      className="rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
     >
       <h2
         id="overview-since-title"
@@ -332,12 +332,12 @@ export function SinceLastVisitCard({
       >
         {t("overview.sinceVisitTitle")}
       </h2>
-      <p className="mt-2 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
+      <p className="mt-1.5 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
         {body}
       </p>
       <Link
         to="/perubahan"
-        className="mt-3 inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+        className="mt-2 inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
       >
         {t("overview.viewChanges")}
         <ArrowRight size={13} aria-hidden="true" />

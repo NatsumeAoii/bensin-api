@@ -115,6 +115,23 @@ export const idTrust = {
   "apiRef.cacheTitle": "Cache dan pembaruan",
   "apiRef.cacheBody":
     "Semua respons adalah file JSON statis di URL yang sama. Pipeline memperbarui isinya setiap 6 jam; bandingkan generated_at atau synced_at untuk mengetahui kebaruan. Header cache dikendalikan host (GitHub Pages), bukan proyek, jadi jangan anggap URL tidak berubah berarti isi tidak berubah.",
+  "apiRef.snippetCurl": "curl",
+  "apiRef.snippetFetch": "fetch (JS)",
+  "apiRef.copySnippet": "Salin contoh",
+  "apiRef.snippetCopied": "Contoh disalin",
+  "apiRef.presetTitle": "Preset cepat",
+  "apiRef.presetProvince": "Harga provinsi",
+  "apiRef.presetProduct": "Peringkat produk nasional",
+  "apiRef.presetHistory": "Riwayat provinsi",
+  "dataDownloads.presetsTitle": "Preset unduhan",
+  "dataDownloads.presetsHint": "Pilih provinsi/produk, lalu unduh file JSON yang relevan.",
+  "dataDownloads.presetProvinceLabel": "Provinsi",
+  "dataDownloads.presetProductLabel": "Produk",
+  "dataDownloads.presetDownloadProvince": "Unduh JSON provinsi",
+  "dataDownloads.presetDownloadHistory": "Unduh riwayat provinsi",
+  "dataDownloads.presetDownloadNational": "Unduh snapshot nasional",
+  "dataDownloads.presetOpenProduct": "Buka halaman produk",
+  "dataDownloads.presetAllProvinceHistory": "Semua riwayat provinsi (ZIP tidak tersedia - unduh per file)",
   "apiRef.contractNote":
     "Kontrak endpoint adalah file JSON itu sendiri — contoh di halaman ini adalah respons asli dari deployment yang sama.",
   "apiRef.epIndex":

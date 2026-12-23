@@ -217,7 +217,7 @@ export default function ProvinceListPage() {
   }
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={fuelsCrumbs(t, { label: t("provinceList.crumb") })}
@@ -277,7 +277,7 @@ export default function ProvinceListPage() {
       />
 
       {index && (
-        <div className="mb-5">
+        <div className="mb-3">
           <StaleTimeBanner syncedAt={index.synced_at} />
         </div>
       )}
@@ -298,11 +298,11 @@ export default function ProvinceListPage() {
             <BookmarkedSection provinceNames={provinceNames} />
           )}
 
-          <div className="mb-4">
+          <div className="mb-2.5">
             <SaveViewButton />
           </div>
 
-          <div className="mb-4 flex flex-wrap items-center gap-1">
+          <div className="mb-2.5 flex flex-wrap items-center gap-0.5">
             <div className="min-w-[220px] flex-1">
               <SearchFilter
                 value={searchQuery}
@@ -311,14 +311,14 @@ export default function ProvinceListPage() {
                 label={t("search.label")}
               />
             </div>
-            <label className="inline-flex min-h-[44px] items-center gap-1 text-[12.5px] font-semibold text-stone-600 dark:text-stone-300">
+            <label className="inline-flex min-h-[44px] items-center gap-0.5 text-[12.5px] font-semibold text-stone-600 dark:text-stone-300">
               {t("provinceList.sortLabel")}
               <select
                 value={sort}
                 onChange={(e) =>
                   setUrlState({ sort: e.target.value as ProvinceSort })
                 }
-                className="min-h-[44px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 text-[12.5px] font-semibold text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+                className="min-h-[44px] rounded-[9px] border border-stone-200 bg-stone-50 px-1.5 py-1.5 text-[12.5px] font-semibold text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
               >
                 {PROVINCE_SORTS.map((value) => (
                   <option key={value} value={value}>
@@ -331,7 +331,7 @@ export default function ProvinceListPage() {
               type="button"
               aria-pressed={grouped}
               onClick={() => setUrlState({ group: grouped ? "" : "region" })}
-              className={`inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+              className={`inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
                 grouped
                   ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
                   : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
@@ -343,7 +343,7 @@ export default function ProvinceListPage() {
 
           <p
             aria-live="polite"
-            className="mb-3 text-[12.5px] text-stone-500 dark:text-stone-400"
+            className="mb-2 text-[12.5px] text-stone-500 dark:text-stone-400"
           >
             {t("provinceList.resultCount", {
               shown: filteredProvinces.length,
@@ -368,10 +368,10 @@ export default function ProvinceListPage() {
                 >
                   <h2
                     id={`region-${bucket.key}`}
-                    className="mb-2 flex items-center gap-1 text-[13px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:text-stone-300"
+                    className="mb-1.5 flex items-center gap-0.5 text-[13px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:text-stone-300"
                   >
                     {bucket.name}
-                    <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+                    <span className="rounded-full bg-stone-100 px-1.5 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
                       {bucket.items.length}
                     </span>
                   </h2>
@@ -402,10 +402,10 @@ export default function ProvinceListPage() {
 function ProvinceListRow({ province }: { province: IndexProvinceEntry }) {
   const { t, locale } = useTranslation();
   return (
-    <li className="flex items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 py-1 pl-3.5 pr-1 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none dark:hover:border-orange-800">
+    <li className="flex items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 py-0.5 pl-2.5 pr-0.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none dark:hover:border-orange-800">
       <Link
         to={`/provinsi/${province.slug}`}
-        className="flex min-h-[44px] min-w-0 flex-1 items-center gap-[7.5px] rounded-[7px] py-1.5 pr-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+        className="flex min-h-[44px] min-w-0 flex-1 items-center gap-[7.5px] rounded-[7px] py-1 pr-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
         aria-label={`${province.name}, ${province.products_count} ${t("detail.productCount", { count: province.products_count })}`}
       >
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[9px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
@@ -440,12 +440,12 @@ function ProvinceListSkeleton() {
   const { t } = useTranslation();
   return (
     <div aria-busy="true" aria-label={t("loading.provinceList")}>
-      <div className="mb-4 h-12 w-full rounded-xl shimmer" />
+      <div className="mb-2.5 h-12 w-full rounded-xl shimmer" />
       <div className="grid gap-[6px]">
         {Array.from({ length: 12 }, (_, index) => (
           <div
             key={index}
-            className="flex h-[62px] items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 dark:border-stone-800 dark:bg-stone-900"
+            className="flex h-[62px] items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 dark:border-stone-800 dark:bg-stone-900"
           >
             <div className="h-9 w-9 rounded-[9px] shimmer" />
             <div className="h-4 w-40 rounded-md shimmer" />

@@ -84,7 +84,7 @@ export function ConfirmDialog({
   const resolvedCancel = cancelLabel ?? t("common.cancel");
 
   return createPortal(
-    <div className="fixed inset-0 z-[450] flex items-center justify-center p-4">
+    <div className="fixed inset-0 z-[450] flex items-center justify-center p-2.5">
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-stone-950/50"
@@ -96,7 +96,7 @@ export function ConfirmDialog({
         aria-modal="true"
         aria-labelledby={titleId}
         aria-describedby={description ? descId : undefined}
-        className="animate-enter-fade-scale relative w-full max-w-sm rounded-[14px] border border-stone-200 bg-white p-6 shadow-xl dark:border-stone-700 dark:bg-stone-900"
+        className="animate-enter-fade-scale relative w-full max-w-sm rounded-[14px] border border-stone-200 bg-white p-4 shadow-xl dark:border-stone-700 dark:bg-stone-900"
       >
         <h2
           id={titleId}
@@ -107,16 +107,16 @@ export function ConfirmDialog({
         {description && (
           <p
             id={descId}
-            className="mt-2 text-sm leading-relaxed text-stone-600 dark:text-stone-400"
+            className="mt-1.5 text-sm leading-relaxed text-stone-600 dark:text-stone-400"
           >
             {description}
           </p>
         )}
-        <div className="mt-5 flex flex-wrap justify-end gap-1">
+        <div className="mt-3 flex flex-wrap justify-end gap-0.5">
           <button
             type="button"
             onClick={onCancel}
-            className="inline-flex min-h-[44px] items-center rounded-[9px] border border-stone-200 px-4 py-2 text-sm font-semibold text-stone-700 transition-colors hover:border-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300"
+            className="inline-flex min-h-[44px] items-center rounded-[9px] border border-stone-200 px-2.5 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:border-stone-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300"
           >
             {resolvedCancel}
           </button>
@@ -124,7 +124,7 @@ export function ConfirmDialog({
             ref={confirmRef}
             type="button"
             onClick={onConfirm}
-            className={`inline-flex min-h-[44px] items-center rounded-[9px] px-4 py-2 text-sm font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+            className={`inline-flex min-h-[44px] items-center rounded-[9px] px-2.5 py-1.5 text-sm font-semibold text-white transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
               destructive
                 ? "bg-red-700 hover:bg-red-800"
                 : "bg-orange-700 hover:bg-orange-800"

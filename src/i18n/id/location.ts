@@ -32,6 +32,7 @@ export const idLocation = {
     "Alamat adalah tautan tindakan. Tombol Detail membuka lembar lokasi untuk menyalin alamat, membuka rute, atau membagikan tautan.",
   "location.noteSource":
     "Data lokasi berasal dari feed MyPertamina. Harga BBM tetap dibaca dari snapshot v1 yang sudah berjalan.",
+  "location.spbuDirectory": "Direktori SPBU",
   "location.viewFuelPrices": "Lihat harga BBM",
   "location.noAddress": "Tanpa alamat",
   "location.mapsTitle":
@@ -148,6 +149,13 @@ export const idLocation = {
     "Cari nama, nomor, kota, provinsi, atau alamat...",
   "location.globalSearchEmpty":
     "Tidak ada lokasi yang cocok. Coba kata kunci lain.",
+  "location.filterProvince": "Provinsi",
+  "location.filterCity": "Kota",
+  "location.allProvinces": "Semua provinsi",
+  "location.allCities": "Semua kota",
+  "location.filterHasAddress": "Hanya yang ada alamat",
+  "location.resultsLimited": "Menampilkan {shown} dari {total} hasil. Persempit pencarian untuk hasil yang lebih spesifik.",
+  "location.resultMeta": "{total} hasil untuk \"{query}\"",
   "location.globalSearchHint":
     "Gunakan tombol panah untuk berpindah, Enter untuk membuka. Alias seperti jogja dan dki dikenali.",
   "location.allFamilies": "Semua kategori",
@@ -158,6 +166,9 @@ export const idLocation = {
   "location.goToPage": "Ke halaman",
   "location.jump": "Pindah",
   "location.invalidPage": "Masukkan nomor halaman antara 1 dan {total}.",
+  "location.stationPriceNoteTitle": "Harga provinsi, bukan harga pompa ini",
+  "location.stationPriceNote":
+    "Angka di bawah adalah harga resmi provinsi {province}. Stasiun ini mungkin menjual subset produk saja dan tidak menetapkan harga sendiri.",
   "location.priceDisclaimer":
     "Harga regional provinsi {province} — bukan harga stasiun ini.",
   "location.priceEffective": "Berlaku sejak {date}",

@@ -79,3 +79,44 @@ export function latestWatchEventDate(
   }
   return latest;
 }
+
+export interface WatchSummary {
+  unreadCount: number;
+  /** Newest unread event (after lastReadDate), or null. */
+  latestUnread: PriceChangeEvent | null;
+  /** Newest matching event overall (read or unread), or null. */
+  latestEvent: PriceChangeEvent | null;
+  /** Matching event immediately before `latestEvent` (for the delta). */
+  previousEvent: PriceChangeEvent | null;
+}
+
+/**
+ * Per-watch summary for the inbox UI: how many changes landed since the
+ * last-visit baseline and which change is the newest. "Latest overall" lets
+ * the row stay informative even when there are no unread changes.
+ */
+export function summarizeWatch(
+  watch: WatchEntry,
+  events: readonly PriceChangeEvent[]
+): WatchSummary {
+  let unreadCount = 0;
+  let latestUnread: PriceChangeEvent | null = null;
+  let latestEvent: PriceChangeEvent | null = null;
+  let previousEvent: PriceChangeEvent | null = null;
+  for (const event of events) {
+    if (!eventMatchesWatch(event, watch)) continue;
+    if (!latestEvent || event.date > latestEvent.date) {
+      previousEvent = latestEvent;
+      latestEvent = event;
+    } else if (!previousEvent || event.date > previousEvent.date) {
+      previousEvent = event;
+    }
+    if (event.date > watch.lastReadDate) {
+      unreadCount += 1;
+      if (!latestUnread || event.date > latestUnread.date) {
+        latestUnread = event;
+      }
+    }
+  }
+  return { unreadCount, latestUnread, latestEvent, previousEvent };
+}

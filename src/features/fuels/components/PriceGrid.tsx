@@ -43,11 +43,11 @@ export function PriceGrid({
         {Array.from({ length: 6 }, (_, index) => (
           <li
             key={index}
-            className="h-[118px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3.5 dark:border-stone-800 dark:bg-stone-900"
+            className="h-[118px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2.5 dark:border-stone-800 dark:bg-stone-900"
           >
             <div className="h-3 w-24 rounded shimmer" />
-            <div className="mt-3 h-6 w-32 rounded shimmer" />
-            <div className="mt-3 h-4 w-20 rounded-full shimmer" />
+            <div className="mt-2 h-6 w-32 rounded shimmer" />
+            <div className="mt-2 h-4 w-20 rounded-full shimmer" />
           </li>
         ))}
       </ul>
@@ -57,7 +57,7 @@ export function PriceGrid({
   if (ordered.length === 0) {
     if (!emptyLabel) return null;
     return (
-      <p className="rounded-[14px] border border-dashed border-stone-300 p-5 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
+      <p className="rounded-[14px] border border-dashed border-stone-300 p-3 text-center text-sm text-stone-500 dark:border-stone-700 dark:text-stone-400">
         {emptyLabel}
       </p>
     );

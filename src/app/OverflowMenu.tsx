@@ -18,6 +18,8 @@ export interface NavItem {
   label: TranslationKey;
   icon: LucideIcon;
   end?: boolean;
+  /** Optional count badge (e.g. unread watchlist changes). */
+  badgeCount?: number;
 }
 
 interface OverflowMenuProps {
@@ -283,8 +285,8 @@ function OverflowMenuCore({
   const isDesktop = variant === "desktop";
   const panelAnchor = isDesktop
     ? flipped
-      ? "absolute right-0 bottom-full mb-1"
-      : "absolute right-0 top-full mt-1"
+      ? "absolute right-0 bottom-full mb-2"
+      : "absolute right-0 top-full mt-2"
     : flipped
       ? "absolute top-full left-1/2 mt-2 -translate-x-1/2"
       : "absolute bottom-full left-1/2 mb-2 -translate-x-1/2";
@@ -296,30 +298,41 @@ function OverflowMenuCore({
   // otherwise users cannot tell where they are with the menu closed.
   const { pathname } = useLocation();
   const hasActiveItem = items.some((item) => matchesNavItem(item, pathname));
+  const badgeTotal = items.reduce((sum, item) => sum + (item.badgeCount ?? 0), 0);
   const mobileChipActive = hasActiveItem || open;
 
   const triggerContent: ReactNode = isDesktop ? (
-    <span className="inline-flex items-center gap-1">
+    <span className="inline-flex items-center gap-1.5">
       {t(triggerLabel)}
+      {badgeTotal > 0 && !open && (
+        <span className="inline-flex min-w-[18px] items-center justify-center rounded-full bg-orange-100 px-1 py-0.5 text-[10px] font-bold leading-none text-orange-700 dark:bg-orange-950/60 dark:text-orange-300">
+          {badgeTotal > 99 ? "99+" : badgeTotal}
+        </span>
+      )}
       <ChevronDown
         size={14}
         aria-hidden="true"
-        className={`transition-transform ${open ? "rotate-180" : ""}`}
+        className={`transition-transform duration-200 ease-out motion-reduce:transition-none ${open ? "rotate-180" : ""}`}
       />
     </span>
   ) : (
-    <span className="flex flex-col items-center gap-[1.5px]">
+    <span className="flex flex-col items-center gap-1">
       <span
-        className={`flex h-7 items-center justify-center rounded-full px-3 transition-colors ${
+        className={`relative flex h-7 items-center justify-center rounded-full px-3 transition-all duration-200 ease-out motion-reduce:transition-none ${
           mobileChipActive
             ? "bg-orange-100 text-orange-700 dark:bg-orange-950/60 dark:text-orange-300"
             : "text-stone-500 dark:text-stone-400"
         }`}
       >
         <MoreHorizontal size={20} aria-hidden="true" />
+        {badgeTotal > 0 && !open && (
+          <span className="absolute -right-0.5 -top-0.5 inline-flex min-w-[16px] items-center justify-center rounded-full bg-orange-600 px-0.5 py-0.5 text-[9px] font-bold leading-none text-white">
+            {badgeTotal > 9 ? "9+" : badgeTotal}
+          </span>
+        )}
       </span>
       <span
-        className={`text-[10px] ${
+        className={`text-[10px] transition-colors duration-150 motion-reduce:transition-none ${
           hasActiveItem
             ? "font-bold text-orange-700 dark:text-orange-400"
             : "font-medium text-stone-500 dark:text-stone-400"
@@ -335,9 +348,9 @@ function OverflowMenuCore({
     : hasActiveItem
       ? "font-semibold text-orange-700 dark:text-orange-400"
       : "font-medium text-stone-600 hover:text-stone-900 dark:text-stone-400 dark:hover:text-white";
-  const desktopTriggerBar = hasActiveItem
-    ? "after:absolute after:inset-x-3 after:bottom-[7px] after:h-[2px] after:rounded-full after:bg-orange-600"
-    : "";
+  const desktopTriggerBar =
+    "after:absolute after:inset-x-4 after:bottom-[7px] after:h-[2px] after:origin-left after:rounded-full after:bg-orange-600 after:transition-transform after:duration-200 after:ease-out motion-reduce:after:transition-none " +
+    (hasActiveItem ? "after:scale-x-100" : "after:scale-x-0");
 
   return (
     <div ref={containerRef} className="relative">
@@ -351,7 +364,7 @@ function OverflowMenuCore({
         aria-label={t(triggerLabel)}
         className={
           isDesktop
-            ? `relative inline-flex min-h-[44px] items-center rounded-md px-3 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${desktopTriggerTone} ${desktopTriggerBar}`
+            ? `relative inline-flex min-h-[44px] items-center rounded-md px-4 text-sm transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${desktopTriggerTone} ${desktopTriggerBar}`
             : mobileTriggerClass()
         }
       >
@@ -366,6 +379,12 @@ function OverflowMenuCore({
         >
           {items.map((item) => {
             const Icon = item.icon;
+            const badge =
+              typeof item.badgeCount === "number" && item.badgeCount > 0 ? (
+                <span className="ml-auto inline-flex min-w-[20px] items-center justify-center rounded-full bg-orange-100 px-1 py-0.5 text-[10px] font-bold leading-none text-orange-700 dark:bg-orange-950/60 dark:text-orange-300">
+                  {item.badgeCount > 99 ? "99+" : item.badgeCount}
+                </span>
+              ) : null;
             if (isDesktop) {
               return (
                 <NavLink
@@ -388,6 +407,7 @@ function OverflowMenuCore({
                         }`}
                       />
                       <span className="flex-1 text-left">{t(item.label)}</span>
+                      {badge}
                       {isActive && (
                         <Check
                           size={15}
@@ -426,6 +446,7 @@ function OverflowMenuCore({
                     >
                       {t(item.label)}
                     </span>
+                    {badge}
                     {isActive && (
                       <Check
                         size={15}
@@ -468,7 +489,7 @@ function matchesNavItem(item: NavItem, pathname: string): boolean {
 
 function menuItemClass({ isActive }: { isActive: boolean }): string {
   const base =
-    "flex min-h-[44px] w-full items-center gap-2 rounded-lg px-3 py-2 text-[13.5px] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600";
+    "flex min-h-[44px] w-full items-center gap-2.5 rounded-lg px-3 py-2 text-[13.5px] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600";
   const active =
     "bg-orange-50 font-semibold text-orange-800 dark:bg-orange-950/40 dark:text-orange-300";
   const inactive =
@@ -477,5 +498,5 @@ function menuItemClass({ isActive }: { isActive: boolean }): string {
 }
 
 function mobileTriggerClass(): string {
-  return "flex min-h-[44px] min-w-[52px] flex-col items-center justify-center rounded-xl px-2 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  return "flex min-h-[44px] min-w-[56px] flex-col items-center justify-center rounded-xl px-2 py-1 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 }

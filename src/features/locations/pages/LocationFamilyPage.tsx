@@ -144,13 +144,13 @@ export default function LocationFamilyPage() {
       />
 
       {loading && !index && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <SkeletonLoader count={6} />
         </div>
       )}
 
       {!loading && error && !index && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <ErrorState
             message={error}
             onRetry={() => fetchIndex(family, true)}
@@ -160,14 +160,14 @@ export default function LocationFamilyPage() {
 
       {index && (
         <section>
-          <div className="mb-5 flex flex-col gap-[6px] sm:flex-row sm:items-center">
+          <div className="mb-3 flex flex-col gap-[6px] sm:flex-row sm:items-center">
             <div className="relative flex-1">
               <label htmlFor="location-family-search" className="sr-only">
                 {t("location.searchFamily")}
               </label>
               <Search
                 size={16}
-                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-500"
+                className="pointer-events-none absolute left-3.5 top-0.5/2 -translate-y-1/2 text-stone-500"
                 aria-hidden="true"
               />
               <input
@@ -177,7 +177,7 @@ export default function LocationFamilyPage() {
                 onChange={(event) => handleQueryChange(event.target.value)}
                 placeholder={t("location.searchFamily")}
                 maxLength={100}
-                className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-2.5 pl-10 pr-4 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
+                className="min-h-[44px] w-full rounded-xl border border-stone-200 bg-stone-50 py-1.5 pl-6 pr-2.5 text-base text-stone-900 placeholder-stone-400 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-800 dark:bg-stone-900 dark:text-stone-100 dark:placeholder-stone-500"
               />
             </div>
             <select
@@ -188,7 +188,7 @@ export default function LocationFamilyPage() {
                 })
               }
               aria-label={t("location.sort")}
-              className="min-h-[42px] rounded-xl border border-stone-200 bg-stone-50 px-3 text-sm font-medium text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
+              className="min-h-[42px] rounded-xl border border-stone-200 bg-stone-50 px-2 text-sm font-medium text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
             >
               <option value="count">{t("location.sortCount")}</option>
               <option value="name">{t("location.sortName")}</option>
@@ -214,7 +214,7 @@ export default function LocationFamilyPage() {
                   <li key={item.slug}>
                     <Link
                       to={to}
-                      className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
+                      className="group flex items-center gap-[7.5px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:translate-x-0.5 hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:hover:border-orange-700"
                     >
                       <div className="min-w-0 flex-1">
                         <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
@@ -273,7 +273,7 @@ export default function LocationFamilyPage() {
         </section>
       )}
 
-      <p className="mt-6 flex items-start gap-1 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-4 flex items-start gap-0.5 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
         <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
         {t("location.directoryNote")}
       </p>

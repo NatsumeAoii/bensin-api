@@ -157,8 +157,11 @@ describe("trust pages (A8)", () => {
       expect(container.textContent).toContain("v1/index.json")
     );
     expect(container.textContent).toContain("a3d2e66003d977de");
-    const download = screen.getByRole("link", { name: /Unduh/ });
-    expect(download.getAttribute("href")).toContain("v1/index.json");
+    const downloads = screen.getAllByRole("link", { name: /Unduh/ });
+    const manifestDownload = downloads.find((link) =>
+      link.getAttribute("href")?.includes("v1/index.json")
+    );
+    expect(manifestDownload).toBeTruthy();
   });
 
   it("renders the deployed release from the changelog manifest", async () => {

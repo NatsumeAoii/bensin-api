@@ -235,14 +235,12 @@ export const enCore = {
   "trip.vehicleLabel": "Choose a vehicle",
   "trip.vehicleCustom": "Custom — enter consumption yourself",
   "trip.vehicleSearchLabel": "Search vehicles",
+  "trip.vehicleNoResults": "No matching vehicle found.",
   "trip.vehicleSearchPlaceholder": "e.g. beat, vario 160, nmax, avanza…",
   "trip.vehicleCc": "{cc} cc",
   "trip.vehicleBand":
     "Typical consumption {low}–{high} km/l · {litres} l/100 km",
   "trip.vehicleTank": "Tank {tank} l",
-  "trip.vehiclePopularityCommon": "Common on Indonesian roads",
-  "trip.vehiclePopularityUncommon": "Less common",
-  "trip.vehiclePopularityRare": "Rare / specialist",
   "trip.vehicleCategoryMatic": "Scooter (matic)",
   "trip.vehicleCategoryBebek": "Underbone (bebek)",
   "trip.vehicleCategorySport": "Faired sport",
@@ -292,10 +290,7 @@ export const enCore = {
   "trip.routeRouting": "Finding the road route online…",
   "trip.vehicleCategoryCar": "Car",
   "trip.vehicleCategoryAll": "All types",
-  "trip.vehiclePopularityAll": "Any popularity",
-  "trip.vehiclePopular": "Most common",
   "trip.vehicleCategoryLabel": "Vehicle type",
-  "trip.vehiclePopularityLabel": "Popularity",
   "trip.priceFreshness": "Provincial price as of {date}",
   "trip.cheapestTitle": "Cheapest province for this product",
   "trip.cheapestValue": "{province} · {amount}/litre",
@@ -310,7 +305,25 @@ export const enCore = {
   "trip.detailsTitle": "More details",
   "trip.copyLink": "Copy link",
   "trip.emptyHint":
-    "Try an example trip above, fill in a from–to route, or pick a province and product to start calculating.",
+    "Try an example trip above, fill in a from-to route, or pick a province and product to start calculating.",
+  "trip.estimateDisclaimer":
+    "Estimate only, not navigation or turn-by-turn directions. Check real road conditions before you go.",
+  "trip.shareHint": "This link keeps your inputs, so you can share it as-is.",
+  "trip.sectionRoute": "Route & distance",
+  "trip.sectionRouteDesc":
+    "Set the origin, destination, and trip distance.",
+  "trip.sectionVehicle": "Vehicle & consumption",
+  "trip.sectionVehicleDesc":
+    "Pick a vehicle or enter your own fuel consumption.",
+  "trip.sectionPrice": "Fuel price",
+  "trip.sectionPriceDesc":
+    "Choose the province and product for the price used in the calculation.",
+  "trip.sectionResult": "Estimated result",
+  "trip.sectionResultDesc":
+    "Results update automatically as you fill in the form.",
+  "trip.sectionResultEmpty":
+    "Fill in a route/distance, consumption, then choose a province and product to see the estimated cost.",
+  "trip.openResult": "See result",
   "trip.consumptionL100Hint":
     "Litres per 100 km — smaller is thriftier. Vehicle-template figures are converted automatically.",
   "watchlist.title": "Price watchlist",
@@ -330,6 +343,12 @@ export const enCore = {
   "watchlist.removed": "Watch on {product} in {province} removed",
   "watchlist.added": "Watching {product} in {province}",
   "watchlist.atCap": "Maximum of {count} watches",
+  "watchlist.unreadBadge": "{count} new",
+  "watchlist.sinceLastVisit": "Since your last visit ({date})",
+  "watchlist.sinceLastVisitFirst": "Never opened before - every change below is new.",
+  "watchlist.latestChange": "Latest change",
+  "watchlist.noChangesYet": "No recorded changes for this watch yet.",
+  "watchlist.openProvince": "Open province",
   "watchlist.feedHint":
     "The same feed is available as RSS and JSON via the change feed link in the footer.",
   "shortlist.title": "Station list",

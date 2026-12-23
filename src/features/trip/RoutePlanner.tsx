@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+﻿import { useEffect, useId, useMemo, useRef, useState } from "react";
 import {
   ArrowRightLeft,
   MapPin,
@@ -22,10 +22,10 @@ import {
 } from "./address-search";
 
 const inputClass =
-  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-[15px] text-stone-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-[15px] text-stone-900 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
 const labelClass =
-  "mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
-const hintClass = "mt-1.5 block text-xs text-stone-500 dark:text-stone-400";
+  "mb-1 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
+const hintClass = "mt-1 block text-xs text-stone-500 dark:text-stone-400";
 
 type Side = "from" | "to";
 
@@ -40,6 +40,8 @@ interface RoutePlannerProps {
   /** Rounded typical road km to write into the distance field. */
   onApplyDistance: (km: number) => void;
   distanceApplied: boolean;
+  /** When true, omit the outer section/heading (parent provides them). */
+  embedded?: boolean;
 }
 
 function formatNumber(value: number, locale: string): string {
@@ -65,6 +67,7 @@ export function RoutePlanner({
   onSwap,
   onApplyDistance,
   distanceApplied,
+  embedded = false,
 }: RoutePlannerProps) {
   const { t, locale } = useTranslation();
   const fromListId = useId();
@@ -198,7 +201,7 @@ export function RoutePlanner({
         <label htmlFor={`trip-${side}`} className={labelClass}>
           {t(labelKey)}
         </label>
-        <div className="flex gap-2">
+        <div className="flex gap-1.5">
           <input
             id={`trip-${side}`}
             type="text"
@@ -239,7 +242,7 @@ export function RoutePlanner({
           {showSearchButton && (
             <button
               type="button"
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-[9px] border border-stone-300 bg-white px-3 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-[9px] border border-stone-300 bg-white px-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
               onClick={() => void runAddressSearch(side)}
               disabled={searchingSide === side}
             >
@@ -254,10 +257,10 @@ export function RoutePlanner({
           {t(hintKey)}
         </span>
         {point && (
-          <span className="mt-1 block text-xs font-medium text-stone-600 dark:text-stone-300">
+          <span className="mt-0.5 block text-xs font-medium text-stone-600 dark:text-stone-300">
             <MapPin
               size={12}
-              className="mr-1 inline-block align-[-2px] text-orange-600 dark:text-orange-400"
+              className="mr-0.5 inline-block align-[-2px] text-orange-600 dark:text-orange-400"
               aria-hidden="true"
             />
             {point.label}
@@ -265,23 +268,23 @@ export function RoutePlanner({
         )}
         {noResultsSide === side && (
           <span
-            className="mt-1 block text-xs font-medium text-red-600 dark:text-red-400"
+            className="mt-0.5 block text-xs font-medium text-red-600 dark:text-red-400"
             role="alert"
           >
             {t("trip.addressNoResults")}
           </span>
         )}
         {suggestions && suggestions.side === side && (
-          <div className="mt-2">
+          <div className="mt-1.5">
             <span className={hintClass}>
               {t("trip.addressResultsLabel", { label: suggestions.query })}
             </span>
-            <ul className="mt-1 overflow-hidden rounded-[9px] border border-stone-200 dark:border-stone-700">
+            <ul className="mt-0.5 overflow-hidden rounded-[9px] border border-stone-200 dark:border-stone-700">
               {suggestions.items.map((item) => (
                 <li key={item.id}>
                   <button
                     type="button"
-                    className="flex min-h-[44px] w-full items-center gap-2 bg-white px-3 py-2 text-left text-[13px] text-stone-800 transition-colors hover:bg-orange-50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 dark:bg-stone-900 dark:text-stone-100 dark:hover:bg-stone-800"
+                    className="flex min-h-[44px] w-full items-center gap-1.5 bg-white px-2 py-1.5 text-left text-[13px] text-stone-800 transition-colors hover:bg-orange-50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-600 dark:bg-stone-900 dark:text-stone-100 dark:hover:bg-stone-800"
                     onClick={() => pickSuggestion(side, item)}
                   >
                     <MapPin
@@ -300,25 +303,13 @@ export function RoutePlanner({
     );
   };
 
-  return (
-    <section aria-labelledby="trip-route-heading" className="mt-6">
-      <h2
-        id="trip-route-heading"
-        className="flex items-center gap-2 text-[15px] font-bold text-stone-900 dark:text-white"
-      >
-        <RouteIcon
-          size={18}
-          className="text-orange-600 dark:text-orange-400"
-          aria-hidden="true"
-        />
-        {t("trip.routeTitle")}
-      </h2>
-
-      <div className="mt-3 grid items-start gap-3 sm:grid-cols-[1fr_auto_1fr]">
+  const content = (
+    <>
+      <div className="grid items-start gap-2 sm:grid-cols-[1fr_auto_1fr]">
         {renderSide("from")}
         <button
           type="button"
-          className="inline-flex min-h-[44px] items-center justify-center gap-1.5 self-start rounded-[9px] border border-stone-300 bg-white px-3 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:mt-7 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+          className="inline-flex min-h-[44px] items-center justify-center gap-1 self-start rounded-[9px] border border-stone-300 bg-white px-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:mt-5 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
           onClick={onSwap}
           aria-label={t("trip.swap")}
           title={t("trip.swap")}
@@ -329,17 +320,17 @@ export function RoutePlanner({
         {renderSide("to")}
       </div>
 
-      <p className={`${hintClass} mt-2`}>{t("trip.addressOnlineNote")}</p>
+      <p className={`${hintClass} mt-1.5`}>{t("trip.addressOnlineNote")}</p>
 
       {estimate && fromPoint && toPoint && (
         <div
           aria-live="polite"
-          className="mt-3 rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-3 text-sm text-stone-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+          className="mt-2 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 text-sm text-stone-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
         >
           <p className="font-semibold text-stone-900 dark:text-white">
             {fromPoint.label} → {toPoint.label}
           </p>
-          <p className="mt-1">
+          <p className="mt-0.5">
             {t("trip.routeStraight", {
               count: formatNumber(estimate.straightLineKm, locale),
             })}
@@ -363,18 +354,18 @@ export function RoutePlanner({
             )}
           </p>
           {estimate.samePoint && (
-            <p className="mt-1">{t("trip.routeSamePoint")}</p>
+            <p className="mt-0.5">{t("trip.routeSamePoint")}</p>
           )}
           {estimate.involvesSeaLikely && !estimate.samePoint && (
-            <p className="mt-1 font-medium text-amber-700 dark:text-amber-300">
+            <p className="mt-0.5 font-medium text-amber-700 dark:text-amber-300">
               {t("trip.routeSeaWarning")}
             </p>
           )}
           {!estimate.samePoint && (
-            <div className="mt-2 flex flex-wrap items-center gap-2">
+            <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
               <button
                 type="button"
-                className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+                className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
                 onClick={() => onApplyDistance(estimate.roadKmTypical)}
               >
                 {t("trip.routeUseDistance", {
@@ -390,6 +381,27 @@ export function RoutePlanner({
           )}
         </div>
       )}
+    </>
+  );
+
+  if (embedded) {
+    return content;
+  }
+
+  return (
+    <section aria-labelledby="trip-route-heading" className="mt-4">
+      <h2
+        id="trip-route-heading"
+        className="flex items-center gap-1.5 text-[15px] font-bold text-stone-900 dark:text-white"
+      >
+        <RouteIcon
+          size={18}
+          className="text-orange-600 dark:text-orange-400"
+          aria-hidden="true"
+        />
+        {t("trip.routeTitle")}
+      </h2>
+      <div className="mt-2">{content}</div>
     </section>
   );
 }

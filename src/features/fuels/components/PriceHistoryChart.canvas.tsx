@@ -188,7 +188,7 @@ export function ChartCanvas({
 
   if (geometry === null) {
     return (
-      <p className="py-6 text-center text-sm text-stone-500 dark:text-stone-400">
+      <p className="py-4 text-center text-sm text-stone-500 dark:text-stone-400">
         {labels?.noChanges ?? "Tidak ada perubahan harga pada rentang ini."}
       </p>
     );
@@ -497,7 +497,7 @@ export function ChartCanvas({
       {labels?.keyboardHint && <p className="sr-only">{labels.keyboardHint}</p>}
 
       <div
-        className="mt-2 text-center text-xs text-stone-500 dark:text-stone-400"
+        className="mt-1.5 text-center text-xs text-stone-500 dark:text-stone-400"
         aria-live="polite"
       >
         {activeDateIdx !== null ? (

@@ -344,9 +344,9 @@ export default function LocationRecordsPage() {
   if (isLoading && !payload) {
     return (
       <div>
-        <div className="mb-4 h-5 w-52 rounded-md shimmer" />
+        <div className="mb-2.5 h-5 w-52 rounded-md shimmer" />
         <div className="h-28 rounded-[14px] shimmer" />
-        <div className="mt-6">
+        <div className="mt-4">
           <SkeletonLoader count={6} />
         </div>
       </div>
@@ -482,7 +482,7 @@ export default function LocationRecordsPage() {
         action={
           <Link
             to={backToFamily}
-            className="hidden min-h-[44px] shrink-0 items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 py-2 text-[12.5px] font-semibold text-stone-600 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-700 dark:hover:text-white sm:inline-flex"
+            className="hidden min-h-[44px] shrink-0 items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-[12.5px] font-semibold text-stone-600 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-700 dark:hover:text-white sm:inline-flex"
           >
             <ArrowLeft size={14} aria-hidden="true" />
             {t("location.back")}
@@ -493,7 +493,7 @@ export default function LocationRecordsPage() {
       {missingRecord && (
         <div
           role="status"
-          className="mb-6 flex flex-wrap items-center gap-[7.5px] rounded-[10px] border border-amber-300 bg-amber-50 px-4 py-3 text-[13px] text-amber-900 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-200"
+          className="mb-4 flex flex-wrap items-center gap-[7.5px] rounded-[10px] border border-amber-300 bg-amber-50 px-2.5 py-2 text-[13px] text-amber-900 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-200"
         >
           <AlertTriangle size={15} aria-hidden="true" className="shrink-0" />
           <span className="min-w-0 flex-1">{t("location.missingRecord")}</span>
@@ -506,7 +506,7 @@ export default function LocationRecordsPage() {
           <button
             type="button"
             onClick={handleClose}
-            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[8px] border border-amber-300 bg-white/70 px-3 py-1.5 text-xs font-semibold transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-amber-700 dark:bg-stone-900/60 dark:hover:bg-stone-900"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[8px] border border-amber-300 bg-white/70 px-2 py-1 text-xs font-semibold transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-amber-700 dark:bg-stone-900/60 dark:hover:bg-stone-900"
           >
             <X size={13} aria-hidden="true" />
             {t("location.dismiss")}
@@ -515,7 +515,7 @@ export default function LocationRecordsPage() {
       )}
 
       {payload.family === "spbu" && fuelProvince && (
-        <div className="mb-6">
+        <div className="mb-4">
           <LocationFuelPriceStrip
             provinceSlug={payload.province_slug}
             provinceName={payload.province}
@@ -536,12 +536,12 @@ export default function LocationRecordsPage() {
         />
       </section>
 
-      <p className="mt-6 flex items-start gap-1 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-4 flex items-start gap-0.5 text-[12.5px] leading-relaxed text-stone-500 dark:text-stone-400">
         <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
         {t("location.recordsNote")}
       </p>
 
-      <div className="mt-4 flex flex-wrap gap-1 text-xs">
+      <div className="mt-2.5 flex flex-wrap gap-0.5 text-xs">
         <Link
           to={backToFamily}
           className="inline-flex min-h-[44px] items-center gap-[3px] font-semibold text-stone-600 transition-colors hover:text-orange-700 dark:text-stone-300 dark:hover:text-orange-400"
@@ -578,6 +578,16 @@ export default function LocationRecordsPage() {
             : undefined
         }
         refreshedAt={catalog?.generated_at ?? payload.generated_at ?? null}
+        fuelContext={
+          fuelProvince
+            ? {
+                provinceSlug: fuelProvince.province_slug,
+                provinceName: fuelProvince.province,
+                products: fuelProvince.products,
+                effectiveAt: fuelProvince.pertamina_updated_at,
+              }
+            : null
+        }
       />
     </div>
   );

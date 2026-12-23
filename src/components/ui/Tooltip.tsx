@@ -95,8 +95,8 @@ export function Tooltip({ label, children, side = "top" }: TooltipProps) {
           id={tooltipId}
           role="tooltip"
           onMouseEnter={show}
-          className={`pointer-events-auto absolute left-1/2 z-50 w-max max-w-[240px] -translate-x-1/2 rounded-[9px] bg-stone-900 px-3 py-2 text-[12px] leading-snug text-stone-50 shadow-lg dark:bg-stone-100 dark:text-stone-900 ${
-            side === "top" ? "bottom-full mb-2" : "top-full mt-2"
+          className={`pointer-events-auto absolute left-1/2 z-50 w-max max-w-[240px] -translate-x-1/2 rounded-[9px] bg-stone-900 px-2 py-1.5 text-[12px] leading-snug text-stone-50 shadow-lg dark:bg-stone-100 dark:text-stone-900 ${
+            side === "top" ? "bottom-full mb-1.5" : "top-full mt-1.5"
           }`}
         >
           {label}

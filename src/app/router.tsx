@@ -188,7 +188,7 @@ const ChangelogPage = lazyWithRetry(pageLoaders.changelog);
  */
 function RouteFallback() {
   return (
-    <div className="p-4">
+    <div className="p-2.5">
       <SkeletonLoader count={6} />
     </div>
   );

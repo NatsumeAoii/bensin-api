@@ -29,7 +29,7 @@ export function CoveragePanel({ coverage }: { coverage: CoverageRow[] }) {
   const { t } = useTranslation();
 
   return (
-    <div className="rounded-[14px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+    <div className="rounded-[14px] border border-stone-200 bg-stone-50 px-2.5 py-2 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
       <div className="flex items-center justify-end">
         <Tooltip label={t("matrix.coverageNote")}>
           <button
@@ -44,7 +44,7 @@ export function CoveragePanel({ coverage }: { coverage: CoverageRow[] }) {
       {coverage.map((row, index) => (
         <div
           key={row.product}
-          className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-[6px] gap-y-[3px] py-2 sm:grid-cols-[minmax(120px,168px)_1fr_92px] sm:gap-[7.5px] ${
+          className={`grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-[6px] gap-y-[3px] py-1.5 sm:grid-cols-[minmax(120px,168px)_1fr_92px] sm:gap-[7.5px] ${
             index > 0 ? "border-t border-stone-200 dark:border-stone-800" : ""
           }`}
         >
@@ -69,7 +69,7 @@ export function CoveragePanel({ coverage }: { coverage: CoverageRow[] }) {
           </div>
         </div>
       ))}
-      <p className="mt-2 border-t border-stone-200 pt-2.5 text-xs text-stone-500 dark:border-stone-800 dark:text-stone-400">
+      <p className="mt-1.5 border-t border-stone-200 pt-1.5 text-xs text-stone-500 dark:border-stone-800 dark:text-stone-400">
         {t("matrix.coverageNote")}
       </p>
     </div>
@@ -129,7 +129,7 @@ export function MatrixTable({
           <th
             scope="col"
             aria-sort={provinceAriaSort}
-            className="sticky left-0 top-0 z-30 border-b border-stone-300 bg-stone-100 px-3 py-2.5 text-left text-[10.5px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
+            className="sticky left-0 top-0 z-30 border-b border-stone-300 bg-stone-100 px-2 py-1.5 text-left text-[10.5px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
           >
             <button
               type="button"
@@ -152,7 +152,7 @@ export function MatrixTable({
                 key={product}
                 scope="col"
                 aria-sort={isSortColumn ? priceAriaSort : undefined}
-                className="sticky top-0 z-20 border-b border-stone-300 bg-stone-100 px-2.5 py-2.5 text-right text-[10.5px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
+                className="sticky top-0 z-20 border-b border-stone-300 bg-stone-100 px-1.5 py-1.5 text-right text-[10.5px] font-bold uppercase tracking-[0.04em] text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
               >
                 <span className="inline-flex items-center justify-end gap-[3px]">
                   <Link
@@ -188,7 +188,7 @@ export function MatrixTable({
           >
             <th
               scope="row"
-              className="sticky left-0 z-10 border-b border-stone-200 bg-stone-50 px-3 py-2 text-left font-semibold dark:border-stone-800 dark:bg-stone-900"
+              className="sticky left-0 z-10 border-b border-stone-200 bg-stone-50 px-2 py-1.5 text-left font-semibold dark:border-stone-800 dark:bg-stone-900"
             >
               <Link
                 to={`/provinsi/${province.province_slug}`}
@@ -211,7 +211,7 @@ export function MatrixTable({
                 <td
                   key={product}
                   title={label}
-                  className={`whitespace-nowrap border-b border-stone-200 px-2.5 py-2 text-right tabular-nums dark:border-stone-800 ${
+                  className={`whitespace-nowrap border-b border-stone-200 px-1.5 py-1.5 text-right tabular-nums dark:border-stone-800 ${
                     cell.bucket === "available"
                       ? "font-semibold text-stone-800 dark:text-stone-100"
                       : "text-[11.5px] text-stone-600 dark:text-stone-400"
@@ -260,7 +260,7 @@ export function MatrixMobileCards({
       {provinces.map((province) => (
         <li
           key={province.province_slug}
-          className="rounded-[14px] border border-stone-200 bg-stone-50 px-4 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+          className="rounded-[14px] border border-stone-200 bg-stone-50 px-2.5 py-2 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
         >
           <Link
             to={`/provinsi/${province.province_slug}`}
@@ -268,13 +268,13 @@ export function MatrixMobileCards({
           >
             {province.province}
           </Link>
-          <ul className="mt-2 divide-y divide-stone-200 dark:divide-stone-800">
+          <ul className="mt-1.5 divide-y divide-stone-200 dark:divide-stone-800">
             {products.map((product) => {
               const cell = matrixCell(province, product);
               return (
                 <li
                   key={product}
-                  className="flex items-center justify-between gap-[7.5px] py-2 text-[13px]"
+                  className="flex items-center justify-between gap-[7.5px] py-1.5 text-[13px]"
                 >
                   <Link
                     to={`/produk/${productSlug(product)}`}

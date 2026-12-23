@@ -10,7 +10,7 @@
       "kind": "js"
     },
     "ApiReferencePage.js": {
-      "gzipKb": 2.34,
+      "gzipKb": 2.65,
       "kind": "js"
     },
     "BookmarkButton.js": {
@@ -34,7 +34,7 @@
       "kind": "js"
     },
     "DataDownloadsPage.js": {
-      "gzipKb": 1.84,
+      "gzipKb": 2.46,
       "kind": "js"
     },
     "date.js": {
@@ -46,7 +46,7 @@
       "kind": "js"
     },
     "en.js": {
-      "gzipKb": 16.02,
+      "gzipKb": 16.51,
       "kind": "js"
     },
     "format.js": {
@@ -54,7 +54,7 @@
       "kind": "js"
     },
     "FuelsOverviewPage.js": {
-      "gzipKb": 1.34,
+      "gzipKb": 1.35,
       "kind": "js"
     },
     "history-feed.js": {
@@ -62,19 +62,19 @@
       "kind": "js"
     },
     "i18n.js": {
-      "gzipKb": 19.35,
+      "gzipKb": 19.82,
       "kind": "js"
     },
     "icons.js": {
-      "gzipKb": 7.78,
+      "gzipKb": 8,
       "kind": "js"
     },
     "index.css": {
-      "gzipKb": 13.48,
+      "gzipKb": 13.93,
       "kind": "css"
     },
     "index.js": {
-      "gzipKb": 21.35,
+      "gzipKb": 22.89,
       "kind": "js"
     },
     "location-family-meta.js": {
@@ -98,7 +98,7 @@
       "kind": "js"
     },
     "LocationFuelPriceStrip.js": {
-      "gzipKb": 1.18,
+      "gzipKb": 1.19,
       "kind": "js"
     },
     "LocationNotFound.js": {
@@ -106,7 +106,7 @@
       "kind": "js"
     },
     "LocationOverviewPage.js": {
-      "gzipKb": 2.95,
+      "gzipKb": 2.94,
       "kind": "js"
     },
     "LocationPageHeader.js": {
@@ -114,11 +114,11 @@
       "kind": "js"
     },
     "LocationRecordsPage.js": {
-      "gzipKb": 8.61,
+      "gzipKb": 8.83,
       "kind": "js"
     },
     "LocationSearchPage.js": {
-      "gzipKb": 3.92,
+      "gzipKb": 4.56,
       "kind": "js"
     },
     "LocationSpbuProvincePage.js": {
@@ -126,7 +126,7 @@
       "kind": "js"
     },
     "meta-tags.js": {
-      "gzipKb": 1,
+      "gzipKb": 1.01,
       "kind": "js"
     },
     "NationalControls.js": {
@@ -134,7 +134,7 @@
       "kind": "js"
     },
     "NationalPage.js": {
-      "gzipKb": 5.26,
+      "gzipKb": 5.28,
       "kind": "js"
     },
     "NotePanel.js": {
@@ -146,15 +146,15 @@
       "kind": "js"
     },
     "OverviewPage.js": {
-      "gzipKb": 4.39,
+      "gzipKb": 4.26,
       "kind": "js"
     },
     "PageHeader.js": {
-      "gzipKb": 1.4,
+      "gzipKb": 1.41,
       "kind": "js"
     },
     "PriceChangePage.js": {
-      "gzipKb": 3.92,
+      "gzipKb": 3.93,
       "kind": "js"
     },
     "PriceHistoryChart.js": {
@@ -162,19 +162,19 @@
       "kind": "js"
     },
     "PriceMatrixPage.js": {
-      "gzipKb": 4.09,
+      "gzipKb": 4.17,
       "kind": "js"
     },
     "ProductPage.js": {
-      "gzipKb": 2.35,
+      "gzipKb": 2.46,
       "kind": "js"
     },
     "products.js": {
-      "gzipKb": 0.59,
+      "gzipKb": 0.58,
       "kind": "js"
     },
     "ProvinceDetailPage.js": {
-      "gzipKb": 5.26,
+      "gzipKb": 5.32,
       "kind": "js"
     },
     "ProvinceListPage.js": {
@@ -182,11 +182,15 @@
       "kind": "js"
     },
     "RankedPriceTable.js": {
-      "gzipKb": 0.99,
+      "gzipKb": 1.11,
       "kind": "js"
     },
     "RankingPage.js": {
-      "gzipKb": 2.15,
+      "gzipKb": 2.26,
+      "kind": "js"
+    },
+    "RefreshButton.js": {
+      "gzipKb": 0.67,
       "kind": "js"
     },
     "regions.js": {
@@ -206,11 +210,11 @@
       "kind": "js"
     },
     "SaveViewButton.js": {
-      "gzipKb": 1.1,
+      "gzipKb": 1.09,
       "kind": "js"
     },
     "SearchFilter.js": {
-      "gzipKb": 1.2,
+      "gzipKb": 1.19,
       "kind": "js"
     },
     "SectionHead.js": {
@@ -218,7 +222,7 @@
       "kind": "js"
     },
     "ShareButton.js": {
-      "gzipKb": 1.11,
+      "gzipKb": 0.9,
       "kind": "js"
     },
     "shortlist-store.js": {
@@ -226,23 +230,27 @@
       "kind": "js"
     },
     "ShortlistPage.js": {
-      "gzipKb": 2.25,
+      "gzipKb": 2.24,
       "kind": "js"
     },
     "Skeleton.js": {
-      "gzipKb": 0.67,
+      "gzipKb": 0.66,
       "kind": "js"
     },
     "sort.js": {
       "gzipKb": 0.23,
       "kind": "js"
     },
+    "SourceStatusBanner.js": {
+      "gzipKb": 0.35,
+      "kind": "js"
+    },
     "StaleTimeBanner.js": {
-      "gzipKb": 0.83,
+      "gzipKb": 0.32,
       "kind": "js"
     },
     "StatCard.js": {
-      "gzipKb": 0.87,
+      "gzipKb": 0.86,
       "kind": "js"
     },
     "StatusBanner.js": {
@@ -258,7 +266,7 @@
       "kind": "js"
     },
     "TripPage.js": {
-      "gzipKb": 24.83,
+      "gzipKb": 28.45,
       "kind": "js"
     },
     "TrustSection.js": {
@@ -266,7 +274,7 @@
       "kind": "js"
     },
     "ui.js": {
-      "gzipKb": 1.6,
+      "gzipKb": 1.59,
       "kind": "js"
     },
     "use-data-change-announcer.js": {
@@ -298,14 +306,14 @@
       "kind": "js"
     },
     "WatchlistPage.js": {
-      "gzipKb": 3.67,
+      "gzipKb": 2.97,
       "kind": "js"
     }
   },
   "jsonFamilies": {
     "v1": {
       "fileCount": 105,
-      "totalBytes": 582263
+      "totalBytes": 580459
     },
     "lokasi": {
       "fileCount": 438,

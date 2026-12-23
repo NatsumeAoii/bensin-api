@@ -38,7 +38,7 @@ const badgeToneClass: Record<NonNullable<PageBadge["tone"]>, string> = {
 };
 
 const badgeBaseClass =
-  "inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-semibold";
+  "inline-flex items-center rounded-full border px-1.5 py-0.5 text-xs font-semibold";
 
 /**
  * Shared editorial header (CMPX-18): one h1 per page, breadcrumb slot with
@@ -56,11 +56,11 @@ export function PageHeader({
   meta,
 }: PageHeaderProps) {
   return (
-    <div className="pb-5">
+    <div className="pb-3">
       {crumbs && crumbs.length > 0 && (
         <nav
           aria-label={breadcrumbLabel}
-          className="mb-5 flex flex-wrap items-center gap-[3px] text-[13px] text-stone-500 dark:text-stone-400"
+          className="mb-3 flex flex-wrap items-center gap-[3px] text-[13px] text-stone-500 dark:text-stone-400"
         >
           {crumbs.map((crumb, index) => (
             <span key={`${crumb.label}-${index}`} className="contents">
@@ -105,17 +105,17 @@ export function PageHeader({
             {title}
           </h1>
           {lede && (
-            <p className="mt-2.5 max-w-[66ch] text-[15px] leading-7 text-stone-600 dark:text-stone-400">
+            <p className="mt-1.5 max-w-[66ch] text-[15px] leading-7 text-stone-600 dark:text-stone-400">
               {lede}
             </p>
           )}
           {meta && (
-            <div className="mt-3 text-[13px] text-stone-500 dark:text-stone-400">
+            <div className="mt-2 text-[13px] text-stone-500 dark:text-stone-400">
               {meta}
             </div>
           )}
           {badges && badges.length > 0 && (
-            <div className="mt-4 flex flex-wrap gap-1">
+            <div className="mt-2.5 flex flex-wrap gap-0.5">
               {badges.map((badge) => {
                 const badgeEl = badge.to ? (
                   <Link

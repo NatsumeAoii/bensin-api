@@ -56,7 +56,7 @@ export function NotePanel({
 
   return (
     <section
-      className={`mt-5 rounded-[14px] border px-4 py-3.5 ${panel} ${className}`}
+      className={`mt-3 rounded-[14px] border px-2.5 py-2.5 ${panel} ${className}`}
     >
       {collapsible ? (
         <h2 className={`text-[13px] font-bold ${titleClass}`}>
@@ -65,7 +65,7 @@ export function NotePanel({
             aria-expanded={expanded}
             aria-controls={bodyId}
             onClick={() => setExpanded((value) => !value)}
-            className="inline-flex min-h-[44px] items-center gap-1 rounded-[7px] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-[7px] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             {heading}
             <ChevronDown
@@ -81,7 +81,7 @@ export function NotePanel({
       <div
         id={bodyId}
         hidden={collapsible && !expanded}
-        className="mt-1.5 text-[13px] leading-relaxed text-stone-700 dark:text-stone-300"
+        className="mt-1 text-[13px] leading-relaxed text-stone-700 dark:text-stone-300"
       >
         {children}
       </div>

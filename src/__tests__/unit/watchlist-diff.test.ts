@@ -5,6 +5,7 @@ import {
   countTotalUnread,
   countUnreadForWatch,
   latestWatchEventDate,
+  summarizeWatch,
   unreadEventsForWatch,
   watchEventKey,
 } from "@/features/personal/watchlist/diff";
@@ -67,5 +68,21 @@ describe("Watchlist diff engine (NEW-04)", () => {
 
   it("event keys match the changes-feed item ids", () => {
     expect(watchEventKey(events[5])).toBe("2026-02-01|aceh|PERTAMAX|13500");
+  });
+
+  it("summarizes latest change and since-last-visit unread state", () => {
+    const summary = summarizeWatch(watch, events);
+    expect(summary.unreadCount).toBe(2);
+    expect(summary.latestUnread?.date).toBe("2026-02-01");
+    expect(summary.latestEvent?.date).toBe("2026-02-01");
+    expect(summary.previousEvent?.date).toBe("2026-01-15");
+
+    const readSummary = summarizeWatch(
+      { ...watch, lastReadDate: "2026-02-01" },
+      events
+    );
+    expect(readSummary.unreadCount).toBe(0);
+    expect(readSummary.latestUnread).toBeNull();
+    expect(readSummary.latestEvent?.date).toBe("2026-02-01");
   });
 });

@@ -13,6 +13,8 @@ import { formatSyncTime } from "@/utils/date";
 import { productSlug } from "@/utils/slug";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/shared/ErrorState";
+import { SourceStatusBanner } from "@/components/shared/SourceStatusBanner";
+import { StaleTimeBanner } from "@/components/shared/StaleTimeBanner";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { SectionHead } from "@/components/shared/SectionHead";
@@ -137,7 +139,7 @@ export default function ProductPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 h-10 w-64 rounded-lg shimmer" />
+        <div className="mb-4 h-10 w-64 rounded-lg shimmer" />
         <SkeletonLoader count={8} />
       </div>
     );
@@ -161,7 +163,7 @@ export default function ProductPage() {
   // Unknown slug: a real state with a way forward, never a blank page.
   if (!resolved) {
     return (
-      <div className="pb-2">
+      <div className="pb-1.5">
         <PageHeader
           breadcrumbLabel={t("layout.breadcrumb")}
           crumbs={fuelsCrumbs(t, { label: t("product.unknownTitle") })}
@@ -175,7 +177,7 @@ export default function ProductPage() {
               <li key={product}>
                 <Link
                   to={`/produk/${productSlug(product)}`}
-                  className="inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
                 >
                   {product}
                 </Link>
@@ -190,7 +192,7 @@ export default function ProductPage() {
   const unavailable = t("price.unavailableLabel");
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={fuelsCrumbs(t, { label: resolved })}
@@ -225,7 +227,15 @@ export default function ProductPage() {
         ]}
       />
 
-      <nav aria-label={t("product.allProducts")} className="mb-6">
+      <div className="mb-2.5 space-y-2">
+        <SourceStatusBanner
+          status={national.source_status}
+          sourceSnapshotAt={national.source_fetched_at ?? national.synced_at}
+        />
+        <StaleTimeBanner syncedAt={national.synced_at} />
+      </div>
+
+      <nav aria-label={t("product.allProducts")} className="mb-4">
         <ul className="flex flex-wrap gap-[3px]">
           {products.map((product) => {
             const active = product === resolved;
@@ -234,7 +244,7 @@ export default function ProductPage() {
                 <Link
                   to={`/produk/${productSlug(product)}`}
                   aria-current={active ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
+                  className={`inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 ${
                     active
                       ? "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900"
                       : "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
@@ -290,7 +300,7 @@ export default function ProductPage() {
             foot={resolved}
           />
         </div>
-        <p className="mt-3 text-[12.5px] text-stone-500 dark:text-stone-400">
+        <p className="mt-2 text-[12.5px] text-stone-500 dark:text-stone-400">
           {t("product.availabilityLine", {
             available: stats.counts.available,
             unavailable: stats.counts.unavailable,
@@ -301,7 +311,7 @@ export default function ProductPage() {
 
       <section
         aria-labelledby="product-history-title"
-        className="mt-6 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+        className="mt-4 rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       >
         <h2
           id="product-history-title"
@@ -309,7 +319,7 @@ export default function ProductPage() {
         >
           {t("product.historyTitle")}
         </h2>
-        <p className="mt-1.5 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
+        <p className="mt-1 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
           {historySummary
             ? t("product.historyBody", {
                 count: historySummary.count,
@@ -321,7 +331,7 @@ export default function ProductPage() {
         </p>
       </section>
 
-      <section className="mt-6">
+      <section className="mt-4">
         <SectionHead
           title={t("national.pricePerProvince", { product: resolved })}
           action={<CopyButton text={apiUrl} label={t("common.copyApiUrl")} />}
@@ -331,6 +341,7 @@ export default function ProductPage() {
           nationalAverage={stats.average}
           cheapestSlug={stats.cheapest?.slug ?? null}
           priciestSlug={stats.priciest?.slug ?? null}
+          showStationLinks
           caption={t("national.pricePerProvince", { product: resolved })}
         />
       </section>

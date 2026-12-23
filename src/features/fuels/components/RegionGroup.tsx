@@ -58,7 +58,7 @@ export function RegionGroup({
           aria-expanded={expanded}
           aria-controls={bodyId}
           onClick={() => setExpanded((value) => !value)}
-          className="flex w-full cursor-pointer items-center gap-[6px] px-3.5 py-2.5 text-left text-[13.5px] font-semibold text-stone-800 transition-colors hover:bg-stone-100/70 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800/50"
+          className="flex w-full cursor-pointer items-center gap-[6px] px-2.5 py-1.5 text-left text-[13.5px] font-semibold text-stone-800 transition-colors hover:bg-stone-100/70 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-orange-600 dark:text-stone-200 dark:hover:bg-stone-800/50"
         >
           <ChevronDown
             size={15}
@@ -66,7 +66,7 @@ export function RegionGroup({
             className={`shrink-0 text-stone-500 transition-transform dark:text-stone-500 ${expanded ? "rotate-180" : ""}`}
           />
           <span className="flex-1">{name}</span>
-          <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+          <span className="rounded-full bg-stone-100 px-1.5 py-0.5 text-[10px] font-bold tabular-nums text-stone-500 dark:bg-stone-800 dark:text-stone-400">
             {t("region.countLine", {
               count: provinces.length,
               available: availableCount,
@@ -82,7 +82,7 @@ export function RegionGroup({
         </button>
       </h3>
       <div id={bodyId} hidden={!expanded}>
-        <ul className="ml-3 divide-y divide-stone-200 border-l border-stone-200 dark:divide-stone-800 dark:border-stone-700">
+        <ul className="ml-2 divide-y divide-stone-200 border-l border-stone-200 dark:divide-stone-800 dark:border-stone-700">
           {provinces.map((province) => {
             const found = province.products.find(
               (pr) => pr.product === product
@@ -95,19 +95,19 @@ export function RegionGroup({
               <li key={province.province_slug}>
                 <Link
                   to={`/provinsi/${province.province_slug}`}
-                  className="flex items-center justify-between gap-[7.5px] px-3.5 py-2.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
+                  className="flex items-center justify-between gap-[7.5px] px-2.5 py-1.5 transition-colors hover:bg-orange-50/60 dark:hover:bg-orange-950/20"
                 >
                   <span className="text-[13px] font-medium text-stone-700 dark:text-stone-300">
                     {province.province}
                   </span>
-                  <span className="flex items-center gap-1">
+                  <span className="flex items-center gap-0.5">
                     {isLowest && (
-                      <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
+                      <span className="rounded-full bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300">
                         {t("national.cheapest")}
                       </span>
                     )}
                     {isHighest && (
-                      <span className="rounded-full bg-red-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
+                      <span className="rounded-full bg-red-50 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:bg-red-950/50 dark:text-red-300">
                         {t("national.mostExpensive")}
                       </span>
                     )}

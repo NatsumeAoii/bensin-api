@@ -86,10 +86,10 @@ export class AppErrorBoundary extends Component<
       resolveTranslation(locale, key);
 
     return (
-      <div className="flex min-h-screen items-center justify-center bg-stone-50 px-4 dark:bg-stone-950">
+      <div className="flex min-h-screen items-center justify-center bg-stone-50 px-2.5 dark:bg-stone-950">
         <div
           role="alert"
-          className="flex max-w-md flex-col items-center gap-[12px] rounded-[14px] border border-red-200 bg-red-50/50 p-6 text-center dark:border-red-900/40 dark:bg-red-950/20"
+          className="flex max-w-md flex-col items-center gap-[12px] rounded-[14px] border border-red-200 bg-red-50/50 p-4 text-center dark:border-red-900/40 dark:bg-red-950/20"
         >
           <div className="flex h-14 w-14 items-center justify-center rounded-[14px] bg-red-100 dark:bg-red-950/50">
             <AlertTriangle
@@ -106,27 +106,27 @@ export class AppErrorBoundary extends Component<
             </p>
           </div>
           {this.state.reference && (
-            <div className="flex flex-col items-center gap-1">
+            <div className="flex flex-col items-center gap-0.5">
               <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
                 {t("error.reference")}
               </p>
-              <code className="max-w-full break-all rounded-[9px] bg-white/70 px-3 py-2 text-[12px] text-stone-700 dark:bg-stone-900/60 dark:text-stone-300">
+              <code className="max-w-full break-all rounded-[9px] bg-white/70 px-2 py-1.5 text-[12px] text-stone-700 dark:bg-stone-900/60 dark:text-stone-300">
                 {this.state.reference}
               </code>
               <button
                 type="button"
                 onClick={this.handleCopyReference}
-                className="inline-flex min-h-[44px] items-center rounded-full border border-stone-300 bg-white/70 px-3.5 py-1.5 text-[12.5px] font-semibold text-stone-700 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+                className="inline-flex min-h-[44px] items-center rounded-full border border-stone-300 bg-white/70 px-2.5 py-1 text-[12.5px] font-semibold text-stone-700 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
               >
                 {this.state.copied ? t("copy.copied") : t("copy.label")}
               </button>
             </div>
           )}
-          <div className="flex flex-wrap items-center justify-center gap-1">
+          <div className="flex flex-wrap items-center justify-center gap-0.5">
             <button
               type="button"
               onClick={this.handleReload}
-              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-1 rounded-[9px] bg-orange-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-[9px] bg-orange-700 px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
             >
               <RefreshCw size={16} aria-hidden="true" />
               {t("error.reload")}
@@ -134,7 +134,7 @@ export class AppErrorBoundary extends Component<
             <button
               type="button"
               onClick={this.handleHome}
-              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-1 rounded-[9px] border border-stone-300 bg-white/70 px-5 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
+              className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2 rounded-[9px] border border-stone-300 bg-white/70 px-3 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200"
             >
               <Home size={16} aria-hidden="true" />
               {t("error.backHome")}

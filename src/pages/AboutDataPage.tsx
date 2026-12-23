@@ -79,7 +79,7 @@ export default function AboutDataPage() {
       </TrustSection>
 
       <TrustSection title={t("aboutData.sourcesTitle")}>
-        <ul className="list-disc space-y-1 pl-5">
+        <ul className="list-disc space-y-0.5 pl-3">
           <li>
             <TrustExternalLink href={`${REPO}/blob/main/README.md#data-shape`}>
               {t("aboutData.readmeDataShape")}

@@ -44,7 +44,7 @@ export function SaveViewButton() {
     return (
       <button
         type="button"
-        className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300"
+        className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 px-2.5 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300"
         onClick={() => setOpen(true)}
       >
         <Bookmark size={16} aria-hidden="true" />
@@ -56,12 +56,12 @@ export function SaveViewButton() {
   return (
     <form
       onSubmit={handleSave}
-      className="flex flex-wrap items-end gap-1 rounded-[9px] border border-stone-200 bg-white p-3 dark:border-stone-800 dark:bg-stone-900"
+      className="flex flex-wrap items-end gap-0.5 rounded-[9px] border border-stone-200 bg-white p-2 dark:border-stone-800 dark:bg-stone-900"
     >
       <div className="min-w-[200px] flex-1">
         <label
           htmlFor="save-view-name"
-          className="mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300"
+          className="mb-1 block text-[13px] font-semibold text-stone-700 dark:text-stone-300"
         >
           {t("views.nameLabel")}
         </label>
@@ -69,7 +69,7 @@ export function SaveViewButton() {
           id="save-view-name"
           type="text"
           ref={(el) => el?.focus({ preventScroll: true })}
-          className="min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-[15px] text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
+          className="min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-[15px] text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100"
           value={name}
           maxLength={60}
           required
@@ -79,7 +79,7 @@ export function SaveViewButton() {
         {error && (
           <span
             role="alert"
-            className="mt-1.5 block text-xs font-medium text-red-600 dark:text-red-400"
+            className="mt-1 block text-xs font-medium text-red-600 dark:text-red-400"
           >
             {t("views.invalid")}
           </span>
@@ -87,7 +87,7 @@ export function SaveViewButton() {
       </div>
       <button
         type="submit"
-        className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+        className="inline-flex min-h-[44px] items-center rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
       >
         {t("common.save")}
       </button>

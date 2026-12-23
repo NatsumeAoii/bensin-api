@@ -239,7 +239,7 @@ export function CommandPalette() {
           id={`${listboxId}-option-${item.id}`}
           role="option"
           aria-selected={isActive}
-          className={`flex min-h-[44px] cursor-pointer items-center gap-1 px-3.5 py-2.5 text-sm ${
+          className={`flex min-h-[44px] cursor-pointer items-center gap-2 px-3 py-2.5 text-sm ${
             isActive
               ? "bg-orange-50 text-stone-900 dark:bg-orange-950/40 dark:text-white"
               : "text-stone-700 dark:text-stone-300"
@@ -274,7 +274,7 @@ export function CommandPalette() {
         onClick={openPalette}
         aria-label={`${t("palette.searchLabel")} Ctrl K: ${t("palette.open")}`}
         aria-haspopup="dialog"
-        className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full border border-stone-200 bg-white text-stone-500 transition-colors hover:border-stone-300 hover:text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 lg:w-44 lg:justify-start lg:px-3.5 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-stone-200"
+        className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-full border border-stone-200 bg-white text-stone-500 transition-colors hover:border-stone-300 hover:text-stone-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 lg:w-48 lg:justify-start lg:px-3 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-400 dark:hover:border-stone-600 dark:hover:text-stone-200"
       >
         <Search size={16} aria-hidden="true" className="shrink-0" />
         <span className="hidden flex-1 text-left text-[13px] font-medium lg:inline">
@@ -282,7 +282,7 @@ export function CommandPalette() {
         </span>
         <kbd
           aria-hidden="true"
-          className="hidden rounded border border-stone-300 bg-stone-50 px-1.5 py-0.5 font-sans text-[10px] font-bold text-stone-500 xl:inline dark:border-stone-600 dark:bg-stone-800 dark:text-stone-400"
+          className="hidden rounded border border-stone-300 bg-stone-50 px-1 py-0.5 font-sans text-[10px] font-bold text-stone-500 xl:inline dark:border-stone-600 dark:bg-stone-800 dark:text-stone-400"
         >
           Ctrl K
         </kbd>
@@ -290,7 +290,7 @@ export function CommandPalette() {
 
       {open &&
         createDomPortal(
-          <div className="fixed inset-0 z-[450] flex items-start justify-center p-4 pt-[10vh]">
+          <div className="fixed inset-0 z-[450] flex items-start justify-center p-2.5 pt-[10vh]">
             <button
               type="button"
               aria-label={t("common.close")}
@@ -304,7 +304,7 @@ export function CommandPalette() {
               aria-label={t("palette.label")}
               className="animate-enter-fade-scale relative w-full max-w-lg rounded-[14px] border border-stone-200 bg-white shadow-xl dark:border-stone-700 dark:bg-stone-900"
             >
-              <div className="flex items-center gap-1 border-b border-stone-200 px-4 dark:border-stone-800">
+              <div className="flex items-center gap-2 border-b border-stone-200 px-3 dark:border-stone-800">
                 <Search
                   size={18}
                   aria-hidden="true"
@@ -356,7 +356,7 @@ export function CommandPalette() {
                 >
                   {visible.recentItems.length > 0 && (
                     <li role="group" aria-label={t("palette.groupRecents")}>
-                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+                      <span className="block px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
                         {t("palette.groupRecents")}
                       </span>
                       <ul role="none" className="contents">
@@ -369,7 +369,7 @@ export function CommandPalette() {
                     (item) => item.group
                   ).map(([group, groupItems]) => (
                     <li key={group} role="group" aria-label={group}>
-                      <span className="block px-3.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+                      <span className="block px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-stone-500 dark:text-stone-400">
                         {group}
                       </span>
                       <ul role="none" className="contents">
@@ -381,7 +381,7 @@ export function CommandPalette() {
               )}
 
               {recents.length > 0 && (
-                <div className="flex items-center justify-between border-t border-stone-200 px-4 py-2 dark:border-stone-800">
+                <div className="flex items-center justify-between border-t border-stone-200 px-3 py-2 dark:border-stone-800">
                   <span className="text-xs text-stone-500 dark:text-stone-400">
                     {t("palette.groupRecents")}
                   </span>

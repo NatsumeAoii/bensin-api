@@ -236,13 +236,11 @@ export const idCore = {
   "trip.vehicleLabel": "Pilih kendaraan",
   "trip.vehicleCustom": "Kustom — isi konsumsi sendiri",
   "trip.vehicleSearchLabel": "Cari kendaraan",
+  "trip.vehicleNoResults": "Tidak ada kendaraan yang cocok.",
   "trip.vehicleSearchPlaceholder": "misalnya beat, vario 160, nmax, avanza…",
   "trip.vehicleCc": "{cc} cc",
   "trip.vehicleBand": "Konsumsi umum {low}–{high} km/l · {litres} l/100 km",
   "trip.vehicleTank": "Tangki {tank} l",
-  "trip.vehiclePopularityCommon": "Umum di jalan Indonesia",
-  "trip.vehiclePopularityUncommon": "Kurang umum",
-  "trip.vehiclePopularityRare": "Langka / khusus",
   "trip.vehicleCategoryMatic": "Skutik (matic)",
   "trip.vehicleCategoryBebek": "Bebek / underbone",
   "trip.vehicleCategorySport": "Sport fairing",
@@ -292,10 +290,7 @@ export const idCore = {
   "trip.routeRouting": "Mencari rute jalan online…",
   "trip.vehicleCategoryCar": "Mobil",
   "trip.vehicleCategoryAll": "Semua jenis",
-  "trip.vehiclePopularityAll": "Semua kepopuleran",
-  "trip.vehiclePopular": "Paling umum",
   "trip.vehicleCategoryLabel": "Jenis kendaraan",
-  "trip.vehiclePopularityLabel": "Kepopuleran",
   "trip.priceFreshness": "Harga provinsi per {date}",
   "trip.cheapestTitle": "Provinsi termurah untuk produk ini",
   "trip.cheapestValue": "{province} · {amount}/liter",
@@ -311,6 +306,24 @@ export const idCore = {
   "trip.copyLink": "Salin tautan",
   "trip.emptyHint":
     "Coba contoh perjalanan di atas, isi rute Dari–Ke, atau pilih provinsi dan produk untuk mulai menghitung.",
+  "trip.estimateDisclaimer":
+    "Perkiraan saja, bukan navigasi atau petunjuk belok demi belok. Periksa kondisi jalan sebenarnya sebelum berangkat.",
+  "trip.shareHint": "Tautan ini menyimpan isian Anda, jadi bisa dibagikan apa adanya.",
+  "trip.sectionRoute": "Rute & jarak",
+  "trip.sectionRouteDesc":
+    "Tentukan asal, tujuan, dan jarak tempuh perjalanan.",
+  "trip.sectionVehicle": "Kendaraan & konsumsi",
+  "trip.sectionVehicleDesc":
+    "Pilih kendaraan atau isi konsumsi bahan bakar sendiri.",
+  "trip.sectionPrice": "Harga BBM",
+  "trip.sectionPriceDesc":
+    "Pilih provinsi dan produk untuk harga yang dipakai dalam hitungan.",
+  "trip.sectionResult": "Hasil perkiraan",
+  "trip.sectionResultDesc":
+    "Hasil diperbarui otomatis dari isian Anda.",
+  "trip.sectionResultEmpty":
+    "Isi rute/jarak, konsumsi, lalu pilih provinsi dan produk untuk melihat perkiraan biaya.",
+  "trip.openResult": "Lihat hasil",
   "trip.consumptionL100Hint":
     "Liter per 100 km — makin kecil makin hemat. Angka dari template kendaraan otomatis dikonversi.",
   "watchlist.title": "Pantauan harga",
@@ -330,6 +343,12 @@ export const idCore = {
   "watchlist.removed": "Pantauan {product} di {province} dihapus",
   "watchlist.added": "Memantau {product} di {province}",
   "watchlist.atCap": "Maksimum {count} pantauan",
+  "watchlist.unreadBadge": "{count} baru",
+  "watchlist.sinceLastVisit": "Sejak kunjungan terakhir ({date})",
+  "watchlist.sinceLastVisitFirst": "Belum pernah dibuka - semua perubahan di bawah ini baru.",
+  "watchlist.latestChange": "Perubahan terakhir",
+  "watchlist.noChangesYet": "Belum ada perubahan tercatat untuk pantauan ini.",
+  "watchlist.openProvince": "Buka provinsi",
   "watchlist.feedHint":
     "Umpan yang sama tersedia sebagai RSS dan JSON di tautan umpan perubahan pada footer.",
   "shortlist.title": "Daftar stasiun",

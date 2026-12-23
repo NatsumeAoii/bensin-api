@@ -4,7 +4,7 @@ import type { AvailabilityFilter } from "@/features/fuels/comparison";
 import { useTranslation } from "@/i18n";
 
 const pillBase =
-  "inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  "inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 const pillActive =
   "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
 const pillInactive =
@@ -27,7 +27,7 @@ export function ProductPills({
 }: ProductPillsProps) {
   const { t } = useTranslation();
   return (
-    <nav aria-label={t("national.selectProduct")} className="mb-4">
+    <nav aria-label={t("national.selectProduct")} className="mb-2.5">
       <div
         className="flex flex-wrap gap-[3px]"
         role="group"
@@ -64,14 +64,14 @@ export function SortGroupControls({
 }: SortGroupControlsProps) {
   const { t } = useTranslation();
   return (
-    <div className="mb-4 flex flex-wrap items-center gap-[3px]">
+    <div className="mb-2.5 flex flex-wrap items-center gap-[3px]">
       <button
         type="button"
         onClick={onToggleSort}
         aria-label={
           sort === "asc" ? t("national.sortDesc") : t("national.sortAsc")
         }
-        className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
+        className="inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-2 py-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white"
       >
         <ArrowUpDown size={13} aria-hidden="true" />
         {sort === "asc" ? "↑" : "↓"}
@@ -110,7 +110,7 @@ export function AvailabilityPills({
 
   return (
     <div
-      className="mt-4 flex flex-wrap gap-[3px]"
+      className="mt-2.5 flex flex-wrap gap-[3px]"
       role="group"
       aria-label={t("national.filterAvailabilityLabel")}
     >
@@ -124,7 +124,7 @@ export function AvailabilityPills({
         >
           {opt.label}
           <span
-            className={`ml-1.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
+            className={`ml-1 rounded-full px-1 py-0.5 text-[10px] font-bold ${
               value === opt.key
                 ? "bg-stone-700 dark:bg-stone-300/60"
                 : "bg-stone-200/60 dark:bg-stone-700/60"
@@ -146,7 +146,7 @@ interface NationalSearchProps {
 export function NationalSearch({ value, onChange }: NationalSearchProps) {
   const { t } = useTranslation();
   return (
-    <div className="mt-4">
+    <div className="mt-2.5">
       <SearchFilter
         value={value}
         onChange={onChange}

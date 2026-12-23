@@ -43,7 +43,7 @@ const familyUnitKey: Record<LocationFamily, TranslationKey> = {
 };
 
 const cardClass =
-  "group relative overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none";
+  "group relative overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700 dark:shadow-none";
 
 function IconBadge({ Icon }: { Icon: LucideIcon }) {
   return (
@@ -57,7 +57,7 @@ function CardArrow() {
   return (
     <ArrowRight
       size={16}
-      className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
+      className="mt-0.5 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
       aria-hidden="true"
     />
   );
@@ -80,7 +80,7 @@ function RunningLinkCard({
 }) {
   return (
     <Link to={to} className={cardClass}>
-      <div className="flex items-start justify-between gap-1">
+      <div className="flex items-start justify-between gap-0.5">
         <div className="flex min-w-0 items-center gap-[6px]">
           <IconBadge Icon={Icon} />
           <div className="min-w-0">
@@ -94,11 +94,11 @@ function RunningLinkCard({
         </div>
         <CardArrow />
       </div>
-      <div className="mt-4 text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
+      <div className="mt-2.5 text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
         {value}
       </div>
       {children && (
-        <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
+        <div className="mt-1.5 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
           {children}
         </div>
       )}
@@ -146,7 +146,7 @@ export default function OverviewPage() {
   }
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         title={t("overview.title")}
@@ -184,13 +184,13 @@ export default function OverviewPage() {
       />
 
       {loading && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <SkeletonLoader count={6} />
         </div>
       )}
 
       {!loading && error && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <ErrorState message={error} onRetry={handleRetry} />
         </div>
       )}
@@ -199,7 +199,7 @@ export default function OverviewPage() {
         <>
           <CheapestVsNationalHero national={national} />
 
-          <div className="mb-6 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+          <div className="mb-4 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
             <StatCard
               label={t("overview.fuelCardTitle")}
               value={formatLocationCount(summary.prices.products, locale)}
@@ -252,10 +252,10 @@ export default function OverviewPage() {
                 })}
                 value={formatLocationCount(summary.prices.products, locale)}
               >
-                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                   {t("overview.runningTag")}
                 </span>
-                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                   {summary.prices.source_status}
                 </span>
               </RunningLinkCard>
@@ -270,7 +270,7 @@ export default function OverviewPage() {
                   locale
                 )}
               >
-                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                   {t("overview.runningTag")}
                 </span>
                 <span>
@@ -284,7 +284,7 @@ export default function OverviewPage() {
 
           <RecentChangesStrip events={historyFeed} />
 
-          <div className="mt-6 grid items-start gap-[7.5px] lg:grid-cols-2">
+          <div className="mt-4 grid items-start gap-[7.5px] lg:grid-cols-2">
             <FreshnessRows
               summary={summary}
               catalogVersion={catalog.version}
@@ -293,7 +293,7 @@ export default function OverviewPage() {
             <SinceLastVisitCard events={historyFeed} />
           </div>
 
-          <section className="mt-6">
+          <section className="mt-4">
             <SectionHead
               title={t("overview.expansionTitle")}
               hint={t("overview.expansionHint")}
@@ -307,7 +307,7 @@ export default function OverviewPage() {
                     to={`/lokasi/${family.id}`}
                     className={cardClass}
                   >
-                    <div className="flex items-start justify-between gap-1">
+                    <div className="flex items-start justify-between gap-0.5">
                       <div className="flex min-w-0 items-center gap-[6px]">
                         <IconBadge Icon={Icon} />
                         <div className="min-w-0">
@@ -322,18 +322,18 @@ export default function OverviewPage() {
                       <CardArrow />
                     </div>
 
-                    <div className="mt-4 flex items-end justify-between gap-1">
+                    <div className="mt-2.5 flex items-end justify-between gap-0.5">
                       <span className="text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
                         {formatLocationCount(family.total, locale)}
                       </span>
-                      <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                      <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                         {family.partition === "city"
                           ? t("location.partitionCity")
                           : t("location.partitionProvince")}
                       </span>
                     </div>
 
-                    <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
+                    <div className="mt-1.5 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
                       <span>{t(familyUnitKey[family.id])}</span>
                       {family.provinces !== undefined && (
                         <>
@@ -356,7 +356,7 @@ export default function OverviewPage() {
             </div>
           </section>
 
-          <section className="mt-6">
+          <section className="mt-4">
             <SectionHead
               title={t("overview.validationTitle")}
               hint={t("overview.validationHint")}

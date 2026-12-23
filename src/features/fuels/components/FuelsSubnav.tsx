@@ -61,7 +61,7 @@ export function FuelsSubnav() {
     <nav
       ref={navRef}
       aria-label={t("fuels.subnavLabel")}
-      className="sticky top-[68px] z-40 -mx-5 mb-4 flex gap-[3px] overflow-x-auto border-b border-stone-200 bg-stone-50/95 px-5 pt-1 backdrop-blur-xl [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:border-stone-800 dark:bg-stone-950/95"
+      className="sticky top-[72px] z-40 -mx-3 mb-4 flex gap-1.5 overflow-x-auto border-b border-stone-200 bg-stone-50/95 px-3 pt-1.5 pb-0.5 backdrop-blur-xl [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden dark:border-stone-800 dark:bg-stone-950/95"
     >
       {fuelsSubnavItems.map((item) => (
         <NavLink

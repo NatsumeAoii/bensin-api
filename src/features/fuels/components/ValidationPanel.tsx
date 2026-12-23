@@ -16,7 +16,7 @@ export function ValidationPanel({
   const { validation } = summary;
 
   return (
-    <div className="rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+    <div className="rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
       <div className="flex flex-wrap items-start justify-between gap-[7.5px]">
         <div>
           <h3 className="text-sm font-bold text-stone-900 dark:text-white">
@@ -29,7 +29,7 @@ export function ValidationPanel({
           </p>
         </div>
         <span
-          className={`inline-flex items-center gap-[3px] rounded-full px-2.5 py-1 text-[11px] font-bold ${
+          className={`inline-flex items-center gap-[3px] rounded-full px-1.5 py-0.5 text-[11px] font-bold ${
             validation.all_ok
               ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-300"
               : "bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
@@ -46,11 +46,11 @@ export function ValidationPanel({
         </span>
       </div>
 
-      <div className="mt-2 divide-y divide-stone-200 dark:divide-stone-800">
+      <div className="mt-1.5 divide-y divide-stone-200 dark:divide-stone-800">
         {validation.checks.map((check) => (
           <div
             key={check.name}
-            className="flex items-center gap-1 py-2.5 text-[13px]"
+            className="flex items-center gap-0.5 py-1.5 text-[13px]"
           >
             {check.ok ? (
               <CheckCircle2
@@ -68,7 +68,7 @@ export function ValidationPanel({
             <span className="min-w-0 flex-1 text-stone-600 dark:text-stone-300">
               {check.name}
               {check.excluded ? (
-                <span className="ml-1.5 rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-400">
+                <span className="ml-1 rounded-[5px] bg-stone-100 px-1 py-0.5 text-[10px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-400">
                   {t("location.excluded", { count: check.excluded })}
                 </span>
               ) : null}

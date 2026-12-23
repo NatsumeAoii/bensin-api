@@ -1,7 +1,6 @@
 import { describe, it, expect } from "vitest";
 import {
   VEHICLE_CATEGORIES,
-  VEHICLE_POPULARITY,
   VEHICLE_TEMPLATES,
   filterVehicleTemplates,
   getVehicleTemplateById,
@@ -36,7 +35,7 @@ describe("vehicle templates (motorcycle & car library)", () => {
       expect(tpl.kmPerLitre, tpl.id).toBeLessThanOrEqual(tpl.kmPerLitreHigh);
       expect(tpl.kmPerLitreHigh, tpl.id).toBeLessThanOrEqual(100);
       expect(VEHICLE_CATEGORIES).toContain(tpl.category);
-      expect(VEHICLE_POPULARITY).toContain(tpl.popularity);
+      expect(tpl.source).toBeTruthy();
       if (tpl.tankLitres !== null) {
         expect(tpl.tankLitres).toBeGreaterThan(0);
         // Motorcycles stay under ~24 l; cars go up to ~80 l (Fortuner).
@@ -45,15 +44,13 @@ describe("vehicle templates (motorcycle & car library)", () => {
     }
   });
 
-  it("covers the common Indonesian fleet plus uncommon and rare bikes", () => {
+  it("covers the common Indonesian fleet (motorcycles + cars)", () => {
     expect(VEHICLE_TEMPLATES.length).toBeGreaterThanOrEqual(120);
     const brands = listVehicleBrands();
-    for (const brand of ["Honda", "Yamaha", "Suzuki", "Kawasaki"]) {
+    for (const brand of ["Honda", "Yamaha", "Suzuki", "Kawasaki", "Toyota"]) {
       expect(brands).toContain(brand);
     }
     expect(brands.length).toBeGreaterThanOrEqual(20);
-    const popularities = new Set(VEHICLE_TEMPLATES.map((t) => t.popularity));
-    expect(popularities).toEqual(new Set(["common", "uncommon", "rare"]));
   });
 
   it("has the researched flagship figures right", () => {
@@ -91,12 +88,13 @@ describe("vehicle templates (motorcycle & car library)", () => {
     expect(searchVehicleTemplates("zzzznope")).toEqual([]);
   });
 
-  it("filters by category and popularity", () => {
+  it("filters by category", () => {
     const matics = filterVehicleTemplates({ category: "matic" });
     expect(matics.length).toBeGreaterThan(10);
     expect(matics.every((t) => t.category === "matic")).toBe(true);
-    const rare = filterVehicleTemplates({ popularity: "rare" });
-    expect(rare.every((t) => t.popularity === "rare")).toBe(true);
+    const cars = filterVehicleTemplates({ category: "car" });
+    expect(cars.length).toBeGreaterThan(0);
+    expect(cars.every((t) => t.category === "car")).toBe(true);
   });
 
   it("groups by brand and round-trips ids", () => {
@@ -112,8 +110,8 @@ describe("vehicle templates (motorcycle & car library)", () => {
     const cars = filterVehicleTemplates({ category: "car" });
     expect(cars.length).toBeGreaterThanOrEqual(15);
     expect(cars.every((t) => t.category === "car")).toBe(true);
-    expect(cars.some((t) => t.model === "Avanza")).toBe(true);
-    expect(cars.some((t) => t.model === "Brio")).toBe(true);
+    expect(cars.some((t) => t.model.includes("Avanza"))).toBe(true);
+    expect(cars.some((t) => t.model.includes("Brio"))).toBe(true);
   });
 
   it("litres/100km is the inverse of km/litre", () => {

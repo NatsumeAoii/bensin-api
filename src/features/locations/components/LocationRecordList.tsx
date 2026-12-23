@@ -4,6 +4,7 @@ import type { LocationRecord } from "@/types/locations/location";
 import {
   DEFAULT_LOCATION_LIST_STATE,
   LOCATION_PAGE_SIZE_OPTIONS,
+  dedupeByShareKey,
   filterLocationRecords,
   formatLocationCount,
   sortLocationRecords,
@@ -79,17 +80,18 @@ export function LocationRecordList({
   const filtered = useMemo(
     () =>
       sortLocationRecords(
-        filterLocationRecords(records, current.query, addressFilter),
+        filterLocationRecords(dedupeByShareKey(records), current.query, addressFilter),
         sort
       ),
     [records, current.query, addressFilter, sort]
   );
 
+  const hasFilters = current.query.trim().length > 0 || addressFilter !== "all";
+
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
   const safePage = Math.min(Math.max(1, current.page), totalPages);
   const start = (safePage - 1) * pageSize;
   const visible = filtered.slice(start, start + pageSize);
-  const hasFilters = current.query.trim().length > 0 || addressFilter !== "all";
 
   function clearFilters() {
     cancelCommitQuery();
@@ -133,22 +135,22 @@ export function LocationRecordList({
   })}. ${t("location.page", { page: safePage, total: totalPages })}`;
 
   return (
-    <div ref={listRef} tabIndex={-1} className="scroll-mt-32 outline-none">
+    <div ref={listRef} tabIndex={-1} className="scroll-mt-16 outline-none">
       <p className="sr-only" role="status" aria-live="polite">
         {pageStatus}
       </p>
-      <div className="mb-4 grid gap-[7.5px] rounded-xl border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[minmax(0,1fr)_auto_auto_auto] sm:items-end">
+      <div className="mb-2.5 grid gap-[7.5px] rounded-xl border border-stone-200 bg-stone-50 p-2 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[minmax(0,1fr)_auto_auto_auto] sm:items-end">
         <div>
           <label
             htmlFor={searchId}
-            className="mb-1.5 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400"
+            className="mb-1 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400"
           >
             {t("location.searchRecords")}
           </label>
           <div className="relative">
             <Search
               size={16}
-              className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-stone-500 dark:text-stone-500"
+              className="pointer-events-none absolute left-3 top-0.5/2 -translate-y-1/2 text-stone-500 dark:text-stone-500"
               aria-hidden="true"
             />
             <input
@@ -158,7 +160,7 @@ export function LocationRecordList({
               onChange={(event) => handleQueryChange(event.target.value)}
               placeholder={t("location.searchRecordsPlaceholder")}
               maxLength={100}
-              className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white py-2.5 pl-9 pr-11 text-base text-stone-900 placeholder-stone-400 transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100 dark:placeholder-stone-500"
+              className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white py-1.5 pl-6 pr-7 text-base text-stone-900 placeholder-stone-400 transition-colors focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-sm dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100 dark:placeholder-stone-500"
             />
             {queryInput && (
               <button
@@ -178,7 +180,7 @@ export function LocationRecordList({
         </div>
 
         <label className="block">
-          <span className="mb-1.5 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
+          <span className="mb-1 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
             {t("location.filterAddress")}
           </span>
           <select
@@ -189,7 +191,7 @@ export function LocationRecordList({
                 page: 1,
               })
             }
-            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-3 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
+            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-2 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
           >
             <option value="all">{t("location.addressAll")}</option>
             <option value="with">{t("location.addressWith")}</option>
@@ -198,7 +200,7 @@ export function LocationRecordList({
         </label>
 
         <label className="block">
-          <span className="mb-1.5 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
+          <span className="mb-1 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
             {t("location.sort")}
           </span>
           <select
@@ -206,7 +208,7 @@ export function LocationRecordList({
             onChange={(event) =>
               update({ sort: event.target.value as LocationSort, page: 1 })
             }
-            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-3 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
+            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-2 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
           >
             <option value="name">{t("location.sortName")}</option>
             <option value="city">{t("location.sortCity")}</option>
@@ -215,7 +217,7 @@ export function LocationRecordList({
         </label>
 
         <label className="block">
-          <span className="mb-1.5 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
+          <span className="mb-1 block text-[10.5px] font-bold uppercase tracking-[0.07em] text-stone-500 dark:text-stone-400">
             {t("location.pageSize")}
           </span>
           <select
@@ -223,7 +225,7 @@ export function LocationRecordList({
             onChange={(event) =>
               update({ pageSize: Number(event.target.value), page: 1 })
             }
-            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-3 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
+            className="min-h-[44px] w-full rounded-lg border border-stone-200 bg-white px-2 text-base font-medium text-stone-700 sm:text-sm focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-200 sm:w-auto"
           >
             {LOCATION_PAGE_SIZE_OPTIONS.map((size) => (
               <option key={size} value={size}>
@@ -234,7 +236,7 @@ export function LocationRecordList({
         </label>
       </div>
 
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-1 text-[12.5px] text-stone-500 dark:text-stone-400">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
         <span>
           {t("location.showing", {
             from: formatLocationCount(
@@ -265,7 +267,7 @@ export function LocationRecordList({
           }
         />
       ) : (
-        <ul className="grid list-none gap-1">
+        <ul className="grid list-none gap-0.5">
           {visible.map((record) => {
             const place = [record.city, record.province]
               .filter(Boolean)
@@ -279,21 +281,21 @@ export function LocationRecordList({
             return (
               <li
                 key={record.shareKey}
-                className="rounded-[9px] border border-stone-200 bg-stone-50 px-3.5 py-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-stone-300 dark:border-stone-800 dark:bg-stone-900 dark:shadow-none dark:hover:border-stone-700"
+                className="rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-stone-300 dark:border-stone-800 dark:bg-stone-900 dark:shadow-none dark:hover:border-stone-700"
               >
                 <div className="flex items-start gap-[7.5px]">
                   {showId && (
-                    <span className="mt-0.5 shrink-0 rounded-md border border-stone-200 bg-stone-100 px-2 py-0.5 font-mono text-[11px] font-semibold leading-5 text-stone-700 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                    <span className="mt-0.5 shrink-0 rounded-md border border-stone-200 bg-stone-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold leading-5 text-stone-700 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                       {record.id}
                     </span>
                   )}
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-x-1 gap-y-[3px]">
+                    <div className="flex flex-wrap items-center gap-x-0.5 gap-y-[3px]">
                       <h2 className="text-sm font-semibold leading-6 text-stone-900 dark:text-stone-100">
                         {record.title}
                       </h2>
                       {showKind && (
-                        <span className="rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10.5px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-300">
+                        <span className="rounded-[5px] bg-stone-100 px-1 py-0.5 text-[10.5px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-300">
                           {record.kind}
                         </span>
                       )}
@@ -304,12 +306,12 @@ export function LocationRecordList({
                       )}
                     </div>
 
-                    <div className="mt-1">
+                    <div className="mt-0.5">
                       <LocationAddressCell record={record} onOpen={onOpen} />
                     </div>
 
                     {badges.length > 0 && (
-                      <LocationBadges badges={badges} className="mt-2" />
+                      <LocationBadges badges={badges} className="mt-1.5" />
                     )}
                   </div>
                 </div>
@@ -320,17 +322,17 @@ export function LocationRecordList({
       )}
 
       {filtered.length > pageSize && (
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-[7.5px]">
+        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-[7.5px]">
           <button
             type="button"
             onClick={() => goToPage(safePage - 1)}
             disabled={safePage <= 1}
-            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
           >
             <ChevronLeft size={15} aria-hidden="true" />
             {t("location.prev")}
           </button>
-          <div className="flex flex-wrap items-center gap-1">
+          <div className="flex flex-wrap items-center gap-0.5">
             <span className="text-xs font-semibold tabular-nums text-stone-500 dark:text-stone-400">
               {safePage} / {totalPages}
             </span>
@@ -355,12 +357,12 @@ export function LocationRecordList({
                 placeholder={t("location.goToPage")}
                 aria-invalid={jumpError || undefined}
                 aria-describedby={jumpError ? jumpErrorId : undefined}
-                className="min-h-[44px] w-20 rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-2 text-center text-base font-semibold tabular-nums text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-xs dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
+                className="min-h-[44px] w-20 rounded-[9px] border border-stone-200 bg-stone-50 px-1.5 py-1.5 text-center text-base font-semibold tabular-nums text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/20 sm:text-xs dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200"
               />
               <button
                 type="submit"
                 disabled={!jumpValue.trim()}
-                className="inline-flex min-h-[44px] items-center rounded-[9px] border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
+                className="inline-flex min-h-[44px] items-center rounded-[9px] border border-stone-200 bg-stone-50 px-2 py-1.5 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
               >
                 {t("location.jump")}
               </button>
@@ -379,7 +381,7 @@ export function LocationRecordList({
             type="button"
             onClick={() => goToPage(safePage + 1)}
             disabled={safePage >= totalPages}
-            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-4 py-2 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
+            className="inline-flex min-h-[44px] items-center gap-[3px] rounded-[9px] border border-stone-200 bg-stone-50 px-2.5 py-1.5 text-xs font-semibold text-stone-700 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-colors hover:border-orange-400 hover:text-orange-700 disabled:cursor-not-allowed disabled:opacity-40 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-400"
           >
             {t("location.next")}
             <ChevronRight size={15} aria-hidden="true" />

@@ -83,13 +83,13 @@ export default function NotFoundPage() {
   )}`;
 
   const inputClass =
-    "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+    "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-sm text-stone-900 placeholder:text-stone-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
   const popularLinkClass =
-    "inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-white px-3.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+    "inline-flex min-h-[44px] items-center rounded-full border border-stone-200 bg-white px-2.5 py-1 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
   return (
-    <div className="flex justify-center py-6">
-      <div className="flex w-full max-w-xl flex-col items-center gap-[12px] rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-5 text-center dark:border-stone-700 dark:bg-stone-900/60 sm:p-6">
+    <div className="flex justify-center py-4">
+      <div className="flex w-full max-w-xl flex-col items-center gap-[12px] rounded-[14px] border border-dashed border-stone-300 bg-stone-50/60 p-3 text-center dark:border-stone-700 dark:bg-stone-900/60 sm:p-4">
         <div className="flex h-16 w-16 items-center justify-center rounded-[14px] bg-orange-50 dark:bg-orange-950/40">
           <MapPin
             className="h-8 w-8 text-orange-500 dark:text-orange-400"
@@ -97,7 +97,7 @@ export default function NotFoundPage() {
           />
         </div>
 
-        <div className="space-y-1">
+        <div className="space-y-0.5">
           <h1 className="text-2xl font-extrabold tracking-tight text-stone-900 dark:text-white">
             404
           </h1>
@@ -117,7 +117,7 @@ export default function NotFoundPage() {
           <label htmlFor="notfound-search" className="sr-only">
             {t("notFound.searchLabel")}
           </label>
-          <div className="flex gap-1">
+          <div className="flex gap-0.5">
             <input
               id="notfound-search"
               type="search"
@@ -131,7 +131,7 @@ export default function NotFoundPage() {
             />
             <button
               type="submit"
-              className="inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
             >
               <Search size={16} aria-hidden="true" />
               {t("notFound.searchSubmit")}
@@ -139,7 +139,7 @@ export default function NotFoundPage() {
           </div>
           {matches.length > 0 && (
             <ul
-              className="flex flex-wrap gap-1"
+              className="flex flex-wrap gap-0.5"
               aria-label={t("notFound.searchLabel")}
             >
               {matches.map((province) => (
@@ -168,7 +168,7 @@ export default function NotFoundPage() {
           <h2 className="text-[13px] font-bold text-stone-800 dark:text-stone-200">
             {t("notFound.popularTitle")}
           </h2>
-          <ul className="mt-3 flex flex-wrap gap-1">
+          <ul className="mt-2 flex flex-wrap gap-0.5">
             {POPULAR.map((item) => (
               <li key={item.to}>
                 <Link to={item.to} className={popularLinkClass}>
@@ -182,7 +182,7 @@ export default function NotFoundPage() {
         <div className="flex flex-wrap items-center justify-center gap-[7.5px]">
           <Link
             to="/"
-            className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] bg-orange-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] bg-orange-700 px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600"
           >
             <ArrowLeft size={16} aria-hidden="true" />
             {t("notFound.backHome")}
@@ -191,7 +191,7 @@ export default function NotFoundPage() {
             href={reportHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[44px] items-center gap-1 rounded-[9px] border border-stone-300 bg-white px-4 py-2.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-sm font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
           >
             <Flag size={15} aria-hidden="true" />
             {t("notFound.reportBrokenLink")}

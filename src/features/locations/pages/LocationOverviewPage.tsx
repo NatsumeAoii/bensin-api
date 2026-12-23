@@ -73,7 +73,7 @@ export default function LocationOverviewPage() {
   }
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <LocationPageHeader
         crumbs={stationsCrumbs(t, { label: t("nav.overview") })}
         title={t("location.title")}
@@ -101,13 +101,13 @@ export default function LocationOverviewPage() {
       />
 
       {loading && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <SkeletonLoader count={6} />
         </div>
       )}
 
       {!loading && error && (
-        <div className="mt-2">
+        <div className="mt-1.5">
           <ErrorState message={error} onRetry={handleRetry} />
         </div>
       )}
@@ -116,7 +116,7 @@ export default function LocationOverviewPage() {
         <>
           <Link
             to="/lokasi/cari"
-            className="group mt-2 flex items-center gap-[7.5px] rounded-[14px] border border-orange-200 bg-orange-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-orange-900/50 dark:bg-orange-950/20 dark:hover:border-orange-700"
+            className="group mt-1.5 flex items-center gap-[7.5px] rounded-[14px] border border-orange-200 bg-orange-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:border-orange-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-orange-900/50 dark:bg-orange-950/20 dark:hover:border-orange-700"
           >
             <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-white text-orange-600 dark:bg-stone-900 dark:text-orange-400">
               <Search size={18} aria-hidden="true" />
@@ -136,8 +136,8 @@ export default function LocationOverviewPage() {
             />
           </Link>
 
-          <section className="mt-5">
-            <div className="mb-3.5 flex flex-wrap items-baseline gap-1">
+          <section className="mt-3">
+            <div className="mb-2.5 flex flex-wrap items-baseline gap-0.5">
               <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
                 {t("location.exploreTitle")}
               </h2>
@@ -172,9 +172,9 @@ export default function LocationOverviewPage() {
                   <Link
                     key={family.id}
                     to={`/lokasi/${family.id}`}
-                    className="group relative flex flex-col overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700"
+                    className="group relative flex flex-col overflow-hidden rounded-[14px] border border-t-[3px] border-stone-200 border-t-orange-500 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] transition-all hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_4px_16px_-4px_rgba(28,25,23,0.10),0_2px_6px_-2px_rgba(28,25,23,0.06)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-800 dark:border-t-orange-500 dark:bg-stone-900 dark:hover:border-stone-700"
                   >
-                    <div className="flex items-start justify-between gap-1">
+                    <div className="flex items-start justify-between gap-0.5">
                       <div className="flex min-w-0 items-center gap-[6px]">
                         <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[10px] bg-orange-50 text-orange-600 dark:bg-orange-950/30 dark:text-orange-400">
                           <LocationFamilyIcon family={family.id} size={18} />
@@ -190,23 +190,23 @@ export default function LocationOverviewPage() {
                       </div>
                       <ArrowRight
                         size={16}
-                        className="mt-1 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
+                        className="mt-0.5 shrink-0 text-stone-300 transition-transform group-hover:translate-x-0.5 group-hover:text-orange-500 dark:text-stone-600"
                         aria-hidden="true"
                       />
                     </div>
 
-                    <div className="mt-4 flex items-end justify-between gap-1">
+                    <div className="mt-2.5 flex items-end justify-between gap-0.5">
                       <span className="text-3xl font-extrabold tracking-tight text-stone-900 tabular-nums dark:text-white">
                         {fmt(family.total)}
                       </span>
-                      <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1.5 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
+                      <span className="rounded-[5px] border border-stone-200 bg-stone-100 px-1 py-0.5 text-[11px] font-semibold text-stone-600 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300">
                         {family.partition === "city"
                           ? t("location.partitionCity")
                           : t("location.partitionProvince")}
                       </span>
                     </div>
 
-                    <div className="mt-2 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
+                    <div className="mt-1.5 flex flex-wrap items-center gap-[3px] text-[12.5px] text-stone-500 dark:text-stone-400">
                       <span>{t(info.unitKey)}</span>
                       {familyAddressPct !== null && (
                         <>
@@ -233,7 +233,7 @@ export default function LocationOverviewPage() {
                         </>
                       )}
                     </div>
-                    <div className="mt-2.5 flex flex-wrap items-center gap-x-[7.5px] gap-y-[3px] border-t border-stone-200 pt-2.5 text-[11.5px] text-stone-500 dark:border-stone-800 dark:text-stone-400">
+                    <div className="mt-1.5 flex flex-wrap items-center gap-x-[7.5px] gap-y-[3px] border-t border-stone-200 pt-1.5 text-[11.5px] text-stone-500 dark:border-stone-800 dark:text-stone-400">
                       {refreshedIso ? (
                         <span className="inline-flex items-center gap-[3px]">
                           <Clock size={12} aria-hidden="true" />
@@ -269,19 +269,19 @@ export default function LocationOverviewPage() {
             </div>
           </section>
 
-          <section className="mt-6 grid gap-[9px] lg:grid-cols-[1.15fr_0.85fr]">
-            <div className="rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+          <section className="mt-4 grid gap-[9px] lg:grid-cols-[1.15fr_0.85fr]">
+            <div className="rounded-[14px] border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
               <div className="flex items-center justify-between gap-[7.5px]">
                 <div>
                   <h2 className="text-[19px] font-bold tracking-tight text-stone-900 dark:text-white">
                     {t("location.validationTitle")}
                   </h2>
-                  <p className="mt-1 text-[12.5px] text-stone-500 dark:text-stone-400">
+                  <p className="mt-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
                     {summary.validation.source}
                   </p>
                 </div>
                 <span
-                  className={`inline-flex shrink-0 items-center gap-[3px] rounded-full px-2.5 py-1 text-[11px] font-bold ${
+                  className={`inline-flex shrink-0 items-center gap-[3px] rounded-full px-1.5 py-0.5 text-[11px] font-bold ${
                     summary.validation.all_ok
                       ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/30 dark:text-emerald-300"
                       : "bg-amber-50 text-amber-700 dark:bg-amber-950/30 dark:text-amber-300"
@@ -298,11 +298,11 @@ export default function LocationOverviewPage() {
                 </span>
               </div>
 
-              <div className="mt-3 divide-y divide-stone-200 dark:divide-stone-800">
+              <div className="mt-2 divide-y divide-stone-200 dark:divide-stone-800">
                 {summary.validation.checks.map((check) => (
                   <div
                     key={check.name}
-                    className="flex items-center gap-1 py-2.5 text-[13px]"
+                    className="flex items-center gap-0.5 py-1.5 text-[13px]"
                   >
                     {check.ok ? (
                       <CheckCircle2
@@ -320,7 +320,7 @@ export default function LocationOverviewPage() {
                     <span className="min-w-0 flex-1 text-stone-600 dark:text-stone-300">
                       {check.name}
                       {check.excluded ? (
-                        <span className="ml-1.5 rounded-[5px] bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-400">
+                        <span className="ml-1 rounded-[5px] bg-stone-100 px-1 py-0.5 text-[10px] font-semibold text-stone-600 dark:bg-stone-800 dark:text-stone-400">
                           {t("location.excluded", { count: check.excluded })}
                         </span>
                       ) : null}
@@ -333,27 +333,27 @@ export default function LocationOverviewPage() {
               </div>
             </div>
 
-            <div className="rounded-[14px] border border-orange-200 bg-orange-50 p-5 dark:border-orange-900/50 dark:bg-orange-950/20">
+            <div className="rounded-[14px] border border-orange-200 bg-orange-50 p-3 dark:border-orange-900/50 dark:bg-orange-950/20">
               <h2 className="text-[14px] font-bold text-orange-800 dark:text-orange-300">
                 {t("location.noteTitle")}
               </h2>
-              <ul className="mt-2.5 space-y-1 text-[13px] leading-relaxed text-stone-700 dark:text-stone-300">
-                <li className="flex gap-1">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
+              <ul className="mt-1.5 space-y-0.5 text-[13px] leading-relaxed text-stone-700 dark:text-stone-300">
+                <li className="flex gap-0.5">
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
                   {t("location.noteNoMap")}
                 </li>
-                <li className="flex gap-1">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
+                <li className="flex gap-0.5">
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
                   {t("location.noteAddress")}
                 </li>
-                <li className="flex gap-1">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
+                <li className="flex gap-0.5">
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" />
                   {t("location.noteSource")}
                 </li>
               </ul>
               <Link
                 to="/"
-                className="mt-4 inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-300 dark:hover:text-orange-200"
+                className="mt-2.5 inline-flex min-h-[44px] items-center gap-[3px] text-[13px] font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-300 dark:hover:text-orange-200"
               >
                 {t("location.viewFuelPrices")}
                 <ArrowRight size={14} aria-hidden="true" />
@@ -390,15 +390,15 @@ function CoveragePanel({
   const fmt = (value: number) => formatLocationCount(value, locale);
   const pct = hasAddressData ? addressPercent(total, withAddress) : null;
   return (
-    <section className="mt-4 rounded-[14px] border border-stone-200 bg-stone-50 p-5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
+    <section className="mt-2.5 rounded-[14px] border border-stone-200 bg-stone-50 p-3 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none">
       <h2 className="text-[15px] font-bold tracking-tight text-stone-900 dark:text-white">
         {t("location.coverageTitle")}
       </h2>
-      <p className="mt-1.5 max-w-3xl text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
+      <p className="mt-1 max-w-3xl text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
         {t("location.coverageNote")}
       </p>
       {pct !== null && (
-        <p className="mt-2 text-[13px] font-semibold text-stone-700 dark:text-stone-200">
+        <p className="mt-1.5 text-[13px] font-semibold text-stone-700 dark:text-stone-200">
           {t("location.addressPercent", { percent: pct })} — {fmt(withAddress)}{" "}
           / {fmt(total)}
         </p>

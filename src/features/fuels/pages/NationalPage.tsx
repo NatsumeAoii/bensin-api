@@ -53,7 +53,7 @@ export default function NationalPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 space-y-[7.5px]">
+        <div className="mb-4 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -79,7 +79,7 @@ export default function NationalPage() {
   if (!national) return null;
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <NationalHeader
         provinceCount={national.provinces.length}
         syncedAt={national.synced_at}
@@ -89,7 +89,7 @@ export default function NationalPage() {
       />
 
       {national.source_status && (
-        <div className="mb-5">
+        <div className="mb-3">
           <SourceStatusBanner
             status={national.source_status}
             sourceSnapshotAt={national.source_snapshot_at ?? national.synced_at}
@@ -97,7 +97,7 @@ export default function NationalPage() {
         </div>
       )}
 
-      <div className="mb-5">
+      <div className="mb-3">
         <StaleTimeBanner syncedAt={national.synced_at} />
       </div>
 

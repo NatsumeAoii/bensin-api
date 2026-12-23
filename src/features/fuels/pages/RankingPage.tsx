@@ -9,6 +9,8 @@ import { productSlug } from "@/utils/slug";
 import { useUrlState, stringField } from "@/hooks/use-url-state";
 import { useMetaTags } from "@/utils/meta-tags";
 import { ErrorState } from "@/components/shared/ErrorState";
+import { SourceStatusBanner } from "@/components/shared/SourceStatusBanner";
+import { StaleTimeBanner } from "@/components/shared/StaleTimeBanner";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { fuelsCrumbs } from "@/utils/breadcrumbs";
 import { SectionHead } from "@/components/shared/SectionHead";
@@ -143,7 +145,7 @@ export default function RankingPage() {
   if (nationalLoading && !national) {
     return (
       <div>
-        <div className="mb-6 h-10 w-64 rounded-lg shimmer" />
+        <div className="mb-4 h-10 w-64 rounded-lg shimmer" />
         <SkeletonLoader count={8} />
       </div>
     );
@@ -172,7 +174,7 @@ export default function RankingPage() {
   const unavailable = t("price.unavailableLabel");
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={fuelsCrumbs(t, { label: t("ranking.title") })}
@@ -205,13 +207,21 @@ export default function RankingPage() {
         ]}
       />
 
+      <div className="mb-2.5 space-y-2">
+        <SourceStatusBanner
+          status={national.source_status}
+          sourceSnapshotAt={national.source_fetched_at ?? national.synced_at}
+        />
+        <StaleTimeBanner syncedAt={national.synced_at} />
+      </div>
+
       <ProductPills
         products={products}
         effectiveProduct={effectiveProduct}
         onSelect={(product) => setUrlState({ product })}
       />
 
-      <div className="mb-4 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
+      <div className="mb-2.5 grid gap-[7.5px] [grid-template-columns:repeat(auto-fit,minmax(196px,1fr))]">
         <StatCard
           label={t("national.cheapest")}
           value={
@@ -252,7 +262,7 @@ export default function RankingPage() {
 
       <section
         aria-labelledby="ranking-change-title"
-        className="mb-6 rounded-[14px] border border-stone-200 bg-stone-50 p-4 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
+        className="mb-4 rounded-[14px] border border-stone-200 bg-stone-50 p-2.5 shadow-[0_1px_2px_rgba(28,25,23,0.06)] dark:border-stone-800 dark:bg-stone-900 dark:shadow-none"
       >
         <h2
           id="ranking-change-title"
@@ -260,7 +270,7 @@ export default function RankingPage() {
         >
           {t("ranking.changeSinceLastEvent")}
         </h2>
-        <p className="mt-1.5 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
+        <p className="mt-1 text-[13px] leading-relaxed text-stone-600 dark:text-stone-300">
           {lastEvent
             ? t("ranking.lastEventBody", {
                 date: lastEvent.date,
@@ -269,7 +279,7 @@ export default function RankingPage() {
               })
             : t("ranking.lastEventNone")}
         </p>
-        <p className="mt-1 text-[12.5px] text-stone-500 dark:text-stone-400">
+        <p className="mt-0.5 text-[12.5px] text-stone-500 dark:text-stone-400">
           {t("ranking.availabilityLine", {
             available: availability.available,
             unavailable: availability.unavailable,
@@ -288,12 +298,13 @@ export default function RankingPage() {
           nationalAverage={stats.average}
           cheapestSlug={stats.cheapest?.slug ?? null}
           priciestSlug={stats.priciest?.slug ?? null}
+          showStationLinks
           caption={t("national.pricePerProvince", {
             product: effectiveProduct,
           })}
         />
         {effectiveProduct && (
-          <p className="mt-3 text-[12.5px] text-stone-500 dark:text-stone-400">
+          <p className="mt-2 text-[12.5px] text-stone-500 dark:text-stone-400">
             <Link
               to={`/produk/${productSlug(effectiveProduct)}`}
               className="font-semibold text-orange-700 transition-colors hover:text-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400 dark:hover:text-orange-300"

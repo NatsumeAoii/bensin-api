@@ -32,7 +32,7 @@ export function TimelineEntry({ event }: TimelineEntryProps) {
   );
 
   return (
-    <div className="flex flex-wrap items-center gap-x-[6px] gap-y-[3px] px-3.5 py-2.5 sm:grid sm:grid-cols-[104px_minmax(0,1fr)_auto] sm:gap-[7.5px]">
+    <div className="flex flex-wrap items-center gap-x-[6px] gap-y-[3px] px-2.5 py-1.5 sm:grid sm:grid-cols-[104px_minmax(0,1fr)_auto] sm:gap-[7.5px]">
       <span className="order-1 font-mono text-[11.5px] tabular-nums text-stone-500 dark:text-stone-400 sm:order-none">
         {formatDateOnly(event.date, locale, "short")}
       </span>

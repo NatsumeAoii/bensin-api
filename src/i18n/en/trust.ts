@@ -115,6 +115,23 @@ export const enTrust = {
   "apiRef.cacheTitle": "Caching and updates",
   "apiRef.cacheBody":
     "Every response is a static JSON file at a stable URL. The pipeline refreshes the contents every 6 hours; compare generated_at or synced_at for freshness. Cache headers are controlled by the host (GitHub Pages), not the project, so a stable URL never means stable contents.",
+  "apiRef.snippetCurl": "curl",
+  "apiRef.snippetFetch": "fetch (JS)",
+  "apiRef.copySnippet": "Copy example",
+  "apiRef.snippetCopied": "Example copied",
+  "apiRef.presetTitle": "Quick presets",
+  "apiRef.presetProvince": "Province prices",
+  "apiRef.presetProduct": "National product ranking",
+  "apiRef.presetHistory": "Province history",
+  "dataDownloads.presetsTitle": "Download presets",
+  "dataDownloads.presetsHint": "Pick a province/product, then download the relevant JSON files.",
+  "dataDownloads.presetProvinceLabel": "Province",
+  "dataDownloads.presetProductLabel": "Product",
+  "dataDownloads.presetDownloadProvince": "Download province JSON",
+  "dataDownloads.presetDownloadHistory": "Download province history",
+  "dataDownloads.presetDownloadNational": "Download national snapshot",
+  "dataDownloads.presetOpenProduct": "Open product page",
+  "dataDownloads.presetAllProvinceHistory": "All province history (no ZIP - download per file)",
   "apiRef.contractNote":
     "The endpoint contract is the JSON file itself — examples on this page are real responses from this same deployment.",
   "apiRef.epIndex":

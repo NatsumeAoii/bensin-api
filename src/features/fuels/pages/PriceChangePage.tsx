@@ -57,14 +57,14 @@ function filterByDateRange(
 }
 
 const pillBase =
-  "inline-flex min-h-[44px] items-center rounded-full px-3.5 py-1.5 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
+  "inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12.5px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600";
 const pillActive =
   "bg-stone-900 text-stone-50 dark:bg-stone-100 dark:text-stone-900";
 const pillIdle =
   "border border-stone-200 bg-stone-50 text-stone-600 hover:border-stone-300 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
 const digestButtonClass =
-  "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-3 py-1.5 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
+  "inline-flex min-h-[44px] items-center gap-[3px] rounded-full border border-stone-200 bg-stone-50 px-2 py-1 text-[12.5px] font-semibold text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:border-stone-600 dark:hover:text-white";
 
 export default function PriceChangePage() {
   const { t, locale } = useTranslation();
@@ -205,7 +205,7 @@ export default function PriceChangePage() {
   if (historyFeedLoading && !historyFeed) {
     return (
       <div>
-        <div className="mb-6 space-y-[7.5px]">
+        <div className="mb-4 space-y-[7.5px]">
           <div className="h-4 w-52 rounded-md shimmer" />
           <div className="h-9 w-64 rounded-lg shimmer" />
           <div className="h-4 w-80 rounded-md shimmer" />
@@ -235,7 +235,7 @@ export default function PriceChangePage() {
   const feedIsEmpty = (historyFeed?.length ?? 0) === 0;
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <ChangesHeader
         totals={totals}
         syncedAt={historyFeedSyncedAt ?? undefined}
@@ -243,17 +243,17 @@ export default function PriceChangePage() {
         loading={historyFeedLoading}
       />
 
-      <div className="mb-4">
+      <div className="mb-2.5">
         <SaveViewButton />
       </div>
 
       {historyFeedSyncedAt && (
-        <div className="mb-5">
+        <div className="mb-3">
           <StaleTimeBanner syncedAt={historyFeedSyncedAt} />
         </div>
       )}
       {historyFeedFailures.length > 0 && (
-        <div className="mb-5">
+        <div className="mb-3">
           <WarningBanner
             icon={AlertTriangle}
             message={t("changes.partial", {
@@ -264,7 +264,7 @@ export default function PriceChangePage() {
         </div>
       )}
 
-      <nav aria-label={t("national.selectProduct")} className="mb-4">
+      <nav aria-label={t("national.selectProduct")} className="mb-2.5">
         <div
           className="flex flex-wrap gap-[3px]"
           role="group"
@@ -291,7 +291,7 @@ export default function PriceChangePage() {
                 aria-pressed={isActive}
                 className={`${pillBase} ${isActive ? pillActive : pillIdle}`}
               >
-                {name} <span className="ml-1 tabular-nums">{count}</span>
+                {name} <span className="ml-0.5 tabular-nums">{count}</span>
               </button>
             );
           })}
@@ -299,7 +299,7 @@ export default function PriceChangePage() {
       </nav>
 
       <div
-        className="mb-4 flex flex-wrap gap-[3px]"
+        className="mb-2.5 flex flex-wrap gap-[3px]"
         role="group"
         aria-label={t("changes.dateRange")}
       >
@@ -322,7 +322,7 @@ export default function PriceChangePage() {
         ))}
       </div>
 
-      <div className="mb-3">
+      <div className="mb-2">
         <SearchFilter
           value={searchQuery}
           onChange={(value) => setFilters({ q: value })}
@@ -331,7 +331,7 @@ export default function PriceChangePage() {
         />
       </div>
 
-      <div className="mb-5 flex flex-wrap items-center gap-1">
+      <div className="mb-3 flex flex-wrap items-center gap-0.5">
         <p
           aria-live="polite"
           className="text-xs text-stone-500 dark:text-stone-400"
@@ -345,7 +345,7 @@ export default function PriceChangePage() {
           <button
             type="button"
             onClick={clearFilters}
-            className="inline-flex min-h-[44px] items-center rounded-full px-2.5 py-1 text-[12px] font-semibold text-orange-700 underline-offset-2 transition-colors hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400"
+            className="inline-flex min-h-[44px] items-center rounded-full px-1.5 py-0.5 text-[12px] font-semibold text-orange-700 underline-offset-2 transition-colors hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-orange-400"
           >
             {t("changes.clearFilters")}
           </button>

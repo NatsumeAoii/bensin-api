@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
-import { Bell, Eye, Trash2 } from "lucide-react";
+import { Bell, Trash2 } from "lucide-react";
 import { useFuelStore } from "@/features/fuels/fuel-store";
 import {
   useWatchlistStore,
@@ -21,20 +21,20 @@ import { useJsonLd, webPageSchema } from "@/utils/structured-data";
 import { useTranslation } from "@/i18n";
 import {
   countTotalUnread,
-  countUnreadForWatch,
   formatEventDate,
   latestWatchEventDate,
+  summarizeWatch,
   unreadEventsForWatch,
 } from "./diff";
 
 const inputClass =
-  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-3.5 py-2.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
+  "min-h-[44px] w-full rounded-[9px] border border-stone-300 bg-white px-2.5 py-1.5 text-base text-stone-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 sm:text-[15px] dark:border-stone-700 dark:bg-stone-900 dark:text-stone-100";
 const labelClass =
-  "mb-1.5 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
+  "mb-1 block text-[13px] font-semibold text-stone-700 dark:text-stone-300";
 const primaryButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-1 rounded-[9px] bg-orange-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50";
+  "inline-flex min-h-[44px] items-center justify-center gap-0.5 rounded-[9px] bg-orange-700 px-2.5 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-orange-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 disabled:cursor-not-allowed disabled:opacity-50";
 const ghostButtonClass =
-  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-3.5 py-2 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
+  "inline-flex min-h-[44px] items-center justify-center gap-[3px] rounded-[9px] border border-stone-300 px-2.5 py-1.5 text-[13px] font-semibold text-stone-700 transition-colors hover:border-orange-300 hover:text-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:border-stone-700 dark:text-stone-300 dark:hover:border-orange-700 dark:hover:text-orange-300";
 
 /**
  * Watchlist inbox (NEW-04): local watches over province+product pairs,
@@ -166,7 +166,7 @@ export default function WatchlistPage() {
   const loading = historyFeedLoading && !historyFeed;
 
   return (
-    <div className="pb-2">
+    <div className="pb-1.5">
       <PageHeader
         breadcrumbLabel={t("layout.breadcrumb")}
         crumbs={exploreCrumbs(t, { label: t("watchlist.title") })}
@@ -187,20 +187,20 @@ export default function WatchlistPage() {
       {persistError && (
         <p
           role="status"
-          className="mb-5 rounded-[9px] border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+          className="mb-3 rounded-[9px] border border-amber-300 bg-amber-50 px-2.5 py-2 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
         >
           {t("common.storageError")}
         </p>
       )}
 
-      <section aria-label={t("watchlist.add")} className="mb-5">
-        <h2 className="mb-3 flex items-center gap-1 text-[15px] font-bold text-stone-900 dark:text-white">
-          <Eye size={16} aria-hidden="true" className="text-orange-600" />
+      <section aria-label={t("watchlist.add")} className="mb-3">
+        <h2 className="mb-2 flex items-center gap-0.5 text-[15px] font-bold text-stone-900 dark:text-white">
+          <Bell size={16} aria-hidden="true" className="text-orange-600" />
           {t("watchlist.add")}
         </h2>
         <form
           onSubmit={handleAdd}
-          className="grid items-end gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[1fr_1fr_auto]"
+          className="grid items-end gap-[7.5px] rounded-[14px] border border-stone-200 bg-white p-2.5 dark:border-stone-800 dark:bg-stone-900 sm:grid-cols-[1fr_1fr_auto]"
         >
           <div>
             <label htmlFor="watch-province" className={labelClass}>
@@ -262,12 +262,12 @@ export default function WatchlistPage() {
         <EmptyState message={t("watchlist.empty")} />
       ) : (
         <>
-          <section aria-label={t("watchlist.title")} className="mb-5">
-            <div className="mb-3 flex flex-wrap items-center gap-1">
+          <section aria-label={t("watchlist.title")} className="mb-3">
+            <div className="mb-2 flex flex-wrap items-center gap-0.5">
               <h2 className="text-[15px] font-bold text-stone-900 dark:text-white">
                 {t("watchlist.title")}
               </h2>
-              <span className="rounded-full bg-orange-50 px-2 py-0.5 text-[10px] font-bold text-orange-700 dark:bg-orange-950/40 dark:text-orange-300">
+              <span className="rounded-full bg-orange-50 px-1.5 py-0.5 text-[10px] font-bold text-orange-700 dark:bg-orange-950/40 dark:text-orange-300">
                 {t("watchlist.unreadCount", { count: unreadTotal })}
               </span>
               <div className="flex-1" />
@@ -281,44 +281,91 @@ export default function WatchlistPage() {
               </button>
             </div>
 
-            <ul className="grid gap-1">
+            <ul className="grid gap-1.5">
               {watches.map((watch) => {
-                const unread = countUnreadForWatch(watch, events);
+                const summary = summarizeWatch(watch, events);
+                const { unreadCount, latestEvent } = summary;
                 const name = watch.provinceName || watch.provinceSlug;
+                const lastVisitLabel =
+                  watch.lastReadDate && watch.lastReadDate !== "1970-01-01"
+                    ? t("watchlist.sinceLastVisit", {
+                        date: formatEventDate(watch.lastReadDate, locale),
+                      })
+                    : t("watchlist.sinceLastVisitFirst");
                 return (
                   <li
                     key={watch.id}
-                    className="flex flex-wrap items-center gap-1 rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
+                    className="rounded-[12px] border border-stone-200 bg-white px-2.5 py-2.5 dark:border-stone-800 dark:bg-stone-900"
                   >
-                    <div className="min-w-0 flex-1">
-                      <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">
-                        {watch.product} · {name}
-                      </p>
-                      <p className="text-xs text-stone-500 dark:text-stone-400">
-                        {t("watchlist.unreadCount", { count: unread })}
-                      </p>
+                    <div className="flex flex-wrap items-start gap-1.5">
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">
+                            {watch.product} ? {name}
+                          </p>
+                          {unreadCount > 0 && (
+                            <span className="inline-flex items-center rounded-full bg-orange-100 px-1.5 py-0.5 text-[10px] font-bold text-orange-700 dark:bg-orange-950/50 dark:text-orange-300">
+                              {t("watchlist.unreadBadge", { count: unreadCount })}
+                            </span>
+                          )}
+                        </div>
+                        <p className="mt-0.5 text-xs text-stone-500 dark:text-stone-400">
+                          {lastVisitLabel}
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-0.5">
+                        <Link
+                          to={`/provinsi/${watch.provinceSlug}`}
+                          className={ghostButtonClass}
+                        >
+                          {t("watchlist.openProvince")}
+                        </Link>
+                        <button
+                          type="button"
+                          className={ghostButtonClass}
+                          disabled={unreadCount === 0}
+                          onClick={() =>
+                            markRead(watch.id, latestWatchEventDate(watch, events))
+                          }
+                        >
+                          {t("watchlist.markRead")}
+                        </button>
+                        <button
+                          type="button"
+                          className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[9px] text-stone-500 transition-colors hover:bg-red-50 hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-red-950/30 dark:hover:text-red-400"
+                          aria-label={t("watchlist.remove", {
+                            product: watch.product,
+                            province: name,
+                          })}
+                          onClick={() => handleRemove(watch.id)}
+                        >
+                          <Trash2 size={16} aria-hidden="true" />
+                        </button>
+                      </div>
                     </div>
-                    <button
-                      type="button"
-                      className={ghostButtonClass}
-                      disabled={unread === 0}
-                      onClick={() =>
-                        markRead(watch.id, latestWatchEventDate(watch, events))
-                      }
-                    >
-                      {t("watchlist.markRead")}
-                    </button>
-                    <button
-                      type="button"
-                      className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-[9px] text-stone-500 transition-colors hover:bg-red-50 hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 dark:text-stone-400 dark:hover:bg-red-950/30 dark:hover:text-red-400"
-                      aria-label={t("watchlist.remove", {
-                        product: watch.product,
-                        province: name,
-                      })}
-                      onClick={() => handleRemove(watch.id)}
-                    >
-                      <Trash2 size={16} aria-hidden="true" />
-                    </button>
+
+                    <div className="mt-2 rounded-[9px] border border-stone-100 bg-stone-50 px-2 py-1.5 dark:border-stone-800 dark:bg-stone-950/40">
+                      <p className="text-[11px] font-bold uppercase tracking-[0.06em] text-stone-500 dark:text-stone-400">
+                        {t("watchlist.latestChange")}
+                      </p>
+                      {latestEvent ? (
+                        <div className="mt-1 flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5 text-sm text-stone-700 dark:text-stone-200">
+                          <span className="font-semibold tabular-nums">
+                            {formatPrice(latestEvent.old_price, undefined, locale)} {"->"} {formatPrice(latestEvent.new_price, undefined, locale)}
+                          </span>
+                          <span className="text-[13px] font-medium text-stone-600 dark:text-stone-300">
+                            ({formatDeltaRupiah(latestEvent.change_absolute, latestEvent.change_percent, locale)})
+                          </span>
+                          <span className="text-xs text-stone-500 dark:text-stone-400">
+                            {formatEventDate(latestEvent.date, locale)}
+                          </span>
+                        </div>
+                      ) : (
+                        <p className="mt-1 text-[13px] text-stone-500 dark:text-stone-400">
+                          {t("watchlist.noChangesYet")}
+                        </p>
+                      )}
+                    </div>
                   </li>
                 );
               })}
@@ -326,17 +373,17 @@ export default function WatchlistPage() {
           </section>
 
           <section aria-label={t("watchlist.inbox")}>
-            <h2 className="mb-3 text-[15px] font-bold text-stone-900 dark:text-white">
+            <h2 className="mb-2 text-[15px] font-bold text-stone-900 dark:text-white">
               {t("watchlist.inbox")}
             </h2>
             {inbox.length === 0 ? (
               <EmptyState message={t("watchlist.noUnread")} />
             ) : (
-              <ul className="grid gap-1">
+              <ul className="grid gap-0.5">
                 {inbox.map(({ event }) => (
                   <li
                     key={`${event.date}-${event.province_slug}-${event.product}-${event.new_price}`}
-                    className="flex flex-wrap items-baseline gap-x-[7.5px] gap-y-[3px] rounded-[9px] border border-stone-200 bg-white px-4 py-3 dark:border-stone-800 dark:bg-stone-900"
+                    className="flex flex-wrap items-baseline gap-x-[7.5px] gap-y-[3px] rounded-[9px] border border-stone-200 bg-white px-2.5 py-2 dark:border-stone-800 dark:bg-stone-900"
                   >
                     <span className="text-sm font-semibold text-stone-800 dark:text-stone-200">
                       {event.product}
@@ -368,7 +415,7 @@ export default function WatchlistPage() {
         </>
       )}
 
-      <p className="mt-6 text-xs leading-relaxed text-stone-500 dark:text-stone-400">
+      <p className="mt-4 text-xs leading-relaxed text-stone-500 dark:text-stone-400">
         {t("watchlist.feedHint")}
       </p>
     </div>

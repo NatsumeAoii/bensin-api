@@ -83,7 +83,7 @@ describe("TripPage (PG-20)", () => {
       target: { value: "10" },
     });
 
-    expect(screen.getByText("Rp 125.000")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 125.000").length).toBeGreaterThan(0);
   });
 
   it("shows a field error for an invalid distance", () => {
@@ -115,15 +115,15 @@ describe("TripPage (PG-20)", () => {
     });
 
     // 100 km / 80 km/l = 1.25 l × Rp 12.500
-    expect(screen.getByText("Rp 15.625")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 15.625").length).toBeGreaterThan(0);
   });
 
   it("applying a motorcycle template fills consumption and tank", () => {
     renderTrip();
 
-    fireEvent.change(screen.getByLabelText("Pilih kendaraan"), {
-      target: { value: "honda-beat-110" },
-    });
+    fireEvent.click(screen.getByRole("button", { name: /Pilih kendaraan/i }));
+    fireEvent.change(screen.getByLabelText("Cari kendaraan"), { target: { value: "honda beat" } });
+    fireEvent.click(screen.getByRole("option", { name: "BeAT (109,5 cc ? 57 km/l)" }));
 
     const consumption = screen.getByLabelText(
       /Konsumsi kendaraan/
@@ -145,8 +145,8 @@ describe("TripPage (PG-20)", () => {
     });
 
     // 100/57 l × Rp 12.500 ≈ Rp 21.930, full-tank range 4.2×57 = 239,4 km
-    expect(screen.getByText("Rp 21.930")).toBeInTheDocument();
-    expect(screen.getByText("239,4 km")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 21.930").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("239,4 km").length).toBeGreaterThan(0);
   });
 
   it("a from–to city route estimates and applies the road distance", () => {
@@ -235,7 +235,7 @@ describe("TripPage (PG-20)", () => {
     });
 
     // 1.000 km at 10 km/l = 100 l × Rp 12.500
-    expect(screen.getByText("Rp 1.250.000")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 1.250.000").length).toBeGreaterThan(0);
   });
 
   it("applies an example preset and resets back to blank", () => {
@@ -300,7 +300,8 @@ describe("TripPage (PG-20)", () => {
       target: { value: "car" },
     });
 
-    expect(screen.getByRole("option", { name: /Avanza/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /Pilih kendaraan/i }));
+    expect(screen.getAllByRole("option", { name: /Avanza/ }).length).toBeGreaterThan(0);
     expect(screen.queryByRole("option", { name: /BeAT/ })).toBeNull();
   });
 
@@ -353,7 +354,7 @@ describe("TripPage (PG-20)", () => {
     });
     fireEvent.click(screen.getByLabelText(/Pulang pergi/));
 
-    expect(screen.getByText("Rp 250.000")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 250.000").length).toBeGreaterThan(0);
   });
 
   it("upgrades the estimate when the online router answers", async () => {
@@ -398,6 +399,6 @@ describe("TripPage (PG-20)", () => {
       </MemoryRouter>
     );
 
-    expect(screen.getByText("Rp 62.500")).toBeInTheDocument();
+    expect(screen.getAllByText("Rp 62.500").length).toBeGreaterThan(0);
   });
 });
