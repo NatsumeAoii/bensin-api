@@ -2,13 +2,13 @@
   "province": "Prov. Nusa Tenggara Timur",
   "province_slug": "nusa-tenggara-timur",
   "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
-  "synced_at": "2026-12-25T06:23:49.258878Z",
+  "synced_at": "2026-12-25T18:49:25.258674Z",
   "products": [
     {
       "product": "DEXLITE",
       "price_rupiah": 23700,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -16,7 +16,7 @@
       "product": "PERTALITE",
       "price_rupiah": 10000,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -24,7 +24,7 @@
       "product": "PERTAMAX",
       "price_rupiah": 15950,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -32,7 +32,7 @@
       "product": "PERTAMAX GREEN 95",
       "price_rupiah": null,
       "availability": "unavailable",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -40,7 +40,7 @@
       "product": "PERTAMAX PERTASHOP",
       "price_rupiah": 15850,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -48,7 +48,7 @@
       "product": "PERTAMAX TURBO",
       "price_rupiah": 19600,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -56,7 +56,7 @@
       "product": "BIOSOLAR NON SUBSIDI",
       "price_rupiah": 23600,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -64,7 +64,7 @@
       "product": "BIOSOLAR",
       "price_rupiah": 6800,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     },
@@ -72,14 +72,14 @@
       "product": "PERTAMINA DEX",
       "price_rupiah": 25200,
       "availability": "available",
-      "observed_at": "2026-12-25T06:23:49.258878Z",
+      "observed_at": "2026-12-25T18:49:25.258674Z",
       "pertamina_updated_at": "2026-09-02T00:01:00.000Z",
       "effective_from": "2026-09-02T00:01:00.000Z"
     }
   ],
-  "generated_at": "2026-12-25T06:23:49.250901Z",
+  "generated_at": "2026-12-25T18:49:25.250779Z",
   "source_status": "fallback",
-  "source_snapshot_at": "2026-12-25T06:23:35.176004Z",
+  "source_snapshot_at": "2026-12-25T18:49:11.095346Z",
   "source_fetched_at": null,
   "source_hash": "a3d2e66003d977de734657a26df099628687c36d52b7d74623d632c967000451"
 }
